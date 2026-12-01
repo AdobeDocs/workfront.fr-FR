@@ -39,7 +39,7 @@ Pour un résumé des changements qui surviennent lorsque votre organisation pass
 
 Avant de pouvoir utiliser la compétence, vous devez :
 
-* Connectez Fusion à votre plateforme IA agentic à l’aide du serveur MCP Adobe Workfront Fusion. Pour plus d’informations, consultez [Configuration du serveur MCP Adobe Workfront Fusion](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) dans la documentation de Workfront Fusion.
+* Connectez Fusion à votre plateforme IA agentic à l’aide du serveur MCP Adobe Workfront Fusion. Pour plus d’informations, consultez [Configuration du serveur MCP Adobe Workfront Fusion](https://experienceleague.adobe.com/fr/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) dans la documentation de Workfront Fusion.
 * posséder une licence Adobe Workfront Fusion active et avoir accès à l’organisation Fusion que vous souhaitez examiner.
 * disposer d’un rôle d’utilisateur Fusion et de rôles d’équipe qui accordent l’accès aux scénarios que vous souhaitez examiner ;
 * Avoir accès à une plateforme d’IA agentique compatible avec MCP qui prend en charge les compétences, telles que Claude, ChatGPT ou Copilote.
@@ -79,7 +79,7 @@ Après avoir installé la compétence, demandez à l’agent de passer en revue 
 
 Si vous avez accès à plusieurs organisations Fusion, vous pouvez changer d’organisation au cours de la conversation. Demandez à l’agent de répertorier vos organisations, puis demandez-lui de passer à celle que vous souhaitez examiner. Par exemple : _Passer à l&#39;organisation Opérations marketing_.
 
-Lorsque vous recréez un scénario, il est recommandé d’utiliser le connecteur Adobe Workfront Unified Review and Approvals. Pour plus d’informations, voir [Modules de révision et d’approbation unifiés d’Adobe Workfront](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) dans la documentation de Workfront Fusion.
+Lorsque vous recréez un scénario, il est recommandé d’utiliser le connecteur Adobe Workfront Unified Review and Approvals. Pour plus d’informations, voir [Modules de révision et d’approbation unifiés d’Adobe Workfront](https://experienceleague.adobe.com/fr/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) dans la documentation de Workfront Fusion.
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ Lorsque vous recréez un scénario, il est recommandé d’utiliser le connecteu
 
 ## Articles connexes
 
-* [Configuration du serveur MCP Adobe Workfront Fusion](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [Configuration du serveur MCP Adobe Workfront Fusion](https://experienceleague.adobe.com/fr/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [Passer à Workfront sur l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [Aperçu de la révision et de l’approbation unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [Prise en main de la révision et de l’approbation unifiées](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
