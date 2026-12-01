@@ -3,9 +3,9 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14779'
 ht-degree: 90%
 ---
 # Guide Workfront {#using}
@@ -1028,6 +1028,7 @@ ht-degree: 90%
     * [Notifications : Informations sur le travail qui m’a été affecté](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [Notifications : informations diverses](workfront-basics/using-notifications/notifications-misc-information.md)
     * [Notifications : Demandes que j’ai effectuées](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [Notifications : validations unifiées](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * Accorder et demander des autorisations sur des objets {#grant-request-object-permissions}
     * [Accorder et demander des autorisations sur des objets : index des articles](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [Vue d’ensemble du partage des autorisations sur les objets](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)
