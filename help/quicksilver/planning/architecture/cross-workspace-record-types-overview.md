@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1974'
 ht-degree: 3%
 ---
 # Présentation du type d’enregistrement de l’espace de travail croisé
-
-
 
 <span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
 
@@ -74,7 +72,7 @@ Vous trouverez ci-dessous des fonctionnalités inter-espaces de travail de types
 
 * **Types d’enregistrement connectables** : les utilisateurs peuvent se connecter à ce type d’enregistrement à partir d’autres espaces de travail.
 
-Cet article vous donne un aperçu des types d’enregistrements de l’ensemble des espaces de travail. Pour plus d’informations sur la définition des fonctionnalités inter-espaces de travail d’un type d’enregistrement, voir [Configuration des fonctionnalités inter-espaces de travail pour les types d’enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
+Cet article vous donne un aperçu des types d’enregistrements de l’ensemble des espaces de travail. Pour plus d&#39;informations sur la définition des fonctionnalités inter-espaces de travail d&#39;un type d&#39;enregistrement, consultez [Configurer les fonctionnalités inter-espaces de travail pour les types d&#39;enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
 
 ## Présentation des types d’enregistrements globaux
 
@@ -94,7 +92,7 @@ Pour utiliser des types d’enregistrements globaux, procédez comme suit :
 
    Le type d’enregistrement d’origine existera dans son espace de travail d’origine, mais sera rendu visible dans d’autres espaces de travail.
 
-   Pour plus d’informations, voir [Configuration des fonctionnalités de plusieurs espaces de travail pour les types d’enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
+   Pour plus d&#39;informations, consultez [Configurer les fonctionnalités de l&#39;espace de travail croisé pour les types d&#39;enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
 1. Ajoutez un type d’enregistrement à un espace de travail secondaire à partir d’un espace existant qui a été configuré en tant que type d’enregistrement global.
 
    Le type d’enregistrement existe dans les espaces de travail suivants :
@@ -102,7 +100,7 @@ Pour utiliser des types d’enregistrements globaux, procédez comme suit :
    * Son espace de travail d’origine où il a été désigné comme type d’enregistrement global.
    * Un espace de travail secondaire.
 
-   Pour plus d’informations, voir [Ajouter des types d’enregistrements existants depuis un autre espace de travail](/help/quicksilver/planning/architecture/add-existing-record-types-from-another-workspace.md).
+   Pour plus d&#39;informations, voir [Ajouter des types d&#39;enregistrements existants depuis un autre espace de travail](/help/quicksilver/planning/architecture/add-existing-record-types-from-another-workspace.md).
 
    Les sections suivantes décrivent les points à prendre en compte concernant les types d’enregistrements globaux et leur fonctionnement dans leurs espaces de travail d’origine ou secondaires.
 
@@ -128,6 +126,7 @@ Le type d’enregistrement configuré pour être global possède les propriété
   * Rendre connectable depuis d’autres espaces de travail
   * Créer et gérer des formulaires de demande
   * Création et gestion des automatisations
+  * Créer et gérer les règles métier
 
 * Les enregistrements suivants s’affichent dans l’espace de travail du Principal d’un type d’enregistrement global :
 
@@ -160,6 +159,8 @@ Le type d’enregistrement configuré pour être global possède les propriété
 
   Les gestionnaires d’espace de travail Secondaire ne peuvent pas modifier les paramètres des champs configurés dans l’espace de travail d’origine. Seuls les gestionnaires d’espace de travail de l’espace de travail d’origine peuvent modifier les paramètres de champ dans l’espace de travail d’origine.
 
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+
 ### Considérations relatives aux types d’enregistrements globaux dans un espace de travail secondaire
 
 * Les contributeurs Secondaire à l’espace de travail obtiennent l’autorisation Contribuer au type d’enregistrement global dans l’espace de travail de leur équipe. Ils peuvent y ajouter et y gérer des enregistrements à partir de l’espace de travail secondaire.
@@ -170,7 +171,7 @@ Le type d’enregistrement configuré pour être global possède les propriété
 
   * Supprimez-le.
 
-    La suppression du type d’enregistrement d’un espace de travail secondaire le supprime uniquement de l’espace de travail secondaire. Les enregistrements et les champs qui lui ont été ajoutés à partir de l’espace de travail secondaire sont également supprimés de cet espace. Les enregistrements ajoutés dans l’espace secondaire restent dans l’espace de travail principal. Le type d’enregistrement n’est pas supprimé de son espace de travail d’origine ni de tout autre espace de travail secondaire où il a été ajouté.
+    La suppression du type d’enregistrement d’un espace de travail secondaire le supprime uniquement de l’espace de travail secondaire. Les enregistrements qui lui ont été ajoutés à partir de l’espace de travail secondaire sont également supprimés de cet espace. Les enregistrements ajoutés dans l’espace secondaire restent dans l’espace de travail principal. Le type d’enregistrement n’est pas supprimé de son espace de travail d’origine ni de tout autre espace de travail secondaire où il a été ajouté.
 
     Pour plus d’informations, consultez la section [Supprimer des types d’enregistrement](/help/quicksilver/planning/architecture/delete-record-types.md).
 
@@ -184,18 +185,32 @@ Le type d’enregistrement configuré pour être global possède les propriété
 
     Vous ne pouvez pas partager une vue publiquement à partir d’un type d’enregistrement global dans un espace de travail secondaire. Vous pouvez uniquement partager des vues en interne à partir d’un espace de travail secondaire. Vous pouvez partager une vue en interne et publiquement pour un type d’enregistrement global dans son espace de travail d’origine.
 
-    Pour plus d’informations, voir [Partager des vues](/help/quicksilver/planning/access/share-views.md).
+    Pour plus d&#39;informations, voir [Partager des vues](/help/quicksilver/planning/access/share-views.md).
+
+  <div class="preview">
+
+  * Créer et gérer les règles métier
+
+    Les règles métier ajoutées à un type d’enregistrement dans l’espace de travail secondaire s’appliquent uniquement aux enregistrements de cet espace de travail.
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
 
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
@@ -266,7 +281,7 @@ Pour utiliser des types d’enregistrements connectables, procédez comme suit :
    >
    >Seuls les administrateurs système peuvent désigner un type d’enregistrement à connecter à partir de tous les espaces de travail du système. Tous les autres gestionnaires d’espace de travail peuvent désigner des espaces de travail spécifiques à partir desquels se connecter au type d’enregistrement.
    >
-   >Pour plus d’informations, voir [Configuration des fonctionnalités de plusieurs espaces de travail pour les types d’enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
+   >Pour plus d&#39;informations, consultez [Configurer les fonctionnalités de l&#39;espace de travail croisé pour les types d&#39;enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
 1. Connectez-vous à un type d’enregistrement désigné comme connectable à partir d’un autre espace de travail que vous gérez.
 
    Pour plus d’informations, consultez la section [Connecter des types d’enregistrements](/help/quicksilver/planning/architecture/connect-record-types.md).

@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
 source-wordcount: '781'
 ht-degree: 7%
@@ -49,11 +49,11 @@ En tant que responsable d’espace de travail, vous pouvez ajouter un type d’e
 
 Un gestionnaire d’espace de travail doit d’abord désigner un type d’enregistrement en tant que type d’enregistrement global avant de pouvoir l’ajouter aux espaces de travail que vous gérez en tant que type d’enregistrement existant. Les responsables Workspace peuvent désigner un type d’enregistrement comme global lors de sa création ou de sa modification en définissant les paramètres de l’espace de travail du type d’enregistrement.
 
-Pour plus d’informations, voir [Configuration des fonctionnalités de plusieurs espaces de travail pour les types d’enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
+Pour plus d&#39;informations, consultez [Configurer les fonctionnalités de l&#39;espace de travail croisé pour les types d&#39;enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
 
 Cet article décrit comment ajouter un type d’enregistrement à partir d’un type existant.
 
-Avant d’ajouter des enregistrements à un espace de travail à partir d’un type d’enregistrement global, consultez également l’article [Présentation des types d’enregistrements sur l’ensemble des espaces de travail](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+Avant d’ajouter des enregistrements à un espace de travail à partir d’un type d’enregistrement global, consultez également l’article [Présentation des types d’enregistrements de l’espace de travail croisé](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 
 ## Conditions d’accès
@@ -100,7 +100,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -153,21 +153,21 @@ And
 >
 >Assurez-vous qu’au moins un type d’enregistrement est désigné comme global dans au moins un autre espace de travail principal.
 >
->Pour plus d’informations, voir [Configuration des fonctionnalités de plusieurs espaces de travail pour les types d’enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
+>Pour plus d&#39;informations, consultez [Configurer les fonctionnalités de l&#39;espace de travail croisé pour les types d&#39;enregistrements](/help/quicksilver/planning/architecture/configure-record-type-cross-workspace-capabilities.md).
 
 1. Accédez à un espace de travail dans lequel vous souhaitez créer un type d’enregistrement (espace de travail secondaire).
-1. Commencez à créer un type d’enregistrement, comme décrit dans l’article [Créer des types d’enregistrement](/help/quicksilver/planning/architecture/create-record-types.md), puis cliquez sur **Ajouter un existant**. <!--check this - the option might have been renamed in the UI-->
+1. Commencez à créer un type d’enregistrement, comme décrit dans l’article [Créer des types d’enregistrement](/help/quicksilver/planning/architecture/create-record-types.md), puis cliquez sur **Ajouter un type existant**. <!--check this - the option might have been renamed in the UI-->
 
-   ![Modal pour ajouter un type d’enregistrement avec la possibilité d’ajouter depuis un autre espace de travail](assets/add-record-type-from-existing-workspace-option-when-creating-records.png)
+   ![Boîte de dialogue modale pour ajouter un type d’enregistrement avec la possibilité d’ajouter depuis un autre espace de travail](assets/add-record-type-from-existing-workspace-option-when-creating-records.png)
 
    >[!TIP]
    >
-   >Lorsqu’aucun type d’enregistrement n’est configuré pour être ajouté à d’autres espaces de travail de votre système, l’option **Ajouter existant** ne s’affiche pas.
+   >Si aucun type d’enregistrement n’est configuré pour être ajouté à d’autres espaces de travail de votre système, l’option **Ajouter un existant** ne s’affiche pas.
 
 1. Cliquez sur **Continuer**.
-1. (Conditionnel) Dans la zone **Choisir le type d’enregistrement**, cliquez sur la carte correspondant au type d’enregistrement à ajouter à partir d’un espace de travail existant, puis cliquez sur **Ajouter**.
+1. (Conditionnel) Dans la zone **Choisir le type d&#39;enregistrement**, cliquez sur la carte correspondant au type d&#39;enregistrement à ajouter à partir d&#39;un espace de travail existant, puis cliquez sur **Ajouter**.
 
-Si vous utilisez l’environnement de Prévisualisation, vous pouvez cliquer sur pour sélectionner plusieurs types d’enregistrements, puis cliquer sur **Ajouter**. Tous les types d’enregistrements globaux de tous les espaces de travail où ils sont disponibles s’affichent dans la liste.
+Si vous utilisez l&#39;environnement Aperçu, vous pouvez cliquer sur pour sélectionner plusieurs types d&#39;enregistrements, puis cliquer sur **Ajouter**. Tous les types d’enregistrements globaux de tous les espaces de travail où ils sont disponibles s’affichent dans la liste.
 
 Le type d’enregistrement est ajouté à l’espace de travail secondaire que vous avez sélectionné et l’icône **type d’enregistrement global** ![icône d’enregistrement global sur l’espace de travail secondaire](assets/global-icon-secondary-workspace.png) s’affiche sur la carte du type d’enregistrement.
 L’icône de type d’enregistrement global comprend une flèche lorsqu’elle est affichée sur un type d’enregistrement dans l’espace de travail secondaire, pour indiquer que le type d’enregistrement a été ajouté à partir d’un type d’enregistrement existant.
@@ -180,23 +180,34 @@ Les événements suivants se produisent :
   * Toutes les connexions aux enregistrements
 * Vous ne pouvez pas afficher les enregistrements ajoutés depuis l’espace de travail d’origine du type d’enregistrement depuis l’espace de travail secondaire.
 * Vous pouvez afficher les enregistrements ajoutés depuis l’espace de travail d’origine du type d’enregistrement dans cet espace de travail, uniquement dans l’espace de travail d’origine, si vous disposez au moins des autorisations d’affichage dans cet espace de travail.
-* Le champ en lecture seule **&#x200B;**&#x200B;est ajouté à la nouvelle vue de tableau de type d&#39;enregistrement. Le champ affiche l’espace de travail dans lequel chaque enregistrement a été créé.
+* Le champ en lecture seule **Workspace** est ajouté à la nouvelle vue de tableau de type d&#39;enregistrement. Le champ affiche l’espace de travail dans lequel chaque enregistrement a été créé.
 
   >[!NOTE]
   >
   >Vous ne pouvez pas modifier l’aspect, les paramètres supplémentaires ou les champs d’origine du nouveau type d’enregistrement. Vous ne pouvez modifier le type d’enregistrement et tous ses champs et paramètres d’origine qu’à partir de l’espace de travail d’origine.
   >
 
-1. (Facultatif) Pointez sur l’icône de type d’enregistrement global ![icône d’enregistrement global sur l’espace de travail secondaire](assets/global-icon-secondary-workspace.png) pour afficher le nom de l’espace de travail d’origine à partir duquel le type d’enregistrement a été ajouté.
-1. (Facultatif) Cliquez sur le type d’enregistrement nouvellement ajouté et déposez-le dans n’importe quelle section de l’espace de travail.
-1. (Facultatif) Cliquez sur le menu **Plus** sur la carte du nouveau type d’enregistrement ou à droite du nom du type d’enregistrement sur sa page, puis cliquez sur l’un des éléments suivants :
+  <!--
+      At release, change the note above with this:
+      >[!NOTE]
+      >
+      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
+      >
+      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
+      >
+      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+      -->
 
-   * **Partager** pour partager le type d’enregistrement à partir de l’espace de travail secondaire.
+1. (Facultatif) Pointez sur l’icône de type d’enregistrement global ![Icône d’enregistrement global sur l’espace de travail secondaire](assets/global-icon-secondary-workspace.png) pour afficher le nom de l’espace de travail d’origine à partir duquel le type d’enregistrement a été ajouté.
+1. (Facultatif) Cliquez sur le type d’enregistrement nouvellement ajouté et déposez-le dans n’importe quelle section de l’espace de travail.
+1. (Facultatif) Cliquez sur le menu **Plus** sur la carte du nouveau type d&#39;enregistrement ou à droite du nom du type d&#39;enregistrement sur sa page, puis cliquez sur l&#39;un des éléments suivants :
+
+   * **Partager** pour partager le type d&#39;enregistrement depuis l&#39;espace de travail secondaire.
    * **Supprimer** pour supprimer le type d’enregistrement de l’espace de travail secondaire. La suppression des types d’enregistrements de l’espace de travail secondaire supprime également les enregistrements ajoutés de l’espace de travail secondaire.
 
      Les vues ajoutées à partir de l&#39;espace de travail secondaire ne sont pas supprimées. <!--checking with Lilit - not sure if this is by design??-->
 
-   Pour plus d’informations, consultez la section « Supprimer des types d’enregistrements globaux » de l’article [Supprimer des types d’enregistrements](/help/quicksilver/planning/architecture/delete-record-types.md).
+   Pour plus d’informations, consultez la section « Supprimer des types d’enregistrements globaux » dans l’article [Supprimer des types d’enregistrements](/help/quicksilver/planning/architecture/delete-record-types.md).
 
 <!--
 This will be released later with another epic: 
