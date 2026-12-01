@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 12%
 ---
 
@@ -191,6 +191,16 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
             <td><strong>Aperçu</strong></td>
             <td><strong>Version rapide</strong></td>
             <td><strong>Tous les trimestres</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Évaluation des scénarios Workfront Fusion pour le stockage dans le cloud Adobe et révision et approbation unifiées</a></p>
+                <p>Vous pouvez désormais utiliser la compétence Évaluation de la migration de Fusion pour déterminer quels scénarios Workfront Fusion nécessitent des mises à jour avant de passer à une version de Workfront qui prend en charge l’espace de stockage dans le cloud Adobe et la révision et l’approbation unifiées. </p>
+                <p>Important : la compétence est un outil de migration qui ne modifie ni Workfront ni vos scénarios.</p>
+            </td>
+            <td><p>S/O</p></td>
+            <td><p>S.O.</p></td>
+            <td><p>S/O</p></td>
         </tr>
         <tr>
             <td>
@@ -445,7 +455,7 @@ Le lecteur de vérification pour bureau a été mis à jour vers la version 2.3.
 
 * Mise à jour du framework sous-jacent (Electron) vers la dernière version, qui fonctionne sur Chrome version 156, pour des améliorations de performances et de sécurité.
 
-Pour obtenir des informations sur le téléchargement et la mise à jour du lecteur de vérification pour bureau, consultez [Mise à jour du lecteur de vérification pour bureau](https://experienceleague.adobe.com/fr/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Pour obtenir des informations sur le téléchargement et la mise à jour du lecteur de vérification pour bureau, consultez [Mise à jour du lecteur de vérification pour bureau](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Annonces
 
@@ -502,7 +512,7 @@ Pour plus d&#39;informations sur les taux de fonctions, voir [Créer et gérer d
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=fr).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 

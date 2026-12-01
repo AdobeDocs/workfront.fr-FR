@@ -4,10 +4,10 @@ description: Améliorations des documents du premier trimestre 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 5%
+source-wordcount: '548'
+ht-degree: 4%
 ---
 
 # Améliorations des documents du premier trimestre 2027
@@ -15,6 +15,21 @@ ht-degree: 5%
 Cette page décrit les améliorations apportées aux documents avec la version du premier trimestre 2027 dans l’environnement Aperçu. Ces améliorations seront rendues disponibles comme indiqué, dans l’environnement de production.
 
 Pour obtenir la liste de toutes les modifications disponibles à ce stade du cycle de publication du premier trimestre 2027, consultez [Aperçu de la version du premier trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Évaluation des scénarios Workfront Fusion pour le stockage dans le cloud Adobe et révision et approbation unifiées
+
+>[!NOTE]
+>
+>Il s’agit d’un outil d’évaluation de la migration en libre-service. Il n’est pas publié avec la fonctionnalité Workfront et ne modifie pas Workfront ni vos scénarios.
+
+
+Vous pouvez désormais utiliser la compétence Évaluation de la migration de Fusion pour déterminer quels scénarios Workfront Fusion nécessitent des mises à jour avant de passer à une version de Workfront qui prend en charge l’espace de stockage dans le cloud Adobe et la révision et l’approbation unifiées.
+
+La compétence s’exécute dans une plateforme agentique d’IA prise en charge, telle que Claude, ChatGPT ou Copilote, et lit vos scénarios via le serveur MCP Adobe Workfront Fusion. Pour chaque scénario affecté, il explique ce qui doit changer et ce qu’il faut faire ensuite.
+
+Important : la compétence est un outil de migration qui ne modifie ni Workfront ni vos scénarios.
+
+Pour plus d’informations, consultez [Mise à jour des scénarios Workfront Fusion pour la révision et l’approbation unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
 
 ## Nouvelles fonctionnalités d’Adobe Cloud Drive v1.2.0
 
