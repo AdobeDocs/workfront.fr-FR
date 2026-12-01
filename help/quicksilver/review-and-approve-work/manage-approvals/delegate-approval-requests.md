@@ -36,7 +36,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '1203'
 ht-degree: 75%
@@ -78,7 +78,7 @@ Vous ne pouvez pas déléguer l’approbation des feuilles de temps, des documen
   <tr> 
    <td role="rowheader"><p>Licence Adobe Workfront</p></td> 
    <td>
-   <p>Contribuer ou version ultérieure</p>
+   <p>Léger ou supérieur</p>
    <p>Révision ou supérieur</p> 
    </td> 
   </tr> 
@@ -133,7 +133,7 @@ Tenez compte des éléments suivants lorsque vous déléguez des approbations :
 
 Pour déléguer des approbations à une autre personne, procédez comme suit :
 
-1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
+1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
 1. (Conditionnel) Cliquez sur **Personnaliser** pour ajouter le widget **Mes approbations**.
 1. Accédez au widget Mes approbations, puis cliquez sur **Déléguer mes approbations**.
 
@@ -141,14 +141,14 @@ Pour déléguer des approbations à une autre personne, procédez comme suit :
    >
    >Les administrateurs Workfront peuvent désactiver les délégations d’approbation dans la zone de configuration. Si les délégations d&#39;approbation sont désactivées, le bouton Déléguer les approbations ne s&#39;affiche pas.
 
-   ![Déléguer les approbations dans l’accueil](assets/delegate-approvals-home.png)
+   ![Déléguer les approbations dans l&#39;accueil](assets/delegate-approvals-home.png)
 
 1. Spécifiez les informations suivantes dans la section Déléguer mes approbations :
 
    * **Nom** : commencez à saisir le nom de la personne à laquelle vous souhaitez déléguer des approbations, puis cliquez sur le nom lorsqu’il apparaît dans le menu déroulant.
    * **Date de début** : sélectionnez la date à laquelle les approbations doivent commencer à être transférées. Le transfert commence à 00 h 00 à la date que vous avez choisie.\
      La date de début doit être la date actuelle ou une date dans le futur.
-   * **Date de fin** : effectuez l’une des opérations suivantes :
+   * **Date de fin** : effectuez l&#39;une des opérations suivantes :
      * Sélectionnez la date à laquelle les approbations cesseront d’être transférées. Le transfert se termine à 23 h 59 à la date que vous avez choisie.
      * Sélectionnez **Aucune date de fin** pour que Workfront délègue les approbations pour une durée indéfinie.
 
@@ -168,13 +168,13 @@ Pour déléguer des approbations à une autre personne, procédez comme suit :
    * **Nom** : commencez à saisir le nom de la personne à laquelle vous souhaitez déléguer des approbations, puis cliquez sur le nom lorsqu’il apparaît dans le menu déroulant.
    * **Date de début** : sélectionnez la date à laquelle les approbations doivent commencer à être transférées. Le transfert commence à 00 h 00 à la date que vous avez choisie.\
      La date de début doit être la date actuelle ou une date dans le futur.
-   * **Date de fin** : effectuez l’une des opérations suivantes :
+   * **Date de fin** : effectuez l&#39;une des opérations suivantes :
      * Sélectionnez la date à laquelle les approbations cesseront d’être transférées. Le transfert se termine à 23 h 59 à la date que vous avez choisie.
      * Sélectionnez **Aucune date de fin** pour que Workfront délègue les approbations pour une durée indéfinie.
 
 ## Mettre à jour ou arrêter une délégation d’approbation {#update-or-stop-an-approval-delegation}
 
-1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
+1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
 1. (Conditionnel) Cliquez sur **Personnaliser** pour ajouter le widget **Mes approbations**.
 
 1. Accédez au widget Mes approbations, puis cliquez sur **Modifier la délégation**.
@@ -201,7 +201,7 @@ Vous ne pouvez afficher que les types de délégation d’approbation suivants d
 
 Pour consulter les approbations déléguées :
 
-1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
+1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
 1. (Conditionnel) Cliquez sur **Personnaliser** pour ajouter le widget **Mes approbations**.
-1. Dans le widget **Mes approbations**, cliquez sur le menu déroulant **Filtre**, puis sur **Approbations déléguées**.\
+1. Dans le widget **Mes approbations**, cliquez sur le menu déroulant **Filtrer**, puis sur **Approbations déléguées**.\
    Toutes les approbations qui vous ont été déléguées sont répertoriées dans la liste.

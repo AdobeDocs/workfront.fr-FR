@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '297'
-ht-degree: 86%
+ht-degree: 85%
 ---
 # Ajouter d’autres personnes chargées de l’approbation à l’approbation de documents envoyés
 
@@ -55,7 +55,7 @@ Vous pouvez ajouter d’autres personnes chargées de l’approbation à l’app
   <tr> 
    <td role="rowheader">Licence Adobe Workfront</td> 
    <td> 
-   <p>Contributeur ou supérieur</p> 
+   <p>Léger ou supérieur</p> 
    <p>Révision ou supérieur</p> </td> 
   </tr> 
   <tr> 
@@ -82,7 +82,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
    >Votre administrateur ou administratrice Workfront peut apporter les modifications suivantes à l’icône Accueil de votre environnement :
    >
    >* La remplacer par une image personnalisée pour illustrer votre entreprise. Dans ce cas, l’icône sera différente de celle présentée dans cet article.
-   >* Remplacer la page à laquelle elle est liée par une autre page. Dans ce cas, cliquez sur l&#39;icône **Menu principal** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit de la page, puis cliquez sur **Accueil**.
+   >* Remplacer la page à laquelle elle est liée par une autre page. Dans ce cas, cliquez sur l’icône **Menu principal** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit de la page, puis cliquez sur **Accueil**.
 
 1. Dans la zone **Liste de travail**, accédez au regroupement **Approbations que j’ai envoyées**.
 

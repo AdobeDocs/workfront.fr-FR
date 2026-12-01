@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '557'
 ht-degree: 90%
@@ -61,7 +61,7 @@ Vous pouvez demander l’approbation d’un document à des responsables ou à d
   <tr> 
    <td role="rowheader">Licence Adobe Workfront</td> 
    <td>
-   <p>Contribuer ou plus</p>
+   <p>Léger ou supérieur</p>
    <p>Révision ou supérieur</p>
    </td> 
   </tr> 
@@ -102,7 +102,7 @@ Les décisions d’approbation des documents ne sont pas automatiquement réinit
 
 1. Faites défiler la page jusqu’à la section **Approbations** dans le résumé, cliquez sur l’icône Plus, puis sur Soumettre à nouveau.
 
-   ![Envoyer à nouveau la validation](assets/nwe-resubmit-approval-350x149.png)
+   ![Envoyer à nouveau l’approbation](assets/nwe-resubmit-approval-350x149.png)
 
 ## Supprimer une demande d’approbation de document
 

@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 71%
@@ -68,7 +68,7 @@ Pour plus d’informations sur l’association des approbations à du travail da
   <tr> 
    <td role="rowheader">Licence Adobe Workfront</td> 
    <td>
-   <p></p>Contribuer ou plus</p>
+   <p></p>Léger ou supérieur</p>
    <p>Révision ou supérieur</p>
    </td> 
   </tr> 
@@ -95,7 +95,7 @@ Vous pouvez afficher ou gérer des approbations dans les zones suivantes :
 
 * Dans la zone Accueil
 
-  * Tous les projets, tâches, événements, feuilles de temps, documents, accès et <span class="preview">demandes Workfront Planning</span> en attente de votre approbation, sont affichés dans le widget Mes approbations de la zone Accueil.
+  * Tous les projets, tâches, événements, feuilles de temps, documents, accès et <span class="preview">demandes Workfront Planning</span> en attente de votre approbation sont affichés dans le widget Mes approbations de la zone Accueil.
   * Les approbations que vous avez envoyées vous-même s’affichent également dans le widget Mes approbations de la zone Accueil lorsque vous sélectionnez l’option de filtre Mes approbations envoyées . Pour plus d’informations, voir la section [Réviser le travail que vous soumettez pour approbation dans la zone Accueil](#review-work-you-submit-for-approval-in-the-home-area) dans cet article.
   * Les approbations de travail sont supprimées du widget Mes approbations lorsque le projet, la tâche ou l’événement est marqué comme Résolu, En attente, Fermé ou Annulé.
   * Les approbations de documents et d’épreuves unifiées sont supprimées du widget Mes approbations lorsque le workflow de document ou d’épreuve est terminé ou supprimé.
@@ -116,9 +116,9 @@ Vous pouvez afficher ou gérer des approbations dans les zones suivantes :
 
 ## Réviser le travail que vous soumettez pour approbation dans la zone Accueil. {#review-work-you-submit-for-approval-in-the-home-area}
 
-1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
+1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
 1. (Conditionnel) Cliquez sur **Personnaliser** pour ajouter le widget **Mes approbations**.
-1. (Conditionnel) Cliquez sur le menu déroulant **Filtre**, puis sélectionnez **Approbations que j’ai envoyées** pour afficher les approbations que vous avez envoyées.
+1. (Conditionnel) Cliquez sur le menu déroulant **Filtrer**, puis sélectionnez **Approbations que j’ai envoyées** pour afficher les approbations que vous avez envoyées.
 
 
 ## Afficher le statut d’approbation d’un objet
@@ -142,7 +142,7 @@ Vous pouvez afficher le statut d’approbation d’un objet dans les sections su
 
 ### Utiliser la zone Mises à jour pour afficher le statut d’une approbation {#use-the-updates-area-to-view-an-approval-status}
 
-Lorsqu’une approbation est lancée sur un projet, une tâche ou un événement, un statut s’affiche dans l’onglet **Mises à jour** de l’objet, indiquant le statut de l’approbation. Un nouveau statut s’affiche chaque fois que l’objet passe par le processus d’approbation. Cela inclut les événements suivants :
+Lorsqu&#39;une approbation est lancée sur un projet, une tâche ou un événement, un statut s&#39;affiche dans l&#39;onglet **Mises à jour** de l&#39;objet, indiquant le statut d&#39;approbation. Un nouveau statut s’affiche chaque fois que l’objet passe par le processus d’approbation. Cela inclut les événements suivants :
 
 * Un processus d’approbation est lancé sur un objet. Le processus d’approbation est démarré lorsque le statut est modifié.
 * L’objet est rejeté
@@ -167,6 +167,6 @@ Pour voir l’état actuel d’une tâche ou d’un problème dans le processus 
 
    L’onglet Approbations affiche toutes les informations sur tous les parcours et étapes d’approbation précédents. Vous pouvez voir qui a pris une décision sur l’approbation ou si l’approbation est définie pour une équipe, une fonction, ou bien un utilisateur ou une utilisatrice.
 
-   ![Onglet Validations développé](assets/approvals-tab-expanded-on-issue-nwe-350x320.png)
+   ![Onglet Approbations développé](assets/approvals-tab-expanded-on-issue-nwe-350x320.png)
 
    Pour plus d’informations sur la création d’un processus d’approbation, voir [Créer un processus d’approbation pour des éléments de travail](../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md).

@@ -6,7 +6,7 @@ description: Découvrez les principales différences sur les objets d’espace d
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -15,7 +15,7 @@ ht-degree: 0%
 
 Avec l’espace de stockage dans le cloud d’Adobe, votre environnement peut contenir deux types d’objets : des objets sur l’espace de stockage Workfront hérité (les objets dont vous disposez aujourd’hui) et des objets créés à l’aide de l’espace de stockage dans le cloud d’Adobe. La nouvelle zone Documents, la visionneuse Frame.io et les autres comportements décrits ici s’appliquent uniquement aux objets qui utilisent l’espace de stockage dans le cloud Adobe.
 
-Pour obtenir une orientation sur le déplacement, voir [Déplacer vers Workfront sur l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Pour une orientation sur le déplacement, voir [Déplacer vers Workfront sur l’espace de stockage cloud Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
 
 ## Comprendre le stockage Workfront hérité et le stockage dans le cloud Adobe
 
@@ -35,15 +35,15 @@ Le plus grand changement au quotidien avec l’espace de stockage dans le cloud 
 
 | Zone | Qu’est-ce qui est différent ? | Ce qu’il faut savoir |
 |---|---|---|
-| [la zone Nouveaux documents](#the-new-documents-area) | Une zone Documents unifiée et repensée remplace l’ancienne zone Documents. | Il n’y a pas de zone globale Documents. Vous accédez aux documents d&#39;un programme, d&#39;un portefeuille, d&#39;un projet, d&#39;une tâche ou d&#39;un événement. |
+| [La zone des nouveaux documents](#the-new-documents-area) | Une zone Documents unifiée et repensée remplace l’ancienne zone Documents. | Il n’y a pas de zone globale Documents. Vous accédez aux documents d&#39;un programme, d&#39;un portefeuille, d&#39;un projet, d&#39;une tâche ou d&#39;un événement. |
 | [Autorisations de document](#document-permissions) | Les documents héritent des autorisations du projet, de la tâche ou du problème auxquels ils sont liés. | Vous ne pouvez pas partager ni définir d’autorisations sur des documents individuels. Vous gérez tous les accès par le biais de la fenêtre modale de partage d’objet dans Workfront, qui applique en cascade des dossiers de documents générés par le système. |
-| [Mappage des autorisations d’objet](#object-permissions-mapping) | Les autorisations Gérer et Contribuer sont toutes deux mappées à Modifier et partager dans Frame.io. Affichez les mappages en commentaire uniquement. | Vous gérez les autorisations dans Workfront. Les utilisateurs des fonctions Gérer et Contribuer bénéficient de la fonctionnalité de partage externe de Frame.io. |
-| [Observateur de révision et d’approbation](#review-and-approval-viewer) | La visionneuse Frame.io remplace la visionneuse de relecture Workfront. | Il est inclus pour tous les utilisateurs de Workfront, y compris les utilisateurs externes affectés à une révision ou à une approbation. Il prend en charge les balises, les commentaires horodatés, l’historique des versions, les appareils mobiles, les formats de plus de 40 et les fichiers d’une capacité maximale de 500 Go. |
-| [Règles de dénomination des objets](#object-naming-rules) | Des règles de nommage strictes s’appliquent : noms uniques dans un portfolio ou un projet, aucun caractère spécial, aucun point ou espace de fin et une limite de 255 caractères. | Workfront renomme automatiquement les objets en cas de conflit. Contrôlez les modèles qui génèrent de nouveaux noms et une nouvelle structure de projet. |
+| [Mappage des autorisations d&#39;objet](#object-permissions-mapping) | Les autorisations Gérer et Contribuer sont toutes deux mappées à Modifier et partager dans Frame.io. Affichez les mappages en commentaire uniquement. | Vous gérez les autorisations dans Workfront. Les utilisateurs des fonctions Gérer et Contribuer bénéficient de la fonctionnalité de partage externe de Frame.io. |
+| [Visionneuse de révision et d’approbation](#review-and-approval-viewer) | La visionneuse Frame.io remplace la visionneuse de relecture Workfront. | Il est inclus pour tous les utilisateurs de Workfront, y compris les utilisateurs externes affectés à une révision ou à une approbation. Il prend en charge les balises, les commentaires horodatés, l’historique des versions, les appareils mobiles, les formats de plus de 40 et les fichiers d’une capacité maximale de 500 Go. |
+| [Règles de nommage d&#39;objet](#object-naming-rules) | Des règles de nommage strictes s’appliquent : noms uniques dans un portfolio ou un projet, aucun caractère spécial, aucun point ou espace de fin et une limite de 255 caractères. | Workfront renomme automatiquement les objets en cas de conflit. Contrôlez les modèles qui génèrent de nouveaux noms et une nouvelle structure de projet. |
 | [Portabilité des objets](#object-portability) | Dans la plupart des scénarios, vous ne pouvez déplacer, copier et convertir des objets qu’entre des modèles de stockage similaires. | Vous pouvez convertir un objet hérité en espace de stockage Adobe dans trois cas spécifiques. Les documents et les dossiers de documents ne sont pas déplacés du stockage hérité pendant la conversion. |
 | [Fonctionnalités non disponibles](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, la visionneuse de documents Workfront, les documents favoris et les documents de demande ne font pas partie de l’expérience. | Les objets hérités conservent ces fonctionnalités. Workfront Proof ne recevra pas de nouvel investissement et sera mis hors service dans une version ultérieure. |
 | [Quota de stockage](#storage-quota) | Le stockage est mis en pool pour les projets Workfront hérités et les projets de stockage dans le cloud Adobe, à 60 Go par utilisateur sous licence sans limite stricte. | Les administrateurs système peuvent afficher l&#39;utilisation du stockage sur la page Informations sur le client de la configuration. |
-| [Limite de révision vidéo annuelle](#annual-video-review-cap) | Au niveau de l’entreprise, les demandes de BAT vidéo sont limitées à 10 % des licences d’utilisation payantes de Workfront (Standard et Light). | Une fois la limite atteinte, vous ne pouvez plus créer de nouvelles critiques vidéo avant la prochaine période annuelle. Vous recevez des notifications in-app à 80 % et 100 %. La limite ne s&#39;applique pas aux clients Frame.io Enterprise. |
+| [Plafond annuel de la révision vidéo](#annual-video-review-cap) | Au niveau de l’entreprise, les demandes de BAT vidéo sont limitées à 10 % des licences d’utilisation payantes de Workfront (Standard et Light). | Une fois la limite atteinte, vous ne pouvez plus créer de nouvelles critiques vidéo avant la prochaine période annuelle. Vous recevez des notifications in-app à 80 % et 100 %. La limite ne s&#39;applique pas aux clients Frame.io Enterprise. |
 | [Workfront Fusion](#workfront-fusion-on-adobe-cloud-storage-projects) | Les scénarios Fusion existants basés sur des BAT ne fonctionnent pas automatiquement avec les projets de stockage dans le cloud Adobe. | Les scénarios définis pour les projets hérités continuent de fonctionner. Chaque scénario affecté emprunte l’un des trois chemins suivants : modifier, recréer ou supprimer. |
 
 ## La nouvelle zone Documents
@@ -52,7 +52,7 @@ La nouvelle zone Documents est une expérience de documents unifiée conçue pou
 
 La zone globale Documents ne fait pas partie de la nouvelle expérience . Dans les projets de stockage dans le cloud Adobe, vous accédez aux documents d’un programme, d’un portfolio, d’un projet, d’une tâche ou d’un événement.
 
-Pour plus d’informations, voir [la zone Documents](/help/quicksilver/documents/managing-documents/documents-area.md).
+Pour plus d&#39;informations, voir [La zone Documents](/help/quicksilver/documents/managing-documents/documents-area.md).
 
 ## Autorisations de documents
 
@@ -63,7 +63,7 @@ Les autorisations de document sont fondamentalement différentes sur les projets
 * Les sous-dossiers héritent des autorisations du dossier de documents parent généré par le système.
 * Les sous-tâches n’héritent pas des autorisations des tâches parents. Vous devez être ajouté directement à une sous-tâche pour accéder à son dossier de documents généré par le système.
 
-Pour plus d’informations sur le fonctionnement des autorisations de document, voir [Présentation des autorisations d’objet et des niveaux d’accès pour le modèle de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#how-document-permissions-work).
+Pour plus d’informations sur le fonctionnement des autorisations de document, consultez [Présentation des autorisations d’objet et des niveaux d’accès pour le modèle de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#how-document-permissions-work).
 
 ## Mappage des autorisations d’objet
 
@@ -83,7 +83,7 @@ Le tableau suivant met en correspondance les autorisations d’objet Workfront a
 
 Gérez et contribuez mappent pour modifier et partager dans Frame.io. Lorsque vous passez en revue vos modèles de partage pour les projets de stockage dans le cloud Adobe, déterminez s’il est conforme à votre modèle de gouvernance que les contributeurs disposent des mêmes fonctionnalités de révision que les responsables, y compris le partage externe.
 
-Pour plus d’informations, voir [Présentation des autorisations d’objet et des niveaux d’accès pour le modèle de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#permission-mapping-to-frameio).
+Pour plus d’informations, consultez [Présentation des autorisations d’objet et des niveaux d’accès pour le modèle de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#permission-mapping-to-frameio).
 
 ## Observateur de révision et d’approbation
 
@@ -127,7 +127,7 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Pour plus d’informations, voir [Conversion d’objets hérités en espace de stockage Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+Pour plus d’informations, voir [Conversion d’objets hérités en espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Fonctionnalités non disponibles sur les objets d’espace de stockage dans le cloud Adobe
 
@@ -144,9 +144,9 @@ Les projets hérités conservent l’accès à Workfront Proof et aux fonctionna
 
 Le stockage est mis en pool pour les objets Workfront hérités et les objets de stockage dans le cloud Adobe. Chaque utilisateur sous licence reçoit 60 Go de stockage. Il n’existe pas de limite stricte à l’utilisation du stockage, mais les administrateurs de Workfront reçoivent des notifications par e-mail lorsque l’utilisation atteint 75 %, 90 % et 100 % du quota.
 
-Pour afficher l’utilisation et le quota de stockage actuels, accédez à **Configuration** > **Système** > **Informations client**.
+Pour afficher l&#39;utilisation et le quota de stockage actuels, accédez à **Configuration** > **Système** > **Informations client**.
 
-Pour plus d’informations, voir [Vérification des limites de stockage du document](/help/quicksilver/documents/managing-documents/check-document-storage.md).
+Pour plus d&#39;informations, voir [Vérifier les limites de stockage des documents](/help/quicksilver/documents/managing-documents/check-document-storage.md).
 
 ## Limite de révision vidéo annuelle
 
@@ -156,10 +156,10 @@ Les demandes d’épreuves vidéo sont plafonnées à 10 % du nombre total de li
 * Une fois la limite atteinte, vous ne pouvez plus créer de demandes de révision vidéo avant la prochaine période annuelle.
 * Cette limite ne s&#39;applique pas aux clients Frame.io Enterprise. Si votre entreprise examine régulièrement d’importants volumes de contenu vidéo, contactez votre représentant de compte Adobe pour en savoir plus sur les licences Frame.io Enterprise.
 
-Pour plus d’informations, consultez la FAQ sur la révision et l’approbation des ressources et des vidéos dans [Présentation de la révision et de l’approbation unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
+Pour plus d’informations, consultez la FAQ sur la révision et l’approbation des ressources et des vidéos dans la [Présentation de la révision et de l’approbation unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
 
 ## Workfront Fusion sur les projets de stockage dans le cloud Adobe
 
 Les scénarios Workfront Fusion existants reposant sur une relecture héritée ne fonctionnent pas automatiquement par rapport aux projets de stockage dans le cloud Adobe. Les modules, webhooks et points d’entrée d’API spécifiques à une épreuve ont des équivalents directs dans certains cas et des changements significatifs dans d’autres. Les scénarios définis pour les projets hérités continuent de fonctionner comme aujourd’hui.
 
-Pour plus d’informations sur l’impact sur les types de scénario courants et sur la manière de classer chaque scénario en tant que Modifier, Recréer ou Supprimer en fonction de ses fonctionnalités, consultez [Mise à jour des scénarios Workfront Fusion pour une révision et une approbation unifiées](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Pour plus d’informations sur l’impact sur les types de scénario courants et sur la classification de chaque scénario en tant que Modifier, Recréer ou Supprimer en fonction de ses fonctionnalités, consultez [Mise à jour de scénarios Workfront Fusion pour une révision et une approbation unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
