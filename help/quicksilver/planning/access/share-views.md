@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 14%
@@ -109,7 +109,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -184,7 +184,7 @@ Old:
   * En copiant puis en partageant un lien vers une vue
   * En l’exportant vers un fichier Excel ou CSV. Vous ne pouvez exporter que la vue Tableau vers un fichier. Pour plus d’informations, consultez la section [Gérer la vue en tableau](/help/quicksilver/planning/views/manage-the-table-view.md).
 
-* Pour obtenir des informations générales sur le partage d’objets dans Workfront Planning, consultez également la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
+* Pour obtenir des informations générales sur le partage d&#39;objets dans Workfront Planning, consultez également la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
 * Vous pouvez accorder des autorisations d’affichage ou de gestion pour un affichage aux utilisateurs Workfront internes.
 
 * Les utilisateurs disposant d’autorisations de niveau Gérer peuvent modifier les paramètres d’affichage, les partager, les dupliquer ou les supprimer.
@@ -195,7 +195,7 @@ Old:
 
   >[!NOTE]
   >
-  >Vous ne pouvez pas partager une vue publiquement à partir d’un type d’enregistrement global dans un espace de travail secondaire. Pour plus d’informations, voir [Ajouter des types d’enregistrements existants depuis un autre espace de travail](/help/quicksilver/planning/architecture/add-existing-record-types-from-another-workspace.md).
+  >Vous ne pouvez pas partager une vue publiquement à partir d’un type d’enregistrement global dans un espace de travail secondaire. Pour plus d&#39;informations, voir [Ajouter des types d&#39;enregistrements existants depuis un autre espace de travail](/help/quicksilver/planning/architecture/add-existing-record-types-from-another-workspace.md).
 
 
 * Les personnes extérieures à votre organisation qui ont accès à une vue ne peuvent pas créer d&#39;autres vues, modifier la vue partagée ou ajouter, supprimer ou modifier des informations d&#39;enregistrement dans la vue.
@@ -218,15 +218,15 @@ Vous pouvez partager des vues que vous avez créées ou pour lesquelles vous dis
 
 1. Dans l’onglet de la vue, effectuez l’une des opérations suivantes :
 
-   * Cliquez sur l’onglet de la vue, survolez la vue avec la souris dans le menu déroulant, cliquez sur le menu **Plus** ![Menu Plus](assets/more-menu.png), puis cliquez sur **Partager**.
+   * Cliquez sur l’onglet de la vue, survolez la vue avec la souris dans le menu déroulant, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis cliquez sur **Partager**.
 
-     ![Menu Plus d’une vue](assets/more-menu-for-views-expanded-with-share-option.png)
+     ![Menu supplémentaire pour une vue](assets/more-menu-for-views-expanded-with-share-option.png)
 
-   * Cliquez sur **Partager** dans le coin supérieur droit de l&#39;écran, puis **Partager l&#39;affichage actuel**.
+   * Cliquez sur **Partager** dans le coin supérieur droit de l&#39;écran, puis sur **Partager l&#39;affichage actuel**.
 
-     ![Bouton Partager avec type d’enregistrement et options de partage d’affichage](assets/share-button-with-record-type-and-view-sharing-options.png)
+     ![Bouton Partager avec type d&#39;enregistrement et options de partage d&#39;affichage](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-   La boîte de dialogue **Partager la vue** s’ouvre et l’onglet **Partage interne** doit être sélectionné par défaut.
+   La zone **Partager la vue** s’ouvre et l’onglet **Partage interne** doit être sélectionné par défaut.
 
 1. (Facultatif) Dans la zone **Qui a accès**, sélectionnez l’une des options suivantes :
 
@@ -234,15 +234,15 @@ Vous pouvez partager des vues que vous avez créées ou pour lesquelles vous dis
 
    >[!NOTE]
    >
-   >* Outre les équipes, les groupes, les entreprises et les fonctions, vous ne pouvez partager qu’avec des utilisateurs qui ont été ajoutés au Adobe Admin Console. Vous ne pouvez pas ajouter des utilisateurs Workfront uniquement. Pour plus d’informations, voir [Gestion des utilisateurs dans Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
+   >* Outre les équipes, les groupes, les entreprises et les fonctions, vous ne pouvez partager qu’avec des utilisateurs qui ont été ajoutés au Adobe Admin Console. Vous ne pouvez pas ajouter des utilisateurs Workfront uniquement. Pour plus d&#39;informations, voir [Gérer les utilisateurs dans le Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
    >
    >* Lorsque vous partagez une vue avec un utilisateur, sa fonction principale et son adresse e-mail s’affichent également dans le champ. Le paramètre Afficher les informations de contact doit être activé pour que l’objet Utilisateurs de votre niveau d’accès puisse voir l’e-mail de l’utilisateur.
 
-   * **Tout le monde dans l’espace de travail peut afficher** : tous les utilisateurs disposant d’autorisations d’affichage ou supérieures dans les espaces de travail peuvent accéder à l’affichage.
+   * **Tout le monde peut afficher dans l&#39;espace de travail** : tous les utilisateurs disposant d&#39;autorisations d&#39;affichage ou supérieures pour les espaces de travail peuvent accéder à l&#39;affichage.
 
-1. Dans le champ **Accorder l’accès à cette vue**, commencez à saisir le nom d’un utilisateur, d’un groupe, d’une équipe, d’une entreprise ou d’une fonction, puis cliquez dessus lorsqu’il s’affiche dans la liste.
+1. Dans le champ **Accorder l&#39;accès à cette vue**, commencez à saisir le nom d&#39;un utilisateur, d&#39;un groupe, d&#39;une équipe, d&#39;une entreprise ou d&#39;une fonction, puis cliquez dessus lorsqu&#39;il s&#39;affiche dans la liste.
 
-   ![Partage d’une vue avec des groupes](assets/sharing-a-view-ui-with-groups.png)
+   ![Partage d&#39;une vue avec des groupes](assets/sharing-a-view-ui-with-groups.png)
 
 1. (Facultatif) Lorsque vous effectuez un partage avec un groupe, une équipe, un rôle ou une entreprise, passez la souris sur le nom de l’entité et cliquez sur la flèche pointant vers la droite pour développer une liste d’utilisateurs qui reçoivent les autorisations.
 
@@ -258,7 +258,7 @@ Vous pouvez partager des vues que vous avez créées ou pour lesquelles vous dis
 
 1. Cliquer sur **Enregistrer**.
 
-   Les utilisateurs avec lesquels vous avez partagé la vue reçoivent à la fois une notification in-app et une notification par e-mail concernant leurs autorisations pour cette vue.
+   Les utilisateurs avec lesquels vous avez partagé la vue reçoivent à la fois une notification in-app et une notification par e-mail concernant leurs autorisations pour cette vue. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. Partagez le lien copié avec d’autres personnes. Les utilisateurs et utilisatrices qui reçoivent le lien doivent être des utilisateurs et utilisatrices actifs et se connecter à Workfront pour pouvoir accéder à la page du type d’enregistrement et l’afficher dans la vue sélectionnée.
 
@@ -266,12 +266,12 @@ Vous pouvez partager des vues que vous avez créées ou pour lesquelles vous dis
 
    Les libellés suivants existent :
 
-   * **Public** : la vue est partagée publiquement. Pour plus d’informations, consultez la section [Partage public des autorisations d’accès à une vue](#share-permissions-to-a-view-publicly) dans cet article.
+   * **Public** : la vue est partagée publiquement. Pour plus d’informations, consultez la section [Partager les autorisations d’une vue publiquement](#share-permissions-to-a-view-publicly) dans cet article.
    * **Qui vous appartient** : la vue est créée par vous.
-   * **Partagé avec vous** : la vue est créée par d’autres utilisateurs et partagée avec vous. Le nom du propriétaire s’affiche également.
+   * **Partagé avec vous** : la vue est créée par d&#39;autres utilisateurs et partagée avec vous. Le nom du propriétaire s’affiche également.
    * **Privé** : vous avez créé la vue ou d&#39;autres l&#39;ont créée, mais elle n&#39;est pas partagée publiquement.
 
-   ![Vue partagée de manière privée, pointer sur le libellé](assets/privately-shared-view-hover-over-label.png)
+   ![Vue partagée en privé survolant le libellé](assets/privately-shared-view-hover-over-label.png)
 
 ## Partager les autorisations d’accès à une vue publiquement
 
@@ -294,10 +294,10 @@ Pour partager une vue publiquement dans Workfront Planning :
 
 1. Dans l’onglet Affichage , effectuez l’une des opérations suivantes :
 
-   * Pointez sur le nom de l’onglet de la vue à partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
+   * Pointez sur le nom de l&#39;onglet de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
 
-   ![Menu Plus pour les vues développées avec l’option de partage](assets/more-menu-for-views-expanded-with-share-option.png)
-   * Cliquez sur **Partager** > **Partager la vue actuelle**
+   ![Menu supplémentaire pour les affichages développés avec l&#39;option de partage](assets/more-menu-for-views-expanded-with-share-option.png)
+   * Cliquez sur **Partager** > **Partager l&#39;affichage actuel**
 
    La boîte de dialogue **Partager la vue** s’ouvre.
 
@@ -322,7 +322,7 @@ Pour partager une vue publiquement dans Workfront Planning :
 
 1. (Facultatif) Passez la souris sur le nom de la vue dans la liste des vues et notez que la vue indique qu’elle est désormais partagée publiquement.
 
-   ![Vue partagée publiquement, survolez le libellé](assets/publicly-shared-view-hover-over-label.png)
+   ![Vue partagée publiquement, survoler le libellé](assets/publicly-shared-view-hover-over-label.png)
 
 1. (Facultatif) Collez le lien que vous avez copié dans un e-mail, un message de conversation, un document ou un commentaire Workfront pour le partager avec d’autres personnes.
 
@@ -335,7 +335,7 @@ Pour partager une vue publiquement dans Workfront Planning :
 
 Vous pouvez copier un lien vers une vue dans le presse-papiers et l’inclure dans une autre application ou le partager avec d’autres utilisateurs.
 
-Pour copier un lien vers une vue partagée publiquement, reportez-vous à la section [Partager les autorisations d&#39;une vue partagée publiquement](#share-permissions-to-a-view-publicly) dans cet article.
+Pour copier un lien vers une vue partagée publiquement, consultez la section [Partager les autorisations d&#39;une vue partagée publiquement](#share-permissions-to-a-view-publicly) dans cet article.
 
 Cette section décrit comment partager une vue en interne.
 
@@ -352,8 +352,8 @@ Cette section décrit comment partager une vue en interne.
 
 1. Dans l’onglet d’une vue, effectuez l’une des opérations suivantes :
 
-   * Pointez sur l’onglet de la vue à partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager** > **Copier le lien** dans la zone **Partager la vue**.
-   * Cliquez sur **Partager** > **Copier le lien d’affichage** à partir de la page du type d’enregistrement.
+   * Passez la souris sur l&#39;onglet de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager** > **Copier le lien** dans la zone **Partager la vue**.
+   * Cliquez sur **Partager** > **Copiez le lien d’affichage** à partir de la page du type d’enregistrement.
 
    Un lien vers la vue est copié dans le presse-papiers et vous recevez une confirmation en bas de l’écran.
 
@@ -366,21 +366,21 @@ Les utilisateurs et utilisatrices qui accèdent à un lien vers une vue pour laq
 1. (Conditionnel) Si vous êtes le responsable d&#39;une vue, il se peut que vous receviez une demande d&#39;un autre utilisateur pour accéder à la vue dans les domaines suivants :
 
    * Une notification in-app
-     ![&#x200B; Notification in-app pour la demande d’accès à la vue &#x200B;](assets/in-app-notification-for-access-request-for-view.png)
+     ![Notification in-app pour la demande d’accès à la vue](assets/in-app-notification-for-access-request-for-view.png)
    * Notification par e-mail
-     ![&#x200B; Notification in-app pour la demande d’accès à la vue &#x200B;](assets/in-app-notification-for-access-request-for-view.png)
+     ![Notification in-app pour la demande d’accès à la vue](assets/in-app-notification-for-access-request-for-view.png)
 1. (Conditionnel) Dans la zone de notification de Workfront, cliquez sur la notification in-app
 Ou
 Dans la notification par e-mail, cliquez sur **Afficher toutes les notifications**, puis cliquez sur la notification dans la liste.
 
    La zone **Demandes d’accès en attente** s’affiche.
 
-   ![Zone de validation de la liste des notifications](assets/notifications-list-approval-box.png)
+   ![Zone d&#39;approbation de la liste de notifications](assets/notifications-list-approval-box.png)
 1. (Facultatif) Pour l’utilisateur dont vous souhaitez approuver les autorisations, sélectionnez l’une des options suivantes dans le menu déroulant situé à droite du nom de l’utilisateur :
    * **Afficher**
    * **Gérer**
-1. Sélectionnez l’utilisateur pour lequel vous souhaitez approuver ou refuser l’autorisation, puis cliquez sur **Approuver tout** ou **Tout refuser**.
-1. Cliquez sur la flèche pointant vers la gauche de **Demandes d’accès en attente**, puis cliquez sur **Enregistrer**.
+1. Sélectionnez l’utilisateur pour lequel vous souhaitez approuver ou refuser l’autorisation, puis cliquez sur **Approuver tout** ou **Refuser tout**.
+1. Cliquez sur la flèche pointant vers la gauche de **Demandes d&#39;accès en attente**, puis cliquez sur **Enregistrer**.
 
    Si vous avez approuvé la demande, les utilisateurs sont ajoutés à la zone de partage de la vue. L’utilisateur demandant l’autorisation reçoit un courrier électronique de confirmation confirmant que sa demande a été approuvée. <!--will they also get an in-app notification??-->
 
@@ -391,15 +391,15 @@ Dans la notification par e-mail, cliquez sur **Afficher toutes les notifications
 1. Ouvrez l’espace de travail dont vous souhaitez arrêter le partage de la vue, puis cliquez sur une carte de type d’enregistrement. Cela ouvre la page du type d’enregistrement.
 1. Dans l’onglet Affichage , effectuez l’une des opérations suivantes :
 
-   * Pointez sur le nom de l’onglet de la vue à partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
+   * Pointez sur le nom de l&#39;onglet de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
 
-   * Cliquez sur **Partager** > **Partager la vue actuelle**
+   * Cliquez sur **Partager** > **Partager l&#39;affichage actuel**
 
    La boîte de dialogue **Partager la vue** s’ouvre.
 1. Pour supprimer le partage interne d’une vue, procédez comme suit :
 
    1. Assurez-vous que l’onglet **Partage interne** est sélectionné.
-   1. Recherchez l’utilisateur, le groupe, l’équipe, l’entreprise ou la fonction à supprimer, développez le menu déroulant des autorisations à droite du nom de l’entité avec laquelle vous partagez la vue, puis cliquez sur **Supprimer**.
+   1. Recherchez l&#39;utilisateur, le groupe, l&#39;équipe, l&#39;entreprise ou la fonction à supprimer, développez le menu déroulant des autorisations à droite du nom de l&#39;entité avec laquelle vous partagez la vue, puis cliquez sur **Supprimer**.
 
 1. Pour supprimer le partage public d’une vue, procédez comme suit :
 

@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
 workflow-type: tm+mt
-source-wordcount: '3609'
+source-wordcount: '3716'
 ht-degree: 2%
 ---
 # Utiliser les listes améliorées
@@ -100,8 +100,18 @@ Vous trouverez ci-dessous certains types de listes d’objets Workfront qui util
 | Documents sur l’espace de stockage dans le cloud d’Adobe | Projet, tâche, événement, portefeuille, programme, modèle, tâche de modèle > Documents |
 | Listes des plans de scénario <!--and initiatives--> | Menu principal > Scénarios |
 | Listes d’objectifs et d’indicateurs de progression | <ul><li>Menu principal > Objectifs</li><li>Menu principal > Objectifs > Indicateurs de progression</li></ul> |
-
-
+<!--
+| <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
+| <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
+| <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
+| <span class="preview">List of group schedules</span> | <span class="preview">Setup > Groups > Group > Schedules</span> |
+| <span class="preview">List of access levels</span> | <span class="preview">Setup > Access Levels</span> |
+| <span class="preview">List of Email Templates</span> | <span class="preview">Setup > Email > Notifications > Email Templates</span> |
+| <span class="preview">List of Reminder Notifications</span> | <span class="preview">Setup > Email > Notifications > Reminder Notifications</span> |
+| <span class="preview">List of Expense Types</span> | <span class="preview">Setup > Expense Types</span> |
+| <span class="preview">List of Billing records for a project</span> | <span class="preview">Project > Billing records</span> |
+| <span class="preview">List of Milestone Paths</span> | <span class="preview">Setup > Processes > Milestone Paths</span> |
+-->
 <!--
 | List of expense types | Setup > Expense Types |
 | List of rate cards | Setup > Rate Cards |
@@ -122,11 +132,15 @@ Last, under Scenario Planner
 
 ## Ajouter des éléments à une liste améliorée
 
+>[!NOTE]
+>
+>Toutes les listes améliorées ne comportent pas tous les éléments décrits dans cette section.
+
 Selon la liste améliorée que vous consultez, effectuez l’une des opérations suivantes :
 
-1. Cliquez sur le bouton bleu en haut à droite de la liste. Cette option ouvre une boîte de dialogue dans laquelle vous pouvez saisir des informations. Les données sont enregistrées en tant que nouvelle ligne dans le tableau.
+1. Cliquez sur le bouton **Nouveau** ou **Ajouter** bleu en haut à droite de la liste. Cette option ouvre une boîte de dialogue dans laquelle vous pouvez saisir des informations. Les données sont enregistrées en tant que nouvelle ligne dans le tableau.
 
-   OU
+   Ou
 
 1. Cliquez sur **Nouvelle ligne** en bas de la liste. Cette option ajoute une nouvelle ligne au tableau. Double-cliquez dans une cellule pour y saisir des informations. Chaque cellule représente un champ pour l’élément de liste. Les champs doivent exister avant de les voir dans la liste.
 
@@ -327,14 +341,14 @@ Pour appliquer ou créer une vue :
 
 1. Cliquez sur la liste déroulante **Vues** et sélectionnez une vue existante à appliquer à la liste
 
-   OU
+   Ou
 
    Cliquez sur **Nouvelle vue** pour en créer une.
 
 1. (Conditionnel) Pour ajouter une nouvelle vue, saisissez un nom pour la vue, puis cliquez sur **Créer**.
 1. (Facultatif) Masquez, affichez ou réorganisez les colonnes. Pour plus d&#39;informations, voir [Personnaliser les colonnes dans une liste améliorée](#customize-columns-in-an-enhanced-list).
 1. (Facultatif) Filtrez la liste. Pour plus d&#39;informations, voir [Filtrer les éléments dans une liste améliorée](#filter-items-in-an-enhanced-list).
-1. (Facultatif) Regroupez les éléments de la liste. Pour plus d&#39;informations, voir [Regrouper des éléments dans une liste améliorée](#group-items-in-an-enhanced-list).
+1. (Facultatif) Regroupez les éléments de la liste. Pour plus d&#39;informations, consultez la section [Regrouper des éléments dans une liste améliorée](#group-items-in-an-enhanced-list) dans cet article.
 
    Les modifications apportées aux vues sont enregistrées automatiquement. La prochaine fois que vous appliquerez cette vue, les paramètres de colonne et de filtre resteront tels que vous les avez définis.
 
@@ -344,13 +358,15 @@ Pour appliquer ou créer une vue :
 >
 >Toutes les listes améliorées ne comportent pas tous les éléments décrits dans cette section.
 
-Dans la liste déroulante **Vues**, vous pouvez voir trois catégories de vues :
+Dans la liste déroulante **Vues**, vous pouvez voir les vues organisées en trois sections :
 
 * **Vues du système** : vues que l&#39;administrateur système vous a affectées. Vous ne pouvez pas partager de vues système.
 * **Vues partagées** : vues qui ont été partagées avec vous par d&#39;autres utilisateurs.
 * **Mes vues** : vues que vous avez créées et que vous pouvez partager avec d&#39;autres utilisateurs. Vous pouvez partager des vues avec d’autres utilisateurs, équipes ou groupes.
 
 Lorsque vous partagez une vue, tous les éléments de vue (colonnes, filtres et regroupements) sont inclus.
+
+Vous pouvez également créer des sections personnalisées. Pour plus d&#39;informations, consultez la section [Créer des sections personnalisées pour les vues](#create-custom-sections-for-views) de cet article.
 
 Pour partager une vue :
 
@@ -379,7 +395,7 @@ Pour partager une vue :
 
 Lorsqu’une vue est partagée avec vous et que vous n’avez pas l’autorisation de la modifier, vous pouvez la copier et l’enregistrer sous un nouveau nom. Vous devez d&#39;abord apporter des modifications à la vue avant de pouvoir la copier.
 
-1. Dans la liste déroulante Vues, pointez sur la vue dans **Vues partagées** dont vous avez modifié les paramètres et que vous souhaitez copier, cliquez sur le menu **Plus** ![Plus](assets/more-icon.png), puis sur **Copier avec préférences** <!--<span class="preview">or **Copy with my changes**</span>-->.
+1. Dans la liste déroulante Vues , pointez sur la vue dans **Vues partagées** dont vous avez modifié les paramètres et que vous souhaitez copier, cliquez sur le menu **Plus** ![Plus](assets/more-icon.png), puis sur **Copier avec les préférences** .
 
    Une nouvelle vue est créée automatiquement. Le nom de la vue copiée suit le modèle suivant : `Original view name (copy)` et il s’affiche dans la section **Mes vues** des vues.
 
@@ -387,7 +403,78 @@ Lorsqu’une vue est partagée avec vous et que vous n’avez pas l’autorisati
 
    >[!NOTE]
    >
-   >L&#39;option **Copier avec des préférences** <!--<span class="preview">or **Copy with my changes**</span>--> n&#39;est disponible que lorsque vous avez apporté des modifications à une vue qui a été partagée avec vous.
+   >L&#39;option **Copier avec des préférences** n&#39;est disponible que lorsque vous avez apporté des modifications à une vue qui a été partagée avec vous.
+
+<!--
+At release, replace "Copy a view" section above with this:
+
+### Copy a view
+
+Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
+
+#### Copy a view in the Production environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
+
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
+
+   >[!NOTE]
+   >
+   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
+
+<div class="preview">
+
+#### Copy a view in the Preview environment
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+There are two ways to copy a view:
+
+* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option removes any settings that you changed in the view and copies the original settings.
+
+* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
+
+   This option copies all modifications that you have made to the view settings.
+
+To copy a view with its original settings:
+
+1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy** option is available on all views.
+
+To copy a view with your modifications:
+
+1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
+
+   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   
+   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
+
+   >[!NOTE]
+   >
+   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
+
+</div>
+
+-->
 
 ### Réinitialisation d’une vue
 
@@ -569,7 +656,7 @@ Pour trier des colonnes individuelles :
    >
    >L’ordre de tri diffère en fonction du type de champ que vous triez.
 
-### Recherche dans une liste améliorée
+## Recherche dans une liste améliorée
 
 >[!NOTE]
 >
@@ -586,5 +673,50 @@ Pour trier des colonnes individuelles :
    >[!NOTE]
    >
    >La recherche examine toutes les colonnes de tous les éléments de liste. Si la liste est longue, la recherche inclut des éléments que vous devrez peut-être faire défiler pour les voir. Lorsque la liste est filtrée, la recherche ne recherche que ce qui est actuellement affiché.
+
+## Exporter une liste améliorée
+
+>[!NOTE]
+>
+>Toutes les listes améliorées ne comportent pas tous les éléments décrits dans cette section.
+
+Vous pouvez exporter certaines informations d’une liste améliorée vers un fichier .CSV ou Excel.
+
+1. Dans une liste améliorée, cliquez sur **Exporter** dans le coin supérieur droit de la page.
+1. Sélectionnez l’une des options suivantes :
+
+   * CSV
+   * XLSX
+1. Recherchez un emplacement où enregistrer le fichier, puis enregistrez-le.
+
+<!--
+
+<div class="preview">
+
+## Create custom sections for views
+
+>[!NOTE]
+>
+>Not all enhanced lists have all the elements described in this section.
+
+In addition to the default sections that list views are organized by, you can add custom sections.
+
+1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+
+   Or
+
+   Click **New section** to create a section.
+
+   The **New section** box opens.
+1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+
+
+   The view you selected is placed under the new section. You can move views between sections any time.
+   Sections you create are visible only to you. Other users can create their own sections.
+
+1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+
+</div>
+-->
 
 
