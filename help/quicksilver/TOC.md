@@ -3,7 +3,7 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
 workflow-type: tm+mt
 source-wordcount: '14776'
 ht-degree: 90%
@@ -1947,6 +1947,7 @@ ht-degree: 90%
     * [Planification du déploiement de l’espace de stockage Adobe](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md)
     * [Activer le stockage dans le cloud Adobe pour votre organisation](administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
     * [Convertir des objets hérités en espace de stockage Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)
+    * [Mettre à jour les scénarios Workfront Fusion pour une révision et une approbation unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)
   * Approbations du travail {#work-approvals}
     * [Approbations du travail](review-and-approve-work/manage-approvals/manage-approvals.md)
     * [Vue d’ensemble du processus d’approbation](review-and-approve-work/manage-approvals/approval-process-in-workfront.md)
@@ -2112,7 +2113,6 @@ ht-degree: 90%
     * [Prise en main d’Adobe Express et de Workfront avec l’intégration Frame.io](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/express-wf-frame.md)
   * Conseils, astuces et résolution des problèmes pour les approbations {#ttt-approvals}
     * [Conseils, astuces et résolution des problèmes pour les approbations : index des articles](review-and-approve-work/tips-tricks-troubleshooting-approvals/tips-tricks-troubleshooting-approvals.md)
-    * [Mettre à jour les scénarios Workfront Fusion pour une révision et une approbation unifiées](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)
     * [Afficher le nombre de décisions d’épreuve et de document pour tous les utilisateurs et utilisatrices](review-and-approve-work/tips-tricks-troubleshooting-approvals/view-number-of-decisions-for-users.md)
 * Feuilles de temps {#timesheets}
   * [Feuilles de temps : index des articles](timesheets/timesheets-all.md)
@@ -2691,7 +2691,7 @@ ht-degree: 90%
     * [Configurer et utiliser les applications OAuth 2 personnalisées de votre organisation à l’aide du flux JWT](wf-api/api/oauth-app-jwt-flow.md)
     * [Configurer et utiliser les applications OAuth 2 personnalisées de votre organisation à l’aide du flux PKCE](wf-api/api/oauth-app-pkce-flow.md)
     * [Obsolescence d’API-Internal](wf-api/api/deprecation-api-internal.md)
-    * [Nouveautés de la version 22 de l’API](/help/quicksilver/wf-api/api/new-api-version-22.md)
+    * [Nouveautés de la version 22](/help/quicksilver/wf-api/api/new-api-version-22.md) de l’API
     * [Nouveautés de l’API version 21](/help/quicksilver/wf-api/api/new-api-version-21.md)
     * [Nouveautés de l’API version 20](/help/quicksilver/wf-api/api/new-api-version-20.md)
     * [Nouveautés de l’API version 19](wf-api/api/new-api-version-19.md)
