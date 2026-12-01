@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 35%
@@ -362,7 +362,7 @@ Vous pouvez ajouter jusqu’à 500 champs (ou colonnes) dans une vue tableau.
      * Dernière modification par
      * ID de l’enregistrement
    * Les champs de formule et les champs de recherche ont des agrégateurs qui correspondent à leur format de champ.
-   * Les agrégateurs affichent les résultats lors du calcul de tous les enregistrements chargés à l’écran, et pas de tous les enregistrements disponibles.
+   * Les agrégateurs <!--column-level <span class="preview">or group-level</span>--> affichent les résultats lors du calcul de tous les enregistrements chargés à l’écran, et pas de tous les enregistrements disponibles.
 
 
 

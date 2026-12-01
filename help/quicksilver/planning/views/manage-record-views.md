@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '1394'
 ht-degree: 33%
@@ -140,7 +140,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -234,6 +234,23 @@ Old:
   >
   >Certains éléments de vue ne sont pas disponibles pour toutes les vues.
 
+<!--    
+<div class="preview">
+
+* Record views are organized in the following sections, by default: 
+
+    * **My views**: Views you created. 
+    * **Shared views**: Views shared with you by others. 
+    * **System views**: Views created by the system. System views are available only for list views. 
+
+    You cannot rename of modify default view sections. 
+
+* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+
+</div>
+-->
+
+<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Similarités et différences entre les vues d’enregistrement
 
@@ -276,7 +293,7 @@ Les informations de cette section s&#39;appliquent aux types d&#39;affichage sui
 * Journal
 * Calendrier
 
-Pour plus d’informations sur les vues Liste, voir [Gérer la vue Liste](/help/quicksilver/planning/views/manage-the-list-view.md).
+Pour plus d&#39;informations sur les vues de liste, voir [Gérer la vue de liste](/help/quicksilver/planning/views/manage-the-list-view.md).
 
 {{step1-to-planning}}
 
@@ -291,7 +308,7 @@ Pour plus d’informations sur les vues Liste, voir [Gérer la vue Liste](/help/
 
    Par défaut, tous les enregistrements du type sélectionné s’affichent dans la vue tableau.
 
-1. Cliquez sur l’icône déroulante ![Icône déroulante](assets/drop-down-icon.png) en regard du nom de la vue actuelle, puis cliquez sur **+Nouvelle vue**.
+1. Cliquez sur l&#39;icône de liste déroulante ![Icône de liste déroulante](assets/drop-down-icon.png) en regard du nom de la vue actuelle, puis cliquez sur **+Nouvelle vue**.
 
 1. Choisissez parmi les types de vues suivants :
 
@@ -299,7 +316,9 @@ Pour plus d’informations sur les vues Liste, voir [Gérer la vue Liste](/help/
    * Journal
    * Calendrier
 
-1. Choisissez un type de vue, puis cliquez sur **Créer**. Une nouvelle vue est ajoutée au menu déroulant.
+1. Choisissez un type d&#39;affichage, puis cliquez sur **Créer**. Une nouvelle vue est ajoutée au menu déroulant <!--<span class="preview">in the **My views** section</span>-->.
+
+   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
 
    >[!TIP]
    >
@@ -310,9 +329,20 @@ Pour plus d’informations sur les vues Liste, voir [Gérer la vue Liste](/help/
    >Dans le cas contraire, les options Chronologie et Calendrier sont grisées.
    >  
 
-   ![Créer une zone de vue](assets/create-view-box.png)
+   ![Créer une zone d&#39;affichage](assets/create-view-box.png)
 
-1. (Facultatif) Pour modifier une vue existante, cliquez sur le menu déroulant situé à droite du nom de la vue actuelle, puis tapez le nom d&#39;une vue dans le champ **Rechercher** et appuyez sur la touche Entrée du clavier.
+   <!--
+    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+        <span class="preview">Or</span>
+        <span class="preview">Click **New section** to create a section.</span>
+        <span class="preview">The **New section** box opens.</span>
+    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    -->
+1. (Facultatif) Pour modifier une vue existante, cliquez sur le menu déroulant à droite du nom de la vue actuelle, puis tapez le nom d&#39;une vue dans le champ **Rechercher** et appuyez sur Entrée sur votre clavier.
 
    >[!TIP]
    >
@@ -350,10 +380,10 @@ Pour plus d’informations sur les vues Liste, voir [Gérer la vue Liste](/help/
 1. Cliquez sur **Créer**.
 
    La vue s’affiche dans un nouvel onglet. Les vues s’affichent dans l’ordre chronologique à partir du moment où elles ont été créées ou partagées avec vous.
-1. (Facultatif) Cliquez sur le menu **Plus** ![Autres vues d’icône en forme de flèche vers le bas](assets/more-caret-down-icon-views.png) en regard de la dernière vue pour afficher toutes les vues pour le type d’enregistrement sélectionné.
+1. (Facultatif) Cliquez sur le menu **Plus** ![Autres vues d&#39;icône en forme de flèche](assets/more-caret-down-icon-views.png) en regard de la dernière vue pour afficher toutes les vues pour le type d&#39;enregistrement sélectionné.
 
    D’autres vues s’affichent dans le menu **Plus** après le dernier onglet de vue. Le numéro en regard du menu **Plus** affiche le nombre de vues supplémentaires.
-1. (Facultatif) Pour renommer une vue après sa création, cliquez sur le menu déroulant de la vue, puis sur le menu **Plus** ![Menu Plus](assets/more-menu.png) > **Renommer** pour mettre à jour le nom de la vue
+1. (Facultatif) Pour renommer une vue après sa création, cliquez sur le menu déroulant de la vue, puis sur le menu **Plus** ![Menu supplémentaire](assets/more-menu.png) > **Renommer** pour mettre à jour le nom de la vue
 
    Ou
 
