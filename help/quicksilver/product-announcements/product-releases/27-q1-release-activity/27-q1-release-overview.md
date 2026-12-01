@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 12%
 ---
 
@@ -191,6 +191,16 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
             <td><strong>Aperçu</strong></td>
             <td><strong>Version rapide</strong></td>
             <td><strong>Tous les trimestres</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Évaluation des scénarios Workfront Fusion pour le stockage dans le cloud Adobe et révision et approbation unifiées</a></p>
+                <p>Vous pouvez désormais utiliser la compétence Évaluation de la migration de Fusion pour déterminer quels scénarios Workfront Fusion nécessitent des mises à jour avant de passer à une version de Workfront qui prend en charge l’espace de stockage dans le cloud Adobe et la révision et l’approbation unifiées. </p>
+                <p>Important : la compétence est un outil de migration qui ne modifie ni Workfront ni vos scénarios.</p>
+            </td>
+            <td><p>S/O</p></td>
+            <td><p>S.O.</p></td>
+            <td><p>S/O</p></td>
         </tr>
         <tr>
             <td>
