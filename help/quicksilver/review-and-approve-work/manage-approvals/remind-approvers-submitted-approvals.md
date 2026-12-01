@@ -30,14 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '417'
 ht-degree: 87%
 ---
 # Rappeler aux approbateurs et approbatrices les approbations soumises
 
-Vous pouvez rappeler aux approbateurs et approbatrices les approbations en attente pour les objets suivants : 
+Vous pouvez rappeler aux approbateurs et approbatrices les approbations en attente pour les objets suivants :
 
 * Demandes d&#39;accès
 * Documents
@@ -100,7 +100,7 @@ Pour rappeler à un autre utilisateur ou à une autre utilisatrice d’approuver
    >Votre administrateur ou administratrice Workfront peut apporter les modifications suivantes à l’icône Accueil de votre environnement :
    >
    >* La remplacer par une image personnalisée pour illustrer votre entreprise. Dans ce cas, l’icône sera différente de celle présentée dans cet article.
-   >* Remplacer la page à laquelle elle est liée par une autre page. Dans ce cas, cliquez sur l&#39;icône **Menu principal** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit de la page, puis cliquez sur **Accueil**.
+   >* Remplacer la page à laquelle elle est liée par une autre page. Dans ce cas, cliquez sur l’icône **Menu principal** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit de la page, puis cliquez sur **Accueil**.
 
 1. Dans la zone **Liste de travail**, accédez au regroupement **Approbations que j’ai envoyées**.
 
@@ -108,7 +108,7 @@ Pour rappeler à un autre utilisateur ou à une autre utilisatrice d’approuver
 
    La demande d’accès s’affiche alors à droite de la liste de travail.
 
-   ![Demande d’accès en attente d’approbation](assets/access-request-pending-approval-nwe-350x104.png)
+   ![Demande d&#39;accès en attente d&#39;approbation](assets/access-request-pending-approval-nwe-350x104.png)
 
 1. Cliquez sur **Rappel** dans le coin supérieur droit du panneau de droite pour envoyer une notification à l’approbateur ou l’approbatrice.
 
@@ -121,7 +121,7 @@ Pour rappeler à un autre utilisateur ou à une autre utilisatrice d’approuver
    >Votre administrateur ou administratrice Workfront peut apporter les modifications suivantes à l’icône Accueil de votre environnement :
    >
    >* La remplacer par une image personnalisée pour illustrer votre entreprise. Dans ce cas, l’icône sera différente de celle présentée dans cet article.
-   >* Remplacer la page à laquelle elle est liée par une autre page. Dans ce cas, cliquez sur l&#39;icône **Menu principal** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit de la page, puis cliquez sur **Accueil**.
+   >* Remplacer la page à laquelle elle est liée par une autre page. Dans ce cas, cliquez sur l’icône **Menu principal** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit de la page, puis cliquez sur **Accueil**.
 
 1. Dans la zone **Liste de tâches**, accédez au regroupement **Approbations que j’ai envoyées**.
 

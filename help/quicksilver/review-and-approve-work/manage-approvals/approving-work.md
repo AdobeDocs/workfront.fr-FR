@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '851'
-ht-degree: 77%
+ht-degree: 76%
 ---
 # Approuver du travail
 
@@ -64,7 +64,7 @@ Pour plus d’informations sur l’association des approbations à du travail da
   <tr> 
    <td role="rowheader">Licence Adobe Workfront</td> 
    <td> 
-   <p>Contributeur ou supérieur</p>
+   <p>Léger ou supérieur</p>
    <p>Révision ou supérieur</p> </td> 
   </tr> 
   <tr> 
@@ -90,9 +90,9 @@ Pour plus d’informations sur l’affichage des éléments en attente d’appro
 
 ## Approuver le travail depuis la zone d’accueil
 
-1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Icône du menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
+1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Menu principal](assets/main-menu-icon.png) dans le coin supérieur droit, puis cliquez sur **[!UICONTROL Accueil]**.
 1. (Conditionnel) Cliquez sur **Personnaliser** pour ajouter le widget **Mes approbations**.
-1. (Conditionnel) Cliquez sur le menu déroulant **Filtre**, puis sélectionnez **Toutes** pour voir les approbations qui vous sont affectées et qui vous sont déléguées.
+1. (Conditionnel) Cliquez sur le menu déroulant **Filtrer**, puis sélectionnez **Toutes** pour voir les approbations qui vous sont attribuées et qui vous sont déléguées.
 
    >[!NOTE]
    >
@@ -170,7 +170,7 @@ Pour approuver un travail directement à partir d’un projet, d’une tâche ou
 
    Les détails concernant le processus d’approbation d’un projet, d’une tâche ou d’un problème s’affichent dans l’en-tête de l’élément.
 
-   ![Processus d’approbation actuel dans l’en-tête du projet](assets/current-approval-process-in-project-header-with-stages-nwe-350x92.png)
+   ![Processus d&#39;approbation actuel dans l&#39;en-tête du projet](assets/current-approval-process-in-project-header-with-stages-nwe-350x92.png)
 
    Les informations d’approbation suivantes sont disponibles :
 
@@ -209,7 +209,7 @@ En fonction de vos paramètres de notification, vous pouvez recevoir par e-mail 
 1. Pour accéder au document, effectuez l’une des actions suivantes :
 
    * Affichez les métadonnées du document.
-   * Si une épreuve a été créée pour la révision du document avec des balises et des commentaires, cliquez sur **Ouvrir l’épreuve** ![Ouvrir l’épreuve](assets/open-proof-icon-qs.png) dans le coin supérieur droit et passez en revue l’épreuve.
+   * Si une épreuve a été créée pour la révision du document avec des balises et des commentaires, cliquez sur **Ouvrir l’épreuve** ![Ouvrir l’épreuve](assets/open-proof-icon-qs.png) près du coin supérieur droit et vérifiez l’épreuve.
 
      <!--   
      <span style="color: #ff1493;" data-mc-conditions="QuicksilverOrClassic.Draft mode">[Andrzej, does it make sense to leave this here if it's s document approval?&nbsp;Would there never be a proof in that situation?]</span>   
