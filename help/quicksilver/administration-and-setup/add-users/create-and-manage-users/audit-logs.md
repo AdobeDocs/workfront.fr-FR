@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 88%
 ---
 # Vue d’ensemble des journaux d’audit
@@ -61,7 +61,7 @@ Les champs suivants sont enregistrés dans chaque entrée du journal d’audit 
   </tr> 
   <tr> 
    <td role="rowheader">Action</td> 
-   <td> Actions effectuées, telles que Modifier, Créer et Supprimer. </td> 
+   <td> Actions effectuées par la personne, telles que Modifier, Créer et Supprimer. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Objet</td> 
@@ -126,7 +126,7 @@ Le système génère une entrée du journal d’audit du profil professionnel lo
 
 ### Règles métier
 
-Les règles métier ne sont disponibles que pour les clients qui ont acheté un package Ultimate Workfront. Pour plus d’informations, voir [Créer et modifier des règles métier](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md).
+Les règles métier ne sont disponibles que pour les clients qui ont acheté un package Ultimate Workfront. Pour plus d&#39;informations, voir [Créer et modifier des règles métier](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md).
 
 Le système génère une entrée du journal d’audit des règles métier lorsqu’un utilisateur effectue l’une des opérations suivantes :
 
@@ -233,7 +233,7 @@ Le système génère une entrée de journal d’audit Section personnalisée lor
 * Modifie le nom ou de la description d’une section personnalisée.
 * Supprime une section personnalisée.
 
-Pour plus d’informations sur les sections personnalisées dans les formulaires personnalisés, voir [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+Pour plus d&#39;informations sur les sections personnalisées dans les formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ### Taux de change {#exchange-rate}
 
@@ -282,20 +282,25 @@ Pour plus d’informations sur la configuration des fonctions, voir [Créer et g
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+Le système génère une entrée de journal d’audit Tentative de connexion lorsqu’un utilisateur ou une utilisatrice effectue l’une des actions suivantes :
+
+* Se connecte, se déconnecte ou effectue une tentative de connexion qui échoue dans Workfront (dans un navigateur et dans l’application mobile).
+* Se connecte, se déconnecte ou échoue lors d’une tentative de connexion dans toute intégration de Workfront (telle que Workfront pour Slack)
+* Se connecte ou se déconnecte de l’API Workfront.
+
+Les journaux de tentative de connexion n’enregistrent pas lorsqu’un administrateur ou une administratrice Workfront utilise la fonction Connexion en tant que.
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->Comme toutes les organisations ont été intégrées à Adobe Admin Console, cette fonctionnalité n’est plus disponible.Consultez votre administrateur ou administratrice réseau ou informatique si vous avez besoin de plus d’informations.
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### Priorité {#priority}
 
