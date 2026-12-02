@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1611
+source-wordcount: '1611'
 ht-degree: 94%
-
 ---
-
 # Créer et modifier des initiatives dans le [!DNL Scenario Planner]
 
 <!--Audited: 07/2024-->
@@ -71,9 +69,9 @@ Lors de l’utilisation du [!UICONTROL planificateur de scénarios Adobe Workfr
  </tbody> 
 </table>
 
-Pour plus d’informations sur l’accès au planificateur de scénarios, voir [&#x200B; Accès nécessaire pour utiliser le  [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
+Pour plus d&#39;informations sur l&#39;accès au planificateur de scénarios, consultez [Accès nécessaire pour utiliser le [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Documentation sur les exigences d’accès à Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez la [documentation sur les exigences d’accès à Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -156,7 +154,7 @@ Pour créer des initiatives à partir de zéro :
 1. (Facultatif) Faites glisser la fin de la barre d’initiative pour prolonger sa durée au-delà d’un mois et relâchez-la là où vous souhaitez que le mois de fin de l’initiative se situe.
 1. (Facultatif et le cas échéant) Si la durée de l’initiative est inférieure à celle du plan, faites glisser et déposez la barre d’initiative à une autre position dans la chronologie du plan, pour la déplacer vers une autre période.
 
-   ![Déplacer l’initiative selon le calendrier](assets/move-initiative-back-and-forth-on-the-timeline-350x71.png)
+   ![Déplacer l’initiative sur la chronologie](assets/move-initiative-back-and-forth-on-the-timeline-350x71.png)
 
    >[!IMPORTANT]
    >
@@ -174,7 +172,7 @@ Pour créer des initiatives à partir de zéro :
 1. (Facultatif) Faites défiler la page de gauche à droite pour afficher toute la durée de l’initiative.
 1. (Facultatif) Cliquez sur la ligne de l’indicateur **[!UICONTROL Aujourd’hui]** pour revenir à la date actuelle.
 
-   ![Indicateur du jour](assets/today-indicator-350x160.png)
+   ![Indicateur d&#39;aujourd&#39;hui](assets/today-indicator-350x160.png)
 
    >[!TIP]
    >
@@ -250,7 +248,7 @@ Pour créer des initiatives à partir de zéro :
    >
    >Si vous avez déjà défini le nombre de fonctions et le budget pour votre plan, le nombre de fonctions et les coûts de l’initiative que vous modifiez, ainsi que de toutes les initiatives qui y sont supérieures, et qu’elles dépassent toutes les sommes spécifiées pour le plan, il se peut que [!DNL Workfront] trouve que vous ne disposez pas des ressources suffisantes pour terminer l’initiative. [!DNL Workfront] indique qu’il s’agit d’un conflit lors de la tentative de réalisation de cette initiative et il l’affiche comme une barre rouge. Toutes les initiatives qui suivent l’initiative conflictuelle s’affichent sur un fond rouge. Vous devrez peut-être ajuster certains besoins de vos initiatives, en commençant par la première disposant de ressources insuffisantes. Pour plus d’informations sur l’ajustement des initiatives en conflit, voir [Résoudre les conflits d’initiatives dans le  [!DNL Scenario Planner]](../scenario-planner/resolve-conflicts-in-sp.md).
 
-1. (Facultatif) Passez la souris sur le nom d’une fonction, puis cliquez sur l’**[!UICONTROL icône de corbeille]** ![icône de suppression](assets/delete.png) pour la supprimer de l’initiative.
+1. (Facultatif) Passez la souris sur le nom d’une fonction, puis cliquez sur l’icône **[!UICONTROL corbeille]** ![Icône Supprimer](assets/delete.png) pour la supprimer de l’initiative.
 
 1. (Le cas échéant) Si vous avez apporté des modifications à l’initiative, cliquez sur **[!UICONTROL Appliquer]**.
 
