@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b836c42f007e31be8533e89cb0c2f3095c9ace9a
+source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
 workflow-type: tm+mt
-source-wordcount: '3801'
+source-wordcount: '3627'
 ht-degree: 5%
 ---
 
@@ -369,24 +369,27 @@ Configuration requise pour le produit : processus Workfront ou planification Wor
 
 Configuration requise du produit : tous les clients
 
-### Panneaux
+<!--
 
-| Titre | Nom de l’outil | Fonctionnement | Action |
+### Boards
+
+| Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| Obtenir le panorama | `boards_get_board` | Récupère les données du panorama à différents niveaux de détail. | Lire |
-| Obtenir la carte | `boards_get_card` | Récupère une seule carte par ID de panorama et ID de carte. | Lire |
-| Créer une carte | `boards_create_card` | Crée une nouvelle carte sur un panorama dans une colonne donnée. | Write |
-| Mettre à jour la carte | `boards_update_card` | Met à jour une carte, y compris les champs scalaires, les déplacements, l’état d’archivage, les balises, les membres ou sa déconnexion de Workfront. | Write |
-| Carte Connect | `boards_connect_card` | Crée une tâche ou un événement Workfront et l’associe à une carte. | Write |
-| Créer une balise de panorama | `boards_create_board_tag` | Crée une balise dans le catalogue de balises d’un panorama. | Write |
-| Créer un élément de la liste de contrôle | `boards_create_checklist_item` | Ajoute un élément de liste de contrôle ou une sous-tâche à une carte. | Write |
-| Mettre à jour l’élément de la liste de contrôle | `boards_update_checklist_item` | Met à jour le nom, la description, la date d’échéance, le statut ou l’estimation d’un élément de la liste de contrôle. | Write |
-| Supprimer l’élément de la liste de contrôle | `boards_delete_checklist_item` | Supprime un élément de la liste de contrôle de sa carte parent. | Write |
-| Créer une colonne | `boards_create_column` | Ajoute une nouvelle colonne simple à un panorama. | Write |
-| Mettre à jour la colonne | `boards_update_column` | Renomme une colonne du panorama. | Write |
-| Supprimer la colonne | `boards_delete_column` | Supprime une colonne du panorama, en déplaçant les cartes en premier si nécessaire. | Write |
-| Créer un panorama | `boards_create_board` | Crée un nouveau panorama de base, éventuellement dans un espace de travail. | Write |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### Tableaux de bord de la zone de travail
 
