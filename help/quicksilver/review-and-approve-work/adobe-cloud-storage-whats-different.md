@@ -6,9 +6,9 @@ description: Découvrez les principales différences sur les objets d’espace d
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Nouveautés du stockage dans le cloud Adobe
@@ -39,7 +39,7 @@ Le plus grand changement au quotidien avec l’espace de stockage dans le cloud 
 | [Autorisations de document](#document-permissions) | Les documents héritent des autorisations du projet, de la tâche ou du problème auxquels ils sont liés. | Vous ne pouvez pas partager ni définir d’autorisations sur des documents individuels. Vous gérez tous les accès par le biais de la fenêtre modale de partage d’objet dans Workfront, qui applique en cascade des dossiers de documents générés par le système. |
 | [Mappage des autorisations d&#39;objet](#object-permissions-mapping) | Les autorisations Gérer et Contribuer sont toutes deux mappées à Modifier et partager dans Frame.io. Affichez les mappages en commentaire uniquement. | Vous gérez les autorisations dans Workfront. Les utilisateurs des fonctions Gérer et Contribuer bénéficient de la fonctionnalité de partage externe de Frame.io. |
 | [Visionneuse de révision et d’approbation](#review-and-approval-viewer) | La visionneuse Frame.io remplace la visionneuse de relecture Workfront. | Il est inclus pour tous les utilisateurs de Workfront, y compris les utilisateurs externes affectés à une révision ou à une approbation. Il prend en charge les balises, les commentaires horodatés, l’historique des versions, les appareils mobiles, les formats de plus de 40 et les fichiers d’une capacité maximale de 500 Go. |
-| [Règles de nommage d&#39;objet](#object-naming-rules) | Des règles de nommage strictes s’appliquent : noms uniques dans un portfolio ou un projet, aucun caractère spécial, aucun point ou espace de fin et une limite de 255 caractères. | Workfront renomme automatiquement les objets en cas de conflit. Contrôlez les modèles qui génèrent de nouveaux noms et une nouvelle structure de projet. |
+| [Règles de nommage d&#39;objet](#object-naming-rules) | Des règles de nommage strictes s’appliquent : noms uniques dans un portfolio ou un projet, aucun caractère spécial, aucun point ou espace de fin et une limite de 255 caractères. | Workfront renomme automatiquement les caractères non valides dans les noms de portfolio et de projet. Il affiche une erreur pour les programmes, les tâches, les événements et les demandes. Contrôlez les modèles qui génèrent de nouveaux noms et une nouvelle structure de projet. |
 | [Portabilité des objets](#object-portability) | Dans la plupart des scénarios, vous ne pouvez déplacer, copier et convertir des objets qu’entre des modèles de stockage similaires. | Vous pouvez convertir un objet hérité en espace de stockage Adobe dans trois cas spécifiques. Les documents et les dossiers de documents ne sont pas déplacés du stockage hérité pendant la conversion. |
 | [Fonctionnalités non disponibles](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, la visionneuse de documents Workfront, les documents favoris et les documents de demande ne font pas partie de l’expérience. | Les objets hérités conservent ces fonctionnalités. Workfront Proof ne recevra pas de nouvel investissement et sera mis hors service dans une version ultérieure. |
 | [Quota de stockage](#storage-quota) | Le stockage est mis en pool pour les projets Workfront hérités et les projets de stockage dans le cloud Adobe, à 60 Go par utilisateur sous licence sans limite stricte. | Les administrateurs système peuvent afficher l&#39;utilisation du stockage sur la page Informations sur le client de la configuration. |
@@ -111,7 +111,7 @@ Les règles suivantes s’appliquent aux projets de stockage dans le cloud Adobe
 | Caractères de fin | Les programmes, portfolios, projets, modèles, tâches, événements et dossiers de documents ne peuvent pas avoir de noms qui se terminent par un point ou un espace. |
 | Limite de longueur du nom | Les noms d’objet sont limités à 255 caractères. |
 
-Si un nom entre en conflit avec ces règles, Workfront renomme automatiquement l’objet pour résoudre le conflit.
+Si vous saisissez des caractères non valides dans le nom d’un portfolio ou d’un projet, Workfront renomme automatiquement le nom. Si vous saisissez des caractères non valides dans le nom d’un programme, d’une tâche, d’un événement ou d’une demande, Workfront affiche une erreur.
 
 >[!TIP]
 >
