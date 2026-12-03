@@ -95,14 +95,14 @@ Pour plus d’informations, voir [Conditions d’accès dans la documentation Wo
 >**Exemple :** La constante de formule suivante calcule le nombre de jours entre la date de début prévue d&#39;un projet et une date de publication personnalisée.
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">Nom</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">Expression...</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">Description</td><td>Calcule le nombre de jours entre la date de début planifiée et la date de publication.</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">Nom</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">Expression...</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">Description</td><td>Calcule le nombre de jours entre la date de début planifiée et la date de publication.</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >Cette expression combine un champ natif (`plannedStartDate`) et un champ personnalisé (`releaseDate`).
 
