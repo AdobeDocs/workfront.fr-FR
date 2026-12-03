@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
-ht-degree: 37%
+source-wordcount: '1085'
+ht-degree: 32%
 ---
 # Configurer les taux de change
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -89,23 +91,29 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 {{step-1-to-setup}}
 
-1. Cliquez sur **Préférences du projet** > **Taux de change**.
+1. Cliquez Sur **Préférences Du Projet** > **Taux De Change**.
 1. Cliquez sur **Ajouter une devise**.
 1. Dans la zone **Ajouter une devise**, commencez à saisir le nom de la devise, puis cliquez dessus lorsqu’elle apparaît dans la liste déroulante.
 1. Dans le champ **Taux de change**, saisissez le taux de la devise que vous avez sélectionnée, par rapport à la devise définie comme devise de base dans le système.
 1. Cliquez sur **Ajouter** pour ajouter la nouvelle devise et son taux de change.
 1. (Facultatif) Pour modifier la devise de base (par défaut), effectuez l’une des opérations suivantes :
 
-   * Cochez la case en regard du nom de devise et sélectionnez **Rendre par défaut** dans la barre d’actions située en bas de l’écran.
-   * Pointez sur le nom de la devise et cliquez sur le menu **Plus** qui s’affiche. Sélectionnez ensuite **Rendre par défaut**.
+   * Select la case à cocher en regard du nom de devise et sélectionnez **Activer la valeur par défaut** dans la barre d’actions située en bas de l’écran.
+   * Passez la souris sur le nom de la devise et cliquez sur le menu **Plus** qui s&#39;affiche. Sélectionnez ensuite **Définir par défaut**.
 
-     La nouvelle devise par défaut est mise à jour avec l’icône ![Icône de devise par défaut](assets/default-icon.png).
+     La nouvelle devise par défaut est mise à jour avec l&#39;icône ![Icône de devise par défaut](assets/default-icon.png).
 
      >[!NOTE]
      >
      >La devise par défaut apparaît toujours en premier dans la liste, quelle que soit la manière dont la liste est triée.
 
-1. (Facultatif) Pour supprimer une devise, cochez la case en regard du nom de la devise et sélectionnez **Supprimer** dans la barre d’actions située en bas de l’écran. Impossible de supprimer la devise par défaut.
+1. <span class="preview">(Facultatif) Pour désactiver l’utilisation d’une devise dans les taux de change, cochez la case en regard du nom de la devise, sélectionnez **Désactiver** dans la barre d’actions située en bas de l’écran, puis cliquez sur **Désactiver** dans la zone de confirmation. Vous ne pouvez pas désactiver la devise par défaut.</span>
+
+   <span class="preview">Désactiver une devise au lieu de la supprimer vous permet de l&#39;activer à nouveau plus tard. Les devises désactivées ne sont pas affichées dans les listes et une devise désactivée ne peut pas être définie comme devise par défaut sur un projet. Si un projet est défini avec la devise et le taux de change avant la désactivation, la devise reste sur le projet.</span>
+
+   <span class="preview">Une devise désactivée affiche la case **Actif** comme décochée. Pour réactiver la devise, cochez la case en regard du nom de la devise, sélectionnez **Activer** dans la barre d’actions située en bas de l’écran, puis cliquez sur **Activer** dans la zone de confirmation.</span>
+
+1. (Facultatif) Pour supprimer une devise, cochez la case en regard du nom de la devise, sélectionnez **Supprimer** dans la barre d’actions située en bas de l’écran, puis cliquez sur **Supprimer** dans la zone de confirmation. Impossible de supprimer la devise par défaut.
 
 ## Définir des dates effectives sur les taux de change d&#39;une devise
 
@@ -115,15 +123,15 @@ Les dates de validité des taux de change d&#39;une devise sont configurées de 
 >
 >La configuration des taux de change effectifs par date définit le taux de change système qui s&#39;applique pour une date donnée. Cela ne signifie pas que tous les calculs financiers des projets utilisent un taux de change différent pour chaque jour.
 >
->Lorsque le paramètre **Utiliser les taux de change effectifs à la date du système** est activé pour un projet, le coût et le produit prévus utilisent le taux de change système en vigueur à la **Date du taux de change** du projet. Ils n&#39;utilisent pas automatiquement le taux effectif pour chaque jour de travail prévu.
+>Lorsque le paramètre **Utiliser les taux de change en vigueur à la date du système** est activé pour un projet, le coût et le revenu prévus utilisent le taux de change système en vigueur à la **date du taux de change** du projet. Ils n&#39;utilisent pas automatiquement le taux effectif pour chaque jour de travail prévu.
 >
->Pour plus d’informations sur la définition d’un projet pour utiliser les taux de change effectifs à la date au niveau du système, voir [Modifier des projets](/help/quicksilver/manage-work/projects/manage-projects/edit-projects.md#finance).
+>Pour plus d&#39;informations sur la définition d&#39;un projet afin d&#39;utiliser les taux de change en vigueur à la date au niveau du système, voir [Modifier des projets](/help/quicksilver/manage-work/projects/manage-projects/edit-projects.md#finance).
 
 {{step-1-to-setup}}
 
-1. Cliquez sur **Préférences du projet** > **Taux de change**.
-1. Sélectionnez une devise dans la liste, puis cliquez sur **Gérer les dates** dans la barre d’actions.
-1. Dans la boîte de dialogue **(nom de devise) date taux de change effectifs** choisissez une **Date de fin** pour le taux de change actuel.
+1. Cliquez Sur **Préférences Du Projet** > **Taux De Change**.
+1. Select une devise dans la liste, puis cliquez sur **Gérer les dates** dans la barre d’actions.
+1. Dans la boîte de dialogue Taux de change effectifs **de la date** (nom de devise), choisissez une **Date de fin** pour le taux de change actuel.
 
    Ou
 
@@ -131,10 +139,10 @@ Les dates de validité des taux de change d&#39;une devise sont configurées de 
 
    Le premier taux de change n&#39;aura pas de date de début et le dernier taux n&#39;aura pas de date de fin. Certaines dates sont ajoutées automatiquement. Par exemple, si le premier taux n’a pas de date de fin et que vous ajoutez un taux de change avec une date de début fixée au 1er décembre 2025, une date de fin fixée au 30 novembre 2025 est ajoutée au premier taux afin qu’il n’y ait aucun écart.
 
-   ![Boîte de dialogue Taux de change effectifs](assets/euro-date-effective-rates.png)
+   ![Boîte de dialogue des taux de change effectifs de la date](assets/euro-date-effective-rates.png)
 
 1. Saisissez la nouvelle valeur **Taux de change**.
-1. (Facultatif) Cliquez sur **Ajouter une date de validité du taux** pour ajouter d&#39;autres taux de change avec des dates de validité pour cette devise.
+1. (Facultatif) Cliquez sur **Ajouter un taux de change effectif** pour ajouter d&#39;autres taux de change avec des dates effectives pour cette devise.
 1. Cliquer sur **Enregistrer**.
 
 ## Permettre aux utilisateurs et utilisatrices de modifier la devise par défaut d’un projet
