@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 28%
 ---
 # Ajout de règles logiques aux formulaires et champs personnalisés
+
+{{preview-fast-release-general}}
 
 Les règles logiques vous permettent de personnaliser davantage les champs de votre formulaire.
 
@@ -81,14 +83,14 @@ Cliquez sur **Afficher la logique** dans l’en-tête du concepteur de formulair
 | Icône | Définition |
 | --- | --- |
 | ![Logique d’affichage pour le champ cible](assets/display-logic-bottom-right.png) | Le champ est le champ cible dans lequel la logique d’affichage est appliquée. Si une sélection spécifique est effectuée dans le formulaire, ce champ est affiché. |
-| ![Afficher l’icône de logique pour le champ de référence](assets/display-logic-bottom-left.png) | Le champ est le champ de référence de la logique d’affichage. Une sélection ou une valeur spécifique dans ce champ affiche le champ cible. |
+| ![Afficher l&#39;icône de logique pour le champ de référence](assets/display-logic-bottom-left.png) | Le champ est le champ de référence de la logique d’affichage. Une sélection ou une valeur spécifique dans ce champ affiche le champ cible. |
 | ![Logique de saut pour le champ cible](assets/skip-logic-bottom-right.png) | Le champ est le champ cible dans lequel la logique de saut est appliquée. Une sélection ou une valeur spécifique sur ce champ ignore les autres champs et va directement au champ de référence. |
-| ![Ignorer l’icône de logique pour le champ de référence](assets/skip-logic-bottom-left.png) | Le champ est le champ de référence pour la logique de saut. Si une sélection spécifique est effectuée sur le champ cible, le formulaire passe directement à ce champ et les champs situés entre les deux sont masqués. |
-| ![Logique de validation du champ cible](assets/validation-logic-icon.png) | Le champ est le champ cible dans lequel la logique de validation est appliquée. Une sélection ou une valeur spécifique dans le champ de référence détermine si la validation échoue. Le champ cible et le champ de référence peuvent être identiques pour la logique de validation. |
-| ![Logique de validation du champ de référence](assets/validation-logic-reference-field.png) | Le champ est le champ de référence de la logique de validation. Une sélection ou une valeur spécifique sur ce champ détermine si la validation échoue sur le champ cible. Le champ cible et le champ de référence peuvent être identiques pour la logique de validation. |
+| ![Ignorer l&#39;icône de logique pour le champ de référence](assets/skip-logic-bottom-left.png) | Le champ est le champ de référence pour la logique de saut. Si une sélection spécifique est effectuée sur le champ cible, le formulaire passe directement à ce champ et les champs situés entre les deux sont masqués. |
+| ![Logique de validation pour le champ cible](assets/validation-logic-icon.png) | Le champ est le champ cible dans lequel la logique de validation est appliquée. Une sélection ou une valeur spécifique dans le champ de référence détermine si la validation échoue. Le champ cible et le champ de référence peuvent être identiques pour la logique de validation. |
+| ![Logique de validation pour le champ de référence](assets/validation-logic-reference-field.png) | Le champ est le champ de référence de la logique de validation. Une sélection ou une valeur spécifique sur ce champ détermine si la validation échoue sur le champ cible. Le champ cible et le champ de référence peuvent être identiques pour la logique de validation. |
 | ![Logique de valeur par défaut pour le champ cible](assets/default-value-logic-icon.png) | Le champ est le champ cible dans lequel la logique de valeur par défaut est appliquée. Une sélection ou une valeur spécifique dans le champ de référence détermine la valeur par défaut. Le champ cible et le champ de référence peuvent être identiques pour la logique de valeur par défaut. |
 | ![Logique de valeur par défaut pour le champ de référence](assets/default-value-logic-reference-field.png) | Le champ est le champ de référence de la logique de valeur par défaut. Une sélection ou une valeur spécifique dans ce champ détermine la valeur par défaut dans le champ cible. Le champ cible et le champ de référence peuvent être identiques pour la logique de valeur par défaut. |
-| ![Logique de formatage du champ cible &#x200B;](assets/formatting-logic-icon.png) | Le champ est le champ cible dans lequel la logique de formatage est appliquée. Une sélection ou une valeur spécifique dans le champ de référence détermine la mise en forme. Le champ cible et le champ de référence peuvent être identiques pour la logique de formatage. |
+| ![Logique de formatage du champ cible](assets/formatting-logic-icon.png) | Le champ est le champ cible dans lequel la logique de formatage est appliquée. Une sélection ou une valeur spécifique dans le champ de référence détermine la mise en forme. Le champ cible et le champ de référence peuvent être identiques pour la logique de formatage. |
 | ![Logique de formatage du champ de référence](assets/formatting-logic-reference-field.png) | Le champ est le champ de référence pour la logique de formatage. Une sélection ou une valeur spécifique dans ce champ détermine la mise en forme dans le champ cible. Le champ cible et le champ de référence peuvent être identiques pour la logique de formatage. |
 | ![Logique de modifiabilité du champ cible](assets/editability-logic-icon.png) | Le champ est le champ cible dans lequel la logique d&#39;édition est appliquée. Le champ peut être modifiable ou en lecture seule lorsque les conditions définies sont remplies. Le champ cible et le champ de référence peuvent être identiques pour la logique de modifiabilité. |
 | ![Logique de modifiabilité du champ de référence](assets/editability-logic-reference-field.png) | Le champ est le champ de référence de la logique d’édition. Lorsque les conditions définies sont remplies sur ce champ, la logique est appliquée au champ cible. Le champ cible et le champ de référence peuvent être identiques pour la logique de modifiabilité. |
@@ -102,7 +104,7 @@ Pour afficher et ignorer la logique uniquement, sélectionnez un champ pour affi
 ## Observations relatives à l’utilisation des logiques d’affichage et de saut
 
 * Pour ajouter une logique d’affichage sur un champ personnalisé, un widget ou un saut de section, il faut placer au moins un champ à choix multiples (cases d’option, liste déroulante ou cases à cocher) avant celui-ci dans le formulaire.
-Pour plus d’informations sur les champs personnalisés et les widgets dans les formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+Pour plus d&#39;informations sur les champs personnalisés et les widgets dans les formulaires personnalisés, consultez [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 * Vous ne pouvez pas ajouter de logique de saut à un widget ou à un saut de section. Vous ne pouvez l’ajouter qu’à un champ à choix multiples (cases d’option, liste déroulante ou cases à cocher).
 * Vous ne pouvez pas appliquer la logique d’affichage ou d’omission pour afficher ou masquer les choix d’un champ à options multiples. Par exemple, vous ne pouvez pas restreindre les choix qui s’affichent pour un champ Liste déroulante, un groupe de cases à cocher ou un champ de bouton radio, en fonction de la logique d’affichage ou d’omission d’un autre champ.
 * Vous pouvez ajouter une logique d’affichage et une logique de saut à un champ personnalisé si toutes les conditions suivantes sont remplies :
@@ -126,16 +128,16 @@ La logique d’affichage définit les champs personnalisés qui apparaissent dan
 
 >[!NOTE]
 >
->Cette procédure décrit le mode de base de la logique d’affichage. Une logique d’affichage avancée est également disponible. Pour plus d’informations, voir [Ajouter une logique d’affichage avancée à un formulaire personnalisé](#add-advanced-display-logic-to-a-custom-form), dans cet article.
+>Cette procédure décrit le mode de base de la logique d’affichage. Une logique d’affichage avancée est également disponible. Pour plus d&#39;informations, voir [Ajouter une logique d&#39;affichage avancée à un formulaire personnalisé](#add-advanced-display-logic-to-a-custom-form), dans cet article.
 
 {{step-1-to-setup}}
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire. Au moins un champ à choix multiple (case d’option, liste déroulante ou case à cocher) doit être placé avant le champ cible qui s’affichera.
-1. Sélectionnez le champ cible et cliquez sur **Ajouter une logique**.
-1. Sélectionnez l’onglet **Affichage** dans le créateur de logiques.
-1. Cliquez sur **Ajouter une règle d’affichage**.
+1. Select le champ cible et cliquez sur **Ajouter une logique**.
+1. Select de l’onglet **Affichage** dans le créateur de logiques.
+1. Cliquez Sur **Ajouter Une Règle D&#39;Affichage**.
 
    ![Créateur de logique d’affichage](assets/simple-display-logic1.png)
 
@@ -150,7 +152,7 @@ La logique d’affichage définit les champs personnalisés qui apparaissent dan
 
    1. Pour ajouter une règle **Or** à l’instruction de la logique, cliquez sur **Ajouter une règle** en bas du créateur de logique. Ensuite, cliquez sur **Ajouter une règle** dans la zone Or et suivez les mêmes instructions pour créer la règle. Lorsqu’une règle Or est respectée, le champ cible s’affiche.
 
-1. Cliquez sur **Appliquer** lorsque vous avez fini de créer l’instruction logique.
+1. Cliquez sur **Appliquer** lorsque vous avez fini de créer l&#39;instruction logique.
 
    La logique est appliquée et les icônes de logique sont ajoutées au champ cible et au champ de référence dans le concepteur de formulaire.
 
@@ -160,7 +162,7 @@ La logique d’affichage avancée des champs de formulaire personnalisés vous p
 
 >[!NOTE]
 >
->Cette procédure décrit le mode avancé de la logique d’affichage. Une logique d’affichage de base est également disponible. Pour plus d’informations, voir [Ajouter une logique d’affichage à un formulaire personnalisé](#add-display-logic-to-a-custom-form), dans cet article.
+>Cette procédure décrit le mode avancé de la logique d’affichage. Une logique d’affichage de base est également disponible. Pour plus d&#39;informations, voir [Ajouter une logique d&#39;affichage à un formulaire personnalisé](#add-display-logic-to-a-custom-form), dans cet article.
 
 ### Exemples
 
@@ -172,7 +174,7 @@ Si vous utilisez la condition suivante, la section Ressources requises n’est a
 
 `IF($$USER.{roleID}="123abc", true)`
 
-Notez que `123abc` représente l’ID de rôle du gestionnaire de ressources.
+Notez que `123abc` représente l&#39;ID de rôle du Gestionnaire de ressources.
 
 ![Section de formulaire affichée pour le rôle](assets/advanced-display-on-form1.png)
 
@@ -189,19 +191,23 @@ Si vous utilisez la condition suivante, le champ KPI Vendu n’est visible qu’
 {{step-1-to-setup}}
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire.
-1. Sélectionnez le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
-1. Sélectionnez l’onglet **Affichage** dans le créateur de logiques.
-1. Activez **Mode avancé**.
+1. Select le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
+1. Select de l’onglet **Affichage** dans le créateur de logiques.
+1. Activer le **mode avancé**.
 
    Cette option peut être activée automatiquement pour les types de champs qui ne prennent pas en charge le mode simple de la logique d’affichage.
 
-   ![Mode avancé pour la logique d’affichage](assets/advanced-display-logic-blank-editor.png)
+   >[!NOTE]
+   >
+   ><span class="preview">Si la logique d&#39;affichage de base a déjà été appliquée au champ, la logique de base existante est automatiquement convertie en une formule de logique d&#39;affichage avancée lorsque vous activez le mode avancé. Vous n&#39;avez pas besoin de recréer la logique.</span>
+
+   ![Mode avancé pour la logique d&#39;affichage](assets/advanced-display-logic-blank-editor.png)
 
 1. Créez la condition d’affichage dans l’éditeur.
 
-   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Présentation des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Aperçu des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Cliquez sur **Appliquer**.
 
@@ -214,11 +220,11 @@ La logique de saut définit des champs de formulaire personnalisés qui sont ign
 {{step-1-to-setup}}
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire. Le champ définissant la logique de saut doit être un champ à choix multiple (case d’option, liste déroulante ou case à cocher).
 1. Sélectionnez le champ de définition et cliquez sur **Ajouter une logique** en bas à gauche de l’écran.
-1. Sélectionnez l’onglet **Ignorer** dans le créateur de logiques.
-1. Cliquez sur **Ajouter une règle d’omission**.
+1. Select de l’onglet **Ignorer** dans le créateur de logiques.
+1. Cliquez Sur **Ajouter Une Règle De Saut**.
 
    ![Créateur de logique de saut](assets/skip-logic1.png)
 
@@ -233,7 +239,7 @@ La logique de saut définit des champs de formulaire personnalisés qui sont ign
 
    1. Pour ajouter une règle **Or** à l’instruction de logique, cliquez sur **Ajouter une règle** en bas du créateur de logique. Sélectionnez ensuite les options en suivant les mêmes invites pour élaborer la règle. Lorsqu’une règle **Or** est respectée, le champ cible s’affiche.
 
-1. Cliquez sur **Appliquer** lorsque vous avez fini de créer l’instruction logique.
+1. Cliquez sur **Appliquer** lorsque vous avez fini de créer l&#39;instruction logique.
 
    La logique est appliquée et les icônes de logique sont ajoutées au champ cible et au champ de référence dans le concepteur de formulaire.
 
@@ -266,16 +272,16 @@ Lorsque le formulaire personnalisé est joint à un projet et que le statut du p
 ### Définir la logique de valeur par défaut
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire.
-1. Sélectionnez le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
-1. Sélectionnez l’onglet **Valeur par défaut** dans le créateur de logiques.
+1. Select le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
+1. Select de l’onglet **Valeur par défaut** dans le créateur de logiques.
 
    ![Générateur de logique de valeur par défaut](assets/default-value-blank-editor.png)
 
 1. Créez la condition de valeur par défaut dans l’éditeur.
 
-   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Présentation des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Aperçu des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Cliquez sur **Appliquer**.
 
@@ -304,23 +310,23 @@ Un autre exemple simple est qu’un champ de numéro de téléphone doit conteni
 
 Un autre exemple de validation basée sur d’autres champs est un champ pour la taille de la salle de réunion (petite, moyenne ou grande) et un champ distinct pour le nombre de participants à la réunion. Le nombre de personnes pour chaque taille de chambre est écrit dans la formule de validation. Si le nombre de participants que l&#39;utilisateur entre est trop élevé pour la salle de réunion choisie, le message d&#39;erreur s&#39;affiche.
 
-Pour obtenir d’autres exemples de logique de validation, voir [Exemples de logique avancée dans les formulaires personnalisés](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/advanced-logic-examples.md).
+Pour obtenir des exemples supplémentaires de logique de validation, consultez [Exemples de logique avancée dans les formulaires personnalisés](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/advanced-logic-examples.md).
 
 ### Définition de la logique de validation
 
 {{step-1-to-setup}}
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire.
-1. Sélectionnez le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
-1. Sélectionnez l’onglet **Validation** dans le créateur de logiques.
+1. Select le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
+1. Select de l’onglet **Validation** dans le créateur de logiques.
 
    ![Créateur de logique de validation](assets/validation-logic-blank-editor.png)
 
 1. Créez la condition de validation dans l’éditeur, y compris le message d’erreur à afficher lorsque la validation n’est pas remplie.
 
-   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Présentation des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Aperçu des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Cliquez sur **Appliquer**.
 
@@ -353,12 +359,12 @@ IF(
 {{step-1-to-setup}}
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire.
-1. Sélectionnez le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
-1. Sélectionnez l’onglet **Formatage** dans le créateur de logiques.
+1. Select le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
+1. Select de l’onglet **Formatage** dans le créateur de logiques.
 
-   ![Formatage du générateur de logique](assets/formatting-logic-blank-editor.png)
+   ![Formatage du créateur de logiques](assets/formatting-logic-blank-editor.png)
 
 1. Créez la condition de formatage dans l’éditeur.
 
@@ -379,7 +385,7 @@ IF(
 
    Une seule option de couleur peut être utilisée par fonction, ainsi que trois options de formatage de texte supplémentaires. Si aucune option de couleur n’est spécifiée, la couleur par défaut du système est appliquée.
 
-   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Présentation des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Aperçu des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Cliquez sur **Appliquer**.
 
@@ -416,16 +422,16 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 {{step-1-to-setup}}
 
 1. Cliquez sur **Formulaires personnalisés**.
-1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Pour plus d’informations, consultez [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+1. Créez un formulaire personnalisé ou ouvrez un formulaire existant. Voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) pour plus d’informations.
 1. Ajoutez des champs au formulaire si nécessaire.
-1. Sélectionnez le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
-1. Sélectionnez l’onglet **Modifiabilité** dans le créateur de logiques.
+1. Select le champ auquel appliquer la logique, puis cliquez sur **Ajouter une logique**.
+1. Select de l’onglet **Modifiabilité** dans le créateur de logiques.
 
    ![Créateur de logique de modifiabilité](assets/editability-blank-editor.png)
 
 1. Créez la condition de modifiabilité dans l’éditeur.
 
-   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Présentation des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Pour plus d’informations sur les calculs et les expressions, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) et [Aperçu des expressions de données calculées](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Cliquez sur **Appliquer**.
 
