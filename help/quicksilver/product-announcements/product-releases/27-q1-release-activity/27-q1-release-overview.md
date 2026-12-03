@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
+source-wordcount: '2723'
 ht-degree: 9%
 ---
 
@@ -211,8 +211,8 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Les calendriers Planning et les événements de chronologie sont désormais disponibles via le serveur MCP Workfront</a></p>
-                <p>Vous pouvez désormais créer et gérer des calendriers Workfront Planning, des jours fériés et des événements personnalisés à l’aide des outils de calendrier Planning du serveur MCP Workfront.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nouvelle page Ajouter un collaborateur pour les collaborateurs de l’IA</a></p>
+                <p>Lorsque vous ajoutez un collaborateur d’IA, la nouvelle page Ajouter un collaborateur organise les collaborateurs personnalisés, natifs d’Adobe et prêts à l’emploi, et ajoute une zone Triggers.</p>
             </td>
             <td><p>3 Décembre 2026</p></td>
             <td><p>17 Décembre 2026</p></td>
@@ -220,8 +220,17 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configuration du collaborateur IA préconfiguré Spécialiste de la production</a></p>
-                <p>Les administrateurs peuvent désormais configurer le spécialiste de production, un collaborateur d’IA préconfiguré, en tant qu’agent de travail qui produit des images de toutes les tailles dont vous avez besoin.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nouveaux collaborateurs IA préconfigurés et prêts à l’emploi</a></p>
+                <p>Vous pouvez désormais activer les collaborateurs IA préconfigurés Gestionnaire de métadonnées, Spécialiste de production, Comparateur de versions et Résumeur de contexte dans la page Ajouter un collaborateur.</p>
+            </td>
+            <td><p>3 Décembre 2026</p></td>
+            <td><p>17 Décembre 2026</p></td>
+            <td><p>21 janvier 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Les calendriers Planning et les événements de chronologie sont désormais disponibles via le serveur MCP Workfront</a></p>
+                <p>Vous pouvez désormais créer et gérer des calendriers Workfront Planning, des jours fériés et des événements personnalisés à l’aide des outils de calendrier Planning du serveur MCP Workfront.</p>
             </td>
             <td><p>3 Décembre 2026</p></td>
             <td><p>17 Décembre 2026</p></td>
@@ -693,7 +702,7 @@ Le lecteur de vérification pour bureau a été mis à jour vers la version 2.3.
 
 * Mise à jour du framework sous-jacent (Electron) vers la dernière version, qui fonctionne sur Chrome version 156, pour des améliorations de performances et de sécurité.
 
-Pour obtenir des informations sur le téléchargement et la mise à jour du lecteur de vérification pour bureau, consultez [Mise à jour du lecteur de vérification pour bureau](https://experienceleague.adobe.com/fr/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Pour obtenir des informations sur le téléchargement et la mise à jour du lecteur de vérification pour bureau, consultez [Mise à jour du lecteur de vérification pour bureau](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Annonces
 
@@ -750,7 +759,7 @@ Pour plus d&#39;informations sur les taux de fonctions, voir [Créer et gérer d
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=fr).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
