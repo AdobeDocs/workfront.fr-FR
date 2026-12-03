@@ -244,7 +244,7 @@ Outre les trimestres et les semaines personnalisés, vous pouvez ajouter des év
      >[!TIP]
      >
      >Le calendrier d’événements personnalisés est disponible par défaut, mais un administrateur peut le renommer.
-   * Dans le menu déroulant ****, sélectionnez un autre calendrier ou cliquez sur **Nouveau calendrier des événements** pour en créer un. Ajoutez un **Nom**, puis cliquez sur **Créer**.
+   * Dans le menu déroulant **&#x200B;**, sélectionnez un autre calendrier ou cliquez sur **Nouveau calendrier des événements** pour en créer un. Ajoutez un **Nom**, puis cliquez sur **Créer**.
    * Cliquez sur **Charger un fichier** pour ajouter un fichier CSV, Excel ou iCalendar (.ics) contenant vos événements.
 
    Dans l’aperçu du calendrier situé à droite, vous commencez à voir les événements du calendrier sélectionné.

@@ -477,7 +477,7 @@ Les champs à sélection unique capturent des informations supplémentaires dans
    > ![Afficher le bouton bascule des valeurs](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facultatif) Utilisez les valeurs de choix dans vos appels API et autres intégrations.
-1. Mettez à jour l’accès au champ **** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
+1. Mettez à jour l’accès au champ **&#x200B;**&#x200B;pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 ### Date {#date}
 
@@ -672,7 +672,7 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
    >
    >* Vous pouvez référencer un champ contenant jusqu’à 4 champs (et objets) différents du type d’enregistrement actuel. Par exemple, si vous créez un champ de formule pour un type d’enregistrement Activité (1) et que l’Activité est connectée au type d’enregistrement Campagne (2) qui est connecté à un projet Workfront (3), vous pouvez référencer le champ Budget du projet (4) dans la formule que vous créez pour le type d’enregistrement Activité.
    >
-   >![Exemple de formule de budget de projet quatre champs supprimés ](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemple de formule de budget de projet quatre champs supprimés &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facultatif) Cliquez sur **Agrandir** pour ouvrir la zone Formule dans une zone plus grande.
