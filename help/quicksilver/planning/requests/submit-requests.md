@@ -170,7 +170,7 @@ Les éléments suivants doivent être en place avant de pouvoir soumettre une de
         * If you submit a request form associated with a global record type using any method described in this article, the records display in the primary record type's page. 
    -->
 
-  Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 * Vous pouvez partager une demande avec d’autres personnes après qu’elle a été soumise.
 
