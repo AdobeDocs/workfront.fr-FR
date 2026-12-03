@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '2078'
 ht-degree: 3%
@@ -194,6 +194,10 @@ Le type d’enregistrement configuré pour être global possède les propriété
   * Créer et gérer les règles métier
 
     Les règles métier ajoutées à un type d’enregistrement dans l’espace de travail secondaire s’appliquent uniquement aux enregistrements de cet espace de travail.
+
+  </div>
+
+  <div class="preview">
 
   * Ajouter de nouveaux champs
 

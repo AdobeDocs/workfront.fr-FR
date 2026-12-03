@@ -5,10 +5,10 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
-ht-degree: 11%
+source-wordcount: '1495'
+ht-degree: 10%
 ---
 <!--add to TOC-->
 <!--add to miniTOC-->
@@ -133,13 +133,17 @@ La configuration des trimestres, dates et événements personnalisés varie en f
 
 1. (Facultatif et conditionnel) Pour afficher les trimestres et les semaines personnalisés dans Workfront Planning, accédez à une page de type d’enregistrement et ouvrez une vue chronologique. La vue affiche les nouveaux trimestres et semaines personnalisés.
 
+   >[!TIP]
+   >
+   >Si vous venez de les configurer, vous devrez peut-être actualiser la page.
+
+
    Pour plus d’informations, consultez [Gérer la vue chronologique](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
    >[!IMPORTANT]
    >
    > Vous ne pouvez pas enregistrer vos trimestres personnalisés s’il existe des écarts ou des chevauchements entre les trimestres.
    >![Trimestres personnalisés avec avertissement de chevauchement](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >Les écarts et les chevauchements entre les trimestres sont autorisés pour [!DNL Workfront] clients uniquement.
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -174,6 +178,8 @@ Outre les trimestres et les semaines personnalisés, vous pouvez ajouter des év
 #### Configurer les trimestres personnalisés
 
 1. Commencez à configurer les **dates et événements** comme décrit ci-dessus, puis cliquez sur **Trimestres personnalisés**.
+
+   ![Trimestres personnalisés pour Planning](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. Saisissez un nom pour le trimestre personnalisé. Par exemple, « Exercice T1 2021 ».
 1. Sélectionnez les dates de début et de fin du trimestre personnalisé.
@@ -221,11 +227,14 @@ Outre les trimestres et les semaines personnalisés, vous pouvez ajouter des év
 
    ![Vacances régionales dans Setup](assets/regional-holidays-in-setup.png)
 
-1. Commencez à saisir le nom d&#39;un pays dans la zone de recherche **Calendriers non sélectionnés**, puis cliquez sur l&#39;icône + pour l&#39;ajouter à la liste Calendriers sélectionnés.
+1. Commencez à saisir le nom d&#39;un pays dans la zone de recherche **Calendriers non sélectionnés**, puis cliquez sur l&#39;icône + pour l&#39;ajouter à la liste **Calendriers sélectionnés** ou sélectionnez des jours fériés individuels à ajouter au calendrier.
 
-   Dans l’aperçu du calendrier à droite, vous commencez à voir les jours fériés associés à ce calendrier.
+   Dans l’aperçu du calendrier situé à droite, vous commencez à voir les jours fériés associés à ce calendrier ou aux jours fériés que vous avez sélectionnés.
 
    Workfront configure les calendriers disponibles qui ne peuvent pas être modifiés.
+1. (Facultatif) Développez l’un des calendriers sélectionnés et désélectionnez les jours fériés que vous ne souhaitez pas inclure.
+
+   Le calendrier s’enregistre automatiquement.
 
 1. Accédez au **menu principal** > **Planification** > un espace de travail > un type d’enregistrement > une vue chronologique pour afficher la section **Jours fériés et événements** en haut de la vue chronologique. Vous devez choisir d&#39;afficher cette section dans les **paramètres** de votre vue.
 
@@ -244,10 +253,15 @@ Outre les trimestres et les semaines personnalisés, vous pouvez ajouter des év
      >[!TIP]
      >
      >Le calendrier d’événements personnalisés est disponible par défaut, mais un administrateur peut le renommer.
-   * Dans le menu déroulant **&#x200B;**, sélectionnez un autre calendrier ou cliquez sur **Nouveau calendrier des événements** pour en créer un. Ajoutez un **Nom**, puis cliquez sur **Créer**.
+   * Dans le menu déroulant ****, sélectionnez un autre calendrier ou cliquez sur **Nouveau calendrier des événements** pour en créer un. Ajoutez un **Nom**, puis cliquez sur **Créer**.
    * Cliquez sur **Charger un fichier** pour ajouter un fichier CSV, Excel ou iCalendar (.ics) contenant vos événements.
+   * Double-cliquez sur un jour du calendrier pour ouvrir la zone **Nouvel événement** et ajouter un événement personnalisé, choisissez un **Nom**, un **Calendrier des événements**, une **Couleur**, une **Date de début** et une **Date de fin** pour l’enregistrer.
 
    Dans l’aperçu du calendrier situé à droite, vous commencez à voir les événements du calendrier sélectionné.
+
+   Le calendrier est enregistré automatiquement.
+1. (Facultatif) Pour supprimer un événement du calendrier, passez la souris sur son nom dans la liste située à gauche du calendrier, puis cliquez sur **Plus** > **Supprimer**. L’événement est immédiatement supprimé du calendrier et ne peut pas être récupéré.
+
 1. Accédez au **menu principal** > **Planification** > un espace de travail > un type d’enregistrement > une vue chronologique pour afficher la section **Jours fériés et événements** en haut de la vue chronologique. Vous devez choisir d&#39;afficher cette section dans les **paramètres** de votre vue.
 
    Pour plus d’informations, consultez [Gérer la vue chronologique](/help/quicksilver/planning/views/manage-the-timeline-view.md).
