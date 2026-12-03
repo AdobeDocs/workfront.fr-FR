@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
-ht-degree: 69%
+source-wordcount: '2841'
+ht-degree: 68%
 ---
 # Ajout de champs calculés à un formulaire
 
@@ -49,7 +49,7 @@ Un champ personnalisé calculé peut contenir :
 
   >[!INFO]
   >
-  >**Exemple :** pour calculer le revenu généré par les projets et les tâches, vous pouvez créer un champ personnalisé calculé qui contient le champ intégré Revenu réel. Lorsqu’une personne joint le formulaire personnalisé à un projet ou à une tâche, le revenu du projet ou de la tâche s’affiche dans le champ.
+  >**Exemple :** Pour calculer le revenu généré par les projets et les tâches, vous pouvez créer un champ personnalisé calculé qui contient le champ intégré Revenu réel. Lorsqu’une personne joint le formulaire personnalisé à un projet ou à une tâche, le revenu du projet ou de la tâche s’affiche dans le champ.
 
 * Une expression qui fait référence à un ou plusieurs champs. Il peut s’agir de champs personnalisés, d’autres champs personnalisés calculés et des champs intégrés.
 
@@ -64,6 +64,8 @@ Un champ personnalisé calculé peut contenir :
 >[!NOTE]
 >
 >Les modifications apportées à un champ direct déclenchent automatiquement une mise à jour de la valeur du champ calculé. (Les champs directs sont des champs disponibles dans l’explorateur de l’API Workfront ou des champs personnalisés d’un formulaire personnalisé joint à un objet.) Les modifications apportées à une référence ou à une formule nécessitent un recalcul manuel des valeurs de champ.
+
+<span class="preview">Pour réutiliser une expression dans plusieurs formulaires personnalisés, vous pouvez référencer une constante de formule dans votre calcul. Pour plus d&#39;informations, voir [Créer et utiliser des constantes de formule](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## Conditions d’accès
 
@@ -105,26 +107,26 @@ Vous pouvez également avoir un calcul différent pour le même champ, sur le no
 >
 >Les modifications apportées aux expressions calculées peuvent rendre la valeur du champ des objets obsolète. Pour vérifier que vous affichez toujours les calculs à jour dans ces champs, effectuez l’une des opérations suivantes :
 >
->* Après avoir enregistré un objet contenant des données modifiées dans un formulaire personnalisé joint, cliquez sur l’icône **Plus** ![Icône Plus](assets/more-icon.png) sur la page principale de l’objet, puis **Recalculer les expressions personnalisées**.
->* Sélectionnez l’option **Recalculer les expressions personnalisées** lors de la modification d’objets en bloc.
->* Sélectionnez l’option Mettre à jour les calculs précédents lors de la modification d’un champ personnalisé calculé dans un formulaire personnalisé.
+>* Après avoir enregistré un objet pour lequel vous avez modifié des données dans un formulaire personnalisé joint, cliquez sur l’icône **Plus** ![Icône Plus](assets/more-icon.png) sur la page principale de l’objet, puis **Recalculer les expressions personnalisées**.
+>* Select de l’option **Recalculer les expressions personnalisées** lors de la modification d’objets en bloc.
+>* Select l’option Mettre à jour les calculs précédents lors de la modification d’un champ personnalisé calculé dans un formulaire personnalisé.
 
 Pour réutiliser un champ personnalisé calculé existant :
 
 {{step-1-to-setup}}
 
-1. Dans le volet de gauche, cliquez sur **Custom Forms**, puis sur **Forms**.
+1. Dans le volet de gauche, cliquez sur **Forms personnalisé**, puis sur **Forms**.
 
 1. Cliquez sur **Nouveau formulaire personnalisé**.
 
-1. Dans la boîte de dialogue **Nouveau formulaire personnalisé**, sélectionnez les types d’objets auxquels vous souhaitez joindre le formulaire personnalisé, puis cliquez sur **Continuer**.
+1. Dans la boîte de dialogue **Nouveau formulaire personnalisé**, sélectionnez les types d&#39;objets auxquels vous souhaitez joindre le formulaire personnalisé, puis cliquez sur **Continuer**.
 1. Dans le coin supérieur gauche de l’écran, cliquez sur **Bibliothèque de champs**.
 
-   ![&#x200B; Bibliothèque de champs &#x200B;](assets/field-library.png)
+   ![Bibliothèque de champs](assets/field-library.png)
 
 1. Utilisez la zone de recherche ou développez la section **Calculé** pour localiser le champ calculé dont vous avez besoin, puis faites glisser le champ où vous souhaitez qu’il apparaisse dans le formulaire personnalisé.
 
-1. (Conditionnel) Cliquez sur **Rechercher les conflits** pour passer en revue tous les objets qui peuvent être affectés par la modification de la formule dans ce champ calculé.
+1. (Conditionnel) Cliquez sur **Rechercher les conflits** pour passer en revue tous les objets qui pourraient être affectés par la modification de la formule sur ce champ calculé.
 
    Si plusieurs formulaires contenant le même champ calculé sont associés à un objet, les formules doivent être identiques sur tous les formulaires. La modification de la formule n’est pas autorisée si elle peut entraîner un conflit.
 
@@ -151,11 +153,11 @@ Pour réutiliser un champ personnalisé calculé existant :
 
 {{step-1-to-setup}}
 
-1. Dans le volet de gauche, cliquez sur **Custom Forms**, puis sur **Forms**.
+1. Dans le volet de gauche, cliquez sur **Forms personnalisé**, puis sur **Forms**.
 
 1. Cliquez sur **Nouveau formulaire personnalisé**.
 
-1. Dans la boîte de dialogue **Nouveau formulaire personnalisé**, sélectionnez les types d’objets auxquels vous souhaitez joindre le formulaire personnalisé, puis cliquez sur **Continuer**.
+1. Dans la boîte de dialogue **Nouveau formulaire personnalisé**, sélectionnez les types d&#39;objets auxquels vous souhaitez joindre le formulaire personnalisé, puis cliquez sur **Continuer**.
 
 1. Dans la partie gauche de l’écran, recherchez **Calculé** et faites-le glisser vers une section de la zone de travail.
 
@@ -183,13 +185,13 @@ Pour réutiliser un champ personnalisé calculé existant :
      </tr> 
      <tr> 
       <td role="rowheader">Format</td> 
-      <td> <p>Le format dans lequel vous souhaitez que les résultats du champ soient stockés et affichés.</p> <p>Si le champ sera utilisé dans les calculs mathématiques, utilisez toujours un format <strong>Nombre</strong> ou <strong>Devise</strong>. Lorsque vous sélectionnez <strong>Nombre</strong> ou <strong>Devise</strong>, le système tronque automatiquement les nombres qui commencent par 0.</p> 
+      <td> <p>Le format dans lequel vous souhaitez que les résultats du champ soient stockés et affichés.</p> <p>Si le champ sera utilisé dans les calculs mathématiques, utilisez toujours un format <strong>Nombre</strong> ou <strong>Devise</strong>. Lorsque vous sélectionnez <strong>Nombre</strong> ou <strong>Devise</strong>, le système tronque automatiquement les nombres commençant par 0.</p> 
       <p><b>IMPORTANT</b> : avant de choisir un format, tenez compte du format correct pour le nouveau champ. Le champ de format ne peut pas être modifié une fois le formulaire personnalisé enregistré. Sélectionner le mauvais format peut avoir une incidence sur les calculs futurs et les valeurs agrégées dans les regroupements de rapports et de listes.</p>
-      <p><strong>REMARQUE </strong> : les champs calculés au format <strong>Devise</strong> ne doivent pas contenir de guillemets. (Par exemple, utilisez 800 000 au lieu de « 800,00 ».) L’utilisation de guillemets peut entraîner des conséquences inattendues en raison de nuances liées au formatage de la langue pour les types de devise.</p></td>
+      <p><strong>REMARQUE</strong> : les champs calculés au format <strong>Devise</strong> ne doivent pas inclure de guillemets. (Par exemple, utilisez 800 000 au lieu de « 800,00 ».) L’utilisation de guillemets peut entraîner des conséquences inattendues en raison de nuances liées au formatage de la langue pour les types de devise.</p></td>
      </tr>
      <tr>
       <td>Marquer comme favori</td>
-      <td><span class="preview">Sélectionnez cette option pour que le champ s’affiche en tant que Champ suggéré lors de la création de filtres, de vues et de regroupements dans des listes et des rapports, et en haut de la bibliothèque de champs dans le concepteur de formulaire.</span></td>
+      <td><span class="preview">Select cette option pour que le champ apparaisse sous la forme d’un champ suggéré lors de la création de filtres, de vues et de regroupements dans des listes et des rapports, et dans la partie supérieure de la bibliothèque de champs dans le concepteur de formulaire.</span></td>
      </tr>
      <tr>
       <td>Actif</td>
@@ -204,11 +206,11 @@ Pour réutiliser un champ personnalisé calculé existant :
       <td><p>Lorsque le champ Autorisation automatique est désactivé, vous pouvez sélectionner le type d’autorisation finance dont les utilisateurs doivent disposer avant de pouvoir afficher ou modifier ce champ personnalisé. Tout format est autorisé pour les champs calculés. Les champs utilisés dans la formule déterminent si ce champ est actif. Si le champ d'autorisation est vide, les champs de la formule ne prennent pas en charge les autorisations finance.</p>
       <ul>
       <li><p><strong>Aucune autorisation requise :</strong> tous les utilisateurs peuvent voir ce champ</p></li>
-      <li><p><strong>Général :</strong> les utilisateurs doivent disposer des autorisations de modification ou d’affichage de General Finance</p></li>
-      <li><p><strong>Facturation :</strong> les utilisateurs doivent disposer des autorisations nécessaires pour modifier ou afficher les taux de facturation</p></li>
-      <li><p><strong>Coût :</strong> les utilisateurs doivent disposer des autorisations pour modifier ou afficher les taux de coût</p></li>
+      <li><p><strong>Général :</strong> les utilisateurs doivent disposer des autorisations pour modifier ou afficher General Finance</p></li>
+      <li><p><strong>Facturation :</strong> Les utilisateurs doivent disposer des autorisations nécessaires pour modifier ou afficher les taux de facturation</p></li>
+      <li><p><strong>Coût :</strong> Les utilisateurs doivent disposer des autorisations nécessaires pour modifier ou afficher les taux de coûts</p></li>
       </ul>
-      <p>Pour plus d’informations, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md">Limiter l’accès aux données financières dans les champs personnalisés</a>.</p>
+      <p>Pour plus d'informations, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md">Restreindre l'accès aux données financières dans les champs personnalisés</a>.</p>
       </td>
      </tr>
     </tbody> 
@@ -234,7 +236,7 @@ Pour réutiliser un champ personnalisé calculé existant :
 
         Par exemple : `{actualRevenue}`
 
-        Les noms de champ sont sensibles à la casse et doivent apparaître dans le calcul exactement comme ils apparaissent dans le système Workfront.
+        Les noms de champ respectent la casse et doivent apparaître dans le calcul exactement comme ils apparaissent dans le système Workfront.
 
         Accédez à l’[Explorateur d’API Workfront](https://developer.adobe.com/workfront/api-explorer/) pour identifier les noms de champ qui peuvent être utilisés dans les calculs.
 
@@ -274,7 +276,7 @@ Pour réutiliser un champ personnalisé calculé existant :
 
         >[!NOTE]
         >
-        >La syntaxe d’un champ de recherche interne est un peu différente de celle des autres types de champs, car vous devez ajouter des `:name` à la fin.
+        >La syntaxe d&#39;un champ de recherche interne est un peu différente de celle des autres types de champs, car vous devez ajouter `:name` à la fin.
         >
         >Par exemple, pour référencer l’option sélectionnée dans un champ de recherche interne personnalisée nommé « Partenaire exécutif », vous devez saisir :
         >
@@ -332,6 +334,8 @@ Pour réutiliser un champ personnalisé calculé existant :
 
       Vous pouvez également commencer à saisir une expression ou un champ dans la grande zone de texte, puis le sélectionner lors de son affichage. Chaque élément s’affiche avec un « F » pour « champ » ou un « E » pour « expression ».
 
+      <span class="preview">Pour insérer une expression réutilisable, sélectionnez une constante de formule dans la section **Constantes de formule**. Pour plus d&#39;informations, voir [Créer et utiliser des constantes de formule](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
+
       Si vous saisissez une parenthèse de gauche, la parenthèse de droite est ajoutée automatiquement.
 
       +++ **Développer pour afficher des conseils utiles**
@@ -341,13 +345,13 @@ Pour réutiliser un champ personnalisé calculé existant :
       >Vous pouvez effectuer l’une des opérations suivantes pour obtenir de l’aide sur votre calcul :
       > 
       >* Passez la souris sur une expression de votre calcul pour afficher une description et un exemple illustrant son utilisation. <!--and a **Learn More** link to more information in the article [Overview of calculated data expressions](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).-->
-      >  ![Texte d’aide de l’expression](assets/hover-expression-help-text.png)
+      >  ![Texte d&#39;aide de l&#39;expression](assets/hover-expression-help-text.png)
       >* Utilisez les codes de couleurs pour identifier les composants que vous avez ajoutés. Les expressions s’affichent en bleu et les champs en vert.
-      >  ![Couleurs des expressions de champ](assets/colors-fields-expressions.png)
+      >  ![Couleurs pour les expressions de champ](assets/colors-fields-expressions.png)
       >* Trouvez les erreurs de calcul, soulignées en rouge, au fur et à mesure. Vous pouvez pointer sur une erreur mise en surbrillance pour afficher une brève description de sa cause.
-      >  ![Aide d’erreur](assets/error-help.png)
+      >  ![Aide sur les erreurs](assets/error-help.png)
       >* Dans la zone située sous votre calcul, prévisualisez les résultats sur un objet Workfront existant.
-      >  ![Aperçu du calcul](assets/preview-calc.png)
+      >  ![Prévisualiser le calcul](assets/preview-calc.png)
       >* Référencez des expressions dans un calcul long à l’aide des numéros de ligne s’affichant sur la gauche.
 
       +++
@@ -362,7 +366,7 @@ Pour réutiliser un champ personnalisé calculé existant :
     <tbody> 
      <tr> 
       <td role="rowheader">Ajouter une logique</td> 
-      <td>Vous pouvez ajouter la logique d’affichage pour déterminer si le champ calculé s’affiche, en fonction d’au moins un choix effectué par un utilisateur dans un champ à choix multiples précédent (liste déroulante, cases à cocher ou boutons radio) lors du remplissage du formulaire. Pour plus d’informations, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md">Ajouter des règles de logique aux formulaires et champs personnalisés</a>. <p>Cette option est disponible uniquement lorsqu’au moins une case à cocher, un bouton radio ou un champ déroulant précède le champ personnalisé calculé sur le formulaire. </p> <p>Ignorer la logique et les autres types de logique ne sont pas disponibles pour les champs calculés personnalisés.</p> <p><b>Remarque :</b> les champs personnalisés masqués par la logique d’affichage conservent leurs valeurs et sont toujours inclus dans des expressions telles que CONCAT.</p> </td> 
+      <td>Vous pouvez ajouter la logique d’affichage pour déterminer si le champ calculé s’affiche, en fonction d’au moins un choix effectué par un utilisateur dans un champ à choix multiples précédent (liste déroulante, cases à cocher ou boutons radio) lors du remplissage du formulaire. Pour plus d'informations, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md">Ajouter des règles logiques aux formulaires et champs personnalisés</a>. <p>Cette option est disponible uniquement lorsqu’au moins une case à cocher, un bouton radio ou un champ déroulant précède le champ personnalisé calculé sur le formulaire. </p> <p>Ignorer la logique et les autres types de logique ne sont pas disponibles pour les champs calculés personnalisés.</p> <p><b>Remarque :</b> les champs personnalisés masqués par la logique d'affichage conservent leurs valeurs et sont toujours inclus dans des expressions telles que CONCAT.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Mettre à jour des calculs précédents</td> 
