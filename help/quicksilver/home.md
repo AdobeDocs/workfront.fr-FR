@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e6e1bd35cc525995ea48509b48640fb9f24a6c23
+source-git-commit: 21c508e2d95c9b73d1ffeaf2f5c701b9e3ef7a9b
 workflow-type: tm+mt
 source-wordcount: '481'
 ht-degree: 95%
@@ -157,4 +157,7 @@ La recherche documentaire peut être plus efficace avec quelques approches strat
 ### Trouver des réponses dans les forums de la Communauté
 
 * **Poser des questions** : si la documentation ne répond pas à votre question, essayez de la publier dans les [forums de la Communauté Workfront](https://experienceleaguecommunities.adobe.com/t5/workfront/ct-p/workfront?profile.language=fr) où d’autres utilisateurs, utilisatrices, expertes et experts peuvent apporter leur aide.
+
+
+
 

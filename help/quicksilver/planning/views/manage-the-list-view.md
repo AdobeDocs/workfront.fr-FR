@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 1%
 ---
 
@@ -127,6 +127,10 @@ Pour plus d’informations sur les exigences d’accès à Workfront, consultez 
 
 ## Gestion d’une vue de liste {#manage-a-list-view}
 
+>[!NOTE]
+>
+>Toutes les zones qui s’affichent dans une vue de liste ne comportent pas tous les éléments décrits dans cette section.
+
 Les vues Liste Workfront Planning sont similaires aux listes améliorées de Workfront. La plupart des éléments des vues améliorées existent également dans les vues Liste de Workfront Planning.
 
 Pour plus d&#39;informations, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >Les vues sont partagées dans l’ensemble du système. Si vous créez une vue Projets pour un type d’enregistrement, vous pouvez l’afficher sur d’autres types d’enregistrement qui affichent les projets connectés.
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">Vous pouvez créer des sections personnalisées pour vos vues. Pour plus d’informations, voir [Gérer les vues d’enregistrement](/help/quicksilver/planning/views/manage-record-views.md). </span>
 
-   1. Passez la souris sur le nom d&#39;une vue existante et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis cliquez sur l&#39;un des éléments suivants :
-      * **Renommer** pour donner un nouveau nom à la vue
-      * **Partager**, pour partager la vue avec d&#39;autres personnes. Lorsqu&#39;une personne partage une vue avec vous, elle s&#39;affiche dans la zone **Vues partagées** du menu déroulant des vues.
-      * **Supprimer**, pour supprimer la vue.
-      * **Copier avec préférences** <span class="preview"><!--or **Copy with my changes**</span>-->, pour copier l&#39;affichage avec les modifications que vous avez apportées au lieu de copier l&#39;affichage d&#39;origine qui a été partagé avec vous. Cette option est disponible uniquement sur les vues système et les vues partagées.
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. Passez la souris sur le nom d&#39;un affichage existant et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis, selon le type d&#39;affichage auquel vous accédez, cliquez sur l&#39;un des éléments suivants :
+      * **Renommer** pour donner un nouveau nom à la vue. Cette option est disponible uniquement pour **Mes vues**.
+      * **Partager**, pour partager la vue avec d&#39;autres personnes. Lorsqu&#39;une personne partage une vue avec vous, elle s&#39;affiche dans la zone **Vues partagées** du menu déroulant des vues. Disponible pour **Mes vues** et **Vues partagées**.
+      * **Supprimer**, pour supprimer la vue. Non disponible pour **Vues du système**.
+      * <span class="preview">**Copier**, pour copier la vue.</span>
+      * **Copier avec préférences** <span class="preview"> ou **Copier avec mes modifications**</span>, pour copier l&#39;affichage avec les modifications que vous avez apportées au lieu de copier l&#39;affichage d&#39;origine qui a été partagé avec vous. Cette option est disponible uniquement sur les **vues du système** et les **vues partagées**.
+      * <span class="preview">Déplacez vers la section pour déplacer la vue vers une section existante ou nouvelle que vous créez. Pour plus d’informations, voir [Gérer les vues d’enregistrement](/help/quicksilver/planning/views/manage-record-views.md). </span>
+
+
 
       >[!NOTE]
       >
@@ -280,7 +287,7 @@ Removed - more direct steps below:
          La mise en forme est appliquée immédiatement à la vue Liste.
          Un point bleu se trouve en regard de l’icône **Formater les cellules** pour indiquer que la vue a une mise en forme spéciale appliquée.
 
-   1. (Facultatif) Cliquez sur l’icône **Regroupement** ![Icône de regroupement](assets/grouping-icon.png) pour regrouper les éléments de la liste par un champ commun. Sélectionnez l’une des options ou utilisez la barre de recherche pour rechercher un champ.
+   1. (Facultatif) Cliquez sur l’icône **Regroupement** ![Icône de regroupement](assets/grouping-icon.png) pour regrouper les éléments de la liste par un champ commun. Select l’une des options ou utilisez la barre de recherche pour rechercher un champ.
 
       Le champ doit être une colonne de la liste pour que vous puissiez effectuer un regroupement. Tous les types de champ ne peuvent pas être utilisés pour les regroupements.
 
@@ -318,7 +325,7 @@ Removed - more direct steps below:
 
    Ou
 
-   Sélectionnez un ou plusieurs éléments, remarquez la barre d’actions située en bas de la liste, puis cliquez sur l’un des éléments suivants, le cas échéant.
+   Select un ou plusieurs éléments, remarquez la barre d’actions située en bas de la liste, puis cliquez sur l’un des éléments suivants, le cas échéant.
 
    Selon la zone à partir de laquelle vous accédez à la vue Liste, cliquez sur l’une des options suivantes :
 

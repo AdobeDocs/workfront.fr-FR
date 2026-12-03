@@ -30,22 +30,22 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3314'
 ht-degree: 25%
 ---
 # Modifier des enregistrements
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
-Vous pouvez modifier les informations d’enregistrement dans la planification Adobe Workfront en modifiant les valeurs des champs associés aux enregistrements.
+Vous pouvez modifier les informations d&#39;enregistrement dans Adobe Workfront Planning en modifiant les valeurs des champs associés aux enregistrements.
 
 Vous devez créer des types d’enregistrements avant de pouvoir commencer à créer et modifier des enregistrements.
 
@@ -191,13 +191,17 @@ Old:
   * [Modifier un enregistrement dans la vue Calendrier d’un type d’enregistrement](#edit-a-record-in-the-calendar-view-of-a-record-type)
   * [Modifier un enregistrement dans la vue chronologique d’un type d’enregistrement](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* Les champs de texte et de nombre d’une seule ligne peuvent être définis pour avoir des valeurs uniques. Les valeurs en double sont mises en surbrillance avec un avertissement et ne sont pas enregistrées.
+
+  Les valeurs vides sont ignorées.
+
+  Les doublons ne sont pas mis en surbrillance dans la page Détails de l&#39;enregistrement.
+
+  Pour plus d’informations, consultez [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).
 
 </div>
--->
 
 ## Modifier des enregistrements
 
@@ -249,8 +253,6 @@ Pour plus d’informations, voir [Créer des enregistrements](/help/quicksilver/
 
 1. Cliquez dans la ligne d’un enregistrement pour commencer à modifier les informations sur l’enregistrement intégré.
 
-   ![Modifier le champ de paragraphe d&#39;enregistrement en mode Tableau de formatage](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
    >[!TIP]
    >
    >  Vous ne pouvez pas modifier les informations des champs suivants, car ils sont en lecture seule et Workfront les met automatiquement à jour :
@@ -267,13 +269,11 @@ Pour plus d’informations, voir [Créer des enregistrements](/help/quicksilver/
    * Ajouter une liste à puces
    * Ajouter une liste numérotée
 
-   <!--update screen shot at release of new rich test box and move it below the next step-->
-
    ![Barre d’outils de texte enrichi sur le champ de paragraphe](assets/rich-text-toolbar-on-paragraph-field.png)
 
-   <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+
+1. <span class="preview">(Facultatif) Cliquez sur l’icône **Développer l’éditeur** ![icône Développer](assets/expand-icon.png) dans le coin supérieur droit de la zone d’édition de texte enrichi pour l’agrandir, ajouter vos modifications, puis cliquez sur **Enregistrer**.</span>
+
 
 1. (facultatif) Double-cliquez sur un champ d’enregistrement connecté pour ajouter des enregistrements ou des objets connectés à un autre enregistrement. Pour plus d’informations, consultez [Connecter des enregistrements](/help/quicksilver/planning/records/connect-records.md).
 1. Appuyez sur **Entrée** sur votre clavier ou cliquez en dehors d’une ligne pour enregistrer vos modifications. Les modifications sont enregistrées automatiquement. Un indicateur **Enregistré** s’affiche brièvement dans le coin supérieur droit de la vue Tableau pour indiquer que les modifications ont été enregistrées.
@@ -284,7 +284,7 @@ Pour plus d’informations, voir [Créer des enregistrements](/help/quicksilver/
    * Cliquez sur l’en-tête de colonne d’une colonne pour la sélectionner et la copier, puis cliquez sur l’en-tête de colonne d’une autre colonne et collez le contenu de la colonne copiée. Les colonnes doivent contenir des types de champ similaires.
    * Lorsque vous appuyez sur la touche Maj, cliquez pour sélectionner plusieurs lignes d’un tableau, copiez les informations des lignes sélectionnées, puis cliquez sur une autre ligne et collez les informations sélectionnées dans la nouvelle ligne, puis sur les lignes suivantes. Cela n’est pas possible dans l’environnement de Prévisualisation.
    * Copiez les informations d’une cellule, puis sélectionnez plusieurs cellules et collez les mêmes informations dans plusieurs cellules. Vous pouvez sélectionner plusieurs cellules et coller les mêmes informations dans plusieurs cellules à partir de lignes et de colonnes adjacentes.
-   * Sélectionnez le coin inférieur droit d’une cellule existante contenant les informations à copier, puis faites-la glisser sur les cellules adjacentes où vous souhaitez coller les mêmes informations. Toutes les cellules doivent contenir le même type d’informations.
+   * Select le coin inférieur droit d’une cellule existante contenant les informations à copier, puis faites-la glisser sur les cellules adjacentes dans lesquelles vous souhaitez coller les mêmes informations. Toutes les cellules doivent contenir le même type d’informations.
 
      ![Coin inférieur droit glissable pour le copier-coller en mode Tableau](assets/dragable-lower-right-corner-for-copy-paste-in-table-view.png)
 

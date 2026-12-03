@@ -32,14 +32,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 60%
 ---
 # Personnaliser les pages épinglées à l’aide d’un modèle de mise en page
 
-Dans un modèle de mise en page, vous pouvez épingler les pages que vous souhaitez que les utilisateurs et utilisatrices aient toujours à leur disposition en haut d’Adobe Workfront. Il peut s&#39;agir de pages accessibles via le menu principal ![icône du menu principal](assets/main-menu-icon-left-nav.png) ou de tableaux de bord.
+{{preview-fast-release-general}}
+
+Dans un modèle de mise en page, vous pouvez épingler les pages que vous souhaitez que les utilisateurs et utilisatrices aient toujours à leur disposition en haut d’Adobe Workfront. Il peut s&#39;agir de pages accessibles via l&#39;icône du menu principal ![Icône du menu principal](assets/main-menu-icon-left-nav.png) ou de tableaux de bord.
 
 Toutes les épingles que vos utilisateurs et utilisatrices ont ajoutées eux-mêmes sont affichées à droite des épingles que vous avez ajoutées dans le modèle de mise en page.
 
@@ -88,7 +90,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 1. Dans le menu déroulant qui s’affiche, effectuez l’une des opérations suivantes :
 
-   * Faites votre choix parmi les zones suivantes :
+   * Select à partir des zones suivantes :
 
      * Calendriers
      * Tableaux de bord
@@ -109,6 +111,11 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
      * Utilisateurs et utilisatrices
      * Plans directeurs
      * Planification
+     * <span class="preview">Application Personnalisée</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">Les applications personnalisées doivent être créées séparément avant d&#39;être disponibles en tant qu&#39;options du menu principal. Pour plus d’informations, voir [Création d’une application personnalisée pour Workfront avec Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).</span>
 
      >[!IMPORTANT]
      >
@@ -118,20 +125,23 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
      >
      >* Pour plus d’informations sur le planificateur de scénarios Workfront, voir [Vue d’ensemble du planificateur de scénarios](../../../scenario-planner/scenario-planner-overview.md).
      >
-     >* Pour plus d’informations sur Workfront Planning, voir [Prise en main d’Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
+     >* Pour plus d&#39;informations sur Workfront Planning, consultez [Prise en main d&#39;Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
-   * Cliquez sur **Ajouter un tableau de bord**
-     * Saisissez un nom explicite dans le champ <!--**Quick link name**-->**Nom personnalisé**
-     * Sélectionnez un tableau de bord dans le champ **Ajouter un tableau de bord** <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->
+   * Cliquez sur **Ajouter un tableau de bord**.
+     * Saisissez un nom explicite dans le champ **Nom du lien rapide**.
+     * Select le type de tableau de bord, puis choisissez un tableau de bord.
      * Cliquez sur **Ajouter**.
 
 1. Répétez l’étape précédente pour épingler d’autres pages.
 
-1. (Facultatif) Pour déplacer une épingle, pointez sur l’épingle et cliquez sur l’icône du menu Plus ![icône Plus](assets/more-icon.png) à côté du nom de l’épingle, puis cliquez sur **Déplacer vers la gauche** ou **Déplacer vers la droite** pour déplacer l’épingle dans la direction choisie ou cliquez sur **Déplacer vers l’avant** pour déplacer l’épingle vers la position la plus à gauche.
+1. (Facultatif) Pour renommer, réorganiser et supprimer des pages épinglées :
 
-1. (Facultatif) Pour renommer une épingle, pointez sur l’épingle et cliquez sur l’icône du menu Plus ![icône Plus](assets/more-icon.png) à côté du nom de l’épingle, puis cliquez sur **Renommer l’épingle**. Saisissez un nouveau nom, puis cliquez sur **Enregistrer**.
+   1. Cliquez sur l’icône du menu Plus ![Plus](assets/more-icon.png) dans la ligne d’épingles et sélectionnez **Gérer les épingles**.
+   1. Dans la zone **Gérer les épingles**, effectuez une ou plusieurs des opérations suivantes :
 
-1. (Facultatif) Pour supprimer une épingle, pointez sur l’épingle et cliquez sur l’icône du menu Plus ![icône Plus](assets/more-icon.png) à côté du nom de l’épingle, puis cliquez sur **Supprimer l’épingle**.
+      * Cliquez sur l’icône **Modifier** pour renommer une page épinglée. Saisissez le nouveau nom et cliquez sur l’icône de coche pour confirmer.
+      * Faites glisser et déposez les pages épinglées dans l’ordre dans lequel vous souhaitez qu’elles apparaissent.
+      * Cliquez sur l’icône **Supprimer** pour supprimer une page épinglée de la liste.
 
 1. Continuez à personnaliser le modèle de mise en page. Vous pouvez cliquer sur **Appliquer** à tout moment pour enregistrer votre progression.
 

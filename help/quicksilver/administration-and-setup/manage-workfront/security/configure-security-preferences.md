@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
-ht-degree: 39%
+source-wordcount: '1642'
+ht-degree: 37%
 ---
 # Configurer les préférences système
 
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -162,6 +164,10 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
       <td><p>Permet de choisir de forcer les utilisateurs à saisir des informations dans les champs requis lors de la modification en bloc d’objets.</p> <p>Lorsque cette option est sélectionnée, les champs obligatoires doivent avoir des valeurs avant d’être enregistrés en mode de modification en bloc. Si une valeur est manquante dans le champ obligatoire pour au moins un objet sélectionné en bloc, l’enregistrement n’est pas autorisé.</p> <p>Lorsque cette option n’est pas sélectionnée, les champs obligatoires ne sont appliqués que lorsqu’un utilisateur modifie le champ. Si un champ n’est pas modifié, il est traité comme facultatif et non validé.</p></td>
      </tr>
      <tr>
+      <td><span class="preview">Activer la logique d’affichage avancée en édition groupée</span></td>
+      <td><span class="preview"><p>Permet de choisir d’appliquer ou non une logique d’affichage avancée lors de la modification en masse d’objets. (Notez que l’option s’applique uniquement à la logique d’affichage avancée. Votre organisation doit être sur un package de Workflow Prime ou supérieur pour avoir accès à ce type de logique.)</p> <p>Lorsque cette option est sélectionnée, une logique d’affichage avancée est évaluée et appliquée lors de la modification en masse d’objets. La visibilité et le comportement des champs sont contrôlés dynamiquement en fonction des règles et conditions configurées.</p> <p>Lorsque cette option n’est pas sélectionnée, la logique n’est pas appliquée aux champs des objets sélectionnés en bloc.</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">Niveau d’accès pour les personnes créées dans Admin Console</td>
       <td>Permet de choisir un niveau d’accès par défaut à affecter automatiquement aux utilisateurs créés dans Workfront via Adobe Admin Console. Si vous ne définissez pas de valeur par défaut, ces utilisateurs continuent de recevoir un niveau d’accès de type Contributeur ou Demandeur . Les niveaux d'accès Administrateur système et Utilisateur externe ne sont pas disponibles par défaut, et ce paramètre n'est pas disponible pour les organisations qui utilisent Workfront Planning en tant que produit autonome.<p><b>REMARQUE</b> : vous ne pouvez pas supprimer un niveau d'accès défini comme niveau par défaut. Pour supprimer le niveau d’accès par défaut, sélectionnez un autre niveau d’accès par défaut.</p></td>
      </tr>
@@ -172,7 +178,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
       <ul><li><b>Par défaut</b> : sélectionnez le stockage Workfront hérité ou le stockage cloud Adobe</li>
       <li><b>Autoriser les utilisateurs à sélectionner le fournisseur de stockage</b> : permet aux utilisateurs de choisir entre les deux types de stockage lors de la création d'objets Workfront.</li>
       <li><b>S’applique à</b> : choisissez si les paramètres par défaut s’appliquent à l’ensemble de l’organisation ou à des groupes spécifiques</li>
-      <li><b>Sélectionnez les portfolios à convertir en espace de stockage dans le cloud Adobe</b> : sélectionnez les portfolios que vous souhaitez convertir automatiquement du stockage hérité de Workfront vers l’espace de stockage dans le cloud Adobe. Les portefeuilles sont convertis lorsque vous enregistrez les préférences système.</li></ul>     
+      <li><b>portfolios Select à convertir en espace de stockage Adobe</b> : portfolios Select que vous souhaitez convertir automatiquement du stockage Workfront hérité en espace de stockage Adobe. Les portefeuilles sont convertis lorsque vous enregistrez les préférences système.</li></ul>     
     Pour plus d’informations sur l’espace de stockage dans le cloud d’Adobe, voir <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">Activer l’espace de stockage dans le cloud d’Adobe pour votre organisation</a>.</td></tr>
     <tr> 
       <td role="rowheader">Sélectionner les portefeuilles à convertir vers l’espace de stockage Adobe </td> 
