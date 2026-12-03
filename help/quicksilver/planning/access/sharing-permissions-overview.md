@@ -23,28 +23,28 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1396'
+source-wordcount: '1479'
 ht-degree: 18%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
 
 <!--remove the Prod and Preview references when we release to Prod-->
 
-# Vue d’ensemble du partage d’autorisations dans la planification Adobe Workfront
+# Vue d’ensemble du partage d’autorisations dans Adobe Workfront Planning
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
 Vous pouvez partager ou supprimer des autorisations sur un espace de travail Adobe Workfront Planning, un type d’enregistrement ou une vue.
 
-Vous pouvez également partager des formulaires de demande Planning. Pour plus d’informations, voir [Création et gestion d’un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Vous pouvez également partager des formulaires de demande Planning. Pour plus d&#39;informations, voir [Création et gestion d&#39;un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 Cet article décrit les niveaux d’autorisation pour les espaces de travail Workfront Planning, les types d’enregistrements, les enregistrements, les champs et les vues.
 
@@ -68,7 +68,7 @@ Vous pouvez partager manuellement les objets suivants dans Workfront Planning :
   * Le niveau des autorisations accordées pour l’espace de travail s’affiche sous la forme d’autorisations héritées pour le type d’enregistrement.
   * Vous ne pouvez pas partager un type d’enregistrement avec un niveau d’autorisation supérieur à celui de l’utilisateur sur l’espace de travail.
 
-  Pour plus d’informations, voir [Partage de types d’enregistrements](/help/quicksilver/planning/access/share-record-types.md).
+  Pour plus d&#39;informations, voir [Partager les types d&#39;enregistrements](/help/quicksilver/planning/access/share-record-types.md).
 
 * Enregistrements
 
@@ -76,7 +76,7 @@ Vous pouvez partager manuellement les objets suivants dans Workfront Planning :
   * Les utilisateurs héritent par défaut des autorisations de l’espace de travail et du type d’enregistrement.
   * Vous ne pouvez pas partager un enregistrement avec un niveau d&#39;autorisation supérieur ou inférieur à celui dont dispose l&#39;utilisateur sur le type d&#39;enregistrement.
 
-  Pour plus d’informations, voir [Partager des enregistrements](/help/quicksilver/planning/access/share-records.md).
+  Pour plus d&#39;informations, voir [Partager des enregistrements](/help/quicksilver/planning/access/share-records.md).
 
 <!--
 * Fields
@@ -305,6 +305,12 @@ Vous pouvez accorder les autorisations suivantes aux valeurs de champ en partage
 | Afficher | ✓ | ✓ |
 
 Les utilisateurs doivent au moins disposer d’autorisations en lecture seule sur le type d’enregistrement pour accéder aux champs.
+
+<div class="preview">
+
+Un accès supplémentaire aux données financières dans le niveau d’accès d’un utilisateur peut être nécessaire pour accéder aux champs de type devise. Pour plus d’informations, consultez [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).
+
+</div>
 
 ### Autorisations d’affichage
 

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6275fff5d615a8db678f16d99c38c96319a57155
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
 source-wordcount: '608'
 ht-degree: 77%
@@ -38,11 +38,13 @@ ht-degree: 77%
 >
 >La procédure décrite sur cette page s’applique uniquement aux organisations qui n’ont pas été intégrées à Admin Console. Étant donné que votre organisation a été intégrée à Adobe Admin Console, vous devez effectuer cette action via Adobe Admin Console.
 >
->  Pour obtenir des instructions sur la suppression d’un utilisateur dans Adobe Admin Console, reportez-vous à la section « Supprimer définitivement des utilisateurs » de l’article [Gérer les utilisateurs individuellement](https://helpx.adobe.com/fr/enterprise/using/manage-users-individually.html) ou contactez votre administrateur Adobe Admin Console.
+>  Pour obtenir des instructions sur la suppression d’un utilisateur dans Adobe Admin Console, reportez-vous à la section « Supprimer définitivement des utilisateurs » de l’article [Gérer les utilisateurs individuellement](https://helpx.adobe.com/fr/enterprise/using/manage-users-individually.html) ou contacter votre administrateur Adobe Admin Console.
 
 Lorsqu’une personne quitte votre entreprise, vous pouvez la supprimer d’Adobe Workfront.
 
-La suppression d’un utilisateur ou d’une utilisatrice doit être effectuée via Adobe Admin Console. Pour obtenir des instructions, reportez-vous à la section « Supprimer définitivement des utilisateurs » de l’article [Gérer les utilisateurs individuellement](https://helpx.adobe.com/fr/enterprise/using/manage-users-individually.html) ou contactez votre administrateur Adobe Admin Console.
+La suppression d’un utilisateur ou d’une utilisatrice doit être effectuée via Adobe Admin Console. Pour obtenir des instructions, reportez-vous à la section « Supprimer définitivement des utilisateurs » de l’article [Gérer les utilisateurs individuellement](https://helpx.adobe.com/fr/enterprise/using/manage-users-individually.html) ou contacter votre administrateur Adobe Admin Console.
+
+<!-- becky check me: The date-effective job roles feature flag overview says that when a user is deleted, their dated job roles are cleaned up, and that when a user is replaced, roles move into the receiving user's current role period and the replace is blocked if that user has no role for today. No customer-facing text was added here. Confirm whether either behavior should be documented, and where "replace a user" is documented (I could not find an article for it). -->
 
 >[!IMPORTANT]
 >
@@ -93,7 +95,7 @@ La désactivation d’une personne entraîne les événements suivants :
     >[!NOTE]
     >
     >Si vous désactivez une personne et ne pouvez plus afficher les rapports ou les tableaux de bord associés à une personne, vous devrez peut-être mettre à jour le champ **Exécuter ce rapport avec les droits d’accès suivants :**.\
-    >Pour en savoir plus, consultez le [Pourquoi ne puis-je pas accéder à un rapport détenu par un utilisateur désactivé ?](../../../reports-and-dashboards/reports/tips-tricks-and-troubleshooting/reports-faq.md#why) de l’article [FAQ sur les rapports](../../../reports-and-dashboards/reports/tips-tricks-and-troubleshooting/reports-faq.md).
+    >Pour en savoir plus, consultez le [Pourquoi ne puis-je pas accéder à un rapport détenu par un utilisateur désactivé ?](../../../reports-and-dashboards/reports/tips-tricks-and-troubleshooting/reports-faq.md#why) de l&#39;article [FAQ sur les rapports](../../../reports-and-dashboards/reports/tips-tricks-and-troubleshooting/reports-faq.md).
 
   * Documents
   * Mises à jour

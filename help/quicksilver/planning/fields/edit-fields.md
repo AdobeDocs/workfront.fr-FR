@@ -32,10 +32,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
-ht-degree: 22%
+source-wordcount: '1083'
+ht-degree: 21%
 ---
 # Modifier des paramètres des champs
 
@@ -51,7 +51,11 @@ ht-degree: 22%
 
 Vous pouvez modifier les paramètres des champs existants dans Adobe Workfront Planning.
 
-Pour plus d’informations sur la création de champs de la planification Adobe Workfront, voir [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).
+Modifier des champs revient à les créer. Pour plus d’informations sur la création de champs de la planification Adobe Workfront, voir [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).
+
+>[!NOTE]
+>
+>Certaines informations sur les champs ne sont pas modifiables après la création et l’enregistrement du champ.
 
 Cet article décrit comment modifier les paramètres des champs de la planification Workfront. Pour plus d’informations sur la modification des valeurs de champ pour les enregistrements, voir [Modifier des enregistrements](/help/quicksilver/planning/records/edit-records.md).
 
@@ -99,7 +103,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++     
 
@@ -187,7 +191,7 @@ Vous devez tenir compte des points suivants avant d’apporter des modifications
   >Les autres utilisateurs ne sont pas informés que la configuration du champ a changé.
 
 * Vous pouvez modifier des champs de recherche existants à partir d’enregistrements connectés.
-* Outre la modification du champ décrite dans la section [Modifier les paramètres de champ](#edit-field-settings-1) de cet article, vous pouvez modifier les choix d’un champ à sélection unique ou multiple lorsque vous modifiez un enregistrement dans la vue Tableau, au fur et à mesure que vous mettez à jour les valeurs de champ. Pour plus d&#39;informations, reportez-vous à la section [&#x200B; Ajouter de nouveaux choix à un champ de sélection existant lors de la modification d&#39;enregistrements en mode Tableau &#x200B;](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view) de cet article.
+* En plus de modifier le champ comme décrit dans la section [Modifier les paramètres de champ](#edit-field-settings-1) de cet article, vous pouvez modifier les choix d’un champ à sélection unique ou multiple lorsque vous modifiez un enregistrement dans la vue Tableau, lorsque vous mettez à jour les valeurs de champ. Pour plus d&#39;informations, reportez-vous à la section [Ajouter de nouveaux choix à un champ de sélection existant lors de la modification d&#39;enregistrements en mode Tableau](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view) de cet article.
 
 <!--at production - April 10, 2025 - remove the last bullet altogether-->
 
@@ -208,7 +212,7 @@ this is not yet true, but it might come later:
 
    Cela ouvre la page du type d’enregistrement.
 
-1. (Conditionnel) Cliquez sur l’onglet d’une **Vue Tableau**.
+1. (Conditionnel) Cliquez sur l&#39;onglet d&#39;une **Vue Tableau**.
 
    Tous les enregistrements existants associés au type d’enregistrement s’affichent dans les lignes de la vue Tableau.
 1. Pointez sur l’en-tête de colonne d’un champ à modifier, puis cliquez sur la flèche pointant vers le bas située après le nom du champ, puis sur **Modifier le champ**
@@ -217,7 +221,7 @@ this is not yet true, but it might come later:
 
    Double-cliquez sur l’en-tête de colonne du champ.
 
-   ![Menu fléché après le nom du champ dans l’en-tête du tableau mis en surbrillance](assets/arrow-menu-after-name-of-field-in-table-header-highlighted.png)
+   ![Menu fléché après le nom du champ dans l&#39;en-tête du tableau mis en surbrillance](assets/arrow-menu-after-name-of-field-in-table-header-highlighted.png)
 
 1. Mettez à jour les informations sur le champ et cliquez sur **Enregistrer**.
 
@@ -231,10 +235,10 @@ this is not yet true, but it might come later:
    >
    >* Lorsque vous modifiez les configurations de champ (options de champ ou expressions de formule), les enregistrements qui contiennent déjà des informations dans les champs modifiés mettent à jour leurs valeurs en temps réel. Il n’existe aucun avertissement ni journal d’audit pour les modifications de valeur déclenchées par les modifications de configuration des champs. Tous les utilisateurs qui consultent les champs verront immédiatement les nouvelles valeurs avec les modifications.
 
-1. (Conditionnel) Si le champ que vous mettez à jour fait partie d’un formulaire de demande, la zone **Vérifier les modifications apportées au champ** s’affiche pour indiquer les formulaires qui seront affectés par vos modifications. Utilisez l’une des méthodes suivantes :
+1. (Conditionnel) Si le champ que vous mettez à jour fait partie d’un formulaire de demande, la zone **Vérifier les modifications du champ** s’affiche pour indiquer les formulaires qui seront affectés par vos modifications. Utilisez l’une des méthodes suivantes :
 
    * Cliquez sur la flèche pointant vers la droite pour afficher les formulaires concernés par la modification, puis cliquez sur le nom du formulaire pour ouvrir le formulaire dans un nouvel onglet et décidez si vous souhaitez conserver le champ du formulaire ou apporter des modifications supplémentaires au formulaire.
-   * Cliquez sur **Conserver les modifications** ce qui met à jour le champ dans toutes les zones où il s’affiche.
+   * Cliquez sur **Conserver les modifications**, ce qui mettra à jour le champ dans toutes les zones où il s’affiche.
 
    Les informations de champ sont mises à jour pour toutes les personnes ayant accès à l’affichage de l’espace de travail.
 
@@ -269,7 +273,7 @@ Pour ajouter un nouveau choix à un champ de sélection existant lors de la modi
 
 1. Commencez à modifier le champ en ligne en double-cliquant sur la cellule du champ.
 
-1. Saisissez le nom du choix à ajouter, puis cliquez sur **Ajouter un choix**.
+1. Saisissez le nom du choix que vous souhaitez ajouter, puis cliquez sur **Ajouter un choix**.
 
    ![Ajouter un choix dans un champ à sélection unique en mode Tableau](assets/add-choice-in-table-view-for-single-select-field.png)
 

@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
+source-wordcount: '891'
 ht-degree: 7%
 ---
 # Ajouter des types d’enregistrements existants depuis un autre espace de travail
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 En tant que responsable d’espace de travail, vous pouvez ajouter un type d’enregistrement qui existe dans un autre espace de travail à un espace de travail que vous gérez dans Adobe Workfront Planning.
 
@@ -167,36 +167,31 @@ And
 1. Cliquez sur **Continuer**.
 1. (Conditionnel) Dans la zone **Choisir le type d&#39;enregistrement**, cliquez sur la carte correspondant au type d&#39;enregistrement à ajouter à partir d&#39;un espace de travail existant, puis cliquez sur **Ajouter**.
 
-Si vous utilisez l&#39;environnement Aperçu, vous pouvez cliquer sur pour sélectionner plusieurs types d&#39;enregistrements, puis cliquer sur **Ajouter**. Tous les types d’enregistrements globaux de tous les espaces de travail où ils sont disponibles s’affichent dans la liste.
+   Cliquez pour sélectionner plusieurs types d&#39;enregistrements, puis cliquez sur **Ajouter**. Tous les types d’enregistrements globaux de tous les espaces de travail où ils sont disponibles s’affichent dans la liste.
 
-Le type d’enregistrement est ajouté à l’espace de travail secondaire que vous avez sélectionné et l’icône **type d’enregistrement global** ![icône d’enregistrement global sur l’espace de travail secondaire](assets/global-icon-secondary-workspace.png) s’affiche sur la carte du type d’enregistrement.
-L’icône de type d’enregistrement global comprend une flèche lorsqu’elle est affichée sur un type d’enregistrement dans l’espace de travail secondaire, pour indiquer que le type d’enregistrement a été ajouté à partir d’un type d’enregistrement existant.
+   Le type d’enregistrement est ajouté à l’espace de travail secondaire que vous avez sélectionné et l’icône **type d’enregistrement global** ![icône d’enregistrement global sur l’espace de travail secondaire](assets/global-icon-secondary-workspace.png) s’affiche sur la carte du type d’enregistrement.
 
-Les événements suivants se produisent :
+   >[!TIP]
+   >
+   >L’icône de type d’enregistrement global comprend une flèche lorsqu’elle est affichée sur un type d’enregistrement dans l’espace de travail secondaire, pour indiquer que le type d’enregistrement a été ajouté à partir d’un type d’enregistrement existant.
 
-* Les informations suivantes sont également ajoutées à partir du type d’enregistrement global existant :
 
-  * Tous les champs d’origine
-  * Toutes les connexions aux enregistrements
-* Vous ne pouvez pas afficher les enregistrements ajoutés depuis l’espace de travail d’origine du type d’enregistrement depuis l’espace de travail secondaire.
-* Vous pouvez afficher les enregistrements ajoutés depuis l’espace de travail d’origine du type d’enregistrement dans cet espace de travail, uniquement dans l’espace de travail d’origine, si vous disposez au moins des autorisations d’affichage dans cet espace de travail.
-* Le champ en lecture seule **Workspace** est ajouté à la nouvelle vue de tableau de type d&#39;enregistrement. Le champ affiche l’espace de travail dans lequel chaque enregistrement a été créé.
+   Les événements suivants se produisent :
 
-  >[!NOTE]
-  >
-  >Vous ne pouvez pas modifier l’aspect, les paramètres supplémentaires ou les champs d’origine du nouveau type d’enregistrement. Vous ne pouvez modifier le type d’enregistrement et tous ses champs et paramètres d’origine qu’à partir de l’espace de travail d’origine.
-  >
+   * Les informations suivantes sont également ajoutées à partir du type d’enregistrement global existant :
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * Tous les champs d’origine
+     * Toutes les connexions aux enregistrements
+   * Vous ne pouvez pas afficher les enregistrements ajoutés depuis l’espace de travail d’origine du type d’enregistrement depuis l’espace de travail secondaire.
+   * Vous pouvez afficher les enregistrements ajoutés depuis l’espace de travail d’origine du type d’enregistrement dans cet espace de travail, uniquement dans l’espace de travail d’origine, si vous disposez au moins des autorisations d’affichage dans cet espace de travail.
+   * Le champ en lecture seule **Workspace** est ajouté au type d’enregistrement global dans les deux espaces de travail en mode Tableau. Le champ affiche l’espace de travail dans lequel chaque enregistrement a été créé.
+
+     >[!NOTE]
+     >
+     >Dans l’environnement de Production, vous ne pouvez pas modifier l’aspect, les paramètres supplémentaires ou les champs d’origine du type d’enregistrement importé. Vous ne pouvez modifier le type d’enregistrement et tous ses champs et paramètres d’origine qu’à partir de l’espace de travail d’origine.
+     >
+     ><span class="preview">Dans l&#39;environnement Aperçu, vous ne pouvez pas modifier l&#39;apparence du nouveau type d&#39;enregistrement, les paramètres supplémentaires ou les champs d&#39;origine, mais vous pouvez y ajouter d&#39;autres champs. Les nouveaux champs sont locaux à l’espace de travail secondaire. </span>
+     >      
 
 1. (Facultatif) Pointez sur l’icône de type d’enregistrement global ![Icône d’enregistrement global sur l’espace de travail secondaire](assets/global-icon-secondary-workspace.png) pour afficher le nom de l’espace de travail d’origine à partir duquel le type d’enregistrement a été ajouté.
 1. (Facultatif) Cliquez sur le type d’enregistrement nouvellement ajouté et déposez-le dans n’importe quelle section de l’espace de travail.
@@ -209,13 +204,16 @@ Les événements suivants se produisent :
 
    Pour plus d’informations, consultez la section « Supprimer des types d’enregistrements globaux » dans l’article [Supprimer des types d’enregistrements](/help/quicksilver/planning/architecture/delete-record-types.md).
 
+1. <span class="preview">En mode Tableau, cliquez sur l’icône **+** dans le coin supérieur droit pour ajouter de nouveaux champs. </span>
+
+   <span class="preview">Vous pouvez ajouter jusqu&#39;à 100 champs à un espace de travail secondaire. Les champs locaux sont visibles uniquement à partir de leur propre espace de travail. </span>
+
+   <span class="preview">Pour plus d&#39;informations, voir [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;!—vérifiez auprès de Lilit si nous pouvons ajouter des automatisations ou des formulaires de demande aux RT globaux secondaires??—ajoutez une étape avec des liens vers ces articles si / lorsque oui—>
 
 
 

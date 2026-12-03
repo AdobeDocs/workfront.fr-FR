@@ -21,10 +21,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '243'
-ht-degree: 92%
+source-wordcount: '250'
+ht-degree: 89%
 ---
 # Architecture : index des articles
 
@@ -58,10 +58,11 @@ Les articles présentés dans les sections suivantes décrivent comment configur
 * [Configurer la zone Paramètres d’un type d’enregistrement](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [Présentation de la hiérarchie et du chemin de navigation](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [Créer des hiérarchies d’espace de travail](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [Gestion des connexions dépendantes](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [Configurer des règles métier de type enregistrement](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [Gestion des connexions dépendantes](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [Configurer des règles métier de type enregistrement](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [Configuration de trimestres personnalisés pour Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>

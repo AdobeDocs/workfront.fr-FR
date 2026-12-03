@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 6%
+source-wordcount: '973'
+ht-degree: 5%
 ---
 
 # Définition des autorisations par défaut pour les enregistrements
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>\
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 {{planning-important-intro}}
 
@@ -104,21 +102,26 @@ Tenez compte des points suivants lors de la configuration des autorisations d’
 
 ## Configuration des autorisations d’enregistrement par défaut pour un espace de travail
 
-1. Accédez à un espace de travail > menu **Plus** ![menu Plus](assets/more-menu.png) > **Paramètres** > **Types d’enregistrement**.
+>[!IMPORTANT]
+>
+><span class="preview">Il n&#39;est plus possible de configurer les autorisations d&#39;enregistrement par défaut pour un espace de travail dans l&#39;environnement Aperçu.</span>
 
-   ![Zone des paramètres des types d&#39;enregistrements &#x200B;](assets/workspace-record-types-settings-area.png)
 
-1. (Facultatif) Cliquez dans la cellule d’un **Type d’enregistrement** pour modifier les noms des types d’enregistrement.
+1. Accédez à un espace de travail > menu **Plus** ![Menu supplémentaire](assets/more-menu.png) > **Paramètres** > **Types d’enregistrements**.
 
-1. Dans la colonne **Valeur par défaut de la nouvelle autorisation d&#39;enregistrement**, cliquez sur la cellule du type d&#39;enregistrement dont vous souhaitez mettre à jour les autorisations.
+   ![Zone des paramètres des types d’enregistrements Workspace](assets/workspace-record-types-settings-area.png)
+
+1. (Facultatif) Cliquez dans la cellule d’un **type d’enregistrement** pour modifier les noms des types d’enregistrement.
+
+1. Dans la colonne **Nouvelle autorisation d&#39;enregistrement par défaut**, cliquez sur la cellule du type d&#39;enregistrement dont vous souhaitez mettre à jour les autorisations.
 
 1. Choisissez l’une des options suivantes :
 
-   * **Ouvert** : tous les contributeurs et contributrices d’espace de travail peuvent gérer l’enregistrement nouvellement créé. Il s’agit du comportement par défaut actuel pour tous les types d’enregistrements existants et nouveaux.
+   * **Ouvrir** : tous les contributeurs de Workspace peuvent gérer l’enregistrement nouvellement créé. Il s’agit du comportement par défaut actuel pour tous les types d’enregistrements existants et nouveaux.
    * **Restreint** : seul le créateur de l’enregistrement et toute personne que vous ajoutez explicitement peuvent modifier les enregistrements nouvellement créés. Tous les autres utilisateurs bénéficient d’un accès en lecture seule.
 
-1. (Conditionnel) Si vous modifiez les autorisations par défaut de **Restreint** en **Ouvrir**, cliquez sur **Basculer** dans la zone **Basculer vers l’ouverture** pour confirmer votre choix.
-1. (Conditionnel) Si vous avez sélectionné **Restreint**, ajoutez des éditeurs supplémentaires dans la colonne **Qui peut modifier les enregistrements**. Vous pouvez ajouter des utilisateurs, des groupes, des équipes, des rôles ou des sociétés.
+1. (Conditionnel) Si vous modifiez les autorisations par défaut de **Restreint** en **Ouvrir**, cliquez sur **Basculer** dans la zone **Basculer sur Ouvrir** pour confirmer votre choix.
+1. (Sous condition) Si vous avez sélectionné **Restreint**, ajoutez des éditeurs supplémentaires dans la colonne **Qui peut modifier les enregistrements**. Vous pouvez ajouter des utilisateurs, des groupes, des équipes, des rôles ou des sociétés.
 
    >[!NOTE]
    >
@@ -129,15 +132,19 @@ Tenez compte des points suivants lors de la configuration des autorisations d’
 
 ## Configuration des autorisations d’enregistrement par défaut pour un type d’enregistrement
 
-1. Accédez à un type d’enregistrement > menu **Plus** ![menu Plus](assets/more-menu.png) > **Paramètres** > **Paramètres d’enregistrement**.
+La configuration des autorisations d&#39;enregistrement par défaut pour un type d&#39;enregistrement varie en fonction de l&#39;environnement utilisé pour accéder aux enregistrements.
+
+### Configuration des autorisations d’enregistrement par défaut pour un type d’enregistrement en production
+
+1. Accédez à un type d’enregistrement > menu **Plus** ![Menu supplémentaire](assets/more-menu.png) > **Paramètres** > **Paramètres d’enregistrement**.
 
    ![Onglet Paramètres d’enregistrement dans la zone Paramètres de type d’enregistrement](assets/record-settings-tab-in-record-type-settings-area.png)
 
-1. Dans le champ **Type d&#39;autorisation des enregistrements**, cliquez sur l&#39;une des options suivantes :
+1. Dans le champ **Type d&#39;autorisation d&#39;enregistrement**, cliquez sur l&#39;une des options suivantes :
 
-   * **Ouvert** : tous les contributeurs et contributrices d’espace de travail peuvent gérer l’enregistrement nouvellement créé. Il s’agit du comportement par défaut actuel pour tous les types d’enregistrements existants et nouveaux.
+   * **Ouvrir** : tous les contributeurs de Workspace peuvent gérer l’enregistrement nouvellement créé. Il s’agit du comportement par défaut actuel pour tous les types d’enregistrements existants et nouveaux.
    * **Restreint** : seul le créateur de l’enregistrement et toute personne que vous ajoutez explicitement peuvent modifier les enregistrements nouvellement créés. Tous les autres utilisateurs bénéficient d’un accès en lecture seule.
-1. (Conditionnel) Si vous modifiez les autorisations par défaut de **Restreint** en **Ouvrir**, cliquez sur **Basculer** dans la zone **Basculer vers l’ouverture** pour confirmer votre choix.
+1. (Conditionnel) Si vous modifiez les autorisations par défaut de **Restreint** en **Ouvrir**, cliquez sur **Basculer** dans la zone **Basculer sur Ouvrir** pour confirmer votre choix.
 1. (Conditionnel) Si vous avez sélectionné **Restreint**, ajoutez des éditeurs supplémentaires dans le champ **Qui peut modifier les enregistrements**. Vous pouvez ajouter des utilisateurs, des groupes, des équipes, des rôles ou des sociétés.
 
    >[!NOTE]
@@ -146,3 +153,27 @@ Tenez compte des points suivants lors de la configuration des autorisations d’
    >* Vous pouvez uniquement sélectionner des entités qui disposent déjà d’autorisations de niveau Contribuer ou Gérer pour le type d’enregistrement.
 
    Les modifications sont enregistrées automatiquement. Une fois enregistrée, la règle prend effet immédiatement et s’applique automatiquement à tous les enregistrements créés pour ce type d’enregistrement.
+
+
+<div class="preview">
+
+### Configuration des autorisations d’enregistrement par défaut pour un type d’enregistrement dans l’aperçu
+
+1. Accédez à un type d’enregistrement > menu **Plus** ![Menu supplémentaire](assets/more-menu.png) > **Paramètres** > **Paramètres d’enregistrement**.
+
+   ![Onglet Paramètres d’enregistrement dans la zone Paramètres de type d’enregistrement](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **Tous les utilisateurs autorisés à accéder au type d&#39;enregistrement peuvent afficher** dans le menu déroulant des autorisations afin de permettre à tous les utilisateurs d&#39;afficher tous les enregistrements de ce type d&#39;enregistrement.
+1. (Facultatif) Désélectionnez le paramètre **Désactivé** pour **les autorisations héritées** à partir du type d’enregistrement. Aucun utilisateur n’héritera des autorisations du type d’enregistrement lorsque ce dernier est désélectionné.
+
+   Les créateurs d’enregistrements disposent toujours des autorisations pour gérer leurs enregistrements.
+
+1. Dans le menu déroulant des autorisations, sélectionnez **Seules les personnes invitées peuvent accéder à**, puis ajoutez des utilisateurs, des groupes, des équipes, des rôles ou des sociétés dans le champ **Personnes Select**.
+1. Ajustez les autorisations pour chaque entité que vous avez ajoutée.
+
+   >[!NOTE]
+   >
+   >Le créateur d’enregistrement est toujours inclus et ne peut pas être supprimé.
+
+   Les modifications sont enregistrées automatiquement. Une fois enregistrée, la règle prend effet immédiatement et s’applique automatiquement à tous les enregistrements créés pour ce type d’enregistrement.
+
+</div>

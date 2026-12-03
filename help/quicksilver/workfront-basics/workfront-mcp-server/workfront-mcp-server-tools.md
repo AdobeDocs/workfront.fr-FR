@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
+source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3776'
 ht-degree: 5%
 ---
 
@@ -249,6 +249,31 @@ Configuration requise du produit : Workfront Planning
 | Rechercher des ressources | `planning_search_resources` | Effectue des recherches dans les espaces de travail, les types d’enregistrements et les vues par nom. | Lire |
 | Rechercher des données de partage | `planning_search_sharing_data` | Recherche les utilisateurs, les groupes, les équipes, les rôles et les entreprises par nom pour le partage et les autorisations. | Lire |
 | Rechercher des utilisateurs | `planning_search_users` | Recherche des utilisateurs avec prise en charge de la pagination. | Lire |
+
+<div class="preview">
+
+### Calendrier de planification
+
+Les outils se rapportent aux jours fériés régionaux et aux événements personnalisés de Planning dans la section Dates et heures de la Configuration.
+
+| Titre | Nom de l’outil | Fonctionnement | Action |
+| ------- | ----------- | -------------- | -------- |
+| Liste de calendrier | planning_get_calendar_list | Retourne la liste des calendriers. | Lire |
+| Rechercher des pays avec un calendrier des vacances | planning_get_Holiday_country | Retourne les pays disponibles pour les calendriers de vacances. | Lire |
+| Aperçu des jours fériés | planning_preview_Holidays | Affiche un aperçu des jours fériés avant leur ajout à un calendrier. | Lire |
+| Rechercher des vacances | planning_get_calendar_Holidays | Retourne les jours fériés dans un calendrier. | Lire |
+| Rechercher la chronologie du calendrier | planning_get_calendar_timeline | Renvoie la chronologie d’un calendrier. | Lire |
+| Rechercher des événements de calendrier | planning_search_calendar_events | Recherche des événements dans un calendrier. | Lire |
+| Créer un calendrier | planning_create_calendar | Crée un calendrier. | Write |
+| Mettre à jour un calendrier | planning_update_calendar | Met à jour un calendrier. | Write |
+| Supprimer un calendrier | planning_delete_calendar | Supprime un calendrier. | Write |
+| Créer des événements de calendrier | planning_create_calendar_events | Crée un ou plusieurs événements de calendrier. | Write |
+| Mettre à jour les événements du calendrier | planning_update_calendar_event | Met à jour un événement de calendrier. | Write |
+| Supprimer des événements de calendrier | planning_delete_calendar_events | Supprime un ou plusieurs événements du calendrier. | Write |
+
+</div>
+
+
 
 ## Outils de workflow
 
