@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 99%
+source-wordcount: '504'
+ht-degree: 86%
 ---
 # Vue d’ensemble de la fonction
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Les informations surlignées sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
+
 
 Une fonction représente une capacité fonctionnelle ou un ensemble de compétences qu’un utilisateur ou une utilisatrice peut remplir. Cet article décrit les différentes utilisations des fonctions dans [!DNL Adobe Workfront].
 
@@ -50,8 +55,11 @@ Pour plus d’informations sur la gestion des fonctions, consultez les articles 
 Vous pouvez utiliser des fonctions aux fins suivantes :
 
 * Vous pouvez associer un utilisateur ou une utilisatrice à des fonctions pour indiquer les compétences qu’il ou elle est en mesure d’effectuer. Vous pouvez associer un utilisateur ou une utilisatrice à plusieurs fonctions. Pour plus d’informations, voir [Ajouter des utilisateurs et utilisatrices](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) et [Modifier le profil d’un utilisateur ou d’une utilisatrice](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">Vous pouvez donner à un utilisateur différentes fonctions pour différentes périodes. Workfront utilise ensuite la fonction valide à la date du travail lorsqu’il calcule le coût et le chiffre d’affaires. Pour plus d&#39;informations, voir [Modifier le profil d&#39;un utilisateur](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>
 * Vous devez associer des utilisateurs et utilisatrices à des fonctions lors de l’utilisation de la fonction des outils de gestion des ressources [!DNL Workfront]. Dans certains cas, il s’agit d’une condition préalable à la gestion de vos ressources dans [!DNL Workfront]. Pour plus d’informations, voir [Commencer avec la gestion des ressources](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
-* Vous pouvez ajouter des fonctions aux groupes de ressources. Tous les utilisateurs et toutes les utilisatrices associés aux fonctions ajoutées font partie du groupe de ressources. Pour plus d’informations, voir [Créer des groupes de ressources](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
+* Vous pouvez ajouter des fonctions aux groupes de ressources. Tous les utilisateurs et toutes les utilisatrices associés aux rôles ajoutés font partie du groupe de ressources. Pour plus d’informations, voir [Créer des groupes de ressources](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * Vous pouvez utiliser des fonctions comme espaces réservés pour les affecter à des éléments de travail lorsque vous ne savez pas encore qui pourrait être en mesure d’effectuer le travail.
 
   Par exemple, nous vous recommandons d’associer des tâches à des fonctions lors de la création de modèles, lorsqu’on ne sait pas encore vraiment quel utilisateur ou quelle utilisatrice pourrait être affecté ultérieurement au travail effectif. Pour plus d’informations, voir les articles suivants :

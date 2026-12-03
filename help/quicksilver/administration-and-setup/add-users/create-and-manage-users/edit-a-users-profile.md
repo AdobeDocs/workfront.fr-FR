@@ -30,16 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 43dda4542793db997d906b2afecaaee1ac829176
 workflow-type: tm+mt
-source-wordcount: '3451'
-ht-degree: 64%
+source-wordcount: '3800'
+ht-degree: 59%
 ---
 # Modifier le profil d’un utilisateur ou d’une utilisatrice
 
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Les informations surlignées sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
+
+
 En tant qu’administrateur ou administratrice Adobe Workfront, vous pouvez créer des utilisateurs et utilisatrices et gérer les profils existants. Pour plus d’informations sur la création d’utilisateurs et utilisatrices, voir [Ajouter des utilisateurs et utilisatrices](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md).
 
-Pour plus d’informations sur les utilisateurs qui mettent à jour leur propre profil, voir [Configurer mes paramètres](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+Pour plus d&#39;informations sur les utilisateurs qui mettent à jour leur propre profil, consultez [Configurer mes paramètres](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
 
 ## Conditions d’accès
 
@@ -63,7 +68,7 @@ Pour plus d’informations sur les utilisateurs qui mettent à jour leur propre 
    <td> <p>Vous devez disposer de l’une des autorisations suivantes :</p> 
     <ul> 
      <li> <p>Niveau d’accès Administrateur ou administratrice système. </li> 
-     <li> <p>Le paramètre <b>Utilisateurs et utilisatrices</b> de votre niveau d’accès doit être configuré sur l’accès <b>Modifier</b>, avec l’option <b>Créer</b> et au moins l’une des deux options d’<b>Administration des utilisateurs et utilisatrices</b> activées dans <b>Ajuster vos paramètres</b> <img src="assets/gear-icon-in-access-levels.png">. </p> <p>De ces deux options, si l’option <b>Administration des utilisateurs (utilisateurs du groupe)</b> est activée, vous devez être un administrateur de groupe d’un groupe dont l’utilisateur est membre.</p> </li> 
+     <li> <p>Le paramètre <b>Utilisateurs et utilisatrices</b> de votre niveau d’accès doit être configuré sur l’accès <b>Modifier</b>, avec l’option <b>Créer</b> et au moins l’une des deux options d’<b>Administration des utilisateurs et utilisatrices</b> activées dans <b>Ajuster vos paramètres</b> <img src="assets/gear-icon-in-access-levels.png">. </p> <p>De ces deux options, si <b>Administration des utilisateurs (utilisateurs du groupe)</b> est activé, vous devez être un administrateur de groupe d'un groupe dont l'utilisateur est membre.</p> </li> 
     </ul>
     <p>Pour modifier les taux de facturation et de coût pour un utilisateur, vous devez également activer les options de réglage fin Modifier les taux de facturation et Modifier les taux de coût .</p> </td> 
   </tr> 
@@ -78,11 +83,11 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 {{step-1-to-users}}
 
-1. Sélectionnez l’utilisateur, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png).
+1. Select l’utilisateur, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png).
 
    La zone Modifier l’utilisateur ou l’utilisatrice s’affiche.
 
-1. Dans la zone **Modifier l’utilisateur**, modifiez les informations de l’une des sections, puis cliquez sur **Enregistrer** à tout moment.
+1. Dans la zone **Modifier l&#39;utilisateur**, modifiez les informations de l&#39;une des sections, puis cliquez sur **Enregistrer** à tout moment.
 
 ### Infos personnelles
 
@@ -93,7 +98,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
   >
   >La modification du nom d’un utilisateur dans Workfront ne modifie pas son nom dans Adobe Admin Console.
 
-* **Adresse e-mail** : l’adresse e-mail d’un utilisateur est également son nom d’utilisateur dans Workfront. Ce champ est sensible à la casse et doit être unique. Si un utilisateur ou une utilisatrice tente d’ajouter une adresse e-mail non unique trois fois en moins de 10 minutes, une réponse reCAPTCHA s’affiche.
+* **Adresse électronique** : l’adresse électronique d’un utilisateur correspond également à son nom d’utilisateur dans Workfront. Ce champ respecte la casse et doit être unique. Si un utilisateur ou une utilisatrice tente d’ajouter une adresse e-mail non unique trois fois en moins de 10 minutes, une réponse reCAPTCHA s’affiche.
 
   Sélectionnez **Je ne suis pas un robot** pour pouvoir continuer.
 
@@ -107,7 +112,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
   Si vous êtes administrateur ou administratrice de groupes, vous ne pouvez réinitialiser les mots de passe que des personnes membres des groupes que vous administrez. En outre, l’autorisation Administration des utilisateurs et utilisatrices (utilisateurs et utilisatrices de groupe) doit être activée dans votre niveau d’accès :
 
-  ![Paramètre de niveau d’accès d’administration des utilisateurs](assets/group-admin-user.png)
+  ![Paramètre de niveau d’accès administrateur d’utilisateurs](assets/group-admin-user.png)
 
   Ce paramètre est désactivé par défaut. Pour plus d’informations, voir [Créer ou modifier des niveaux d’accès personnalisés](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
@@ -118,7 +123,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
   Lorsque ce champ est sélectionné, l’utilisateur ou l’utilisatrice doit se connecter à Workfront avec ses informations d’identification SSO. Si vous la décochez, les utilisateurs et utilisatrices pourront se connecter à Workfront avec leurs informations d’identification Workfront.
 
-  Pour plus d’informations sur la configuration de Workfront avec une solution SSO, voir [Présentation de l’authentification unique dans Adobe Workfront](/help/quicksilver/administration-and-setup/add-users/single-sign-on/sso-in-workfront.md).
+  Pour plus d’informations sur la configuration de Workfront avec une solution SSO, consultez [Aperçu de l’authentification unique dans Adobe Workfront](/help/quicksilver/administration-and-setup/add-users/single-sign-on/sso-in-workfront.md).
 
   Pour plus d’informations sur la mise à jour des utilisateurs et utilisatrices pour SSO, voir [Mettre à jour des utilisateurs et utilisatrices pour l’authentification unique](/help/quicksilver/administration-and-setup/add-users/single-sign-on/update-users-sso.md).
 
@@ -128,18 +133,18 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
   >
   >Si vous êtes administrateur ou administratrice de groupes et que l’autorisation Administration des utilisateurs et utilisatrices (tous les utilisateurs et utilisatrices) est activée dans votre niveau d’accès, vous pouvez modifier les champs &lt;SSO Configuration> pour tous les utilisateurs et toutes les utilisatrices.
 
-* **Photo de profil** : cliquez sur **Charger nouveau** pour charger la photo de profil de l’utilisateur. Vous pouvez charger un fichier JPG, GIF ou PNG. La limite de taille de fichier est de 4 Mo.
+* **Photo de profil** : cliquez sur **Télécharger une nouvelle** pour charger la photo de profil de l’utilisateur. Vous pouvez charger un fichier JPG, GIF ou PNG. La limite de taille de fichier est de 4 Mo.
 
   L’image de profil devient l’avatar de l’utilisateur et elle est visible dans tout le système Workfront, quel que soit l’endroit où le nom d’utilisateur est affiché.
 
-* **Informations sur le poste** : informations sur le poste, comme le titre du poste (dans le champ **Titre**) et le domaine d’expertise dont l’utilisateur est responsable (dans le champ **Me parler de**).
-* **Informations de contact** : numéro de téléphone de l’utilisateur (dans les champs **Numéro de téléphone**, **Ext.** et **Numéro de mobile**) et adresse (dans les champs **Adresse**, **Ville**, **État**, **Code postal** et **Country**).
+* **Informations sur le poste** : informations sur le poste, comme le titre (dans le champ **Titre**), et le domaine d’expertise dont l’utilisateur est responsable (dans le champ **Me parler de**).
+* **Informations de contact** : numéro de téléphone de l’utilisateur (dans les champs **Numéro de téléphone**, **Ext.** et **Numéro de mobile**) et adresse (dans les champs **Adresse**, **Ville**, **État**, **Code postal** et **Pays**).
 
-  Le champ **Pays** de la section Informations de contact accepte uniquement les valeurs de code de pays (par exemple, États-Unis, France, Italie).
+  Le champ **Pays** de la section Informations de contact accepte uniquement les valeurs de code de pays (par exemple, US, GB, IN).
 
 ### Préférences
 
-* **Fuseau horaire** : fuseau horaire de l’utilisateur.
+* **Fuseau horaire** : fuseau horaire de l&#39;utilisateur.
 
   Pour plus d’informations sur l’aide apportée aux utilisateurs et utilisatrices par le biais de Workfront dans les différents fuseaux horaires, voir [Utilisation des fuseaux horaires](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/working-across-timezones.md).
 
@@ -155,7 +160,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
   >
   >Cette option n’est actuellement disponible que dans les environnements Prévisualisation et Sandbox. Par défaut, les notifications par e-mail sont activées dans l’environnement de production.
 
-* **Définir automatiquement la tâche sur En cours lorsque les tâches sont auto-affectées** : lorsque cette option est sélectionnée, le travail que l’utilisateur auto-affecte est automatiquement défini sur le statut En cours au lieu de Nouveau.
+* **Définir automatiquement le statut de la tâche sur En cours lorsque les tâches sont auto-affectées** : lorsque cette option est sélectionnée, le travail que l&#39;utilisateur auto-affecte est automatiquement défini sur le statut En cours au lieu de Nouveau.
 
 >[!NOTE]
 >
@@ -163,7 +168,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 ### Notifications
 
-Sélectionnez les notifications par e-mail qui doivent être activées pour le nouvel utilisateur.
+Select les notifications par e-mail qui doivent être activées pour le nouvel utilisateur.
 
 Vous pouvez sélectionner des notifications instantanées ou une synthèse des notifications quotidienne.
 
@@ -171,9 +176,9 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
 
 ### Accès
 
-* **L’utilisateur est actif** : activez cette option pour indiquer que l’utilisateur est actif. Les utilisateurs et utilisatrices actifs utilisent une licence Workfront. La désactivation du champ désactive l’utilisateur et l’empêche de se connecter à Workfront.
+* **L&#39;utilisateur est actif** : activez cette option pour indiquer que l&#39;utilisateur est actif. Les utilisateurs et utilisatrices actifs utilisent une licence Workfront. La désactivation du champ désactive l’utilisateur et l’empêche de se connecter à Workfront.
 
-* **Niveau d’accès** : sélectionnez le niveau d’accès à affecter à cet utilisateur.
+* **Niveau d&#39;accès** : Select le niveau d&#39;accès à affecter à cet utilisateur.
 
   Lorsque vous attribuez un niveau d’accès à un utilisateur, vous pouvez attribuer un niveau égal ou inférieur à votre propre niveau d’accès. (Par exemple, si votre niveau d&#39;accès est Standard, vous ne pouvez pas attribuer le niveau d&#39;accès Administrateur.)
 
@@ -191,7 +196,7 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
   >
   >Pour plus d’informations sur les limites de décision, voir [Vue d’ensemble du statut de décision limitée des documents et de l’épreuve pour les utilisateurs et utilisatrices non payants](/help/quicksilver/review-and-approve-work/proof-doc-decision-limits.md).
 
-* **Modèle de mise en page** : sélectionnez un modèle de mise en page pour l’utilisateur. ce modèle de mise en page est prioritaire sur tout modèle de mise en page affecté au groupe principal, à l’équipe interne ou au rôle de Principal de l’utilisateur. Pour plus d’informations sur la priorité d’affectation des modèles de mise en page, voir [Création et gestion des modèles de mise en page](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
+* **Modèle de mise en page** : choisissez un modèle de mise en page pour l’utilisateur. ce modèle de mise en page est prioritaire sur tout modèle de mise en page affecté au groupe principal, à l’équipe interne ou au rôle de Principal de l’utilisateur. Pour plus d&#39;informations sur la priorité d&#39;affectation des modèles de mise en page, voir [Créer et gérer des modèles de mise en page](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
 
   La liste suivante décrit la manière dont la liste des modèles disponibles dans ce champ dépend de votre accès :
 
@@ -199,16 +204,16 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
   * En tant qu’administrateur ou administratrice de groupes, vous pouvez voir le modèle de mise en page au niveau du système, ainsi que ceux associés aux groupes que vous gérez.
   * Les utilisateurs disposant d’une licence Standard ou Plan et ayant accès à la modification d’utilisateurs ne peuvent afficher que des modèles de mise en page au niveau du système.
 
-    Pour plus d’informations sur les modèles de mise en page au niveau du groupe, voir [Création et modification de modèles de mise en page d’un groupe](/help/quicksilver/administration-and-setup/manage-groups/work-with-group-objects/create-and-modify-a-groups-layout-templates.md).
+    Pour plus d&#39;informations sur les modèles de mise en page au niveau du groupe, consultez [Créer et modifier des modèles de mise en page d&#39;un groupe](/help/quicksilver/administration-and-setup/manage-groups/work-with-group-objects/create-and-modify-a-groups-layout-templates.md).
 
 ### Organisation
 
 * **Entreprise** : entreprise des utilisateurs et utilisatrices. Les personnes ne peuvent être associées qu’à une seule entreprise. Vous devez créer une entreprise avant de pouvoir l’associer à une personne. Seules les entreprises actives sont affichées dans la liste. Pour plus d’informations sur la création d’entreprises, voir [Créer et modifier des entreprises](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
-* **Rend compte à** : si vous avez spécifié une société pour l’utilisateur, vous pouvez également spécifier le responsable direct de l’utilisateur dans ce champ. Un utilisateur ou une utilisatrice ne peut avoir qu’une seule personne responsable. Ce champ ne s’affiche pas si l’utilisateur ou utilisatrice n’est pas d’abord associé à une entreprise.
-* **Rapports directs** : si vous avez spécifié une société pour l’utilisateur, vous pouvez également spécifier les rapports directs de l’utilisateur. Un utilisateur ou une utilisatrice peut avoir plusieurs rapports directs. Ce champ ne s’affiche pas si l’utilisateur ou utilisatrice n’est pas d’abord associé à une entreprise.
+* **Rend compte à** : si vous avez spécifié une société pour l&#39;utilisateur, vous pouvez également spécifier le responsable direct de l&#39;utilisateur dans ce champ. Un utilisateur ou une utilisatrice ne peut avoir qu’une seule personne responsable. Ce champ ne s’affiche pas si l’utilisateur ou utilisatrice n’est pas d’abord associé à une entreprise.
+* **Rapports directs** : si vous avez spécifié une société pour l&#39;utilisateur, vous pouvez également spécifier les rapports directs de l&#39;utilisateur. Un utilisateur ou une utilisatrice peut avoir plusieurs rapports directs. Ce champ ne s’affiche pas si l’utilisateur ou utilisatrice n’est pas d’abord associé à une entreprise.
 * **Équipe principale** : indiquez l’équipe principale de l’utilisateur ou utilisatrice. Les personnes ne peuvent avoir qu’une seule équipe principale. L’équipe principale est importante lors de l’attribution d’un modèle de mise en page ou de la définition du bouton Travailler sur ce projet pour les tâches et les problèmes affectés à l’utilisateur ou à l’utilisatrice.
 * **Autres équipes** : les personnes peuvent appartenir à plusieurs équipes. Un utilisateur ou une utilisatrice peut afficher les éléments de travail affectés à l’une de ses équipes dans sa zone d’accueil.
-* **Groupe principal actuel** : sélectionnez un groupe approprié pour affecter l’utilisateur. La personne peut ainsi accéder aux objets partagés avec le groupe. Vous pouvez également partager des modèles de mise en page avec le groupe principal de l’utilisateur ou de l’utilisatrice.
+* **Groupe principal actuel** : Select un groupe approprié pour affecter l’utilisateur. La personne peut ainsi accéder aux objets partagés avec le groupe. Vous pouvez également partager des modèles de mise en page avec le groupe principal de l’utilisateur ou de l’utilisatrice.
 
   Champ obligatoire. Chaque utilisateur et utilisatrice doit être associé à un groupe principal. Si vous n’en sélectionnez pas un, votre groupe principal est affecté comme groupe principal du nouvel utilisateur.
 
@@ -247,7 +252,7 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
   >Définissez la valeur Temps de travail sur 1 pour indiquer que la personne est disponible pour effectuer le travail lié au projet pendant la totalité de son équivalent temps plein.
 
 * **Définir la date de désactivation** : cliquez sur ce bouton si vous souhaitez planifier la désactivation de cet utilisateur à une certaine date et à une certaine heure.
-* **Date de désactivation** : date et heure auxquelles l’utilisateur ou l’utilisatrice est désactivé(e). Pour plus d’informations sur la planification de la désactivation d’utilisateurs, voir [&#x200B; Planification de la désactivation d’utilisateurs &#x200B;](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md#schedule-users-for-deactivation) dans [&#x200B; Désactiver ou réactiver un utilisateur &#x200B;](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md).
+* **Date de désactivation** : date et heure de désactivation de l’utilisateur. Pour plus d’informations sur la planification de la désactivation d’utilisateurs, voir [Planifier des utilisateurs pour la désactivation](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md#schedule-users-for-deactivation) dans [Désactiver ou réactiver un utilisateur](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md).
 * **Rôle principal** : le rôle principal de tâche que l’utilisateur ou l’utilisatrice peut remplir dans Workfront. Chaque tâche et chaque problème affecté à un utilisateur ou à une utilisatrice est également affecté à cette fonction. Les fonctions sont essentielles à la gestion des ressources. Vous ne pouvez mettre à jour ce champ que si vous disposez d’une licence Standard ou Plan avec un accès utilisateur administratif ou si vous êtes un administrateur Workfront. Pour plus d’informations sur la configuration des utilisateurs et des utilisatrices disposant d’un accès d’administration, consultez la section [Accorder un accès aux utilisateurs et aux utilisatrices](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
   Seules les fonctions actives s’affichent dans la liste.
@@ -261,25 +266,51 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
 
   Pour plus d’informations sur la configuration des utilisateurs et utilisatrices disposant d’un accès administratif, consultez la section [Accorder l’accès aux utilisateurs et utilisatrices](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
-* (Le cas échéant) Si vous avez sélectionné une ou plusieurs **Autres fonctions**, le champ **Pourcentage de disponibilité de temps complet** s’affiche pour chaque fonction. Indiquez le pourcentage de temps du planning de l’utilisateur ou de l’utilisatrice affecté à chaque fonction. La valeur par défaut du pourcentage de disponibilité équivalent temps complet pour les autres rôles est de 0 %.
+* (Le cas échéant) Si vous avez sélectionné une ou plusieurs **Autres rôles**, le champ **Pourcentage de disponibilité de temps complet** s’affiche pour chaque rôle. Indiquez le pourcentage de temps du planning de l’utilisateur ou de l’utilisatrice affecté à chaque fonction. La valeur par défaut du pourcentage de disponibilité équivalent temps complet pour les autres rôles est de 0 %.
 
   si d’autres rôles ont une disponibilité équivalent temps complet de 0 %, ils ne s’affichent pas dans le planificateur de ressources, sauf si ces rôles comprennent des tâches affectées à la personne.
 
   ![Rôles utilisateur et équivalent temps complet](assets/user-roles-fte-2025.png)
 
-  La somme de tous les **pourcentages de disponibilité de l’équivalent temps complet** pour toutes les fonctions, doit être égale à 100 %. Chaque pourcentage de disponibilité équivalent temps complet calcule les heures disponibles pour chaque rôle par personne dans le planificateur de ressources. Les heures disponibles pour chaque rôle par personne dépendent du temps disponible pour la personne.
+  La somme de tous les **pourcentages de disponibilité de l’équivalent temps complet** pour tous les rôles, doit être égale à 100 %. Chaque pourcentage de disponibilité équivalent temps complet calcule les heures disponibles pour chaque rôle par personne dans le planificateur de ressources. Les heures disponibles pour chaque rôle par personne dépendent du temps disponible pour la personne.
 
   Le temps disponible pour la personne est calculé par Workfront en fonction de la méthode sélectionnée par l’administration Workfront pour calculer l’équivalent temps complet dans les préférences de gestion des ressources.
 
-  Pour plus d’informations sur le calcul de la disponibilité de l’utilisateur ou de l’utilisatrice, consultez la section [Vue d’ensemble du calcul des heures et de l’équivalent temps complet pour les utilisateurs et les utilisatrices et les fonctions dans le planificateur de ressources](/help/quicksilver/resource-mgmt/resource-planning/calculate-hours-fte-for-users-roles-resource-planner.md).
+  Pour plus d’informations sur le calcul de la disponibilité de l’utilisateur ou de l’utilisatrice, consultez la section [Vue d’ensemble du calcul des heures et de l’équivalent temps complet pour les utilisateurs et les utilisatrices et les reôles dans le planificateur de ressources](/help/quicksilver/resource-mgmt/resource-planning/calculate-hours-fte-for-users-roles-resource-planner.md).
 
   Pour plus d’informations sur la configuration des préférences de gestion des ressources, consultez la section [Configurer les préférences de gestion des ressources](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+(Facultatif) **Définir des rôles par date** : si les fonctions d’un utilisateur changent au fil du temps, vous pouvez lui affecter différentes fonctions pour différentes périodes. Workfront utilise les fonctions qui sont actives à la date du travail lorsqu’il calcule les informations financières, au lieu des seuls rôles actuels de l’utilisateur.
+
+Cliquez sur **Définir des rôles par date**, sélectionnez le **rôle de Principal** et **autres rôles**, puis saisissez le pourcentage d&#39;allocation pour chaque rôle. Les rôles peuvent être identiques aux rôles existants (avec des pourcentages différents) ou à de nouveaux rôles. Select de la **date de début** à laquelle ces rôles deviennent actifs. Il peut s’agir d’une date future.
+
+Les rôles qui n’ont pas commencé s’affichent dans un bloc à venir, et les rôles qui se sont terminés s’affichent comme ayant expiré. Lorsque les nouveaux rôles deviennent actifs, vous pouvez cliquer sur **Afficher les rôles précédents** pour afficher les rôles précédents inactifs. Pour supprimer les dates, cliquez sur **Supprimer la définition de date**.
+
+Par exemple, un utilisateur ou une utilisatrice est un Designer junior de janvier à mars, un Designer senior d’avril à décembre et un directeur artistique l’année suivante. Les heures enregistrées en février sont chiffrées et facturées au taux Junior Designer et les heures enregistrées en mai au taux Senior Designer, même après que l’utilisateur soit devenu directeur artistique. Les travaux prévus pour l&#39;année prochaine sont évalués au taux du directeur artistique.
+
+Workfront utilise les fonctions de date d’entrée en vigueur dans les domaines suivants :
+
+* Coût et revenu réels, en fonction du rôle de l’utilisateur à la date de consignation des heures
+* Coûts et revenus prévus des tâches et affectations. Si les rôles de l’utilisateur ou de l’utilisatrice changent au cours des dates prévues, la moyenne des taux est calculée.
+* Plans de recrutement
+* Coût par heure dans le Planificateur de ressources, qui est le taux moyen des rôles datés de l&#39;utilisateur
+
+>[!NOTE]
+>
+>Un taux de coût ou de facturation défini directement sur le profil de l’utilisateur a toujours la priorité sur un taux de fonction. Les dates des fonctions n’affectent le taux que lorsque l’utilisateur ou l’utilisatrice ne dispose pas d’un taux défini sur son profil.
+
+</div>
 
 * **Planning** : associer un planning à l’utilisateur ou à l’utilisatrice. Le planning de l’utilisateur ou de l’utilisatrice calcule la chronologie des tâches qui lui sont affectées.
 
@@ -291,7 +322,7 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
 
   >[!IMPORTANT]
   >
-  >Workfront utilise la planification d’un utilisateur uniquement lorsque le paramètre **Calculer la disponibilité des ressources à l’aide de** est défini sur **Planification de l’utilisateur**. Pour plus d&#39;informations sur l&#39;impact de ce paramètre sur la planification utilisée pour la gestion des ressources, voir [Configurer les préférences de gestion des ressources](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
+  >Workfront utilise le planning d’un utilisateur uniquement lorsque le paramètre **Calculer la disponibilité des ressources à l’aide de** est défini sur **Le planning de l’utilisateur**. Pour plus d&#39;informations sur l&#39;impact de ce paramètre sur la planification utilisée pour la gestion des ressources, consultez [Configurer les préférences de gestion des ressources](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
 * **Profil de feuille de temps** : pour vous assurer que les feuilles de temps sont générées automatiquement pour l’utilisateur ou l’utilisatrice, associez lui un profil de feuille de temps.
 
@@ -302,8 +333,8 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
   * Les utilisateurs disposant d&#39;une licence Standard ou Plan et ayant accès à la modification d&#39;utilisateurs ne peuvent afficher que les profils de feuilles de temps au niveau du système. Pour plus d’informations sur les profils de feuille de temps au niveau du groupe, consultez la section [Créer, modifier et affecter des profils de feuille de temps](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
 * **Type d’heure par défaut** : sélectionner le type d’heure par défaut pour l’utilisateur ou l’utilisatrice. Il s’agit du type d’heure utilisé par défaut lorsque l’utilisateur ou l’utilisatrice consigne les heures.
-* **Types d’heure disponibles** : sélectionner les types d’heures qui doivent être disponibles pour l’utilisateur ou l’utilisatrice. Ces types d’heures sont visibles dans tous les emplacements Workfront où l’utilisateur ou l’utilisatrice peut consigner des heures. Une personne ne peut voir que les types d’heures qui sont activés au niveau du projet et au niveau de la personne. Pour plus d’informations sur les types d’heures disponibles pour les utilisateurs, voir [&#x200B; Définir les types d’heures et la disponibilité &#x200B;](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
-* **Enregistrer le temps dans** : indiquez si l’utilisateur doit enregistrer le temps passé sur des tâches en heures ou en jours. Pour plus d’informations, consultez la section [Configurer si le temps est enregistré en heures ou en jours](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md).
+* **Types d’heure disponibles** : sélectionner les types d’heures qui doivent être disponibles pour l’utilisateur ou l’utilisatrice. Ces types d’heures sont visibles dans tous les emplacements Workfront où l’utilisateur ou l’utilisatrice peut consigner des heures. Une personne ne peut voir que les types d’heures qui sont activés au niveau du projet et au niveau de la personne. Pour plus d&#39;informations sur les types d&#39;heures disponibles pour les utilisateurs, consultez [Définir les types d&#39;heures et la disponibilité](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+* **Enregistrer le temps dans** : Select indique si l’utilisateur doit enregistrer le temps passé sur des tâches en heures ou en jours. Pour plus d’informations, consultez la section [Configurer si le temps est enregistré en heures ou en jours](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md).
 * **Équivalent temps complet** : il s’agit de l’équivalent temps complet de l’utilisateur ou de l’utilisatrice. Workfront utilise ce nombre pour calculer la disponibilité de la personne en fonction du planning par défaut uniquement lorsque les préférences de gestion des ressources au niveau du système sont définies sur « Le planning par défaut ».
 
   L’équivalent temps complet indique le temps que la personne peut consacrer au travail. Cela comprend les durées supplémentaires, ainsi que le temps consacré au travail sur les projets. Par exemple, le temps passé en réunion ou en formation est également inclus dans l’équivalent temps complet.
@@ -322,7 +353,7 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
 
   Pour plus d’informations sur la création de plannings dans Workfront, consultez la section [Créer un planning](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
 
-* **Groupes de ressources** : associer l’utilisateur ou l’utilisatrice aux groupes de ressources. Pour plus d’informations, voir [Associer des pools de ressources à des utilisateurs](/help/quicksilver/resource-mgmt/resource-planning/resource-pools/associate-resource-pools-with-users.md).
+* **Groupes de ressources** : associer l’utilisateur ou l’utilisatrice aux groupes de ressources. Pour plus d&#39;informations, voir [Associer des pools de ressources à des utilisateurs](/help/quicksilver/resource-mgmt/resource-planning/resource-pools/associate-resource-pools-with-users.md).
 * **Taux de dépenses** : montant des dépenses par heure pour l’utilisateur ou l’utilisatrice.
 
   Pour connaitre les taux de dépenses effectifs par date, cliquez sur **Ajouter un taux**. Saisissez la valeur du taux de dépenses pour la période et affectez une date de début et une date de fin, le cas échéant. Le taux de dépenses 1 n’aura pas de date de début et le dernier taux de dépenses n’aura pas de date de fin.
@@ -331,7 +362,7 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
 
   Workfront vous permet de laisser des espaces entre les périodes, mais vous recevrez un avertissement pour confirmer que c’est intentionnel.
 
-* **Remplacement du taux de coût autorisé** : activez cette option pour autoriser les remplacements du taux de coût pour cet utilisateur dans les projets. Pour plus d&#39;informations, voir [Remplacer les taux de coûts utilisateur au niveau du projet](/help/quicksilver/manage-work/projects/project-finances/override-user-cost-rates.md).
+* **Remplacement du taux de coût autorisé** : activez cette option pour autoriser les remplacements du taux de coût pour cet utilisateur sur les projets. Pour plus d&#39;informations, voir [Remplacer les taux de coûts utilisateur au niveau du projet](/help/quicksilver/manage-work/projects/project-finances/override-user-cost-rates.md).
 
 * **Taux de facturation** : le montant de la facturation par heure pour l’utilisateur ou l’utilisatrice.
 
@@ -341,7 +372,7 @@ Pour plus d’informations, voir [Configurer les notifications d’événements 
 
   Workfront vous permet de laisser des espaces entre les périodes, mais vous recevrez un avertissement pour confirmer que c’est intentionnel.
 
-  ![Coût utilisateur et taux de facturation](assets/user-cost-billing-rates-2025.png)
+  ![Coût d&#39;utilisation et taux de facturation](assets/user-cost-billing-rates-2025.png)
 
 ### Formulaires personnalisés
 
@@ -351,23 +382,23 @@ Associez un formulaire personnalisé existant à cet utilisateur ou cette utilis
 >
 >Les fonctionnalités avancées des formulaires personnalisés, telles que les champs de recherche externe et les champs natifs de Workfront, ne sont disponibles que lorsque vous ouvrez l’enregistrement de l’utilisateur ou de l’utilisatrice sur la page de détails, et non dans la boîte de dialogue Modifier l’utilisateur . (Dans la liste des personnes, cliquez sur un nom pour ouvrir les détails.)
 
-Pour plus d’informations sur la création de formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+Pour plus d&#39;informations sur la création de formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ### Attributs
 
 Les attributs de taux sont pris en charge dans les zones de Workfront où il existe des taux, comme les fonctions et les utilisateurs. Lorsque des attributs sont appliqués au profil d’un utilisateur, leurs affectations sont automatiquement résolues aux taux corrects.
 
-1. Cliquez sur **Ajouter un nouveau jeu**.
-1. Sélectionnez les valeurs d’attribut.
+1. Cliquez sur **Ajouter un nouvel ensemble**.
+1. Select des valeurs d’attribut.
 
    Votre administrateur Workfront définit les attributs disponibles. Il peut s’agir de l’agence, du lieu, du centre de coûts, du client ou d’autres attributs nécessaires à votre organisation.
 
 1. (Facultatif) Pour ajouter un autre ensemble d’attributs avec des dates d’entrée en vigueur :
 
-   1. Cliquez sur **Ajouter un nouveau jeu**.
-   1. Sélectionnez une **Date de fin** pour le jeu d’attributs actif.
+   1. Cliquez sur **Ajouter un nouvel ensemble**.
+   1. Select d&#39;une **date de fin** pour le jeu d&#39;attributs actuel.
 
-      La **Date de début** du jeu suivant est automatiquement ajoutée.
+      La **date de début** du prochain jeu est automatiquement ajoutée.
 
    1. Ajoutez les valeurs d’attribut pour le jeu d’attributs suivant. Ces valeurs prennent effet à la date de début.
 
