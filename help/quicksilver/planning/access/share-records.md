@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
-ht-degree: 7%
+source-wordcount: '2139'
+ht-degree: 6%
 ---
 <!--update metadata with real information at release-->
 
 # Partager des enregistrements
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>\
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -52,7 +52,7 @@ Vous pouvez partager un enregistrement Adobe Workfront Planning de différente
 
 * Partagez un lien vers l’enregistrement.
 
-  Pour plus d’informations, voir [Partager des enregistrements à l’aide d’un lien](/help/quicksilver/planning/records/share-records.md).
+  Pour plus d&#39;informations, voir [Partager des enregistrements à l&#39;aide d&#39;un lien](/help/quicksilver/planning/records/share-records.md).
 
 * Partagez tous les enregistrements d’un espace de travail avec d’autres utilisateurs en partageant l’espace de travail et le type d’enregistrement.
 
@@ -71,7 +71,7 @@ Vous pouvez partager un enregistrement Adobe Workfront Planning de différente
 >* Les utilisateurs ayant accès à un espace de travail obtiennent automatiquement au moins des autorisations d’affichage pour tous les enregistrements de l’espace de travail.
 >* Le partage de vues ne donne pas aux utilisateurs l’autorisation d’accéder aux enregistrements. Seuls les espaces de travail de partage peuvent accorder aux utilisateurs des autorisations sur les types d’enregistrements et les enregistrements.
 >
->Pour obtenir des informations générales sur le partage d’objets dans Workfront Planning, consultez également la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
+>Pour obtenir des informations générales sur le partage d&#39;objets dans Workfront Planning, consultez également la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
 
 ## Conditions d’accès
 
@@ -151,18 +151,17 @@ Lorsque les utilisateurs disposent des autorisations de niveau Contribution sur 
 * Vous ne pouvez pas partager un enregistrement avec un utilisateur qui ne dispose pas d’autorisations sur l’espace de travail ou sur le type d’enregistrement.
 
   Si vous partagez un enregistrement avec une personne qui ne se trouve pas dans l’espace de travail, elle est automatiquement ajoutée à l’espace de travail.
+* Lorsque quelqu’un partage le lien vers un enregistrement avec un utilisateur et que celui-ci ne dispose pas des autorisations pour afficher l’enregistrement, il peut demander les autorisations nécessaires pour l’afficher. Si l’utilisateur est membre de l’espace de travail sur lequel se trouve l’enregistrement, la requête est envoyée au propriétaire de l’enregistrement. Si l’utilisateur n’est pas membre de l’espace de travail sur lequel se trouve l’enregistrement, sa demande d’autorisation est envoyée au gestionnaire d’espace de travail.
+* Les utilisateurs et utilisatrices reçoivent des notifications par e-mail et in-app lorsque leur autorisation d’accès à un enregistrement est modifiée, et pas seulement lorsqu’un enregistrement est partagé pour la première fois avec eux.
 * L’accès d’un utilisateur à l’enregistrement est déterminé par la combinaison des 3 paramètres suivants :
 
   * Leurs autorisations héritées du type d’enregistrement et de l’espace de travail
   * Autorisations ajoutées individuellement dans la zone de partage d’enregistrements
-  * Le paramètre **Tout le monde peut voir** dans l’espace de travail.
+  * Le paramètre **Tout le monde dans l’espace de travail peut afficher** (qui est sélectionné par défaut) qui rend l’enregistrement visible par tout le monde dans l’espace de travail
 
-    Ainsi, l’enregistrement est visible par tous dans l’espace de travail
+    Ou
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">Seules les **personnes invitées peuvent accéder**, ce qui permet de restreindre l&#39;accès à l&#39;enregistrement à des personnes spécifiques. Les utilisateurs doivent se trouver dans l’espace de travail pour être invités à partager des enregistrements.  </span>
 
 * Lorsque vous partagez un enregistrement avec un utilisateur, ils sont ajoutés avec la même autorisation que sur le type d’enregistrement, par défaut.
 
@@ -173,13 +172,21 @@ Lorsque les utilisateurs disposent des autorisations de niveau Contribution sur 
 
 * Lorsque l’utilisateur dispose des autorisations de niveau Gérer ou Contribuer pour l’espace de travail et le type d’enregistrement et que vous les ajoutez aux autorisations d’enregistrement, les autorisations d’affichage sont grisées. Ils conservent les mêmes autorisations pour l’enregistrement que pour le type d’enregistrement et vous ne pouvez pas leur accorder des autorisations inférieures pour l’enregistrement.
 
-* Vous pouvez désactiver les autorisations héritées pour un seul enregistrement, auquel cas vous pouvez donner à certains utilisateurs des autorisations pour des enregistrements individuels, ou ils peuvent obtenir des autorisations s’ils appartiennent à l’espace de travail, grâce à l’option **Tout le monde dans l’espace de travail peut afficher**.
+* Vous pouvez désactiver les autorisations héritées pour un seul enregistrement, auquel cas vous pouvez donner à certains utilisateurs des autorisations pour des enregistrements individuels, ou ils peuvent obtenir des autorisations s&#39;ils appartiennent à l&#39;espace de travail, grâce à l&#39;option **Tout le monde dans l&#39;espace de travail peut afficher**.
 
 * Si plusieurs autorisations de partage s’appliquent au même utilisateur ou à la même utilisatrice, ils ou elles reçoivent le niveau le plus élevé de ces autorisations.
 
   Par exemple, si un enregistrement est partagé avec un utilisateur disposant d&#39;autorisations d&#39;affichage et avec son groupe disposant d&#39;un accès de niveau Gérer, ce dernier reçoit des autorisations de niveau Gérer pour l&#39;enregistrement.
 
 * Si un champ de formule ou un champ de recherche d&#39;un enregistrement connecté est basé sur un champ d&#39;un enregistrement sur lequel vous n&#39;avez aucune autorisation, le calcul correct tient compte des facteurs de l&#39;enregistrement auxquels vous ne pouvez pas accéder autrement.
+
+* Lorsque les utilisateurs ne disposent pas d’autorisations sur un enregistrement, les événements suivants se produisent également :
+
+  * <span class="preview">Si l&#39;héritage des autorisations est désactivé pour l&#39;enregistrement et que le paramètre **Seules les personnes invitées peuvent accéder** est sélectionné, et que l&#39;utilisateur n&#39;est pas ajouté individuellement, il n&#39;a pas accès.</span>
+  * Dans les champs de connexion, les enregistrements restreints n’apparaissent pas dans le sélecteur et seuls les enregistrements que l’utilisateur peut afficher sont répertoriés.
+  * Si quelqu’un d’autre a déjà connecté un enregistrement restreint, l’utilisateur ne le voit pas. Cliquez sur le champ pour afficher une icône avec un message indiquant que les éléments restreints sont connectés.
+  * Un filtre qui utilise un enregistrement limité affiche « Enregistrement limité » au lieu de son nom.
+  * Le regroupement par un champ de connexion affiche « Enregistrement limité » dans l’en-tête du groupe.
 
   <!--
    Not possible: 
@@ -222,27 +229,22 @@ En tant que gestionnaire d’espace de travail, vous pouvez ajuster les autorisa
 
 1. Utilisez l’une des méthodes suivantes :
 
-   * En mode Tableau, pointez sur le nom d’un enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis sur **Partager**.
-   * En mode Tableau, sélectionnez un ou plusieurs enregistrements, puis cliquez sur **Partager** dans la barre d’outils bleue située en bas de la liste.
+   * Dans la vue Tableau, pointez sur le nom d’un enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis cliquez sur **Partager**.
+   * Dans la vue Tableau, sélectionnez un ou plusieurs enregistrements, puis cliquez sur **Partager** dans la barre d&#39;outils bleue en bas de la liste.
    * Depuis n&#39;importe quel affichage, cliquez sur le nom d&#39;un enregistrement, puis cliquez sur **Partager** dans le coin supérieur droit de la page des détails de l&#39;enregistrement.
 
-   La boîte **Partager** s’ouvre.
+   La boîte **Partager** s&#39;ouvre.
 
-   ![Autorisations pour les enregistrements avec des autorisations héritées sur &#x200B;](assets/permissions-for-records-with-inherited-permissions-on.png)
+   ![Autorisations pour les enregistrements avec des autorisations héritées sur](assets/permissions-for-records-with-inherited-permissions-on.png)
 
    >[!WARNING]
    >
    >Vous ne pouvez pas partager des autorisations sur des enregistrements ajoutés dans différents espaces de travail. Lorsque vous partagez des enregistrements en bloc, les enregistrements doivent tous être créés dans le même espace de travail.
 
-1. (Facultatif) L’option **Tout le monde peut afficher dans l’espace de travail** est sélectionnée par défaut.  Tous les utilisateurs disposant d’autorisations **Vue** ou supérieures sur l’espace de travail et le type d’enregistrement disposent des mêmes autorisations sur l’enregistrement. Vous ne pouvez pas restreindre les autorisations de tous les utilisateurs ayant accès à l’espace de travail.
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. (Facultatif et conditionnel) Dans l’environnement de production, l’option **Tout le monde dans l’espace de travail peut afficher** est sélectionnée par défaut.  Tous les utilisateurs qui disposent des autorisations **Vue** ou supérieures sur l&#39;espace de travail et le type d&#39;enregistrement disposent des mêmes autorisations sur l&#39;enregistrement. Vous ne pouvez pas restreindre les autorisations de tous les utilisateurs ayant accès à l’espace de travail.
+1. <span class="preview">(Facultatif et conditionnel) Dans l’environnement de Prévisualisation, développez le menu déroulant **Tout le monde dans l’espace de travail peut afficher** (qui est sélectionné par défaut) et sélectionnez **Seules les personnes invitées peuvent accéder**. Ajoutez ensuite les noms des personnes, équipes, rôles, groupes ou sociétés dans la zone **Accorder l’accès à cet enregistrement** et spécifiez le niveau d’accès. </span>
+   <span class="preview">Personne dans l&#39;espace de travail n&#39;aura accès à l&#39;enregistrement par défaut, et seules les personnes que vous spécifiez ici auront accès à l&#39;enregistrement. </span>
+   <span class="preview">Les utilisateurs avec lesquels vous partagez un enregistrement doivent disposer d&#39;autorisations sur l&#39;espace de travail et sur le type d&#39;enregistrement. </span>
 
 1. (Facultatif) Cliquez sur les avatars d’utilisateurs sous l’option **Autorisations héritées de** pour afficher les utilisateurs, les équipes, les groupes, les sociétés ou les fonctions qui héritent des autorisations de l’espace de travail. <!--logged bug to move "Permissions" to lowercase-->
 
@@ -256,7 +258,7 @@ En tant que gestionnaire d’espace de travail, vous pouvez ajuster les autorisa
 
    1. Désélectionnez l’option **Activé** dans **Autorisations héritées**. Elle est sélectionnée par défaut.
 
-      L’option devient **Désactivé**.
+      L&#39;option passe à **Désactivé**.
 
       >[!TIP]
       >
@@ -317,7 +319,7 @@ En tant que gestionnaire d’espace de travail, vous pouvez ajuster les autorisa
 
    Ils doivent disposer d’autorisations sur le type d’enregistrement pour pouvoir l’afficher.
 
-   Pour plus d’informations, voir également [Partager des enregistrements à l’aide d’un lien](/help/quicksilver/planning/records/share-records.md).
+   Pour plus d&#39;informations, voir également [Partager des enregistrements à l&#39;aide d&#39;un lien](/help/quicksilver/planning/records/share-records.md).
 
 
 ## Supprimer les autorisations d’un enregistrement
@@ -333,16 +335,16 @@ Vous ne pouvez pas supprimer un utilisateur des autorisations héritées.
 1. Ouvrez l’espace de travail dont vous souhaitez arrêter le partage des enregistrements, puis cliquez sur une carte de type d’enregistrement. Cela ouvre la page du type d’enregistrement.
 1. Utilisez l’une des méthodes suivantes :
 
-   * En mode Tableau, pointez sur le nom d’un enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis sur **Partager**.
-   * Dans la vue Tableau, sélectionnez un ou plusieurs enregistrements, puis cliquez sur **Partager** dans la barre d’outils bleue en bas de la liste.
+   * Dans la vue Tableau, pointez sur le nom d’un enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis cliquez sur **Partager**.
+   * Dans la vue Tableau, sélectionnez un ou plusieurs enregistrements, puis cliquez sur **Partager** dans la barre d&#39;outils bleue en bas de la liste.
 
      Vous devez sélectionner les enregistrements qui ont été créés dans le même espace de travail.
    * Depuis n&#39;importe quel affichage, cliquez sur le nom d&#39;un enregistrement, puis cliquez sur **Partager** dans le coin supérieur droit de la page des détails de l&#39;enregistrement.
 
-   La boîte **Partager** s’ouvre.
-1. Recherchez l’utilisateur, le groupe, l’équipe, la société ou la fonction dont vous souhaitez supprimer les autorisations, développez le menu déroulant des autorisations à droite de leur nom, puis cliquez sur **Supprimer**.
+   La boîte **Partager** s&#39;ouvre.
+1. Recherchez l&#39;utilisateur, le groupe, l&#39;équipe, la société ou la fonction dont vous souhaitez supprimer les autorisations, développez le menu déroulant des autorisations à droite de leur nom, puis cliquez sur **Supprimer**.
 
-   ![Supprimer des autorisations sur l’enregistrement](assets/remove-option-on-record-sharing-drop-down.png)
+   ![Supprimer des autorisations sur l&#39;enregistrement](assets/remove-option-on-record-sharing-drop-down.png)
 
 1. Cliquer sur **Enregistrer**.
 

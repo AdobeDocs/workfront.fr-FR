@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
-ht-degree: 19%
+source-wordcount: '653'
+ht-degree: 16%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
 
@@ -37,7 +37,7 @@ ht-degree: 19%
 
 <span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Après la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides.</span>
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 {{planning-important-intro}}
 
@@ -51,9 +51,10 @@ Le tableau suivant indique les limites du nombre d’objets que vous pouvez cré
 | Nombre d’espaces de travail pour une instance Workfront | Illimité* |
 | Nombre de sections d’un espace de travail | 50 |
 | Nombre de types d’enregistrements pour un espace de travail | 100 (y compris les types d’enregistrement de toutes les sections et ceux créés lors de l’utilisation d’un modèle d’espace de travail) |
-| Nombre d’enregistrements pour un type d’enregistrement | 25 000 |
-| Nombre d’enregistrements pour un espace de travail | Planification Sélectionnez : 25 000 <br> Planning Prime : 500 000 <br> Planning Ultimate : 1 000 000 |
-| Nombre total d&#39;enregistrements pour une instance de Workfront Planning | Planification Sélectionnez : 500 000 <br> Planning Prime : 2 000 000 <br> Planning Ultimate : Illimité |
+| Nombre d’enregistrements pour un type d’enregistrement en production | 25,000 |
+| <span class="preview">Nombre d&#39;enregistrements pour un type d&#39;enregistrement dans l&#39;aperçu</span> | <span class="preview">Planning Select : 25 000 <br> Planning Prime : 50 000 <br> Planning Ultimate : 100 000</span> |
+| Nombre d’enregistrements pour un espace de travail | Planning Select : 25 000 <br> Planning Prime : 500 000 <br> Planning Ultimate : 1 000 000 |
+| Nombre total d&#39;enregistrements pour une instance de Workfront Planning | Planning Select : 500 000 <br> Planning Prime : 2 000 000 <br> Planning Ultimate : Illimité |
 | Nombre de champs pour un type d’enregistrement ou une taxonomie | 500 |
 | Nombre de caractères d’un champ de texte monoligne | 1 000 caractères |
 | Nombre de caractères d’un champ de paragraphe | 10 000 caractères |
@@ -77,7 +78,11 @@ Le tableau suivant indique les limites du nombre d’objets que vous pouvez cré
 | Nombre d’enregistrements connectés à un enregistrement dans un type de connexion à sélection multiple, sans hiérarchie configurée entre les enregistrements | 500 |
 | <span class="preview">Nombre de champs de recherche par type d&#39;enregistrement</span> | 40 |
 | <span class="preview">Nombre de champs de recherche de texte long par type d’enregistrement</span> | 5 |
-| <span class="preview">Nombre de caractères dans la valeur d’une seule cellule de champ de recherche de texte long (en mode tableau)</span> | 50 000 caractères |
+| <span class="preview">Nombre de caractères dans la valeur d&#39;une seule cellule de champ de recherche de texte long (en mode Tableau)</span> | 50 000 caractères |
+| <span class="preview">Nombre d&#39;espaces de travail dans lesquels un type d&#39;enregistrement global peut être importé(e) dans </span> | 100 |
+| <span class="preview">Nombre de champs qu’un type d’enregistrement global peut avoir </span> | <span class="preview">500 dans l’espace de travail d’origine principal <br> 100 champs locaux dans tous les autres espaces de travail secondaires</span> |
+
+
 
 *Nous vous recommandons de ne pas avoir trop d’espaces de travail, car ils pourraient devenir difficiles à gérer et vos workflows pourraient être trop fragmentés.
 

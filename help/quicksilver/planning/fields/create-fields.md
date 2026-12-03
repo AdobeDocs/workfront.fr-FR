@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
-ht-degree: 34%
+source-wordcount: '6309'
+ht-degree: 33%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=fr ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -249,9 +249,9 @@ Pour plus d’informations, voir [Importer des champs depuis Workfront](/help/qu
 
    >[!TIP]
    >
-   >Vous ne pouvez pas créer de champs pour les types d’enregistrements globaux dans leurs espaces de travail secondaires <!--in the Production environment-->.
+   >Vous ne pouvez pas créer de champs pour les types d’enregistrements globaux dans leurs espaces de travail secondaires dans l’environnement de production.
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">Vous pouvez créer des champs pour un type d&#39;enregistrement global dans l&#39;espace de travail secondaire de l&#39;environnement Aperçu. Les champs locaux d’un espace de travail secondaire ne sont visibles qu’à partir de cet espace de travail. </span>
 
 
 1. Cliquez sur la carte d’un type d’enregistrement.
@@ -309,12 +309,9 @@ Pour plus d’informations, voir [Importer des champs depuis Workfront](/help/qu
 
    >[!IMPORTANT]
    >
-   >Une fois enregistré, vous ne pouvez pas modifier le type de champ.
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* Une fois enregistré, vous ne pouvez pas modifier le type de champ.
+   >
+   >* Vous pouvez utiliser n’importe quel mot-clé associé à l’un des noms de type de champ. Par exemple, une recherche pour « Budget » affichera le type de champ Numéro ou Devise.
 
 1. Poursuivez en ajoutant chaque champ, comme décrit dans les sections ci-dessous.
 1. (Facultatif et conditionnel) Après avoir ajouté un champ, passez la souris sur le nom du champ dans l’en-tête de colonne de la vue Tableau et cliquez sur le menu déroulant **Plus**, puis **Modifier le champ** pour modifier le champ.
@@ -477,7 +474,7 @@ Les champs à sélection unique capturent des informations supplémentaires dans
    > ![Afficher le bouton bascule des valeurs](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facultatif) Utilisez les valeurs de choix dans vos appels API et autres intégrations.
-1. Mettez à jour l’accès au champ **&#x200B;**&#x200B;pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
+1. Mettez à jour l’accès au champ **** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 ### Date {#date}
 
@@ -497,7 +494,7 @@ Vous pouvez utiliser un champ de date pour capturer des informations supplément
      * **Court** : 6/9/26
      * **Medium** : 9 Juin 2026
      * **Long** 9 Juin 2026
-     * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+     * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
    * Sélectionnez l’une des options suivantes :
 
@@ -603,8 +600,25 @@ Les types de champ de devise capturent les informations dans un format numériqu
 1. Ajoutez les informations suivantes dans l’onglet **Nouveau champ** :
    * **Nom** : nom du champ, tel qu&#39;il apparaîtra dans une table ou la page d&#39;enregistrement. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Description** : informations complémentaires sur le champ. La description d&#39;un champ s&#39;affiche lorsque vous pointez sur la colonne du champ dans un tableau ou lorsque vous cliquez sur l&#39;icône d&#39;informations située à côté du nom du champ dans la page de détails de l&#39;enregistrement.
-   * **Devise** : type de devise à afficher dans ce champ. Il s’agit d’une liste de devises selon l’Organisation internationale de normalisation (ISO).
+   * **Devise** : type de devise à afficher dans ce champ. Il s&#39;agit d&#39;une liste de devises selon l&#39;Organisation internationale de normalisation (ISO).
    * **Précision** : nombre de décimales que vous souhaitez enregistrer pour le champ. Vous pouvez afficher jusqu’à 6 décimales.
+
+   <div class="preview">
+
+   * **Type d’accès aux données financières** : Select offre l’option pour le type d’accès aux données financières que les utilisateurs doivent avoir dans leur niveau d’accès avant de pouvoir afficher ou modifier ce champ. Select parmi les options suivantes :
+
+     * **Aucune autorisation requise** : ils n’auront pas besoin d’accéder aux données financières pour accéder à ce champ.
+     * **Général** : s’il dispose de **Afficher les finances générales**, il peut afficher le champ ; s’il dispose de **Modifier les finances générales**, il peut modifier les valeurs du champ.
+     * **Facturation** : s’il dispose de **Afficher les taux de facturation**, il peut afficher le champ ; s’il dispose de **Modifier les taux de facturation**, il peut modifier les valeurs du champ.
+     * **Coût** : s’il dispose de **Afficher les taux de coût**, il peut afficher le champ ; s’il dispose de **Modifier les taux de coût**, il peut modifier les valeurs du champ.
+
+     >[!NOTE]
+     >
+     >Seuls les champs de type Devise nécessitent des autorisations pour les données financières. Pour plus d&#39;informations, voir [Accorder l&#39;accès aux données financières](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+   </div>
+
    * **Autoriser les nombres négatifs** : sélectionnez cette option si vous souhaitez autoriser les valeurs de devise négatives dans ce champ. Cette option n’est pas sélectionnée par défaut.
    * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
@@ -672,7 +686,7 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
    >
    >* Vous pouvez référencer un champ contenant jusqu’à 4 champs (et objets) différents du type d’enregistrement actuel. Par exemple, si vous créez un champ de formule pour un type d’enregistrement Activité (1) et que l’Activité est connectée au type d’enregistrement Campagne (2) qui est connecté à un projet Workfront (3), vous pouvez référencer le champ Budget du projet (4) dans la formule que vous créez pour le type d’enregistrement Activité.
    >
-   >![Exemple de formule de budget de projet quatre champs supprimés &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemple de formule de budget de projet quatre champs supprimés ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facultatif) Cliquez sur **Agrandir** pour ouvrir la zone Formule dans une zone plus grande.

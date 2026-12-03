@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
+source-wordcount: '2078'
 ht-degree: 3%
 ---
 # Présentation du type d’enregistrement de l’espace de travail croisé
@@ -153,13 +153,15 @@ Le type d’enregistrement configuré pour être global possède les propriété
 
 * Les champs créés pour un type d’enregistrement global à partir de l’espace de travail d’origine sont visibles de tous les espaces de travail où le type d’enregistrement est ajouté.
 
+  Vous pouvez ajouter jusqu’à 500 champs à un type d’enregistrement dans l’espace de travail principal.
+
   Vous ne pouvez modifier les paramètres de champ qu’à partir de l’espace de travail d’origine.
 
   Les paramètres des champs créés dans l’espace de travail d’origine sont en lecture seule dans les espaces de travail secondaires pour tous les membres, quelles que soient leurs autorisations sur l’espace de travail secondaire.
 
   Les gestionnaires d’espace de travail Secondaire ne peuvent pas modifier les paramètres des champs configurés dans l’espace de travail d’origine. Seuls les gestionnaires d’espace de travail de l’espace de travail d’origine peuvent modifier les paramètres de champ dans l’espace de travail d’origine.
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">Les champs créés pour les types d’enregistrements globaux dans leurs espaces de travail secondaires ne sont pas visibles dans l’espace de travail principal.</span>
 
 ### Considérations relatives aux types d’enregistrements globaux dans un espace de travail secondaire
 
@@ -193,18 +195,17 @@ Le type d’enregistrement configuré pour être global possède les propriété
 
     Les règles métier ajoutées à un type d’enregistrement dans l’espace de travail secondaire s’appliquent uniquement aux enregistrements de cet espace de travail.
 
+  * Ajouter de nouveaux champs
+
+    Les champs existent uniquement dans l’espace de travail secondaire et ne sont visibles dans aucun autre espace de travail.
+
+    Vous pouvez ajouter jusqu’à 100 champs locaux à un type d’enregistrement dans l’espace de travail secondaire.
+
+    Une vue partagée depuis l&#39;espace de travail secondaire ne sera accessible dans aucun autre espace de travail si elle contient des champs créés dans ces espaces de travail.
+
+    Seuls les champs créés dans l’espace de travail principal sont visibles dans les autres espaces de travail.
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 
