@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
-ht-degree: 37%
+source-wordcount: '6105'
+ht-degree: 34%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=fr ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ Les champs de texte d’une seule ligne capturent des informations alphanumériq
    * **Nom** : nom du champ, tel qu&#39;il apparaîtra dans un tableau ou dans la page Détails de l&#39;enregistrement. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Description** : informations complémentaires sur le champ. La description d&#39;un champ s&#39;affiche lorsque vous pointez sur l&#39;en-tête de colonne du champ dans un tableau ou lorsque vous cliquez sur l&#39;icône d&#39;informations située à côté du nom du champ dans la page de détails de l&#39;enregistrement.
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**Rendre uniques les valeurs de ce champ pour tous les enregistrements** : activez ce paramètre si vous souhaitez que les valeurs de champ pour tous les enregistrements de ce type soient uniques. Par exemple, si ce champ stocke un identifiant de texte unique comme Code série, le code doit être unique pour chaque enregistrement. Si le champ est importé dans un espace d&#39;enregistrement secondaire d&#39;un type d&#39;enregistrement global, la restriction de champ s&#39;applique également dans l&#39;espace de travail secondaire. Toutefois, les valeurs sont limitées uniquement aux enregistrements appartenant au même espace de travail. Lorsque vous créez ou modifiez des enregistrements, toutes les valeurs en double sont mises en surbrillance avec un avertissement. L’avertissement s’applique à tous les enregistrements, quelle que soit la manière dont vous les créez ou les modifiez (manuellement, par le biais de leur importation, à l’aide du formulaire de demande ou du serveur MCP Workfront). </span>
+
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 1. Cliquez sur **Créer**.
 
    Le nouveau champ à une seule ligne est ajouté sous la forme d’une colonne au type d’enregistrement et ses valeurs peuvent être associées aux enregistrements.
@@ -369,6 +369,7 @@ Les champs de paragraphe capturent des informations alphanumériques supplément
 1. Ajoutez les informations suivantes dans l’onglet **Nouveau champ** :
    * **Nom** : nom du champ, tel qu&#39;il apparaîtra dans un tableau ou dans la page Détails de l&#39;enregistrement. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Description** : informations complémentaires sur le champ. La description d&#39;un champ s&#39;affiche lorsque vous pointez sur la colonne du champ dans un tableau ou lorsque vous cliquez sur l&#39;icône d&#39;informations située à côté du nom du champ dans la page de détails de l&#39;enregistrement.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 1. Cliquez sur **Créer**.
 
    Le nouveau champ de paragraphe est ajouté sous la forme d’une colonne au type d’enregistrement et ses valeurs peuvent être associées aux enregistrements.
@@ -425,6 +426,7 @@ Vous pouvez utiliser un champ à sélection multiple pour capturer des informati
    > ![Afficher le bouton bascule des valeurs](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facultatif) Utilisez les valeurs de choix dans vos appels API et autres intégrations.
+1. Mettez à jour le champ **Accès au champ** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 ### Sélection unique {#single-select}
 
@@ -475,6 +477,7 @@ Les champs à sélection unique capturent des informations supplémentaires dans
    > ![Afficher le bouton bascule des valeurs](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facultatif) Utilisez les valeurs de choix dans vos appels API et autres intégrations.
+1. Mettez à jour l’accès au champ **** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 ### Date {#date}
 
@@ -501,6 +504,7 @@ Vous pouvez utiliser un champ de date pour capturer des informations supplément
      * **24h** : par exemple : 18:00
      * **12h** : par exemple : 18h00
      * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : sélectionnez cette option si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
 
@@ -525,11 +529,12 @@ Les types de champ Nombre capturent les informations au format numérique.
 
    * **Nom** : nom du champ, tel qu&#39;il apparaîtra dans une table ou la page d&#39;enregistrement.
    * **Description** : informations complémentaires sur le champ. La description d&#39;un champ s&#39;affiche lorsque vous pointez sur la colonne du champ dans un tableau ou lorsque vous cliquez sur l&#39;icône d&#39;informations située à côté du nom du champ dans la page de détails de l&#39;enregistrement.
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**Rendre uniques les valeurs de ce champ pour tous les enregistrements** : activez ce paramètre si vous souhaitez que les valeurs de champ pour tous les enregistrements de ce type soient uniques. Par exemple, si ce champ stocke un identifiant de numéro unique comme Numéro de série, le numéro doit être unique pour chaque enregistrement. Si le champ est importé dans un espace d&#39;enregistrement secondaire d&#39;un type d&#39;enregistrement global, la restriction de champ s&#39;applique également dans l&#39;espace de travail secondaire. Toutefois, les valeurs sont limitées uniquement aux enregistrements appartenant au même espace de travail. Lorsque vous créez ou modifiez des enregistrements, toutes les valeurs en double sont mises en surbrillance avec un avertissement. L’avertissement s’applique à tous les enregistrements, quelle que soit la manière dont vous les créez ou les modifiez (manuellement, par le biais de leur importation, à l’aide du formulaire de demande ou du serveur MCP Workfront). </span>
+
    * **Précision** : nombre de décimales que vous souhaitez enregistrer pour le champ. Vous pouvez afficher jusqu’à 6 décimales.
    * **Autoriser les nombres négatifs** : sélectionnez cette option si vous souhaitez autoriser les nombres négatifs dans ce champ. Cette option n’est pas sélectionnée par défaut.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
    >[!NOTE]
    >
@@ -569,6 +574,7 @@ Les types de champ en pourcentage capturent les informations au format numériqu
      * **Nombre** : la valeur de pourcentage s&#39;affiche sous la forme d&#39;un nombre suivi du signe de pourcentage.
      * **Barre** : la valeur de pourcentage s’affiche sous forme de barre en regard du nombre de pourcentage. La couleur de remplissage de la barre indique la valeur de pourcentage. Il s’agit de la sélection par défaut.
      * **Cercle** : la valeur de pourcentage s&#39;affiche comme le contour d&#39;un cercle à côté du nombre en pourcentage. La couleur de remplissage du contour du cercle indique la valeur de pourcentage.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
    >[!NOTE]
    >
@@ -600,6 +606,7 @@ Les types de champ de devise capturent les informations dans un format numériqu
    * **Devise** : type de devise à afficher dans ce champ. Il s’agit d’une liste de devises selon l’Organisation internationale de normalisation (ISO).
    * **Précision** : nombre de décimales que vous souhaitez enregistrer pour le champ. Vous pouvez afficher jusqu’à 6 décimales.
    * **Autoriser les nombres négatifs** : sélectionnez cette option si vous souhaitez autoriser les valeurs de devise négatives dans ce champ. Cette option n’est pas sélectionnée par défaut.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ Vous pouvez utiliser le type de champ Case à cocher pour ajouter une seule opti
 1. Ajoutez les informations suivantes dans l’onglet **Nouveau champ** :
    * **Nom** : nom du champ, tel qu&#39;il apparaîtra dans une table ou la page d&#39;enregistrement. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Description** : informations complémentaires sur le champ. La description d&#39;un champ s&#39;affiche lorsque vous pointez sur la colonne du champ dans un tableau ou lorsque vous cliquez sur l&#39;icône d&#39;informations située à côté du nom du champ dans la page de détails de l&#39;enregistrement.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 1. Cliquez sur **Créer**.
 
    Le nouveau champ de case à cocher est ajouté sous la forme d’une colonne au type d’enregistrement et ses valeurs peuvent être associées aux enregistrements.
@@ -639,6 +647,7 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
    * **Nom** : saisissez le nom du nouveau champ.
    * **Description** : ajoutez des informations sur le nouveau champ. La description d&#39;un champ s&#39;affiche lorsque vous pointez sur la colonne du champ dans un tableau ou lorsque vous cliquez sur l&#39;icône d&#39;informations située à côté du nom du champ dans la page de détails de l&#39;enregistrement.
    * **Formule** : commencez à saisir au moins un caractère pour accéder à une expression, puis sélectionnez-la lorsqu’elle s’affiche dans la liste.
+   * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur l’expression sélectionnée pour afficher la définition et afficher sa mise en forme.
 
@@ -663,7 +672,7 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
    >
    >* Vous pouvez référencer un champ contenant jusqu’à 4 champs (et objets) différents du type d’enregistrement actuel. Par exemple, si vous créez un champ de formule pour un type d’enregistrement Activité (1) et que l’Activité est connectée au type d’enregistrement Campagne (2) qui est connecté à un projet Workfront (3), vous pouvez référencer le champ Budget du projet (4) dans la formule que vous créez pour le type d’enregistrement Activité.
    >
-   >![Exemple de formule de budget de projet quatre champs supprimés &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemple de formule de budget de projet quatre champs supprimés ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facultatif) Cliquez sur **Agrandir** pour ouvrir la zone Formule dans une zone plus grande.
@@ -733,6 +742,8 @@ Vous pouvez utiliser le type de champ Personnes pour ajouter un utilisateur à u
    >[!TIP]
    >
    >La désactivation des utilisateurs sélectionnés comme utilisateurs par défaut dans ce paramètre conserve les noms des utilisateurs par défaut. Cela ne supprime pas l’utilisateur désactivé de la valeur du champ et rien n’indique que l’utilisateur a été désactivé.
+
+1. Mettez à jour le champ **Accès au champ** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
 

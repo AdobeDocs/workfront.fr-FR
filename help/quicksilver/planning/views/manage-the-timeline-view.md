@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5111'
-ht-degree: 28%
+source-wordcount: '5209'
+ht-degree: 27%
 ---
 # Gérer la vue chronologique
 
@@ -39,7 +39,7 @@ ht-degree: 28%
 
 <span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 {{planning-important-intro}}
 
@@ -96,7 +96,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++ 
 
@@ -193,9 +193,9 @@ Pour gérer une vue chronologique :
 
    Les enregistrements associés au type d’enregistrement que vous avez sélectionné s’affichent sous forme de barres dans un journal et sont automatiquement triés par ordre chronologique de leur date de début, par défaut.
 
-   <span class="preview">Les 1 000 premiers enregistrements s’affichent par défaut. Des enregistrements supplémentaires continuent de s’afficher lorsque vous faites défiler la page, par lots de 1 000,</span>
+   <span class="preview">Les 1000 premiers enregistrements s&#39;affichent par défaut. Des enregistrements supplémentaires continuent de s&#39;afficher lorsque vous faites défiler la page, par lots de 1 000.</span>
 
-   <span class="preview">Le nombre total d’enregistrements s’affiche à gauche de la zone de recherche rapide, dans le coin supérieur droit du tableau.</span>
+   <span class="preview">Le nombre total d&#39;enregistrements s&#39;affiche à gauche de la zone de recherche rapide, dans le coin supérieur droit du tableau.</span>
 
    <!-- must check here to see if the timeline is not getting the same button at the bottom of the page that says "Load more" like the calendar view-->
 
@@ -209,7 +209,7 @@ Pour gérer une vue chronologique :
 
    * Si des écarts ou des chevauchements ont été détectés entre les dates des trimestres, vous pourriez recevoir une notification indiquant que des trimestres personnalisés peuvent maintenant être configurés et qu’ils doivent être modifiés.
 
-     ![Notification des trimestres personnalisés manquante ou lacune entre les trimestres](assets/custom-quarter-notification-missing-or-gaps.png)
+     ![Notification des trimestres personnalisés manquante ou absente entre les trimestres](assets/custom-quarter-notification-missing-or-gaps.png)
 
      >[!TIP]
      >
@@ -217,7 +217,7 @@ Pour gérer une vue chronologique :
 
    * Si des trimestres ont été partiellement configurés et qu&#39;il manque certains mois de la même année, vous pouvez recevoir une notification lorsque vous faites défiler l&#39;écran pour afficher les trimestres manquants. Cela signifie que le reste de l&#39;année doit être configuré avec les trimestres manquants.
 
-   ![Message d’origine des trimestres personnalisés manquant dans la vue chronologique](assets/missing-custom-quarters-original-message-on-timeline-view.png)
+   ![Message d&#39;origine des trimestres personnalisés manquant dans la vue chronologique](assets/missing-custom-quarters-original-message-on-timeline-view.png)
 
    Les messages d’avertissement relatifs aux trimestres personnalisés s’affichent une fois par utilisateur.
 
@@ -225,42 +225,42 @@ Pour gérer une vue chronologique :
    >
    >Si le trimestre personnalisé n’est pas correctement enregistré, la vue chronologique affiche les trimestres classiques.
    >Après avoir configuré les trimestres personnalisés dans la zone Configuration , la vue chronologique affiche les trimestres personnalisés au lieu des trimestres classiques.
-   >Pour plus d’informations, voir [Activer les trimestres et les semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+   >Pour plus d&#39;informations, voir [Activer les trimestres et semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
 
-1. (Conditionnel) Si vous êtes un administrateur Workfront, cliquez sur **Accéder à la configuration** pour configurer vos trimestres. Si ce n’est pas le cas, cliquez sur **OK** et demandez à votre administrateur Workfront de configurer les trimestres personnalisés.
+1. (Sous condition) Si vous êtes un administrateur Workfront, cliquez sur **Accéder à la configuration** pour configurer vos trimestres. Dans le cas contraire, cliquez sur **OK** et demandez à votre administrateur Workfront de configurer les trimestres personnalisés.
 
    >[!TIP]
    >
    >Le bouton Accéder à la configuration s’affiche uniquement pour l’administrateur Workfront.
 
-1. (Facultatif et conditionnel) Lorsque le nom d’enregistrement est tronqué, passez la souris sur une barre d’enregistrement pour afficher le nom complet de l’enregistrement et des informations supplémentaires. Pour plus d’informations sur la configuration de la troncature de la barre d’enregistrement dans la chronologie, consultez la section [Modifier les paramètres d’affichage de la chronologie](#edit-the-timeline-view-settings) dans cet article.
+1. (Facultatif et conditionnel) Lorsque le nom d’enregistrement est tronqué, passez la souris sur une barre d’enregistrement pour afficher le nom complet de l’enregistrement et des informations supplémentaires. Pour plus d’informations sur la configuration de la troncature de la barre d’enregistrement dans la chronologie, consultez la section [Modifier les paramètres de la chronologie](#edit-the-timeline-view-settings) dans cet article.
 
 1. Effectuez l’une des opérations suivantes pour naviguer dans la chronologie :
 
    * Cliquez sur les icônes gauche et droite dans le coin supérieur gauche ou utilisez le défilement horizontal pour vous déplacer vers l’arrière et l’avant dans le montage. L’actualisation de la page conserve la période sélectionnée.
-   * Cliquez sur **Aujourd’hui** dans le coin supérieur droit pour centrer la chronologie sur la date d’aujourd’hui.
-   * Sélectionnez l’une des options suivantes dans le menu déroulant Période pour mettre à jour les incréments de temps et mettre à jour la vue :
+   * Cliquez sur **Aujourd&#39;hui** dans le coin supérieur droit pour centrer la chronologie sur la date d&#39;aujourd&#39;hui.
+   * Select l’une des options suivantes du menu déroulant intervalle pour mettre à jour les incréments de temps et mettre à jour la vue :
 
      * **Année** : affiche les trimestres et les mois avec l’indication de l’année.
-     * **Trimestre** : affiche les mois et les semaines avec l’indication du trimestre.
+     * **Trimestre** : affiche les mois et les semaines avec l&#39;indication du trimestre.
      * **Mois** : affiche les semaines et les jours.
 
      La vue chronologique affiche par défaut les semaines personnalisées selon les trimestres classiques. Si votre administrateur Workfront active Trimestres personnalisés et Semaines personnalisées dans la zone Configuration , la vue chronologique affiche les trimestres et semaines personnalisés en modes Trimestre et Mois .
 
-     Pour plus d’informations, voir [Activer les trimestres et les semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+     Pour plus d&#39;informations, voir [Activer les trimestres et semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
 
 
 
 1. (Facultatif) Cliquez sur **Basculer vers la vue compacte** pour afficher les enregistrements dont les dates ne se coupent pas sur la même ligne. <!--check to see if they updated the name of the setting here-->
-1. (Conditionnel) Si vous avez modifié votre mode en **Compact**, cliquez sur **Passer à la vue Standard** pour afficher les enregistrements sur des lignes distinctes. L’option **Standard** est la valeur par défaut.  <!--check to see if they updated the name of the setting here-->
+1. (Conditionnel) Si vous avez modifié votre mode en **Compact**, cliquez sur **Passer à la vue Standard** pour afficher les enregistrements sur des lignes distinctes. L&#39;option **Standard** est la valeur par défaut.  <!--check to see if they updated the name of the setting here-->
 
 1. Procédez comme suit pour trouver rapidement les enregistrements correspondant à un mot-clé :
 
-   1. Cliquez sur l’icône **Rechercher** ![Icône Rechercher](assets/search-icon.png) et commencez à saisir un mot-clé associé à n’importe quel champ d’un enregistrement qui s’affiche à l’écran.
+   1. Cliquez sur l’icône **Rechercher** ![Icône Rechercher](assets/search-icon.png) et commencez à saisir un mot-clé associé à un champ d’un enregistrement qui s’affiche à l’écran.
 
       Le nombre de correspondances correctes s’affiche à côté de l’élément de la recherche et l’enregistrement correspondant est surligné.
 
-      <span class="preview"> Le nombre total d’enregistrements affichés à gauche de la zone de recherche est remplacé par le nombre d’enregistrements trouvés dans la recherche. </span>
+      <span class="preview">Le nombre total d&#39;enregistrements affichés à gauche de la zone de recherche est remplacé par le nombre d&#39;enregistrements trouvés dans la recherche. </span>
 
       ![Zone de recherche et vue chronologique des résultats](assets/search-box-and-results-timeline-view.png)
 
@@ -270,17 +270,17 @@ Pour gérer une vue chronologique :
 
       >[!TIP]
       >
-      ><span class="preview">La recherche rapide fonctionne pour tous les enregistrements, et pas seulement pour ceux qui s’affichent actuellement sur la page. 1 000 enregistrements s’affichent par défaut. Cliquez sur **Charger plus** pour afficher davantage d’enregistrements trouvés dans la recherche rapide. </span>
+      ><span class="preview">La recherche rapide fonctionne pour tous les enregistrements, et pas seulement ceux qui s&#39;affichent actuellement sur la page. 1 000 enregistrements s’affichent par défaut. Cliquez sur **Charger plus** pour afficher davantage d’enregistrements trouvés dans la recherche rapide. </span>
 
    1. Appuyez sur la touche Entrée de votre clavier pour passer au champ suivant.
    1. (Facultatif) S’il y a plus d’une correspondance, cliquez sur les flèches haut et bas situées à droite du mot-clé de recherche pour accéder à l’ensemble des correspondances dans le tableau.
    1. Cliquez sur l’icône **x** dans le champ de recherche pour effacer le mot-clé de recherche.
 
-1. (Facultatif) Cliquez sur l’icône **Plein écran** ![Icône Ouvrir le plein écran](assets/open-full-screen-icon.png) pour ouvrir l’affichage en plein écran, puis sur l’icône **Quitter le plein écran** ![Icône Quitter le plein écran](assets/exit-full-screen-icon.png) ou sur la touche Échap du clavier pour quitter le plein écran.
+1. (Facultatif) Cliquez sur l’icône **Plein écran** ![Icône Ouvrir le plein écran](assets/open-full-screen-icon.png) pour ouvrir l’affichage en plein écran, puis sur l’icône **Quitter le plein écran** ![Icône Quitter le plein écran](assets/exit-full-screen-icon.png) ou utilisez la touche Échap du clavier pour quitter le plein écran.
 
-1. (Facultatif) Cliquez sur **Répartition** pour afficher les enregistrements connectés sur le journal.
+1. (Facultatif) Cliquez sur **Répartition** pour afficher les enregistrements connectés sur la chronologie.
 
-   Pour plus d’informations, reportez-vous à la section [Utilisation de la fonction Répartition pour afficher les enregistrements connectés en mode Chronologie](#break-down-connected-records-in-the-timeline-view) de cet article.
+   Pour plus d&#39;informations, consultez la section [Utilisation de la fonction Répartition pour afficher les enregistrements connectés en mode Chronologie](#break-down-connected-records-in-the-timeline-view) dans cet article.
 1. Pour créer des enregistrements dans la vue Chronologie ou modifier leurs dates, effectuez l’une des opérations suivantes :
 
    * Double-cliquez n’importe où sur la chronologie pour créer un enregistrement.
@@ -327,18 +327,18 @@ Tenez compte des points suivants lorsque vous utilisez des filtres dans la vue c
 
 * Vous pouvez filtrer par champs d’enregistrement connectés ou champs de recherche.
 * Vous pouvez filtrer par champs de recherche qui affichent plusieurs valeurs.
-* <span class>Vous pouvez filtrer les types d’enregistrements dans la vue Chronologie ou tout type d’enregistrement connecté qui fait partie de la structure de répartition dans la vue. </span>
+* <span class>Vous pouvez filtrer les types d&#39;enregistrements dans la vue Chronologie ou tout type d&#39;enregistrement connecté faisant partie de la structure de répartition dans la vue. </span>
 
 Pour ajouter un filtre à une vue chronologique :
 
 1. Créez une vue chronologique pour une page de type enregistrement, comme décrit dans l’article [Gérer les vues d’enregistrement](/help/quicksilver/planning/views/manage-record-views.md).
-1. Sélectionnez une vue chronologique, puis cliquez sur **Filtres** dans le coin supérieur gauche du tableau.
-1. <span class>(Conditionnel) Si vous avez ajouté une structure de répartition à la vue chronologique, développez le type d’enregistrement dans la première liste déroulante de la zone de filtre. Il s’agit du type d’enregistrement dont vous affichez la vue chronologique. </span>
+1. Select une vue chronologique, puis cliquez sur **Filtres** dans le coin supérieur gauche du tableau.
+1. <span class>(Conditionnel)Si vous avez ajouté une structure de répartition à la vue chronologique, développez le type d’enregistrement dans la première liste déroulante de la zone de filtre. Il s’agit du type d’enregistrement dont vous affichez la vue chronologique. </span>
 1. Cliquez sur **Ajouter une condition** et ajoutez les informations suivantes :
 
-   * **Sélectionnez un champ** pour rechercher un champ et le sélectionner dans la liste.
+   * **Select un champ** pour rechercher un champ et le sélectionner dans la liste.
 
-   * **Sélectionnez une option** (ou un modificateur de filtre) pour définir le type de condition auquel le champ doit répondre.
+   * **Select une option** (ou un modificateur de filtre) pour définir le type de condition auquel le champ doit répondre.
 
      Le tableau ci-dessous présente les modificateurs disponibles pour chaque type de champ.
 
@@ -406,7 +406,7 @@ Pour ajouter un filtre à une vue chronologique :
 
    * Choisissez une valeur pour le champ sélectionné.
 
-   ![Affichage du tableau de l’interface utilisateur des filtres](assets/filter-ui-table-view.png)
+   ![Vue du tableau de l’interface utilisateur du filtre](assets/filter-ui-table-view.png)
 
    Il n’y a pas de limite au nombre de conditions de filtrage que vous pouvez ajouter.
 
@@ -414,7 +414,7 @@ Pour ajouter un filtre à une vue chronologique :
 1. Cliquez sur les opérateurs ci-dessous à gauche pour indiquer comment les conditions de filtrage sont liées et doivent être appliquées :
 
    * **AND** : toutes les conditions spécifiées doivent être remplies.
-   * **OR** : l’une des conditions spécifiées doit être remplie.
+   * **OR** : l&#39;une des conditions spécifiées doit être remplie.
      Il s’agit de l’option par défaut.
 
 1. (Facultatif) Ajoutez des regroupements de filtres supplémentaires et joignez-les par des opérateurs **AND** ou **OR**.
@@ -427,10 +427,10 @@ Pour ajouter un filtre à une vue chronologique :
 
    Répétez l’opération pour chaque type d’enregistrement de la répartition.
 
-   ![Filtre à plusieurs niveaux avec répartition pour la vue Chronologie](assets/multi-tiered-filters-with-breakdown-for-timeline-view.png)
+   ![Filtre à plusieurs niveaux avec répartition pour la vue chronologique](assets/multi-tiered-filters-with-breakdown-for-timeline-view.png)
 
    Vous pouvez filtrer les types d’enregistrements de répartition uniquement à partir de la vue chronologique.
-1. (Facultatif) Cliquez sur **Filtres** ou n’importe où sur la page pour fermer la zone des filtres. <!--right now you cannot "clear all" for filters, but this might come later-->
+1. (Facultatif) Cliquez sur **Filtres** ou n’importe où ailleurs sur la page pour fermer la zone des filtres. <!--right now you cannot "clear all" for filters, but this might come later-->
 
 
 ### Ajouter un regroupement
@@ -462,17 +462,17 @@ Pour ajouter un regroupement dans la vue chronologique :
 
    ![Regroupement de la vue chronologique de l’interface utilisateur avec des champs liés](assets/grouping-ui-timeline-view-with-linked-fields.png)
 
-1. Cliquez sur l&#39;un des champs suggérés ou cliquez sur **Choisir un autre champ** et recherchez un autre champ, puis cliquez dessus lorsqu&#39;il s&#39;affiche dans la liste.
+1. Cliquez sur l&#39;un des champs suggérés ou sur **Choisissez un autre champ** et recherchez un autre champ, puis cliquez dessus lorsqu&#39;il s&#39;affiche dans la liste.
 
    Le regroupement est appliqué automatiquement à la chronologie et les enregistrements s’affichent à l’intérieur de la zone de regroupement.
-1. (Facultatif) Cliquez sur **Ajouter une condition** pour ajouter jusqu’à trois champs pour effectuer un regroupement.
+1. (Facultatif) Cliquez sur **Ajouter une condition** pour ajouter jusqu&#39;à trois champs à regrouper.
 1. (Facultatif et conditionnel) Selon le type de champ que vous avez sélectionné pour le regroupement, sélectionnez l’une des options de tri suivantes pour trier les regroupements par ordre croissant ou décroissant :
 
-   * **A -> Z** ou **Z -> A** pour les champs sélectionnés, les champs de texte, les champs de paragraphe, les enregistrements ou objets connectés, les champs de personne
+   * **A -> Z** ou **Z -> A** pour les champs Select, les champs Texte, les champs Paragraphe, les enregistrements ou objets connectés, les champs Personnes
    * **0 -> 9** ou **9 -> 0** pour les champs Nombre, Devise ou Pourcentage.
    * **au plus tôt -> au plus tard** ou **au plus tard -> au plus tôt** pour les champs de date
 
-   Les regroupements dans la vue Chronologie sont triés en conséquence. Les enregistrements à l’intérieur des regroupements sont triés dans l’ordre de leur **Date de début** qui est le tri par défaut.
+   Les regroupements dans la vue Chronologie sont triés en conséquence. Les enregistrements à l&#39;intérieur des regroupements sont triés dans l&#39;ordre de leur **Date de début** qui est le tri par défaut.
 
 1. (Facultatif) Répétez les étapes ci-dessus pour ajouter jusqu’à 3 regroupements.
 
@@ -480,16 +480,16 @@ Pour ajouter un regroupement dans la vue chronologique :
 
    ![Regroupement appliqué dans une vue Chronologie](assets/grouping-applied-in-timeline-view.png)
 
-1. Dans la zone **Regrouper les enregistrements par**, effectuez un glisser-déposer des regroupements dans l’ordre approprié.
+1. Dans la zone **Regrouper les enregistrements par**, faites glisser et déposez les regroupements dans l&#39;ordre approprié.
 
 1. Dans la zone **Disposition** de la zone **Regrouper les enregistrements par**, sélectionnez l’une des options suivantes :
 
-   * **Empilés** : les regroupements s’affichent sans colonne de gauche figée et s’adaptent à la largeur des chronologies de leurs éléments.
+   * **Empilés** : les regroupements s&#39;affichent sans colonne de gauche figée et s&#39;adaptent à la largeur de la chronologie de leurs éléments.
 
-     ![Regroupement empilé dans la vue Chronologie](assets/stacked-grouping-in-timeline-view.png)
+     ![Regroupement empilé en mode Chronologie](assets/stacked-grouping-in-timeline-view.png)
    * **Couloir** : les regroupements s’affichent avec un panneau de gauche figé qui répertorie les éléments regroupés et les regroupements s’adaptent à la largeur de la vue chronologique.
 
-     ![Groupement couloir dans la vue Chronologie](assets/swimlane-grouping-in-timeline-view.png)
+     ![Groupement Swimlane en mode Chronologie](assets/swimlane-grouping-in-timeline-view.png)
 
    Les regroupements sont appliqués immédiatement.
 
@@ -503,7 +503,7 @@ Pour ajouter un regroupement dans la vue chronologique :
     500 records display by default. There might be more records that belong to the groupings visible on the screen that are not uploaded. Click **Load more** to load all records. 
     </div>
     -->
-1. (Facultatif) Cliquez sur l’icône **Regroupement** ![icône de regroupement](assets/grouping-icon.png) de la barre d’outils pour ouvrir la boîte de dialogue **Regrouper les enregistrements par**, puis cliquez sur **Tout développer** pour développer tous les regroupements ou **Tout réduire** pour réduire tous les regroupements et réduire manuellement uniquement ceux dont vous avez besoin.
+1. (Facultatif) Cliquez sur l’icône **Regroupement** ![icône de regroupement](assets/grouping-icon.png) dans la barre d’outils pour ouvrir la zone **Regrouper les enregistrements par**, puis cliquez sur **Développer tout** pour développer tous les regroupements ou sur **Réduire tout** pour réduire tous les regroupements et réduire manuellement uniquement ceux dont vous avez besoin.
 1. (Facultatif et conditionnel) Dans l’affichage couloir, faites glisser et déposez le séparateur de panneau de gauche pour ajuster sa largeur. La largeur de panneau de chaque utilisateur est enregistrée entre les sessions, avec une largeur par défaut pour les nouveaux utilisateurs.
 1. (Facultatif) Pour les noms de regroupement longs, passez la souris sur la ligne d’un regroupement pour afficher le nom complet du regroupement dans une info-bulle.
 
@@ -521,9 +521,9 @@ Pour ajouter un regroupement dans la vue chronologique :
    >Lorsque vous faites glisser des enregistrements d&#39;un regroupement à un autre, les champs sélectionnés dans le regroupement mettent automatiquement à jour les valeurs des enregistrements déplacés.
 1. (Facultatif) Cliquez sur **Paramètres**, puis sur **Couleur** pour attribuer des couleurs aux regroupements. Pour plus d’informations, consultez la section [Modifier les paramètres de la vue chronologique](#edit-the-timeline-view-settings) dans cet article.
 
-1. <span class="preview">(Facultatif) Dans la disposition **Couloir** ou **Empilé**, saisissez un regroupement dans la vue chronologique et déposez-le dans une autre position.</span>
+1. <span class="preview">(Facultatif) Dans la disposition **Couloir de navigation** ou **Empilé**, saisissez un regroupement dans la vue chronologique et déposez-le dans une autre position.</span>
 
-   <span class="preview">Cela modifie l’ordre de regroupement et le tri du regroupement en **Personnalisé**. Pour plus d’informations, voir la section [Ajouter un tri](#add-sort) dans cet article.</span>
+   <span class="preview">L&#39;ordre de regroupement est modifié et le tri du regroupement passe à **Personnalisé**. Pour plus d’informations, voir la section [Ajouter un tri](#add-sort) dans cet article.</span>
 
 ### Ajouter un tri
 
@@ -547,15 +547,15 @@ Pour ajouter un tri en mode Chronologie :
 
    La boîte de tri s’ouvre.
 
-   ![Tri dans la chronologie avec tri par regroupement](assets/sort-in-timeline.png)
+   ![Tri dans la chronologie avec tri par groupement](assets/sort-in-timeline.png)
 1. Dans le menu déroulant, sélectionnez **Trier les enregistrements**, puis cliquez sur un champ répertorié dans la liste **Commencer par un champ suggéré** ou cliquez sur **Choisir un autre champ**, puis recherchez un champ et cliquez dessus lorsqu&#39;il s&#39;affiche dans la liste.
-1. Sélectionnez le sens dans lequel le tri des enregistrements doit être appliqué (alphabétique, descendant inverse, etc.).
+1. Select le sens dans lequel le tri des enregistrements doit être effectué (ordre alphabétique, descendant inverse, etc.).
 
    Par exemple, le tri d’un champ de texte peut être A -> Z ou Z -> A.
 
    >[!TIP]
    >
-   ><span class="preview">Si la vue chronologique comporte des regroupements et que vous avez réorganisé manuellement l’ordre des regroupements, le sens du tri s’affiche comme **Personnalisé**. </span>
+   ><span class="preview">Si la vue chronologique comporte des regroupements et que vous avez réorganisé manuellement leur ordre, le sens du tri s&#39;affiche comme **Personnalisé**. </span>
 
    Le sens d’application d’un tri dépend du format du champ que vous avez sélectionné.
 1. (Facultatif) Cliquez sur **Ajouter une condition** pour ajouter jusqu’à 10 conditions.
@@ -564,8 +564,8 @@ Pour ajouter un tri en mode Chronologie :
 
    >[!TIP]
    >
-   >Si aucun regroupement n’est appliqué à la vue de la chronologie, l’option **Trier les regroupements** n’est pas disponible.
-1. (Facultatif) Sélectionnez la direction dans laquelle le tri des regroupements doit être appliqué (alphabétique, descendant inverse, etc.). Le sens d’application d’un tri dépend du format du champ que vous avez sélectionné.
+   >Si aucun regroupement n&#39;est appliqué à la vue chronologique, l&#39;option **Trier les regroupements** n&#39;est pas disponible.
+1. (Facultatif) Select la direction dans laquelle le tri des regroupements doit être effectué (par ordre alphabétique, descendant inverse, etc.). Le sens d’application d’un tri dépend du format du champ que vous avez sélectionné.
 1. (Conditionnel) Cliquez sur **Réinitialiser tout** pour réinitialiser le sens du tri, si vous l’avez modifié à partir de la valeur par défaut.
 1. Pour réorganiser l&#39;ordre de tri des champs, cliquez sur **Regroupement** dans la barre d&#39;outils et réorganisez les regroupements. L’ordre des champs de tri change également.
 1. (Facultatif) Pour supprimer le tri par regroupements, supprimez les regroupements de la vue chronologique.
@@ -591,15 +591,15 @@ Mettez à jour les paramètres de la vue chronologique pour indiquer le type d�
 
 1. (Conditionnel et facultatif) Si vous êtes un administrateur Workfront, cliquez sur **Accéder à la configuration** dans la zone **Utiliser des trimestres personnalisés** pour accéder à la zone Configuration et configurer des trimestres personnalisés. Après avoir configuré les trimestres personnalisés, vous pouvez les afficher dans la vue chronologique au lieu des trimestres classiques. Si vous n’êtes pas administrateur Workfront, vous pouvez demander à un administrateur d’activer les trimestres personnalisés pour votre organisation.
 
-   Pour plus d’informations, voir [Activer les trimestres et les semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+   Pour plus d&#39;informations, voir [Activer les trimestres et semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
 
-   ![Utiliser l’avertissement des trimestres personnalisés dans les paramètres de la vue chronologique](assets/use-custom-quarters-warning-inside-timelive-view-settings.png)
+   ![Utiliser l&#39;avertissement de trimestres personnalisés dans les paramètres de la vue chronologique](assets/use-custom-quarters-warning-inside-timelive-view-settings.png)
 
    >[!TIP]
    >
    >Le bouton Accéder à la configuration s’affiche uniquement pour l’administrateur Workfront.
 
-1. Cliquez sur **Style de barre** dans le panneau de gauche pour indiquer les informations à afficher sur les barres d’enregistrement.
+1. Cliquez sur **Style de barre** dans le panneau de gauche pour indiquer les informations que vous souhaitez afficher sur les barres d’enregistrement.
 
    Vous pouvez définir le style de barre de l&#39;enregistrement principal ainsi que des enregistrements connectés, lors de l&#39;utilisation de l&#39;option Répartition dans la vue Standard.
 
@@ -612,7 +612,7 @@ Mettez à jour les paramètres de la vue chronologique pour indiquer le type d�
    >
    >    Vous devez d’abord ajouter les miniatures dans la vue de tableau, avant de pouvoir les afficher dans la vue chronologique. Pour plus d’informations, voir [Ajouter une miniature à un enregistrement](/help/quicksilver/planning/records/add-thumbnails-to-records.md).
 
-1. Cliquez sur **Ajouter un champ**, puis dans la zone **Rechercher des champs**, et cliquez sur le champ à ajouter.
+1. Cliquez sur **Ajouter un champ**, puis dans la zone **Rechercher des champs**, cliquez sur le champ à ajouter.
 
    >[!TIP]
    >
@@ -624,11 +624,11 @@ Mettez à jour les paramètres de la vue chronologique pour indiquer le type d�
 
    Un aperçu de l’aspect des barres sur la chronologie s’affiche à droite.
 
-   ![Enregistrement des paramètres de chronologie du panneau des détails avec aperçu](assets/record-details-panel-timeline-settings-with-preview.png)
+   ![Enregistrer les paramètres de chronologie du panneau des détails avec l&#39;aperçu](assets/record-details-panel-timeline-settings-with-preview.png)
 
-1. (Facultatif et conditionnel) Si vous affichez la frise chronologique en mode Standard, sélectionnez le paramètre **Tronquer les détails de la barre**. Lorsque cette option est sélectionnée, les informations des barres d’enregistrement sont tronquées et ne s’affichent entièrement que lorsque vous pointez sur les barres. Ce paramètre est désélectionné par défaut et les informations d’enregistrement sont entièrement affichées sur les barres.
+1. (Facultatif et conditionnel) Si vous affichez la chronologie en mode Standard, sélectionnez le paramètre **Tronquer les détails de la barre**. Lorsque cette option est sélectionnée, les informations des barres d’enregistrement sont tronquées et ne s’affichent entièrement que lorsque vous pointez sur les barres. Ce paramètre est désélectionné par défaut et les informations d’enregistrement sont entièrement affichées sur les barres.
 
-   ![Paramètre Tronquer activé dans la zone des paramètres de la chronologie mise en surbrillance](assets/truncate-setting-enabled-on-timeline-settings-highlighted.png)
+   ![Paramètre Tronquer activé dans la zone des paramètres de la chronologie mis en surbrillance](assets/truncate-setting-enabled-on-timeline-settings-highlighted.png)
 
    >[!TIP]
    >
@@ -644,7 +644,7 @@ Mettez à jour les paramètres de la vue chronologique pour indiquer le type d�
 1. (Le cas échéant et facultatif) Si vous avez ajouté un regroupement à la vue chronologique, sélectionnez l’une des options suivantes pour définir une couleur pour le regroupement dans la section **Définir la couleur du regroupement** :
 
    * **Par défaut (gris)** : la couleur des regroupements est le gris. Il s’agit de la valeur par défaut.
-   * **Valeurs de champ** : la couleur des regroupements correspond à celle du champ que vous regroupez.
+   * **Valeurs de champ** : la couleur des regroupements correspond à la couleur du champ selon lequel vous effectuez le regroupement.
 
    >[!NOTE]
    >
@@ -676,7 +676,23 @@ Mettez à jour les paramètres de la vue chronologique pour indiquer le type d�
 
    Si vous n’avez pas de champ avec des options codées par couleur pour le type d’enregistrement sélectionné, cette option est grisée.
 
-1. (Facultatif) Si vous utilisez l’option **Répartition**, répétez les étapes commençant par l’étape 4 pour chaque enregistrement connecté affiché dans le journal.
+1. (Facultatif) Si vous utilisez l’option **Répartition**, répétez les étapes en commençant par l’étape 4 pour chaque enregistrement connecté affiché dans le journal.
+
+1. <span class="preview">Cliquez sur **Vacances et événements**. Si votre administrateur Workfront a ajouté des calendriers de vacances et d&#39;événements à votre système, sélectionnez ceux que vous souhaitez voir dans votre chronologie.</span>
+
+1. <span class="preview">Choisissez parmi les options suivantes :</span>
+
+   * <span class="preview">Select **Événements personnalisés** pour afficher les événements</span>
+   * <span class="preview">Select un calendrier sous **Jours fériés** pour afficher les jours fériés de ce pays</span>
+
+   <span class="preview">Les deux options sont sélectionnées par défaut, si elles sont disponibles.</span>
+
+1. <span class="preview">(Conditionnel et facultatif) Si vous êtes un administrateur système, cliquez sur l&#39;une des options suivantes pour accéder à la zone Configuration et configurer des événements ou des calendriers de vacances :</span>
+
+   * <span class="preview">**Modifier les calendriers d&#39;événements**</span>
+   * <span class="preview">**Modifier les calendriers des jours fériés**</span>
+
+   Pour plus d&#39;informations, voir [Configurer des trimestres personnalisés pour Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 
 1. Cliquer sur **Enregistrer**.
 
@@ -708,22 +724,22 @@ Tenez compte des points suivants lors de la répartition de la chronologie des e
 Pour plus d’informations, consultez la section [Connecter des types d’enregistrements](/help/quicksilver/planning/architecture/connect-record-types.md).
 * Vous pouvez uniquement afficher les types d’enregistrements associés à au moins deux champs de date.
 * Les champs de date des types d’enregistrement que vous souhaitez afficher dans la vue chronologique doivent être visibles dans la vue Tableau du type d’enregistrement sélectionné, sous la forme de champs de recherche.
-* Les dates de début et de fin des types d’enregistrements que vous souhaitez afficher dans la vue chronologique doivent être dans l’ordre chronologique. Par exemple, si un enregistrement a une date de Début fixée au 31 janvier et une date de Fin fixée au 1er janvier, il ne s&#39;affiche pas dans la vue chronologique. Pour plus d’informations, consultez la section [Gérer une vue chronologique](#manage-a-timeline-view) de cet article.
+* Les dates de début et de fin des types d’enregistrements que vous souhaitez afficher dans la vue chronologique doivent être dans l’ordre chronologique. Par exemple, si un enregistrement a une date de Début fixée au 31 janvier et une date de Fin fixée au 1er janvier, il ne s&#39;affiche pas dans la vue chronologique. Pour plus d&#39;informations, consultez la section [Gérer une vue chronologique](#manage-a-timeline-view) de cet article.
 * Vous pouvez inclure une limite de 5 types d’enregistrements dans la répartition d’un enregistrement.
 
 #### Répartir les enregistrements connectés
 
 1. Créez une vue chronologique pour un type d’enregistrement, comme décrit dans l’article [Gérer les vues d’enregistrement](/help/quicksilver/planning/views/manage-record-views.md).
-1. En mode **Standard** ou **Compact**, cliquez sur **Répartition** dans le coin supérieur droit de la vue chronologique.
-1. Développez la zone **Sélectionner un type d’enregistrement lié** et sélectionnez un type d’enregistrement connecté. <!--add a new screen shot - submitted a bug to remove the "the"-->
+1. Dans les modes **Standard** ou **Compact**, cliquez sur **Répartition** dans le coin supérieur droit de la vue chronologique.
+1. Développez la zone **Select un type d’enregistrement lié** et sélectionnez un type d’enregistrement connecté. <!--add a new screen shot - submitted a bug to remove the "the"-->
 
-   ![Sélecteur de répartition et bouton en mode Chronologie](assets/breakdown-picker-and-button-on-timeline.png)
+   ![Sélecteur et bouton de répartition en mode Chronologie](assets/breakdown-picker-and-button-on-timeline.png)
 
    >[!TIP]
    >
-   >    Si vous n&#39;avez aucun enregistrement connecté ou si les enregistrements connectés n&#39;ont pas au moins deux champs de date, la zone **Sélectionner un type d&#39;enregistrement lié** n&#39;est pas disponible.
+   >    Si vous n&#39;avez aucun enregistrement connecté ou si les enregistrements connectés n&#39;ont pas au moins deux champs de date, la zone **Select a type d&#39;enregistrement lié** n&#39;est pas disponible.
 
-1. Choisissez un **Date de début** et un **Champ de date de fin**.
+1. Choisissez une **date de début** et un **champ de date de fin**.
 
    >[!TIP]
    >
@@ -742,11 +758,11 @@ Pour plus d’informations, consultez la section [Connecter des types d’enregi
    >
    >Les produits et programmes doivent être connectés aux campagnes pour s’afficher en tant que choix pour l’option de répartition et vous pouvez les ajouter à la répartition dans n’importe quel ordre.
 
-1. (Conditionnel) Si vous affichez la frise chronologique en mode Compact, cliquez sur **Basculer**. La répartition n’est pas visible en mode **Compact**.
+1. (Conditionnel) Si vous affichez la chronologie en mode Compact, cliquez sur **Basculer la vue**. La répartition n&#39;est pas visible en mode **Compact**.
 
    >[!TIP]
    >
-   >Sélectionnez **Ne plus afficher ce message** dans le **Passer à la vue standard ?** , avant de changer de vue.
+   >Select **Ne plus afficher ce message** dans le **Passer à la vue Standard ?** , avant de changer de vue.
    >
    >Cette préférence est mémorisée uniquement pour le navigateur actuel. Si vous changez de navigateur ou d&#39;ordinateur, vous devrez sélectionner à nouveau cette préférence.
    >

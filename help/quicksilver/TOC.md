@@ -3,9 +3,9 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '14779'
+source-wordcount: '14786'
 ht-degree: 90%
 ---
 # Guide Workfront {#using}
@@ -2252,6 +2252,7 @@ ht-degree: 90%
     * [Vue d’ensemble des types d’enregistrements entre espaces de travail](planning/architecture/cross-workspace-record-types-overview.md)
     * [Configurer des fonctionnalités entre espaces de travail pour les types d’enregistrements](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Configurer des règles métier de type enregistrement](planning/architecture/configure-business-rules.md)
+    * [Configurer des trimestres personnalisés pour Adobe Workfront Planning](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Configurer la zone Paramètres d’un type d’enregistrement](planning/architecture/configure-record-type-settings.md)
     * [Ajouter des types d’enregistrements existants depuis un autre espace de travail](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Vue d’ensemble de la connexion des types d’enregistrements](planning/architecture/connect-record-types-overview.md)
@@ -2692,7 +2693,7 @@ ht-degree: 90%
     * [Configurer et utiliser les applications OAuth 2 personnalisées de votre organisation à l’aide du flux JWT](wf-api/api/oauth-app-jwt-flow.md)
     * [Configurer et utiliser les applications OAuth 2 personnalisées de votre organisation à l’aide du flux PKCE](wf-api/api/oauth-app-pkce-flow.md)
     * [Obsolescence d’API-Internal](wf-api/api/deprecation-api-internal.md)
-    * [Nouveautés de la version 22 de l’API](/help/quicksilver/wf-api/api/new-api-version-22.md)
+    * [Nouveautés de la version 22](/help/quicksilver/wf-api/api/new-api-version-22.md) de l’API
     * [Nouveautés de l’API version 21](/help/quicksilver/wf-api/api/new-api-version-21.md)
     * [Nouveautés de l’API version 20](/help/quicksilver/wf-api/api/new-api-version-20.md)
     * [Nouveautés de l’API version 19](wf-api/api/new-api-version-19.md)
