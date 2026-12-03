@@ -30,10 +30,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '309'
-ht-degree: 31%
+source-wordcount: '306'
+ht-degree: 27%
 ---
 # Dupliquer les vues d’enregistrement
 
@@ -98,7 +98,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -174,8 +174,8 @@ Old:
    La page de type d’enregistrement s’ouvre.
    Par défaut, tous les enregistrements du type sélectionné s&#39;affichent dans la vue de tableau.
 
-1. Cliquez sur l’icône de liste déroulante ![Icône de liste déroulante](assets/drop-down-icon.png) en regard du nom de la vue actuelle, survolez le nom d’une vue avec la souris, cliquez sur **Plus**, puis **Dupliquer**.
+1. Cliquez sur l’icône de liste déroulante ![Icône de liste déroulante](assets/drop-down-icon.png) en regard du nom de la vue actuelle, survolez le nom d’une vue avec la souris, cliquez sur **Plus**, puis sur **Dupliquer**.
 
-   ![Menu plus affiché avec des options](assets/more-menu-for-views-expanded-with-delete-option.png)
+   ![Menu supplémentaire affiché avec des options](assets/more-menu-for-views-expanded-with-delete-option.png)
 
-   La vue est dupliquée et le nom de la nouvelle vue suit le modèle suivant : `Original view's name (Copy)`. Le nouvel onglet de vue s’affiche à la fin de tous les onglets de vue.
+   La vue est dupliquée et le nom de la nouvelle vue suit le modèle suivant : `Original view's name (Copy)`. Le nouvel affichage s&#39;affiche dans la section <span class="preview">**Mes affichages**</span>.

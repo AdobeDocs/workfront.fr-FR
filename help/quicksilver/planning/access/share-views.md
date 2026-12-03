@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 14%
 ---
 # Partager des vues
@@ -259,7 +259,7 @@ Vous pouvez partager des vues que vous avez créées ou pour lesquelles vous dis
 
 1. Cliquer sur **Enregistrer**.
 
-   Les utilisateurs avec lesquels vous avez partagé la vue reçoivent à la fois une notification in-app et une notification par e-mail concernant leurs autorisations pour cette vue. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   Les utilisateurs avec lesquels vous avez partagé la vue reçoivent à la fois une notification in-app et une notification par e-mail concernant leurs autorisations pour cette vue. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. Partagez le lien copié avec d’autres personnes. Les utilisateurs et utilisatrices qui reçoivent le lien doivent être des utilisateurs et utilisatrices actifs et se connecter à Workfront pour pouvoir accéder à la page du type d’enregistrement et l’afficher dans la vue sélectionnée.
 
@@ -293,9 +293,9 @@ Pour partager une vue publiquement dans Workfront Planning :
 
    La page du type d’enregistrement s’affiche.
 
-1. Dans l’onglet Affichage , effectuez l’une des opérations suivantes :
+1. Dans le menu déroulant de la vue, effectuez l’une des opérations suivantes :
 
-   * Pointez sur le nom de l&#39;onglet de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
+   * Pointez sur le nom de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
 
    ![Menu supplémentaire pour les affichages développés avec l&#39;option de partage](assets/more-menu-for-views-expanded-with-share-option.png)
    * Cliquez sur **Partager** > **Partager l&#39;affichage actuel**
@@ -390,9 +390,9 @@ Dans la notification par e-mail, cliquez sur **Afficher toutes les notifications
 {{step1-to-planning}}
 
 1. Ouvrez l’espace de travail dont vous souhaitez arrêter le partage de la vue, puis cliquez sur une carte de type d’enregistrement. Cela ouvre la page du type d’enregistrement.
-1. Dans l’onglet Affichage , effectuez l’une des opérations suivantes :
+1. Dans le menu déroulant de la vue, effectuez l’une des opérations suivantes :
 
-   * Pointez sur le nom de l&#39;onglet de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
+   * Pointez sur le nom de la vue que vous souhaitez partager et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Partager**.
 
    * Cliquez sur **Partager** > **Partager l&#39;affichage actuel**
 

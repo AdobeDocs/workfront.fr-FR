@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
-ht-degree: 69%
+source-wordcount: '2953'
+ht-degree: 68%
 ---
 # Créer et soumettre des demandes
 
@@ -51,6 +51,10 @@ ht-degree: 69%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 Le travail prévu est représenté dans Adobe Workfront par des projets et des tâches. Cependant, il se peut que vous travailliez dans un environnement où du travail non prévu, sous forme de demandes, peut arriver à tout moment. Workfront fournit un workflow permettant de répondre à ce type d’environnement grâce à l’utilisation de files d’attente des demandes.
 
@@ -71,7 +75,7 @@ Si votre société a acheté Adobe Workfront Planning, vous pouvez également cr
 
 Les demandes Planning créent des enregistrements dans Workfront Planning.
 
-Pour plus d’informations, reportez-vous à la section [Création de demandes à l’aide d’un formulaire de demande Workfront Planning](#create-requests-using-a-workfront-planning-request-form) de cet article.
+Pour plus d’informations, consultez la section [Créer des demandes à l’aide d’un formulaire de demande Workfront Planning](#create-requests-using-a-workfront-planning-request-form) dans cet article.
 
 Cet article décrit comment créer et envoyer des requêtes Workfront à l’aide des files d’attente de requêtes Workfront.
 
@@ -127,7 +131,7 @@ Un administrateur ou une administratrice Workfront doit créer les composants su
   Pour plus d’informations, voir l’article [Créer des groupes de sujets](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md).
 
 * (Facultatif) Un formulaire personnalisé de demande.\
-  Pour plus d’informations, voir l’article [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+  Pour plus d&#39;informations, consultez l&#39;article [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 * (Facultatif) Un processus d’approbation des demandes.\
   Pour plus d’informations, voir l’article [Créer un processus d’approbation pour les éléments de travail](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md).
@@ -152,30 +156,34 @@ Vous trouverez des brouillons de demandes dans les domaines suivants des expéri
 >
 >* Les brouillons ne sont jamais supprimés. Elles sont conservées dans Workfront jusqu’à ce que vous les soumettiez et qu’elles deviennent des demandes soumises ou que vous les supprimiez.
 
-Pour plus d’informations sur la création de demandes à partir de projets existants, voir [Créer des demandes à partir de brouillons](../../../manage-work/requests/create-requests/create-requests-from-drafts.md). Pour plus d’informations sur la suppression des brouillons de demandes, voir aussi [Supprimer une demande envoyée ou un brouillon de demande](../../../manage-work/requests/create-requests/delete-request-draft.md).
+Pour plus d’informations sur la création de demandes à partir de projets existants, voir [Créer des demandes à partir de brouillons](../../../manage-work/requests/create-requests/create-requests-from-drafts.md). Pour plus d’informations sur la suppression des brouillons de demandes, voir également [Supprimer une demande envoyée ou un brouillon de demande](../../../manage-work/requests/create-requests/delete-request-draft.md).
 
 Pour créer une demande dans l’application web Workfront :
 
 {{step1-to-requests}}
 
-1. (Facultatif et conditionnel) Sélectionnez le paramètre **Passer à une nouvelle expérience** dans le coin supérieur droit de l’écran.
+1. (Facultatif et conditionnel) Select le paramètre **Basculer vers une nouvelle expérience** dans le coin supérieur droit de l’écran.
 
-1. (Conditionnel) Si vous utilisez l’expérience de requête héritée, cliquez sur **Nouvelle requête** dans le coin supérieur droit de la page.
+1. (Conditionnel) Si vous utilisez l’expérience de demande héritée, cliquez sur **Nouvelle demande** dans le coin supérieur droit de la page.
 
    >[!TIP]
    >
    >* Vous pouvez accéder à l’option Nouvelle demande à partir de n’importe quelle section de la zone des Demandes .
    >* L’option Nouvelle requête est grisée lorsque vous n’avez pas accès à la création de problèmes.
 
-   La boîte de dialogue **Nouvelle demande** s’ouvre.
+   La boîte **Nouvelle demande** s’ouvre.
 
-1. (Conditionnel) Si vous passez à la nouvelle expérience , sélectionnez l’un des chemins d’accès ou formulaires de file d’attente des demandes Workfront, ou cliquez sur la barre de recherche.
+1. (Conditionnel) Si vous passez à la nouvelle expérience , effectuez l’une des opérations suivantes :
 
-   Lorsque vous cliquez sur la barre de recherche, une liste déroulante s’affiche, affichant d’abord les files d’attente et les formulaires les plus récemment utilisés. Sélectionnez-en un dans la liste ou commencez à saisir et sélectionnez la file d’attente ou le formulaire lorsqu’il apparaît.
+   * Select l’un des chemins ou formulaires de file d’attente des demandes Workfront
+   * Cliquez sur la boîte de dialogue conversation en haut de la page
+   * <span class="preview">Dans l&#39;environnement Aperçu, cliquez sur **Requête** dans la boîte de dialogue Conversation.</span>
 
-   >[!TIP]
-   >
-   >La liste comprend les files d’attente des demandes Workfront et les formulaires de demande Workfront Planning
+     Lorsque vous cliquez sur la zone de conversation, une liste déroulante s’affiche, affichant d’abord les files d’attente et les formulaires les plus récemment utilisés. Select un élément de la liste ou commencez à saisir et sélectionnez la file d’attente ou le formulaire lorsqu’il apparaît.
+
+     >[!TIP]
+     >
+     >La liste comprend les files d’attente des demandes de Workfront et les formulaires de demande de Workfront Planning.
 
 1. (Conditionnel) Si vous passez à la nouvelle expérience , sélectionnez vos groupes de rubriques et rubriques de file d’attente et continuez à mettre à jour le formulaire.
 
@@ -187,7 +195,7 @@ Pour créer une demande dans l’application web Workfront :
      >
      >Workfront n’enregistre un chemin d’accès que lorsque vous lui avez envoyé une demande. Des chemins pour les brouillons de demande ne sont pas créés.
 
-     ![Liste des chemins d’accès récents et des files d’attente des demandes lors de la saisie d’une nouvelle demande](assets/list-of-recent-paths-and-request-queues-when-entering-new-request-nwe-350x295.png)
+     ![Liste des chemins d’accès récents et des files d’attente de demandes lors de la saisie d’une nouvelle demande](assets/list-of-recent-paths-and-request-queues-when-entering-new-request-nwe-350x295.png)
 
    * Dans la section **Files d’attente des demandes**, sélectionnez une file d’attente des demandes.
    * Saisissez un mot-clé appartenant à un chemin précédemment consulté pour rechercher une file d’attente des demandes.
@@ -227,10 +235,10 @@ Pour créer une demande dans l’application web Workfront :
    >   
    >Pour plus d’informations sur la manière de publier un projet en tant que file d’attente des demandes d’aide, voir l’article [Créer une file d’attente des demandes](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
-1. (Conditionnel) Si vous soumettez la demande à partir de l’expérience Nouvelle demande et que votre organisation autorise le **remplissage de formulaire** optimisé par l’IA, vous pouvez charger des documents, des e-mails ou des liens vers d’autres objets (projet, tâches ou événements) sous forme d’invites. L’IA utilise ces éléments pour remplir le formulaire et vous pouvez accepter ou refuser les suggestions de l’IA avant d’envoyer la requête.
+1. (Conditionnel) Si vous soumettez la demande à partir de la nouvelle expérience de demande et que votre organisation autorise **le remplissage de formulaire** optimisé par l’IA, vous pouvez charger des documents, des e-mails ou des liens vers d’autres objets (projet, tâches ou problèmes) sous forme d’invites. L’IA utilise ces éléments pour remplir le formulaire et vous pouvez accepter ou refuser les suggestions de l’IA avant d’envoyer la requête.
 
 
-   Pour obtenir des instructions, consultez [Utilisation du remplissage de formulaire optimisé par l’IA pour remplir une requête à l’aide d’invites ou de documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+   Pour obtenir des instructions, consultez [Utiliser le remplissage de formulaire optimisé par l’IA pour remplir une demande à l’aide d’invites ou de documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 
 1. Dans le formulaire **Nouvelle demande**, effectuez l’une des opérations suivantes :
 
@@ -240,11 +248,11 @@ Pour créer une demande dans l’application web Workfront :
 
      Les trois brouillons les plus récents de trois rubriques de file d’attente différentes s’affichent par défaut.
 
-     ![Nouveaux brouillons après la suppression d’une nouvelle zone de demande](assets/new-drafts-after-new-request-area-was-removed-350x162.png)
+     ![Nouveaux brouillons après la suppression d&#39;une nouvelle zone de demande](assets/new-drafts-after-new-request-area-was-removed-350x162.png)
 
    * Commencez à saisir une nouvelle demande dans la file d’attente sélectionnée.
 
-     Un nouveau brouillon est automatiquement enregistré pour vous dans la section **Brouillons** une fois que vous avez commencé à saisir des informations pour la nouvelle demande et que vous lui avez donné un nom dans le champ Objet.
+     Un nouveau brouillon est automatiquement enregistré pour vous dans la section **Brouillons** une fois que vous avez commencé à saisir des informations pour la nouvelle demande et que vous avez donné un nom à la demande dans le champ Objet.
 
 1. (Facultatif) Si votre file d’attente des demandes comprend des groupes de rubriques, sélectionnez le nom du groupe de rubriques dans le premier champ déroulant. Sinon, sélectionnez une rubrique de file d’attente.
 
@@ -253,7 +261,7 @@ Pour créer une demande dans l’application web Workfront :
    >Lorsque vous pointez sur un groupe de rubriques ou une rubrique de file d’attente, le champ Description s’affiche à droite. Il contient des informations supplémentaires sur le groupe de rubriques ou la rubrique de file d’attente.
    >
    >
-   >![Afficher la description de la rubrique de file d&#39;attente lors de la soumission de la demande](assets/show-description-on-queue-topic-when-submitting-request-nwe-350x81.png)
+   >![Afficher la description sur la rubrique de file d&#39;attente lors de la soumission de la demande](assets/show-description-on-queue-topic-when-submitting-request-nwe-350x81.png)
    >
 
    Vous pouvez intégrer jusqu’à 10 niveaux de groupes de rubriques dans votre file d’attente des demandes.\
@@ -348,7 +356,7 @@ Pour créer une demande dans l’application web Workfront :
       <li>Pour les demandes utilisant l’espace de stockage dans le cloud d’Adobe, les documents sont ajoutés à un dossier nouvellement créé portant le même nom que la demande, automatiquement ajoutés à la demande pendant le processus d’envoi. </li></ul>
       <p>Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.</p>
       <p>Le type de stockage des événements et des demandes est hérité du projet. </p>
-      <p>Pour plus d’informations, voir <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Présentation de la gestion des documents pour les projets et les objets associés</a>.</p> 
+      <p>Pour plus d'informations, consultez <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Présentation de la gestion des documents pour les projets et les objets associés</a>.</p> 
       </td> 
      </tr> 
     </tbody> 
@@ -370,7 +378,7 @@ Pour créer une demande dans l’application web Workfront :
 
      Cliquez sur **Fermer** si vous ne souhaitez pas soumettre immédiatement la demande et que vous pouvez revenir la terminer plus tard. Votre demande est enregistrée dans la section Brouillons et sera disponible la prochaine fois que vous soumettrez une demande pour cette file d’attente des demandes.
 
-     ![Bouton Envoyer, fermer, ignorer le brouillon lors d’une nouvelle demande](assets/nwe-submit-close-discard-draft-buttons-on-new-request-350x340.png)
+     ![Bouton Envoyer, fermer, ignorer le brouillon sur la nouvelle demande](assets/nwe-submit-close-discard-draft-buttons-on-new-request-350x340.png)
 
    Lorsque vous soumettez la demande, le brouillon est automatiquement supprimé et ne peut pas être restauré.
 
@@ -430,9 +438,9 @@ Votre entreprise doit acheter un package Workfront Planning pour pouvoir soumett
 
 Pour plus d’informations, voir les articles suivants :
 
-* [Création et gestion d’un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+* [Créer et gérer un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 * [Envoyez des demandes Adobe Workfront Planning pour créer des enregistrements](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Localiser les demandes envoyées
 
-Pour plus d’informations sur la localisation des demandes envoyées ou des brouillons, voir [Afficher les demandes envoyées](../../../manage-work/requests/create-requests/locate-submitted-requests.md).
+Pour plus d’informations sur la localisation des demandes envoyées ou des brouillons de demandes, voir [Afficher les demandes envoyées](../../../manage-work/requests/create-requests/locate-submitted-requests.md).

@@ -30,21 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
-ht-degree: 14%
+source-wordcount: '1272'
+ht-degree: 13%
 ---
 # Vue d’ensemble de l’accès à Adobe Workfront Planning
 
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 >[!IMPORTANT]
 >
@@ -55,7 +55,7 @@ ht-degree: 14%
 >
 >Pour obtenir la liste complète des articles contenant de la documentation pour Workfront Planning, consultez [Informations générales et index des articles pour Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
 >
->Pour plus d’informations sur Workfront Planning en tant que produit autonome, voir [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+>Pour plus d&#39;informations sur Workfront Planning en tant que produit autonome, consultez [Prise en main d&#39;Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 Cet article décrit l’accès et les paramètres dont vous avez besoin pour utiliser les fonctionnalités de Workfront Planning.
 
@@ -128,11 +128,17 @@ Pour utiliser Workfront Planning, vous devez disposer des droits d&#39;accès su
    <tr>
    <td role="rowheader"><p>Modèle de mise en page</p></td>
    <td> 
-   <p>Les zones Planning sont activées par défaut pour les utilisateurs et les administrateurs de Planning Standard.</p>
-   <p> Les utilisateurs disposant d'une licence Workflow Light ou Planning Contributor doivent se voir attribuer un modèle de mise en page qui inclut l'option Planning dans les domaines suivants :</p>
-   <ul><li>Menu principal</li>
-   <li>Panneau de gauche de projets, portefeuilles et programmes</li>
-   </ul>   
+   <p>Dans l’environnement de production :</p>
+   <ul><li>Les zones Planning sont activées par défaut pour les utilisateurs et les administrateurs de Workflow Standard</li>
+   <li><p> Les utilisateurs disposant d'une licence Workflow Light ou Contributor doivent se voir attribuer un modèle de mise en page qui inclut l'option Planification dans le menu principal et le panneau gauche des projets, portfolios et programmes</li></ul>
+
+<div class="preview">
+
+<p>Dans l’environnement de Prévisualisation :</p>
+   <ul><li>Les zones Planning sont activées par défaut pour les utilisateurs et les administrateurs de Planning Standard</li>
+   <li><p> Les utilisateurs disposant d'une licence Planning Light ou Contributor doivent se voir attribuer un modèle de mise en page qui inclut l'option Planning dans le menu principal et le panneau gauche des projets, portfolios et programmes</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -145,7 +151,7 @@ Pour plus d’informations, voir [Conditions d’accès dans la documentation Wo
 
 Vous pouvez attribuer une licence d&#39;administrateur Planning à un utilisateur lorsque vous l&#39;ajoutez au Adobe Admin Console en tant qu&#39;administrateur.
 
-Pour plus d’informations, voir [Gestion des utilisateurs dans Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
+Pour plus d&#39;informations, voir [Gérer les utilisateurs dans le Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
 
 Vous ne pouvez pas modifier le niveau d&#39;accès Administrateur Planning dans Workfront Planning.
 
@@ -158,8 +164,8 @@ Pour accéder à Workfront Planning, les utilisateurs doivent disposer des deux 
 
 Vous pouvez attribuer les licences Planning suivantes à un niveau d&#39;accès :
 
-* **Planning Standard** : accordez cet accès aux utilisateurs s&#39;ils doivent créer et gérer tous les objets Planning sans être administrateurs.
-* **Contributeur Planning** : accordez cet accès aux utilisateurs s&#39;ils doivent contribuer à des enregistrements, mais qu&#39;ils n&#39;ont pas besoin de créer des objets Planning.
+* **Planning Standard** : accordez cet accès aux utilisateurs s&#39;ils doivent créer et gérer tous les objets Planning, sans être administrateur.
+* **Contributeur Planning** : accordez cet accès aux utilisateurs s&#39;ils doivent contribuer à des enregistrements, mais n&#39;ont pas besoin de créer des objets Planning.
 
   >[!TIP]
   >
@@ -178,11 +184,11 @@ Vous pouvez attribuer les licences Planning suivantes à un niveau d&#39;accès 
   >
   >Le type de licence Workflow ne peut pas être vide si l&#39;utilisateur doit accéder à Workflow ou Planning.
 
-Pour plus d’informations, voir [Présentation du type de licence avec Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
+Pour plus d&#39;informations, consultez Présentation des types de licences [avec Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 
 ## Configurer le niveau d’accès
 
-Pour plus d’informations sur la configuration de l’accès dans Workfront, voir [&#x200B; Création et modification de niveaux d’accès personnalisés &#x200B;](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+Pour plus d&#39;informations sur la configuration de l&#39;accès dans Workfront, voir [Créer et modifier des niveaux d&#39;accès personnalisés](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 ## Attribution de licences aux utilisateurs
 
@@ -209,27 +215,51 @@ Pour plus d’informations sur la façon dont les types de licence affectent les
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-Les zones Planning sont activées par défaut pour les utilisateurs standard et les administrateurs système dans les domaines suivants :
+Les scénarios suivants sont possibles :
 
-* Menu principal
-* Panneau de gauche de projets, portfolios ou programmes
+* Dans l’environnement de production :
 
-Votre administrateur système doit vous ajouter les zones Planning si vous disposez d’une autre licence Workfront et que vous devez contribuer aux travaux de planification Workfront.
+  * Les zones Planning sont activées par défaut pour les utilisateurs disposant d&#39;une licence d&#39;administrateur système ou de standard de workflow dans les domaines suivants :
 
-L&#39;administrateur peut ajouter l&#39;option Planification aux zones suivantes en modifiant et en vous affectant à un modèle de mise en page :
+    * Menu principal
+    * Panneau de gauche de projets, portfolios ou programmes
 
-* Menu principal
-* Page de destination
-* Panneau de gauche pour les projets, portfolios et programmes
-* Épingles
+  * Pour tous les autres utilisateurs sous licence de Workflow, votre administrateur Workfront peut ajouter l’option Planification aux zones suivantes en modifiant et en vous affectant à un modèle de mise en page :
+
+    * Menu principal
+    * Page de destination
+    * Panneau de gauche pour les projets, portfolios et programmes
+    * Épingles
+
+<div class="preview">
+
+* Dans l&#39;environnement Aperçu, votre licence Workflow ne détermine pas votre accès à Planning. Au lieu de cela, les utilisateurs suivants peuvent avoir l&#39;accès suivant à Planning, en fonction de leur licence Planning et des modèles de mise en page qui leur sont attribués :
+
+  * L&#39;accès de tous les utilisateurs à Planning est déterminé par le modèle de mise en page qui leur est affecté. Si des zones Planning sont incluses dans le modèle de mise en page qui leur est affecté, ils accéderont à Planning, quelle que soit leur licence Planning.
+  * Si aucun modèle de mise en page n&#39;est affecté aux utilisateurs, Workfront détermine qui a accès aux zones Planning en fonction de sa licence Planning :
+
+    * Les zones Planning sont activées par défaut pour les utilisateurs disposant d&#39;une licence d&#39;administrateur système ou Planning Standard dans les domaines suivants :
+
+      * Menu principal
+      * Panneau de gauche de projets, portfolios ou programmes
+
+    * Tous les autres utilisateurs disposant d&#39;une licence Planning n&#39;ont pas accès à Planning par défaut. Ils devront être affectés à un modèle de mise en page qui inclut l’accès aux zones suivantes :
+
+      * Menu principal
+      * Page de destination
+      * Panneau de gauche pour les projets, portfolios et programmes
+      * Épingles
+
+
+</div>
 
 Pour ajouter ou supprimer des zones Workfront Planning des utilisateurs de votre instance Workfront :
 
 1. Connectez-vous à **Workfront** en tant qu’administrateur ou administratrice système.
 
-1. Accédez à **Menu principal** > **Configuration** > **Interface** > **Modèles de disposition** et ouvrez ou créez un modèle de disposition.
+1. Accédez au **menu principal** > **Configuration** > **Interface** > **Modèles de mise en page** et ouvrez ou créez un modèle de mise en page.
 
-   Pour plus d’informations sur la personnalisation d’un modèle de mise en page, voir [Créer et gérer des modèles de mise en page](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
+   Pour plus d&#39;informations sur la personnalisation d&#39;un modèle de mise en page, voir [Créer et gérer des modèles de mise en page](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
 
 1. Affectez le modèle de mise en page aux personnes auxquelles vous souhaitez accorder l’accès à la planification Workfront.
 

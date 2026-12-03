@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 7%
 ---
 # Exporter des enregistrements de la vue de tableau
@@ -95,7 +95,7 @@ Ou
   </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -172,18 +172,18 @@ Tenez compte des points suivants lors de l’exportation de la vue Tableau :
 
 Pour exporter des informations à partir de la vue Table ou d&#39;un type d&#39;enregistrement :
 
-1. Accédez à une page de type enregistrement et cliquez sur un onglet de vue Tableau.
+1. Accédez à une page de type enregistrement et cliquez sur une vue Tableau dans le menu déroulant Vue.
 1. Utilisez l’une des méthodes suivantes :
 
-   * Pointez sur le nom de l’onglet d’affichage du tableau, puis cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de l’affichage, puis cliquez sur **Exporter**.
+   * Pointez sur le nom de la vue Tableau, puis cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de la vue, puis cliquez sur **Exporter**.
 
-   ![Menu Plus sur une vue](assets/view-more-menu-with-duplicate-option.png)
+   ![Menu supplémentaire sur une vue](assets/view-more-menu-with-duplicate-option.png)
 
    * Cliquez sur **Partager** > **Exporter la vue actuelle**. Cette option n’est disponible que lorsque vous affichez la vue Tableau.
 
-   ![Bouton Partager avec type d’enregistrement et options de partage d’affichage](assets/share-button-with-record-type-and-view-sharing-options.png)
+   ![Bouton Partager avec type d&#39;enregistrement et options de partage d&#39;affichage](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. Sélectionnez l’un des formats suivants :
+1. Select l’un des formats suivants :
 
    * **Excel**
    * **CSV**

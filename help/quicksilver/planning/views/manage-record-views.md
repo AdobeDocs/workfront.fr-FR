@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
-ht-degree: 33%
+source-wordcount: '1653'
+ht-degree: 27%
 ---
 # Gérer les vues d’enregistrement
 
-<!--
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >Certains éléments de vue ne sont pas disponibles pour toutes les vues.
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* Par défaut, les vues d’enregistrement sont organisées dans les sections suivantes :
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **Mes vues** : vues que vous avez créées.
+  * **Vues partagées** : vues partagées avec vous par d&#39;autres utilisateurs.
+  * **Vues du système** : vues créées par le système. Les vues système ne sont disponibles que pour les vues Liste.
 
-    You cannot rename of modify default view sections. 
+  Vous ne pouvez pas renommer ni modifier les sections d&#39;affichage par défaut.
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* Vous pouvez créer des sections personnalisées pour vos vues et déplacer vos vues ou les vues partagées avec vous vers les sections personnalisées. Vous ne pouvez pas déplacer les vues système vers une vue personnalisée.
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Similarités et différences entre les vues d’enregistrement
 
@@ -284,6 +278,8 @@ Le tableau suivant présente les similitudes et les différences entre les vues 
 | Afficher en plein écran | ✓ | ✓ | ✓ |  |
 | Créer des enregistrements dans la vue | ✓ | ✓ | ✓ | ✓ |
 | Répartir les enregistrements en fonction de leurs connexions |          | ✓ |    |  |
+| Copier ou dupliquer la vue | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">Afficher les sections personnalisées</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## Créer ou modifier des vues {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Pour plus d&#39;informations sur les vues de liste, voir [Gérer la vue de liste
    * Journal
    * Calendrier
 
-1. Choisissez un type d&#39;affichage, puis cliquez sur **Créer**. Une nouvelle vue est ajoutée au menu déroulant <!--<span class="preview">in the **My views** section</span>-->.
+1. Choisissez un type d&#39;affichage, puis cliquez sur **Créer**. Une nouvelle vue est ajoutée au menu déroulant <span class="preview"> dans la section **Mes vues**</span>.
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">Les vues partagées sont répertoriées sous la section **Vues partagées**. </span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Pour plus d&#39;informations sur les vues de liste, voir [Gérer la vue de liste
 
    ![Créer une zone d&#39;affichage](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">(Facultatif) Depuis une vue que vous avez créée ou qui est partagée avec vous, passez la souris sur le nom de la vue, puis cliquez sur le menu **Plus** ![Menu Plus](assets/more-menu.png) > **Déplacer vers la section** > choisir une section pour déplacer la vue vers une autre section</span>
+
+   <span class="preview">Ou</span>
+
+   <span class="preview">Cliquez sur **Nouvelle section** pour créer une section.</span>
+
+   <span class="preview">La boîte **Nouvelle section** s&#39;ouvre.</span>
+
+1. <span class="preview">(Conditionnel) Dans la zone **Nouvelle section**, ajoutez un nom pour la section, puis cliquez sur **Créer**.</span>
+
+   <span class="preview">![Nouvelle zone de section pour les vues](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">La vue que vous avez sélectionnée est placée sous la nouvelle section. Vous pouvez déplacer des vues entre les sections à tout moment.</span>
+
+   <span class="preview">Les sections créées ne sont visibles que par vous. Les autres utilisateurs peuvent créer leurs propres sections.</span>
+
+1. <span class="preview">(Facultatif) Pointez sur le nom d’une section, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis cliquez sur **Renommer** pour renommer une section.</span>
+
 1. (Facultatif) Pour modifier une vue existante, cliquez sur le menu déroulant à droite du nom de la vue actuelle, puis tapez le nom d&#39;une vue dans le champ **Rechercher** et appuyez sur Entrée sur votre clavier.
 
    >[!TIP]
@@ -382,7 +386,6 @@ Pour plus d&#39;informations sur les vues de liste, voir [Gérer la vue de liste
    La vue s’affiche dans un nouvel onglet. Les vues s’affichent dans l’ordre chronologique à partir du moment où elles ont été créées ou partagées avec vous.
 1. (Facultatif) Cliquez sur le menu **Plus** ![Autres vues d&#39;icône en forme de flèche](assets/more-caret-down-icon-views.png) en regard de la dernière vue pour afficher toutes les vues pour le type d&#39;enregistrement sélectionné.
 
-   D’autres vues s’affichent dans le menu **Plus** après le dernier onglet de vue. Le numéro en regard du menu **Plus** affiche le nombre de vues supplémentaires.
 1. (Facultatif) Pour renommer une vue après sa création, cliquez sur le menu déroulant de la vue, puis sur le menu **Plus** ![Menu supplémentaire](assets/more-menu.png) > **Renommer** pour mettre à jour le nom de la vue
 
    Ou

@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
+source-wordcount: '3468'
 ht-degree: 5%
 ---
 # Créer et gérer ’un formulaire de demande dans Adobe Workfront Planning
@@ -50,7 +50,7 @@ ht-degree: 5%
 
 <span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 
 {{planning-important-intro}}
@@ -59,7 +59,7 @@ Vous pouvez créer un formulaire de demande et l&#39;associer à un type d&#39;e
 
 Cet article décrit comment un gestionnaire d’espace de travail peut créer un formulaire de demande associé à un type d’enregistrement.
 
-Pour plus d’informations sur la soumission d’une demande à un type d’enregistrement pour créer un enregistrement, voir [&#x200B; Soumettre des demandes Adobe Workfront Planning pour créer des enregistrements](/help/quicksilver/planning/requests/submit-requests.md).
+Pour plus d&#39;informations sur l&#39;envoi d&#39;une demande à un type d&#39;enregistrement pour créer un enregistrement, voir [Envoyer des demandes Adobe Workfront Planning pour créer des enregistrements](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Conditions d’accès
 
@@ -102,7 +102,7 @@ Pour plus d’informations sur la soumission d’une demande à un type d’enre
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -110,7 +110,7 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 
 Il existe des limitations dans l’affichage de certains champs sur le formulaire de demande et dans l’affichage ultérieur de leurs valeurs sur les enregistrements ou la page des détails de la demande, après l’envoi d’une demande.
 
-Pour plus d’informations sur l’envoi de demandes Workfront Planning, voir [Soumettre des demandes Adobe Workfront Planning pour créer des enregistrements](/help/quicksilver/planning/requests/submit-requests.md).
+Pour plus d’informations sur l’envoi de demandes Workfront Planning, voir [Envoyer des demandes Adobe Workfront Planning pour créer des enregistrements](/help/quicksilver/planning/requests/submit-requests.md).
 
 * Vous trouverez ci-dessous les limites d’affichage de certains champs dans les formulaires de demande, les enregistrements créés par un formulaire de demande ou sur la page des détails de la demande :
 
@@ -138,7 +138,7 @@ Pour plus d’informations sur l’envoi de demandes Workfront Planning, voir [S
 
 * Vous ne pouvez pas ajouter de formulaires de demande aux types d’enregistrements globaux dans leur espace de travail secondaire.
 
-  Pour plus d’informations, voir [&#x200B; Présentation du type d’enregistrement de l’espace de travail croisé &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 ## Création d’un formulaire de demande
 
@@ -164,13 +164,18 @@ Pour créer un formulaire de demande, vous devez effectuer les opérations suiva
 
    La page **Formulaires de demande** s’ouvre et les demandes s’affichent dans la vue Liste.
 
-   ![Page Formulaires de demande](assets/request-forms-in-list-view.png)
+   ![Page de formulaires de demande](assets/request-forms-in-list-view.png)
 
 1. Cliquez sur **Nouveau formulaire de demande** pour ajouter un nouveau formulaire.
 
-   La boîte de dialogue **Créer un formulaire de demande** s’ouvre.
+   La zone **Créer un formulaire de demande** s’ouvre.
 
 1. Dans la zone **Créer un formulaire de demande**, mettez à jour le nom du formulaire de demande. Par défaut, le nom du formulaire est **Formulaire sans titre**. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. (Recommandé) Cliquez sur le menu **Plus** en regard du nom du formulaire de demande, puis cliquez sur **Renommer** pour mettre à jour son nom
+
+   Ou
+
+   <span class="preview">Dans l&#39;environnement Aperçu, cliquez dans le champ nom du formulaire du formulaire de demande pour mettre à jour le nom.</span>
 1. (Facultatif) Ajoutez une **Description** pour le formulaire de demande.
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
@@ -179,7 +184,7 @@ Pour créer un formulaire de demande, vous devez effectuer les opérations suiva
 
    Le créateur de formulaires de demande pour le type d’enregistrement sélectionné s’ouvre dans l’onglet **Formulaire**.
 
-   ![Mode de modification du formulaire de demande de campagne](assets/campaigns-request-form-edit-mode.png)
+   ![Mode de modification du formulaire de demande de campagnes](assets/campaigns-request-form-edit-mode.png)
 
    Le formulaire de demande contient par défaut les informations suivantes :
 
@@ -192,37 +197,37 @@ Pour créer un formulaire de demande, vous devez effectuer les opérations suiva
 
      >[!NOTE]
      >
-     >* Le champ **Objet** nécessite une valeur lorsqu’il est visible sur le formulaire de demande. Cependant, vous pouvez supprimer le champ **Objet** si nécessaire, et les demandeurs ne le verront pas dans le formulaire lorsqu’ils soumettent la demande.
-     >* Lorsque le champ **Objet** est manquant dans un formulaire de demande, mais qu’il existe un champ Nom pour le nom de l’enregistrement futur, le nom de la demande est automatiquement attribué au même nom que l’enregistrement créé.
+     >* Le champ **Objet** nécessite une valeur lorsqu’il est visible sur le formulaire de demande. Cependant, vous pouvez supprimer le champ **Objet**, si nécessaire, et les demandeurs ne le verront pas dans le formulaire lorsqu’ils soumettront la demande.
+     >* Lorsque le champ **Objet** est manquant dans un formulaire de demande, mais qu&#39;il existe un champ Nom pour le nom de l&#39;enregistrement futur, le nom de la demande est automatiquement attribué au même nom que l&#39;enregistrement créé.
      >* Lorsque les champs **Objet** et **Nom** sont manquants dans le formulaire de demande, la demande est nommée selon le modèle suivant : `< Request form name > < Entry date of the request >` ; l’enregistrement est nommé **Sans titre**.
-     >* Pour afficher les informations du champ **Objet** dans Workfront Planning, vous pouvez ajouter le champ de connexion **Demande d’origine** au type d’enregistrement associé au formulaire de demande. Pour plus d’informations, consultez la section [Connecter des types d’enregistrements](/help/quicksilver/planning/architecture/connect-record-types.md).
+     >* Pour afficher les informations du champ **Objet** dans Workfront Planning, vous pouvez ajouter le champ de connexion **Demande d&#39;origine** au type d&#39;enregistrement associé au formulaire de demande. Pour plus d’informations, consultez la section [Connecter des types d’enregistrements](/help/quicksilver/planning/architecture/connect-record-types.md).
 
 
-1. (Facultatif) Pointez sur un champ du formulaire à supprimer, puis cliquez sur l’icône **x** pour le supprimer. Elles sont ajoutées à l’onglet **Champs** situé à gauche du formulaire.
+1. (Facultatif) Passez la souris sur un champ du formulaire à supprimer, puis cliquez sur l’icône **x** pour le supprimer. Ils sont ajoutés à l’onglet **Champs** à gauche du formulaire.
 
 1. (Facultatif) Pour supprimer la **section par défaut** du formulaire, procédez comme suit :
 
    1. Supprimez tous les champs de la **section par défaut**.
    1. Cliquez sur l’onglet **Éléments de contenu** et ajoutez une nouvelle section, puis ajoutez un nom pour la section.
    1. Ajoutez des champs à la nouvelle section.
-   1. Cliquez sur l’icône **x** pour supprimer la **Section par défaut**.
+   1. Cliquez sur l’icône **x** pour supprimer la **section par défaut**.
 1. Cliquez sur n’importe quel champ, puis utilisez les commandes du panneau de droite du formulaire pour définir leur taille ou l’une des informations suivantes :
 
-   * **Taille** : contrôle l’espace occupé par le champ dans le formulaire. Non disponible pour tous les types de champs.
-   * **Libellé** : il s&#39;agit du nom du champ tel qu&#39;il apparaîtra sur le formulaire de demande. Le nom du champ d’enregistrement n’est pas modifié.
+   * **Taille** : contrôle l’espace occupé par le champ sur le formulaire. Non disponible pour tous les types de champs.
+   * **Libellé** : il s’agit du nom du champ tel qu’il apparaîtra sur le formulaire de demande. Le nom du champ d’enregistrement n’est pas modifié.
    * **Instructions** : ajoutez plus d’informations sur le champ .
 
-   * **Choix** : cette option n’est disponible que pour certains champs. Utilisez l’une des méthodes suivantes :
+   * **Choix** : disponible uniquement pour certains champs. Utilisez l’une des méthodes suivantes :
 
-     * Cliquez sur **Trier les choix A à Z** pour les classer automatiquement.
+     * Cliquez sur **Trier les choix A-Z** pour les classer automatiquement.
      * Effectuez un glisser-déposer des choix ou ordonnez-les manuellement.
-     * Cliquez sur l’icône **Paramètres** ![Icône Paramètres](assets/settings-icon.png), puis **Sélectionner par défaut** pour indiquer quel choix est l’option par défaut ou **Masquer le choix** pour le masquer.
+     * Cliquez sur l’icône **Paramètres** ![Icône des paramètres](assets/settings-icon.png), puis **Select par défaut** pour indiquer quel choix est l’option par défaut, ou **Masquer le choix** pour le masquer.
 
    >[!TIP]
    >
    >Vous ne pouvez pas renommer ni supprimer des choix dans un formulaire de demande Planning. Vous devez modifier les choix de champs dans la vue Tableau du type d’enregistrement.
 
-1. Dans la zone **Paramètres avancés**, sélectionnez l’une des options répertoriées ci-dessous. Toutes les options ne sont pas disponibles pour tous les types de champ.
+1. Dans la zone **Paramètres avancés**, sélectionnez l&#39;une des options répertoriées ci-dessous. Toutes les options ne sont pas disponibles pour tous les types de champ.
 
    * **Rendre un champ obligatoire** : lorsqu’il est sélectionné, le champ doit avoir une valeur. Dans le cas contraire, le formulaire ne peut pas être envoyé.
    * **Ajouter une logique** : définissez les conditions qui doivent être remplies pour que le champ s’affiche ou soit masqué. L’option Ajouter une logique est disponible uniquement lorsque les champs sont des champs à sélection unique et multiple, ou sont précédés de tels champs. Les règles de validation et de valeur par défaut ne sont pas disponibles pour tous les types de champ.
@@ -230,13 +235,13 @@ Pour créer un formulaire de demande, vous devez effectuer les opérations suiva
    Sélectionnez l’une des options suivantes :
 
    * **Affichage**
-   * **Passer**
+   * **Ignorer**
    * **Valeur par défaut**
-   * **Validation**
+   * Validation **1**
    * **Formatage**
    * **Modifiabilité**
 
-   Pour plus d’informations, voir [Ajouter des règles de logique aux formulaires et champs personnalisés](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md).
+   Pour plus d&#39;informations, voir [Ajouter des règles logiques aux formulaires et champs personnalisés](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md).
 
    >[!TIP]
    >
@@ -246,18 +251,18 @@ Pour créer un formulaire de demande, vous devez effectuer les opérations suiva
 1. (Facultatif) Cliquez sur l’onglet **Éléments de contenu** sur le côté gauche du formulaire, puis ajoutez l’un des éléments suivants :
 
    * **Texte descriptif** : ajoutez des instructions pour une nouvelle section, par exemple.
-   * **Saut de section** : il s’agit d’une zone du formulaire contenant plusieurs champs.
+   * **Saut de section** : il s’agit d’une zone du formulaire qui contient plusieurs champs.
 
      >[!TIP]
      >
-     >La création d’un formulaire de demande Planning est similaire à la création d’un formulaire personnalisé Workfront. Pour plus d’informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+     >La création d’un formulaire de demande Planning est similaire à la création d’un formulaire personnalisé Workfront. Pour plus d&#39;informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 1. (Facultatif) Cliquez sur **Aperçu** pour voir comment le formulaire s’affichera pour les autres utilisateurs lorsqu’ils l’utiliseront pour soumettre une demande.
 1. Passez à l’un des éléments suivants :
 
    * [Configurer les paramètres du formulaire](#configure-form-settings) si vous souhaitez configurer plus de détails pour le formulaire
    * [Publier le formulaire](#publish-form) pour publier le formulaire afin que les utilisateurs puissent lui envoyer des requêtes
-   * [Partager un formulaire de demande](#share-a-request-form) pour partager le formulaire avec d’autres personnes ou publiquement
+   * [Partager un formulaire de demande](#share-a-request-form) pour partager le formulaire avec d&#39;autres personnes ou publiquement
 
 ### Configurer les paramètres de formulaire
 
@@ -269,87 +274,95 @@ Par exemple, si un formulaire de demande comporte le champ « Type de campagne �
 
 Plusieurs étapes sont prises en charge dans le processus de validation. Lorsque toutes les décisions requises d’une étape sont prises, l’étape suivante commence et les approbateurs de la nouvelle étape reçoivent une notification par e-mail.
 
-Pour plus d’informations sur l’ajout d’approbations, voir [&#x200B; Ajouter une approbation à un formulaire de demande &#x200B;](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
+Pour plus d&#39;informations sur l&#39;ajout d&#39;approbations, voir [Ajouter une approbation à un formulaire de demande](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
 
 Les options d&#39;achèvement vous permettent de définir si une demande est marquée comme terminée lorsque l&#39;objet demandé est créé ou lorsque l&#39;objet créé est terminé. Vous définissez le moment où l’objet est terminé en fonction d’une condition spécifiée.
 
-Utilisez la section Autorisations de la zone Paramètres d’un formulaire de demande pour définir les autorisations par défaut des demandeurs <!--and non-requestors--> aux demandes créées à l’aide du formulaire.
+Utilisez la section Autorisations dans la zone Paramètres d&#39;un formulaire de demande pour définir les autorisations par défaut des demandeurs <span class="preview"> et des non-demandeurs</span> aux demandes créées à l&#39;aide du formulaire.
 
 Pour configurer les paramètres de formulaire :
 
-1. Commencez à créer ou à modifier un formulaire de demande, comme décrit dans la section [Commencer à créer un formulaire de demande](#begin-creating-a-request-form).
+1. Commencez à créer ou modifier un formulaire de demande, comme décrit dans la section [Commencez à créer un formulaire de demande](#begin-creating-a-request-form).
 
    Le formulaire de demande pour le type d’enregistrement sélectionné s’ouvre dans l’onglet Formulaire .
-1. (Facultatif) Configurez tous les détails du formulaire, comme décrit dans la section [Configurer les détails du formulaire](#set-up-form-details).
+1. (Facultatif) Configurez tous les détails du formulaire, comme décrit dans [Configurer les détails du formulaire](#set-up-form-details).
 
-1. Pour commencer à configurer les règles d’approbation, cliquez sur **Approbations** ![Icône Validations](assets/approvals-icon-on-form.png) dans le volet de navigation de gauche.
+1. Pour commencer à configurer les règles d’approbation, cliquez sur **Approbations** ![Icône Approbations](assets/approvals-icon-on-form.png) dans le volet de navigation de gauche.
 
    Vous pouvez créer des règles d’approbation en une ou plusieurs étapes et affecter des utilisateurs ou des équipes à une approbation.
 
-   Pour plus d’informations sur l’ajout d’approbations, voir [&#x200B; Ajouter une approbation à un formulaire de demande &#x200B;](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
+   Pour plus d&#39;informations sur l&#39;ajout d&#39;approbations, voir [Ajouter une approbation à un formulaire de demande](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
 
-1. Cliquez sur **Options de demande d’achèvement** dans le panneau de gauche.
+1. Cliquez sur **Options de fin de la requête** dans le panneau de gauche.
 1. Sélectionnez l’une des options suivantes :
 
-   * **La demande est terminée lors de la création de l’objet demandé** : cette opération termine la demande lors de la création de l’enregistrement.
-   * **La demande est terminée lorsque l’objet demandé est terminé** : cette action termine la demande lorsque l’enregistrement est marqué comme terminé.
+   * **La demande est terminée lors de la création de l&#39;objet demandé** : cette opération terminera la demande lors de la création de l&#39;enregistrement.
+   * **La demande est terminée lorsque l&#39;objet demandé est terminé** : la demande sera terminée lorsque l&#39;enregistrement sera marqué comme terminé.
 
 1. (Conditionnel) Si vous avez sélectionné pour que la demande soit marquée comme terminée une fois l’objet demandé terminé, sélectionnez le champ et la valeur qui indiquent quand l’objet est terminé. Par exemple, vous pouvez sélectionner le champ Statut et la valeur Terminé pour terminer la demande lorsque le statut de l&#39;objet créé est défini sur Terminé.
 
-1. Cliquez sur **Autorisations** dans le panneau de gauche pour configurer les autorisations dont disposeront les utilisateurs et utilisatrices sur les demandes envoyées à l’aide de ce formulaire par défaut. Les autorisations que vous accordez ici prennent effet immédiatement pour les demandes futures et n’affectent pas les demandes existantes.
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> Sélectionnez le niveau d&#39;autorisation des demandes soumises à ce formulaire pour les utilisateurs qui soumettent des demandes à l&#39;aide de ce formulaire :
+1. Cliquez sur **Autorisations** dans le panneau de gauche pour configurer les autorisations dont disposeront les utilisateurs sur les demandes envoyées à l’aide de ce formulaire par défaut. Les autorisations que vous accordez ici prennent effet immédiatement pour les demandes futures et n’affectent pas les demandes existantes.
+1. <span class="preview">Dans la section **Accès du demandeur**,</span> Select le niveau d&#39;autorisation des demandes envoyées à ce formulaire pour les utilisateurs qui envoient des demandes à l&#39;aide de ce formulaire :
 
    * **Afficher** : tous les demandeurs peuvent ajouter des commentaires sur le formulaire et le partager.
-   * **Contribuer** : tous les demandeurs peuvent ajouter des commentaires sur le formulaire, le partager et le modifier.
-   * **Gérer** : tous les demandeurs peuvent ajouter des commentaires sur le formulaire, le partager, le modifier et le supprimer. Il s’agit de l’autorisation par défaut.
+   * **Contribution** : tous les demandeurs peuvent commenter, partager et modifier le formulaire.
+   * **Gérer** : tous les demandeurs peuvent commenter, partager, modifier et supprimer le formulaire. Il s’agit de l’autorisation par défaut.
 
-1. (Facultatif) <!--<span class="preview">In the **Requestor access** section,</span>--> Désélectionnez l’une des autorisations granulaires pour chaque niveau d’autorisation afin d’empêcher les demandeurs d’effectuer les actions suivantes :
+1. (Facultatif) <span class="preview">Dans la section **Accès du demandeur**,</span> désélectionnez l’une des autorisations granulaires pour chaque niveau d’autorisation afin d’empêcher **toute personne soumettant cette demande** d’effectuer les actions suivantes :
 
    * Commentaire
    * Partager
    * Modifier. Non disponible pour la vue.
    * Supprimer. Non disponible pour Contribute et View.
 
+     >[!TIP]
+     >
+     >L’autorisation granulaire que vous désélectionnez ici est grisée lors du partage de la demande avec ces utilisateurs à partir de la page de demande.
+
+1. <span class="preview">Dans la section **Accès des autres utilisateurs**, sélectionnez le niveau d&#39;autorisation des demandes envoyées à ce formulaire pour **Tous les utilisateurs de cet espace de travail** : </span>
+
+   <div class="preview">
+
+   * **Pas d&#39;accès** : aucun utilisateur de l&#39;espace de travail ne peut accéder aux demandes envoyées à l&#39;aide de ce formulaire.
+   * **Affichage** : les utilisateurs de Workspace peuvent ajouter des commentaires sur le formulaire et le partager. Il s’agit de l’autorisation par défaut.
+   * **Contribution** : les utilisateurs de Workspace peuvent ajouter des commentaires sur le formulaire, le partager et le modifier.
+   * **Gérer** : les utilisateurs de Workspace peuvent ajouter des commentaires sur le formulaire, le partager, le modifier et le supprimer.
+
+   </div>
+
+1. <span class="preview">(Facultatif) Dans la liste des autorisations possibles, désélectionnez l’une des autorisations granulaires pour chaque niveau d’autorisation afin d’empêcher les utilisateurs de l’espace de travail d’effectuer les actions suivantes :</span>
+
+   <div class="preview">
+
+   * Commentaire
+   * Partager
+   * Modifier. Non disponible pour la vue.
+   * Supprimer. Non disponible pour Contribute et View.
+
+   </div>
+
+1. <span class="preview"> Ajoutez des personnes, des groupes, des équipes et des rôles d&#39;entreprises dans la zone fournie dans la partie inférieure de cette section, pour indiquer quels utilisateurs qui n&#39;ont pas soumis la demande disposeront des autorisations spécifiées. </span>
+
+1. <span class="preview"> Dans le champ **Rechercher des personnes, des groupes, des équipes, des rôles et des entreprises**, commencez à ajouter des entités et accordez-leur des autorisations d’affichage, de contribution ou de gestion.</span>
    >[!TIP]
    >
-   >L’autorisation granulaire que vous désélectionnez ici est grisée lors du partage de la demande avec ces utilisateurs à partir de la page de demande.
+   ><span class="preview">L&#39;autorisation granulaire que vous désélectionnez ici sera grisée lors du partage de la demande avec ces utilisateurs à partir de la page de demande.</span>
 
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
-
-1. <span class="preview">Cliquez sur **Remplissage de formulaire AI** pour configurer une invite personnalisée lors de l’utilisation de la fonctionnalité **Remplir le formulaire** lors de l’envoi de requêtes. </span>
+1. <span class="preview">Cliquez sur **Remplir le formulaire par l’IA** pour configurer une invite personnalisée lors de l’utilisation de la fonctionnalité **Remplir le formulaire** lors de l’envoi de requêtes. </span>
 
    >[!TIP]
    >
-   ><span class="preview">Vous devez joindre un fichier lors de l’utilisation de l’IA pour remplir le formulaire de demande pour que l’invite prenne effet. </span>
+   ><span class="preview">Vous devez joindre un fichier lors de l&#39;utilisation de l&#39;IA pour remplir le formulaire de demande pour que l&#39;invite prenne effet. </span>
 
-1. <span class="preview">Activez le paramètre **Activer l’invite par défaut**, puis ajoutez une invite par défaut. </span>
+1. <span class="preview">Activez le paramètre **Activer l&#39;invite par défaut**, puis ajoutez une invite par défaut. </span>
 
-   <span class="preview">Rendez l’invite aussi détaillée que possible. Par exemple, si vous utilisez toujours des fichiers avec des dates dans le formulaire Remplir, vous pouvez ajouter « Toujours stocker les dates au format européen » à l’invite. </span>
+   <span class="preview">Rendez l&#39;invite aussi détaillée que possible. Par exemple, si vous utilisez toujours des fichiers avec des dates dans le formulaire Remplir, vous pouvez ajouter « Toujours stocker les dates au format européen » à l’invite. </span>
 
-   <span class="preview">Lorsque vous utilisez la fonctionnalité **Remplir le formulaire** et joignez un fichier lors de l’envoi d’une demande à l’aide de ce formulaire, AI effectue les modifications que vous prescrivez dans cette invite par défaut sur la nouvelle demande. Vous aurez une modification à examiner avant de l’envoyer. </span>
+   <span class="preview">Lorsque vous utilisez la fonctionnalité **Remplir le formulaire** et joignez un fichier lors de l’envoi d’une demande à l’aide de ce formulaire, AI effectuera les modifications que vous prescrivez dans cette invite par défaut sur la nouvelle demande. Vous aurez une modification à examiner avant de l’envoyer. </span>
 
-   Exemple d’invite par défaut de remplissage de formulaire ![AI](assets/ai-form-fill-with-default-prompt-example.png)
+   ![Exemple d’invite par défaut de remplissage de formulaire AI](assets/ai-form-fill-with-default-prompt-example.png)
 
-1. Passez à [&#x200B; Publier le formulaire &#x200B;](#publish-form).
+1. Continuer vers [Publier le formulaire](#publish-form).
 
 1. Cliquer sur **Enregistrer**.
 
@@ -365,7 +378,7 @@ Pour configurer les paramètres de formulaire :
    * Le bouton **Dépublier** remplace le bouton **Publier**. Cliquez dessus pour empêcher l’accès au formulaire.
    * Un bouton **Partager** est ajouté au formulaire.
 
-1. Cliquez sur **Partager** pour partager le formulaire avec d’autres personnes.
+1. Cliquez sur **Partager** pour partager le formulaire avec d&#39;autres utilisateurs.
 
    Pour plus d’informations sur le partage d’un formulaire de demande, consultez la section [Partager un formulaire de demande](#share-a-request-form) de cet article
 1. Cliquez sur la flèche pointant vers la gauche du nom du formulaire dans l’en-tête pour fermer le formulaire.
@@ -379,17 +392,17 @@ Pour configurer les paramètres de formulaire :
    * Cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom du formulaire de demande sur la page du type d’enregistrement.
    * Cliquez sur le nom d’un formulaire de demande dans la liste pour l’ouvrir.
 
-1. Cliquez sur **Partager** pour partager le formulaire avec d’autres personnes.
+1. Cliquez sur **Partager** pour partager le formulaire avec d&#39;autres utilisateurs.
 
-1. Pour partager le formulaire en interne, sélectionnez l’onglet **Partage interne**, recherchez le nom d’un utilisateur, d’une équipe, d’une fonction, d’un groupe ou d’une entreprise dans le champ **Accorder l’accès pour envoyer ce formulaire**, puis sélectionnez-le lorsqu’il apparaît dans la liste. L’autorisation **Envoyer** est sélectionnée par défaut pour chaque entité.
+1. Pour partager le formulaire en interne, sélectionnez l&#39;onglet **Partage interne**, recherchez le nom d&#39;un utilisateur, d&#39;une équipe, d&#39;une fonction, d&#39;un groupe ou d&#39;une entreprise dans le champ **Accorder l&#39;accès pour envoyer ce formulaire**, puis sélectionnez-le lorsqu&#39;il apparaît dans la liste. L’autorisation **Envoyer** est sélectionnée par défaut pour chaque entité.
 
-1. (Facultatif) Cliquez sur le menu déroulant situé après le nom d’une entité, puis cliquez sur **Supprimer** pour la supprimer de la liste et arrêter de partager le formulaire avec elle.
+1. (Facultatif) Cliquez sur le menu déroulant situé après le nom d&#39;une entité, puis cliquez sur **Supprimer** pour les supprimer de la liste et arrêter de partager le formulaire avec elle.
 
    >[!NOTE]
    >
-   >Outre les équipes, les groupes, les entreprises et les fonctions, vous ne pouvez partager qu’avec des utilisateurs qui ont été ajoutés au Adobe Admin Console. Vous ne pouvez pas ajouter des utilisateurs Workfront uniquement. Pour plus d’informations, voir [Gestion des utilisateurs dans Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
+   >Outre les équipes, les groupes, les entreprises et les fonctions, vous ne pouvez partager qu’avec des utilisateurs qui ont été ajoutés au Adobe Admin Console. Vous ne pouvez pas ajouter des utilisateurs Workfront uniquement. Pour plus d&#39;informations, voir [Gérer les utilisateurs dans le Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
 
-1. Dans la section **Qui peut soumettre des demandes via ce formulaire**, sélectionnez l’une des options suivantes pour indiquer quels types d’utilisateurs peuvent accéder à ce formulaire :
+1. Dans la section **Qui peut soumettre des demandes via ce formulaire**, sélectionnez l&#39;une des options suivantes pour indiquer quels types d&#39;utilisateurs peuvent accéder à ce formulaire :
 
    * Accessible par les personnes invitées uniquement
    * Toute personne disposant d’un accès en affichage ou supérieur à l’espace de travail
@@ -397,10 +410,10 @@ Pour configurer les paramètres de formulaire :
 
    ![Zone de partage pour le formulaire de demande](assets/share-box-for-request-form.png)
 
-1. (Facultatif) Cliquez sur **Copier le lien** pour partager le lien vers le formulaire avec des personnes qui ont accès au formulaire et envoient des demandes. Le lien est copié dans votre presse-papiers et vous pouvez le partager avec d’autres personnes.
-1. Pour partager le formulaire publiquement, sélectionnez l’onglet **Partage public** puis activez le paramètre **Créer un lien public**. Elle est désactivée par défaut.
+1. (Facultatif) Cliquez sur **Copier le lien** pour partager le lien vers le formulaire avec les personnes qui ont accès au formulaire et envoient des demandes. Le lien est copié dans votre presse-papiers et vous pouvez le partager avec d’autres personnes.
+1. Pour partager le formulaire publiquement, sélectionnez l’onglet **Partage public**, puis activez le paramètre **Créer un lien public**. Elle est désactivée par défaut.
 
-   ![Partage public pour le formulaire de demande](assets/share-request-form-publicly-tab.png)
+   ![Partage public du formulaire de demande](assets/share-request-form-publicly-tab.png)
 
    >[!WARNING]
    >
@@ -412,7 +425,7 @@ Pour configurer les paramètres de formulaire :
    >     * Personnes
    >
 
-1. Choisissez une **date d’expiration du lien**.
+1. Choisissez une **date d&#39;expiration du lien**.
 
    Vous pouvez sélectionner des dates futures dans les 180 jours à compter de la date actuelle.
 
@@ -439,26 +452,26 @@ Pour configurer les paramètres de formulaire :
 
 1. Cliquez sur la vignette d’un type d’enregistrement pour plus de détails. Pour plus d’informations sur la création d’un type d’enregistrement, consultez la section [Créer des types d’enregistrement](/help/quicksilver/planning/architecture/create-record-types.md).
 
-1. Cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom du type d’enregistrement dans l’en-tête de la page, puis cliquez sur **Formulaires de requête**.
+1. Cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom du type d’enregistrement dans l’en-tête de la page, puis cliquez sur **Formulaires de demande**.
 
    La page **Formulaires de demande** s’ouvre et tous les formulaires de demande associés au type d’enregistrement s’affichent dans une vue Liste.
-1. (Facultatif) Mettez à jour les éléments d’affichage suivants dans la page **Formulaires de demande** pour modifier la façon dont les informations s’affichent dans le tableau :
+1. (Facultatif) Mettez à jour les éléments d’affichage suivants dans la page **Formulaires de demande** pour modifier l’affichage des informations dans le tableau :
 
    * Colonnes
    * Regroupement
    * Hauteur de ligne
 
-   Pour plus d’informations, voir [&#x200B; Gérer la vue Liste &#x200B;](/help/quicksilver/planning/views/manage-the-list-view.md).
+   Pour plus d&#39;informations, consultez [Gérer la vue Liste](/help/quicksilver/planning/views/manage-the-list-view.md).
 
-1. (Facultatif) Pointez sur le nom d’un formulaire de demande dans la vue Liste, puis cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom du formulaire, puis cliquez sur l’une des options suivantes :
+1. (Facultatif) Passez la souris sur le nom d’un formulaire de demande dans la vue Liste, puis cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom du formulaire et cliquez sur l’un des éléments suivants :
 
-   * **Modifier le formulaire** : cliquez sur cette option pour modifier davantage les informations du formulaire.
+   * **Modifier le formulaire** : cliquez sur cette option pour modifier davantage d’informations sur le formulaire.
    * **Dépublier** : cliquez sur cette option pour dépublier le formulaire et le supprimer de la zone des Demandes dans Workfront.
-   * **Partager** : cliquez sur cette option pour modifier la personne qui a accès au formulaire.
+   * **Partager** : cliquez sur cette option pour modifier qui a accès au formulaire.
    * **Copier le lien** : cliquez sur cette option pour copier rapidement le lien du formulaire de demande sans ouvrir le formulaire.
-   * **Supprimer** : cliquez sur cette icône pour supprimer le formulaire. Toutes les demandes et tous les enregistrements ajoutés à l’aide du formulaire ne sont pas supprimés. Le formulaire ne peut pas être récupéré.
+   * **Supprimer** : cliquez ici pour supprimer le formulaire. Toutes les demandes et tous les enregistrements ajoutés à l’aide du formulaire ne sont pas supprimés. Le formulaire ne peut pas être récupéré.
 
-   ![Menu Plus sur le formulaire de demande de la liste des formulaires de demande](assets/more-menu-on-request-form-from-request-forms-list.png)
+   ![Menu supplémentaire sur le formulaire de demande de la liste des formulaires de demande](assets/more-menu-on-request-form-from-request-forms-list.png)
 
 1. Cliquez sur la flèche pointant vers la gauche de **Formulaires de demande** dans l’en-tête pour fermer la liste des formulaires de demande.
 

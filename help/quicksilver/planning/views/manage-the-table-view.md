@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
+source-wordcount: '4450'
 ht-degree: 35%
 ---
 # Gérer la vue de tableau
@@ -236,7 +236,7 @@ L’ajout de colonnes à une vue est identique à l’ajout de champs à un type
 
 Vous pouvez ajouter jusqu’à 500 champs (ou colonnes) dans une vue tableau.
 
-1. Accédez à une page de type enregistrement et cliquez sur un onglet de vue Tableau, ou cliquez sur **+ Vue** pour ajouter une nouvelle vue, puis choisissez **Table**.
+1. Accédez à une page de type enregistrement et cliquez sur le nom d&#39;une vue de tableau dans le menu déroulant de la vue, ou ajoutez une nouvelle vue, puis choisissez **Table**.
 
 1. Commencez à ajouter des champs (ou des colonnes), comme décrit dans l’article [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).
 
@@ -328,7 +328,7 @@ Vous pouvez ajouter jusqu’à 500 champs (ou colonnes) dans une vue tableau.
 
 1. (Conditionnel) Selon les types de champs que vous consultez, effectuez l’une des opérations suivantes :
 
-   * Pour les champs de nombre, de devise, de pourcentage et de formule formatés en tant que l’un de ces types de champs, développez le menu déroulant de l’agrégateur au bas des colonnes <!--<span class="preview">or at the bottom of a grouping</span>--> et sélectionnez l’une des options suivantes :
+   * Pour les champs de nombre, de devise, de pourcentage et de formule formatés en tant que types de champ, développez le menu déroulant agrégateur au bas des colonnes et sélectionnez l’une des options suivantes :
 
      * **SUM** : affiche le total de toutes les cellules de la colonne.
      * **MIN** : affiche la valeur la plus basse de toutes les cellules de la colonne.
@@ -362,7 +362,8 @@ Vous pouvez ajouter jusqu’à 500 champs (ou colonnes) dans une vue tableau.
      * Dernière modification par
      * ID de l’enregistrement
    * Les champs de formule et les champs de recherche ont des agrégateurs qui correspondent à leur format de champ.
-   * Les agrégateurs <!--column-level <span class="preview">or group-level</span>--> affichent les résultats lors du calcul de tous les enregistrements chargés à l’écran, et pas de tous les enregistrements disponibles.
+   * <span class="preview"> Après avoir appliqué un agrégateur en bas d&#39;une colonne, l&#39;agrégateur s&#39;applique à l&#39;ensemble des valeurs de colonne (en bas du tableau) et au bas de chaque regroupement, si un regroupement est appliqué. </span>
+   * Les agrégateurs au niveau de la colonne <span class="preview"> ou du groupe</span> affichent les résultats lors du calcul de tous les enregistrements chargés à l’écran, et pas de tous les enregistrements disponibles.
 
 
 
@@ -648,7 +649,7 @@ Tenez compte des points suivants :
 
 * Vous pouvez utiliser des regroupements à la fois dans la vue tableau et dans la vue chronologique. Les regroupements de la vue de tableau sont indépendants de ceux de la vue chronologique du même type d’enregistrement.
 * Vous pouvez appliquer 3 niveaux de regroupement dans une vue. Les enregistrements sont regroupés dans l’ordre des regroupements que vous sélectionnez.
-&lt;!—!—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** * Vous pouvez appliquer jusqu’à 4 niveaux de regroupement lors de l’utilisation de l’API. —vérification de celui-ci pour l&#39;instant &#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**—>
+&lt;!—!—*************** * Vous pouvez appliquer jusqu’à 4 niveaux de regroupement lors de l’utilisation de l’API. —vérification de celui-ci pour l&#39;instant ******************—>
 * Les regroupements sont propres à la vue que vous sélectionnez. Vous pouvez appliquer des regroupements différents à deux vues de tableau du même type d’enregistrement. Deux utilisateurs ou utilisatrices qui consultent la même vue de tableau voient le regroupement qui est actuellement appliqué.
 * Vous ne pouvez pas nommer les regroupements que vous créez pour une vue de tableau.
 * En supprimant les regroupements, vous les supprimez pour toutes les personnes qui accèdent au même type d’enregistrement que vous et qui consultent la même vue que vous.
@@ -675,13 +676,12 @@ Pour ajouter un regroupement :
 
    Le regroupement est appliqué automatiquement au tableau et les enregistrements s’affichent sous la ligne de séparation du regroupement.
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   500 enregistrements s’affichent par défaut. D&#39;autres enregistrements appartenant aux regroupements visibles peuvent ne pas être chargés par défaut. Continuez avec le défilement pour charger tous les enregistrements.
 
-    </div>
-    -->
+   </div>
+
 
 1. (Facultatif) Cliquez sur **Ajouter une condition** et répétez les étapes ci-dessus pour ajouter jusqu’à 3 regroupements.
 
