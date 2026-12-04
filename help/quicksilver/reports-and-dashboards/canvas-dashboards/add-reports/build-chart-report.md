@@ -23,17 +23,19 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
-ht-degree: 8%
+source-wordcount: '1957'
+ht-degree: 7%
 ---
 # Créer un rapport de graphique dans un tableau de bord de zones de travail
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->La fonctionnalité Tableaux de bord de la zone de travail est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta. Il se peut que certaines parties de la fonction ne soient pas terminées ou ne fonctionnent pas comme prévu à cette étape. Veuillez soumettre tout commentaire concernant votre expérience en suivant les instructions de la section [Fournir un commentaire](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) de l’article de présentation de la version Beta des tableaux de bord de la zone de travail.<br>
->Si vous avez des commentaires concernant un bug ou un problème technique éventuel, envoyez un ticket à l’assistance Workfront. Pour plus d’informations, voir [Contacter le service clientèle](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
+>La fonctionnalité Tableaux de bord de la zone de travail est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta. Il se peut que certaines parties de la fonction ne soient pas terminées ou ne fonctionnent pas comme prévu à cette étape. Veuillez soumettre tout commentaire concernant votre expérience en suivant les instructions de la section [Fournir des commentaires](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) de l’article de présentation de la version Beta des tableaux de bord de la zone de travail.<br>
+>Si vous avez des commentaires concernant un bug ou un problème technique éventuel, envoyez un ticket à l’assistance Workfront. Pour plus d&#39;informations, voir [Contacter le service clientèle](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
 
 
 Vous pouvez créer et ajouter un rapport sous forme de graphique à un tableau de bord Zone de travail pour visualiser vos données sous la forme d’un graphique à barres, à colonnes, en courbes ou en secteurs.
@@ -77,7 +79,7 @@ Pour plus d’informations sur le contenu de ce tableau, voir [Conditions d’ac
 
 ## Conditions préalables
 
-Vous devez créer un tableau de bord avant de pouvoir créer un rapport de graphique. Pour plus d’informations, voir [Créer un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md).
+Vous devez créer un tableau de bord avant de pouvoir créer un rapport de graphique. Pour plus d&#39;informations, voir [Créer un tableau de bord de zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md).
 
 ## Créer un rapport de graphique dans un tableau de bord de zones de travail
 
@@ -99,13 +101,13 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
    1. Saisissez un rapport **Nom**.
 
-   1. Saisissez un état **Description**.
+   1. Saisissez une **Description** de rapport.
 
-   1. Si vous le souhaitez, décochez la case **Afficher la série supplémentaire en tant qu’« Autre »**.
+   1. Si vous le souhaitez, décochez la case **Afficher la série supplémentaire comme « Autre »**.
 
       >[!NOTE]
       >
-      >Vous pouvez afficher un nombre maximal de 60 séries dans un graphique. Lorsque cette case est cochée, toutes les séries au-dessus de la limite sont consolidées dans un regroupement **Autre** dans le graphique.
+      >Vous pouvez afficher un nombre maximal de 60 séries dans un graphique. Lorsque cette case est cochée, toute série au-dessus de la limite est consolidée dans un regroupement **Autre** dans le graphique.
 
    1. (Facultatif) Dans le champ **Exécuter ce rapport avec les droits d&#39;accès de**, commencez à saisir le nom de l&#39;utilisateur dont vous souhaitez que le rapport utilise les autorisations, puis sélectionnez l&#39;utilisateur lorsqu&#39;il apparaît dans la liste. Lorsque vous configurez un rapport pour qu’il s’exécute en tant qu’autre utilisateur, toutes les visionneuses du tableau de bord voient les mêmes données, quel que soit leur propre niveau d’accès. Si vous ne sélectionnez pas d’utilisateur, chaque visionneuse voit les données en fonction de ses propres autorisations.
 
@@ -133,13 +135,13 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
    * **Série multiple**
    * **Empilé**
 
-1. Dans la section **Axe inférieur (X)**, sélectionnez le **Champ de mise à jour**, puis recherchez et sélectionnez le champ contenant les données qui seront résumées dans le graphique.
+1. Dans la section **Axe inférieur (X)**, sélectionnez le champ **Mettre à jour**, puis recherchez et sélectionnez le champ contenant les données qui seront résumées dans le graphique.
 1. Dans la liste déroulante **Type d’agrégation**, sélectionnez la manière dont les données sont cumulées pour produire la sortie du graphique.
 1. (Facultatif) Ajoutez un libellé d’axe dans l’espace fourni.
-1. (Facultatif) Activez le bouton (bascule) **Masquer l’axe**.
+1. (Facultatif) Activez/désactivez le bouton (bascule) **Masquer l’axe**.
 1. (Facultatif) Saisissez une **valeur de ligne de référence** pour définir une cible ou un seuil sur le graphique.
-1. Choisissez un **Type de ligne** dans le menu déroulant.
-1. Sélectionnez le bouton **Mettre à jour le champ** sous la deuxième section, puis recherchez et sélectionnez le deuxième champ à afficher dans le graphique.
+1. Choisissez un **type de ligne** dans le menu déroulant.
+1. Select le bouton **Mettre à jour le champ** sous la deuxième section, puis recherchez et sélectionnez le deuxième champ à afficher dans le graphique.
 
 
 ### Graphique en secteurs
@@ -152,11 +154,11 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 1. Dans le panneau de gauche, cliquez sur l’icône **Créer un graphique** ![Créer un graphique](assets/build-chart-icon.png).
 
 1. Dans la liste déroulante **Type de graphique**, sélectionnez **Barre**.
-1. Dans la section **Mesure**, sélectionnez le **Champ de mise à jour**, puis recherchez et sélectionnez le champ qui contient les données qui seront résumées dans le graphique.
+1. Dans la section **Mesure**, sélectionnez le champ **Mettre à jour**, puis recherchez et sélectionnez le champ qui contient les données qui seront résumées dans le graphique.
 1. Dans la liste déroulante **Type d’agrégation**, sélectionnez la manière dont les données sont cumulées pour produire la sortie du graphique.
 1. Dans la section **Segment**, sélectionnez le champ **Mettre à jour**, puis recherchez et sélectionnez le champ contenant les segments à afficher dans le graphique en secteurs.
-1. (Facultatif) Dans la section **circulaire**, activez l’option **Afficher les libellés de segment** pour afficher les libellés de segment.
-1. (Facultatif) Activez le bouton **Afficher le total** pour afficher le total au milieu du graphique. Lorsque cette option est activée, il existe d’autres options pour afficher un libellé central et choisir le format de la valeur.
+1. (Facultatif) Dans la section **Secteur**, activez l’option **Afficher les libellés de segment** pour afficher les libellés de segment.
+1. (Facultatif) Activez **Afficher le total** pour afficher le total au milieu du graphique. Lorsque cette option est activée, il existe d’autres options pour afficher un libellé central et choisir le format de la valeur.
 
 >[!NOTE]
 >
@@ -168,7 +170,7 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
 1. (Facultatif) Dans la section Légende, activez l’option **Afficher la légende** pour afficher la légende du graphique.
 
-1. (Facultatif) Choisissez une **Position de la légende** dans le menu déroulant.
+1. (Facultatif) Choisissez une **position de légende** dans le menu déroulant.
 
 ## Configurer des paramètres de rapport de graphique supplémentaires
 
@@ -176,25 +178,33 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
 Dans le panneau de gauche, cliquez sur l’icône **Filtrer** ![Icône Filtrer](assets/filter-icon.png), puis configurez les conditions qui déterminent les données à afficher.
 
-Pour plus d’informations, voir [Filtrer un rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
+Pour plus d&#39;informations, voir [Filtrer un rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
 
 ### Paramètres d’exploration
 
-Suivez les étapes ci-dessous pour configurer la section **Paramètres des colonnes d’analyse** :
+Suivez les étapes ci-dessous pour configurer la section **Paramètres de colonne d&#39;exploration** :
 
-1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Icône Colonnes d’analyse](assets/drilldown-column.png). Les champs de votre graphique s’affichent automatiquement sous forme de colonnes dans la section de prévisualisation à droite.
+1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Colonnes d’analyse](assets/drilldown-column.png). Les champs de votre graphique s’affichent automatiquement sous forme de colonnes dans la section de prévisualisation à droite.
 
-1. (Facultatif) Pour mettre à jour l’une des configurations de colonne existantes, sélectionnez la colonne à mettre à jour dans la section **Colonnes actives** puis mettez à jour les informations souhaitées (par exemple, le libellé, le statut lié et les conditions).
+1. (Facultatif) Pour mettre à jour l’une des configurations de colonne existantes, sélectionnez la colonne à mettre à jour dans la section **Colonnes actives** , puis mettez à jour les informations souhaitées (par exemple le libellé, le statut lié et les conditions).
 
-1. Cliquez sur **Ajouter une colonne** puis sélectionnez le champ à afficher en tant que colonne dans le tableau. Répétez ce processus pour chaque colonne à ajouter.
+1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ à afficher en tant que colonne dans le tableau. Répétez ce processus pour chaque colonne à ajouter.
+
+1. <span class="preview">Configurer les options de tri par défaut :</span>
+
+   1. <span class="preview">Pour activer le tri pour une colonne, dans l&#39;onglet **Colonnes**, cliquez sur l&#39;icône **Trier** ![Icône Trier](assets/add-sort-icon.png).</span>
+   1. <span class="preview">Pour définir l&#39;ordre croissant ou décroissant comme valeur par défaut, cliquez sur l&#39;onglet **Tri** en haut de la page, puis sur l&#39;icône de tri **Ascendant** ![Ascendant](assets/ascending-icon.png) ou **Descendant** ![Icône de tri](assets/descending-icon.png) en regard de la colonne souhaitée. La prévisualisation du tableau est mise à jour pour refléter le nouvel ordre de tri.</span>
+   1. <span class="preview">Pour ne plus pouvoir trier selon une colonne, cliquez sur l&#39;onglet **Trier** en haut de la page, puis cliquez sur l&#39;icône **Supprimer** ![Ascendant](assets/delete.png) en regard de la colonne souhaitée. La prévisualisation du tableau est mise à jour pour refléter le nouvel ordre de tri.</span>
 
 ### Paramètres du groupe d&#39;analyse
 
-Dans le panneau de gauche, cliquez sur l’icône **Paramètres de groupe d’analyse** ![Paramètres de groupe](assets/drilldown-group-icon.png), puis ajoutez des regroupements pour le tableau d’analyse.
+1. Dans le panneau de gauche, cliquez sur l’icône **Paramètres du groupe d’analyse** ![Paramètres du groupe](assets/drilldown-group-icon.png), puis ajoutez des regroupements pour le tableau d’analyse.
 
-Pour plus d’informations, voir [Configurer des regroupements d’analyse en profondeur dans les rapports de graphique et d’indicateurs clés de performance](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) dans [Regrouper les données de rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+1. <span class="preview">(Facultatif) Pour regrouper un champ de date selon une période spécifique, cliquez sur **Regrouper par** et sélectionnez l’option souhaitée.</span>
 
-Cliquez sur **Enregistrer** pour créer le rapport et l’ajouter au tableau de bord.
+   Pour plus d&#39;informations, consultez la section [Configurer des regroupements d&#39;exploration vers le bas dans les rapports de graphique et d&#39;indicateurs clés de performance](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) dans [Regrouper les données de rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+
+1. Cliquez sur **Enregistrer** pour créer le rapport et l’ajouter au tableau de bord.
 
 ## Création d’un exemple de rapport de graphique
 
@@ -212,13 +222,13 @@ Dans cette section, nous allons passer en revue les étapes pour créer un graph
 
 1. Dans le coin supérieur droit, cliquez sur **Créer un rapport**.
 
-1. Pour configurer la section **Détails**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Détails** :
 
    1. Saisissez un rapport **Nom** (par exemple *Tâches en retard par le propriétaire du projet*).
 
-   1. Saisissez un état **Description**.
+   1. Saisissez une **Description** de rapport.
 
-1. Pour configurer la section **Créer un graphique**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Créer un graphique** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Créer un graphique**.
 
@@ -226,63 +236,63 @@ Dans cette section, nous allons passer en revue les étapes pour créer un graph
 
    1. Dans la liste déroulante **Type de colonne**, sélectionnez **Simple**.
 
-   1. Sélectionnez le bouton **Mettre à jour le champ** sous la section **Axe inférieur (X)**, puis recherchez et sélectionnez le champ **Tâche** > **Projet** > **Propriétaire** > **Name**.
+   1. Select le bouton **Mettre à jour le champ** sous la section **Axe inférieur (X)**, puis recherchez et sélectionnez le champ **Tâche** > **Projet** > **Propriétaire** > **Nom**.
 
       ![Mettre à jour le champ](assets/bottom-x-axis.png)
 
-   1. Cliquez sur le bouton **Sélectionner le champ** sous la section **Axe de gauche (Y)**, puis recherchez et sélectionnez le champ **Tâche** > **Nom**.
+   1. Cliquez sur le bouton **Champ Select** sous la section **Axe de gauche (Y)**, puis recherchez et sélectionnez le champ **Tâche** > **Nom**.
 
    1. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Comptage**.
 
       ![Champ de type agrégation](assets/left-y-axis.png)
 
-1. Pour configurer la section **Filtre**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Filtre** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Filtrer**.
 
-   1. Sélectionnez **Modifier le filtre**.
+   1. Select **Modifier le filtre**.
 
    1. Cliquez sur **Ajouter une condition**.
 
    1. Cliquez dans la zone de condition vide, puis sélectionnez **Choisir un champ**.
 
-   1. Sélectionnez le champ **Pourcentage terminé**.
+   1. Select du champ **Pourcentage d&#39;achèvement**.
 
-   1. Dans le menu déroulant **Opérateurs**, sélectionnez **Inférieur à**, puis saisissez *100* dans le champ évaluateur.
+   1. Dans la liste déroulante **Opérateurs**, sélectionnez **Moins de**, puis saisissez *100* dans le champ évaluateur.
 
-   1. Cliquez sur **Ajouter une condition**, puis **Choisir un champ**.
+   1. Cliquez sur **Ajouter une condition**, puis sur **Choisir un champ**.
 
-   1. Sélectionnez le champ **Date d’achèvement prévue**.
+   1. Select le champ **Date d&#39;achèvement prévue**.
 
-   1. Dans le menu déroulant **Opérateurs**, sélectionnez **Inférieur à**.
+   1. Dans la liste déroulante **Opérateurs**, sélectionnez **Moins que**.
 
-   1. Basculez **Définir la date relative** sur **ACTIVÉ**.
+   1. Activer/désactiver **Définir la date relative** sur **ON**.
 
    1. Saisissez *$$TODAY* dans le champ évaluateur.
 
       Pour plus d’informations, voir [Variables de filtre de caractères génériques basées sur la date](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md#date-based-wildcard-filter-variables) dans [Référence de filtre de rapport pour les tableaux de bord de la zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md).
 
-      ![Champ évaluateur](assets/add-condition.png)
+      ![Champ Évaluateur](assets/add-condition.png)
 
-1. Suivez les étapes ci-dessous pour configurer la section **Paramètres des colonnes d’analyse** :
+1. Suivez les étapes ci-dessous pour configurer la section **Paramètres de colonne d&#39;exploration** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Colonnes d’analyse](assets/drilldown-column.png). Les champs de votre graphique s’affichent automatiquement sous forme de colonnes dans la section de prévisualisation à droite.
 
    1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ **Affecté à** > **Nom**.
 
-   1. Cliquez sur **Ajouter une colonne** puis sélectionnez le champ **Date de début prévue**.
+   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ **Date de début prévue**.
 
-   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ **Date d’achèvement prévue**.
+   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ **Date d&#39;achèvement prévue**.
 
-   1. Cliquez sur **Ajouter une colonne** puis sélectionnez le champ **Date de la dernière mise à jour**.
+   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ **Date de la dernière mise à jour**.
 
    1. (Facultatif) Pour afficher l’heure de mise à jour, sélectionnez l’option **Date de la dernière mise à jour** dans le champ **Colonnes actuelles**, puis sélectionnez une option de valeur d’heure dans le menu déroulant **Format de date**.
 
-1. Suivez les étapes ci-dessous pour configurer la section **Paramètres du groupe d’analyse** :
+1. Suivez les étapes ci-dessous pour configurer la section **Paramètres du groupe d&#39;analyse** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Paramètres du groupe** ![Paramètres du groupe](assets/drilldown-group-icon.png).
 
-   1. Cliquez sur le bouton **Ajouter un regroupement** puis sélectionnez le champ **Projet** > **Nom**.
+   1. Cliquez sur le bouton **Ajouter un regroupement**, puis sélectionnez le champ **Projet** > **Nom**.
 
 1. Cliquez sur **Enregistrer** pour créer le rapport et l’ajouter au tableau de bord.
 
@@ -300,9 +310,9 @@ Il s’agit d’une limite connue et nous prévoyons d’y remédier à l’aven
 
 ### Utilisation du sélecteur de champ
 
-La liste déroulante **Sections** de la section **Créer un graphique** est conçue pour limiter les choix d&#39;un sélecteur de champ afin de faciliter la recherche d&#39;un objet lors de la création d&#39;un rapport de tableau. Pour commencer, sélectionnez un objet d’entité de base.
+La liste déroulante **Sections** de la section **Créer un graphique** est conçue pour limiter les choix dans un sélecteur de champ afin de faciliter la recherche d&#39;un objet lors de la création d&#39;un rapport de tableau. Pour commencer, sélectionnez un objet d’entité de base.
 
-* **Toutes les sections** : tous les types d’objet dans Workfront et Workfront Planning.
+* **Toutes les sections** : tous les types d&#39;objets dans Workfront et Workfront Planning.
 * **Objets Workfront** : objets Workfront natifs.
 * **Types d’enregistrements Planning** : types d’enregistrements personnalisés définis dans Workfront Planning.
 
@@ -311,13 +321,13 @@ La liste déroulante **Sections** de la section **Créer un graphique** est con�
 Une fois l’objet d’entité de base sélectionné, la liste déroulante **Sections** est mise à jour avec les options de type de champ applicables parmi lesquelles choisir.
 
 * **Toutes les sections** : champs natifs, champs personnalisés et objets associés.
-* **Tous les champs** : champs natifs et personnalisés (sans les relations).
+* **Tous les champs** : champs natifs et personnalisés (excluant les relations).
 * **Champs personnalisés** : champs définis par le client sur un formulaire personnalisé ou un enregistrement Planning.
 * **Champs Workfront** : champs natifs uniquement.
 * **Relations** : enregistrements connectés.
 
-![Sélection d&#39;objets à déclarer](assets/reportable-objects-selection.png)
+![Sélection d&#39;objets à signaler](assets/reportable-objects-selection.png)
 
 ### Référencer des objets enfants
 
-Certaines relations parent-enfant sont disponibles pour les colonnes, les filtres et les regroupements. Pour plus d’informations, voir [Référencer des objets enfants](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md#referencing-children-objects) dans [Référence de filtre de rapport pour les tableaux de bord de la zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md).
+Certaines relations parent-enfant sont disponibles pour les colonnes, les filtres et les regroupements. Pour plus d’informations, consultez la section [Référencer des objets enfants](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md#referencing-children-objects) dans la référence [Filtre de rapport pour les tableaux de bord de la zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md).

@@ -5,22 +5,24 @@ title: Créer un rapport de tableau croisé dynamique dans un tableau de bord Zo
 description: Vous pouvez ajouter un rapport de tableau croisé dynamique à un tableau de bord Zone de travail pour afficher les totaux agrégés de vos données sous la forme d'un tableau.
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 8%
+source-wordcount: '1588'
+ht-degree: 7%
 ---
 # Créer un rapport de tableau croisé dynamique dans un tableau de bord Zone de travail
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->La fonctionnalité Tableaux de bord de la zone de travail est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta. Il se peut que certaines parties de la fonction ne soient pas terminées ou ne fonctionnent pas comme prévu à cette étape. Veuillez soumettre tout commentaire concernant votre expérience en suivant les instructions de la section [Fournir un commentaire](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) de l’article de présentation de la version Beta des tableaux de bord de la zone de travail.<br>
->Si vous avez des commentaires concernant un bug ou un problème technique éventuel, envoyez un ticket à l’assistance Workfront. Pour plus d’informations, voir [Contacter le service clientèle](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
+>La fonctionnalité Tableaux de bord de la zone de travail est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta. Il se peut que certaines parties de la fonction ne soient pas terminées ou ne fonctionnent pas comme prévu à cette étape. Veuillez soumettre tout commentaire concernant votre expérience en suivant les instructions de la section [Fournir des commentaires](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) de l’article de présentation de la version Beta des tableaux de bord de la zone de travail.<br>
+>Si vous avez des commentaires concernant un bug ou un problème technique éventuel, envoyez un ticket à l’assistance Workfront. Pour plus d&#39;informations, voir [Contacter le service clientèle](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
 
 
 Vous pouvez ajouter un rapport de tableau croisé dynamique à un tableau de bord Zone de travail pour afficher les totaux agrégés de vos données, tels que les sommes, les nombres et les moyennes, sous la forme d&#39;un tableau. Les tableaux croisés dynamiques sont utiles lors de la comparaison de plusieurs valeurs agrégées ou de décomptes par rapport à plusieurs dimensions.
 
-![&#x200B; Exemple de rapport de tableau croisé dynamique &#x200B;](assets/pivot-table-example.png)
+![Exemple de rapport de tableau croisé dynamique](assets/pivot-table-example.png)
 
 ## Conditions d’accès
 
@@ -59,7 +61,7 @@ Pour plus d’informations sur le contenu de ce tableau, voir [Conditions d’ac
 
 ## Conditions préalables
 
-Vous devez créer un tableau de bord avant de pouvoir créer un rapport de tableau croisé dynamique. Pour plus d’informations, voir [Créer un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md).
+Vous devez créer un tableau de bord avant de pouvoir créer un rapport de tableau croisé dynamique. Pour plus d&#39;informations, voir [Créer un tableau de bord de zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md).
 
 ## Créer un rapport de tableau croisé dynamique dans un tableau de bord Zone de travail
 
@@ -79,7 +81,7 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
 1. (Facultatif) Suivez les étapes ci-dessous pour configurer la section **Détails** :
 
-   1. Sélectionnez l’**Entité racine** pour le rapport.
+   1. Choisissez l&#39;entité **racine** pour le rapport.
 
       >[!NOTE]
       >
@@ -88,7 +90,7 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
    1. Saisissez un rapport **Nom**.
 
-   1. Saisissez un état **Description**.
+   1. Saisissez une **Description** de rapport.
 
    1. (Facultatif) Dans le champ **Exécuter ce rapport avec les droits d&#39;accès de**, commencez à saisir le nom de l&#39;utilisateur dont vous souhaitez que le rapport utilise les autorisations, puis sélectionnez l&#39;utilisateur lorsqu&#39;il apparaît dans la liste. Lorsque vous configurez un rapport pour qu’il s’exécute en tant qu’autre utilisateur, toutes les visionneuses du tableau de bord voient les mêmes données, quel que soit leur propre niveau d’accès. Si vous ne sélectionnez pas d’utilisateur, chaque visionneuse voit les données en fonction de ses propres autorisations.
 
@@ -96,11 +98,11 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
       >
       >Si l’utilisateur sélectionné est désactivé ou perd l’accès aux espaces de travail ou aux types d’enregistrements appropriés, le rapport peut afficher des données incomplètes ou dont le rendu échoue.
 
-1. Pour configurer la section **Mesures**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Mesures** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Afficher les mesures** ![Créer un KPI](assets/build-kpi-icon.png).
 
-   1. Cliquez sur **Ajouter une mesure** puis sélectionnez le champ de votre choix. Le champ s’affiche sous forme de colonne dans la section de prévisualisation à droite.
+   1. Cliquez sur **Ajouter une mesure**, puis sélectionnez le champ de votre choix. Le champ s’affiche sous forme de colonne dans la section de prévisualisation à droite.
 
       >[!NOTE]
       >
@@ -113,11 +115,11 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
    1. Répétez les deux étapes ci-dessus pour chaque mesure que vous souhaitez ajouter.
 
-1. Pour configurer la section **Segments**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Segments** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Segments** ![Icône de groupe d’analyse](assets/drilldown-group-icon.png).
+   1. Dans le panneau de gauche, cliquez sur l’icône du groupe d’analyse **Segments** ![Icône de groupe d’analyse](assets/drilldown-group-icon.png).
 
-   1. Cliquez sur **Ajouter un segment** puis sélectionnez le segment de votre choix. Le champ s’affiche sous forme de colonne dans la section de prévisualisation à droite.
+   1. Cliquez sur **Ajouter un segment**, puis sélectionnez le segment souhaité. Le champ s’affiche sous forme de colonne dans la section de prévisualisation à droite.
 
       >[!NOTE]
       >
@@ -128,13 +130,19 @@ De nombreuses options de configuration sont disponibles pour créer un rapport d
 
 1. Dans le panneau de gauche, cliquez sur l’icône **Filtrer** ![Icône Filtrer](assets/filter-icon.png), puis configurez les conditions qui déterminent les données à afficher.
 
-   Pour plus d’informations, voir [Filtrer un rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
+   Pour plus d&#39;informations, voir [Filtrer un rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
 
-1. Suivez les étapes ci-dessous pour configurer la section **Paramètres des colonnes d’analyse** :
+1. Suivez les étapes ci-dessous pour configurer la section **Paramètres de colonne d&#39;exploration** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Icône Colonnes d’analyse](assets/drilldown-column.png).
+   1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Colonnes d’analyse](assets/drilldown-column.png).
 
-   1. Cliquez sur **Ajouter une colonne** puis sélectionnez le champ à afficher en tant que colonne dans le tableau d&#39;analyse. Répétez ce processus pour chaque colonne à ajouter.
+   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ que vous souhaitez afficher en tant que colonne dans le tableau d&#39;analyse. Répétez ce processus pour chaque colonne à ajouter.
+
+   1. <span class="preview">Configurer les options de tri par défaut :</span>
+
+      1. <span class="preview">Pour activer le tri pour une colonne, dans l&#39;onglet **Colonnes**, cliquez sur l&#39;icône **Trier** ![Icône Trier](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Pour définir l&#39;ordre croissant ou décroissant comme valeur par défaut, cliquez sur l&#39;onglet **Tri** en haut de la page, puis sur l&#39;icône de tri **Ascendant** ![Ascendant](assets/ascending-icon.png) ou **Descendant** ![Icône de tri](assets/descending-icon.png) en regard de la colonne souhaitée. La prévisualisation du tableau est mise à jour pour refléter le nouvel ordre de tri.</span>
+      1. <span class="preview">Pour ne plus pouvoir trier selon une colonne, cliquez sur l&#39;onglet **Trier** en haut de la page, puis cliquez sur l&#39;icône **Supprimer** ![Ascendant](assets/delete.png) en regard de la colonne souhaitée. La prévisualisation du tableau est mise à jour pour refléter le nouvel ordre de tri.</span>
 
 1. Cliquez sur **Enregistrer** pour créer le rapport et l’ajouter au tableau de bord.
 
@@ -154,39 +162,39 @@ Dans cette section, nous allons passer en revue les étapes de création d&#39;u
 
 1. Dans le coin supérieur droit, cliquez sur **Créer un rapport**.
 
-1. Pour configurer la section **Détails**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Détails** :
 
-   1. Choisissez **Tâche** comme **Entité racine**.
-   1. Tapez *heures prévues par rapport aux heures réelles par portefeuille et projet* dans le champ **Nom**.
+   1. Choisissez **Tâche** comme **entité racine**.
+   1. Tapez *Heures prévues/heures réelles par portefeuille et projet* dans le champ **Nom**.
    1. Saisissez une description dans le champ **Description**.
 
-1. Pour configurer la section **Mesures**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Mesures** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Afficher les mesures** ![Créer un KPI](assets/build-kpi-icon.png).
    1. Cliquez sur **Ajouter une mesure**, puis sélectionnez **Nom**. Saisissez *Nombre de tâches* dans le champ **Libellé de colonne**. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Comptage**.
-   1. Cliquez sur **Ajouter une mesure** puis sélectionnez **Heures réelles**. Saisissez *Heures réelles* dans le champ **Libellé de colonne**. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Somme**.
-   1. Cliquez sur **Ajouter une mesure** puis sélectionnez **Heures prévues**. Saisissez *Nombre total d’heures prévues* dans le champ **Libellé de colonne**. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Somme**.
+   1. Cliquez sur **Ajouter une mesure**, puis sélectionnez **Heures réelles**. Saisissez *Heures réelles* dans le champ **Libellé de colonne**. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Somme**.
+   1. Cliquez sur **Ajouter une mesure**, puis sélectionnez **Heures planifiées**. Saisissez *Nombre total d’heures prévues* dans le champ **Libellé de colonne**. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Somme**.
 
-1. Pour configurer la section **Segments**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Segments** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Segments** ![Icône de groupe d’analyse](assets/drilldown-group-icon.png).
+   1. Dans le panneau de gauche, cliquez sur l’icône du groupe d’analyse **Segments** ![Icône de groupe d’analyse](assets/drilldown-group-icon.png).
    1. Cliquez sur **Ajouter un segment**, puis sélectionnez **Projet** > **Portfolio** > **Nom**.
    1. Cliquez sur **Ajouter un segment**, puis sélectionnez **Projet** > **Nom**.
 
-1. Pour configurer la section **Filtre**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Filtre** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Filtrer** ![Icône Filtrer](assets/filter-icon.png).
-   1. Sélectionnez **Modifier le filtre**, puis **Ajouter une condition**.
+   1. Dans le panneau de gauche, cliquez sur l’icône **Filtre** ![Icône Filtre](assets/filter-icon.png).
+   1. Select **Modifier le filtre**, puis **Ajouter une condition**.
    1. Cliquez dans le filtre de condition vide, puis cliquez sur **Choisir un champ**.
-   1. Sélectionnez **Statut**.
+   1. Select **Statut**.
    1. Remplacez l’opérateur par **Égal**, puis choisissez *en cours*.
 
-1. Suivez les étapes ci-dessous pour configurer la section **Paramètres des colonnes d’analyse** :
+1. Suivez les étapes ci-dessous pour configurer la section **Paramètres de colonne d&#39;exploration** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Icône Colonnes d’analyse](assets/drilldown-column.png).
+   1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Colonnes d’analyse](assets/drilldown-column.png).
    1. Cliquez sur **Ajouter une colonne**, puis sélectionnez **Nom**.
    1. Cliquez sur **Ajouter une colonne**, puis sélectionnez **Affecté à** > **Nom**.
-   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez **Date d’achèvement prévue**.
+   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez **Date d&#39;achèvement prévue**.
 
 1. Cliquez sur **Enregistrer** dans le coin supérieur droit de l’écran.
 
@@ -204,9 +212,9 @@ Il s’agit d’une limite connue et nous prévoyons d’y remédier à l’aven
 
 ### Utilisation du sélecteur de champ
 
-La liste déroulante **Sections** de la section **Créer un tableau croisé dynamique** est conçue pour limiter les choix d&#39;un sélecteur de champ afin de faciliter la recherche d&#39;un objet lors de la création d&#39;un rapport de tableau croisé dynamique. Pour commencer, sélectionnez un objet d’entité de base.
+La liste déroulante **Sections** de la section **Créer un tableau croisé dynamique** est conçue pour limiter les choix dans un sélecteur de champ afin de faciliter la recherche d&#39;un objet lors de la création d&#39;un rapport de tableau croisé dynamique. Pour commencer, sélectionnez un objet d’entité de base.
 
-* **Toutes les sections** : tous les types d’objet dans Workfront et Workfront Planning.
+* **Toutes les sections** : tous les types d&#39;objets dans Workfront et Workfront Planning.
 * **Objets Workfront** : objets Workfront natifs.
 * **Types d’enregistrements Planning** : types d’enregistrements personnalisés définis dans Workfront Planning.
 
@@ -215,12 +223,12 @@ La liste déroulante **Sections** de la section **Créer un tableau croisé dyna
 Une fois l’objet d’entité de base sélectionné, la liste déroulante **Sections** est mise à jour avec les options de type de champ applicables parmi lesquelles choisir.
 
 * **Toutes les sections** : champs natifs, champs personnalisés et objets associés.
-* **Tous les champs** : champs natifs et personnalisés (sans les relations).
+* **Tous les champs** : champs natifs et personnalisés (excluant les relations).
 * **Champs personnalisés** : champs définis par le client sur un formulaire personnalisé ou un enregistrement Planning.
 * **Champs Workfront** : champs natifs uniquement.
 * **Relations** : enregistrements connectés.
 
-![Sélection d&#39;objets à déclarer](assets/reportable-objects-selection.png)
+![Sélection d&#39;objets à signaler](assets/reportable-objects-selection.png)
 
 ### Référencer des objets associés
 

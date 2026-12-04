@@ -26,22 +26,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
+source-wordcount: '1425'
 ht-degree: 10%
 ---
 # Créer un rapport de KPI dans un tableau de bord de zones de travail
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->La fonctionnalité Tableaux de bord de la zone de travail est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta. Il se peut que certaines parties de la fonction ne soient pas terminées ou ne fonctionnent pas comme prévu à cette étape. Veuillez soumettre tout commentaire concernant votre expérience en suivant les instructions de la section [Fournir un commentaire](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) de l’article de présentation de la version Beta des tableaux de bord de la zone de travail.<br>
->Si vous avez des commentaires concernant un bug ou un problème technique éventuel, envoyez un ticket à l’assistance Workfront. Pour plus d’informations, voir [Contacter le service clientèle](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
+>La fonctionnalité Tableaux de bord de la zone de travail est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta. Il se peut que certaines parties de la fonction ne soient pas terminées ou ne fonctionnent pas comme prévu à cette étape. Veuillez soumettre tout commentaire concernant votre expérience en suivant les instructions de la section [Fournir des commentaires](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) de l’article de présentation de la version Beta des tableaux de bord de la zone de travail.<br>
+>Si vous avez des commentaires concernant un bug ou un problème technique éventuel, envoyez un ticket à l’assistance Workfront. Pour plus d&#39;informations, voir [Contacter le service clientèle](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
 
 
 Vous pouvez créer et ajouter un rapport sur les indicateurs de performance clés à un tableau de bord de la zone de travail, qui représente visuellement les données de vos indicateurs clés de performance sous la forme d’un nombre, que vous pouvez ensuite utiliser pour voir comment se portent vos projets et vos équipes.
 
-![Exemple de rapport sur les KPI](assets/kpi-example-main.png)
+![Exemple de rapport sur les indicateurs de performance clés](assets/kpi-example-main.png)
 
 ## Conditions d’accès
 
@@ -80,7 +82,7 @@ Pour plus d’informations sur le contenu de ce tableau, voir [Conditions d’ac
 
 ## Conditions préalables
 
-Vous devez créer un tableau de bord avant de pouvoir créer un rapport sur les indicateurs de performance clés. Pour plus d’informations, voir [Créer un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md).
+Vous devez créer un tableau de bord avant de pouvoir créer un rapport sur les indicateurs de performance clés. Pour plus d&#39;informations, voir [Créer un tableau de bord de zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards.md).
 
 ## Créer un rapport de KPI dans un tableau de bord de zones de travail
 
@@ -98,10 +100,10 @@ De nombreuses options de configuration sont disponibles pour créer un rapport s
 
 1. Dans le coin supérieur droit, cliquez sur **Créer un rapport**.
 
-1. Pour configurer la section **Détails**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Détails** :
 
    1. Saisissez un rapport **Nom**.
-   1. Saisissez un état **Description**.
+   1. Saisissez une **Description** de rapport.
 
       >[!NOTE]
       >
@@ -113,29 +115,35 @@ De nombreuses options de configuration sont disponibles pour créer un rapport s
       >
       >Si l’utilisateur sélectionné est désactivé ou perd l’accès aux espaces de travail ou aux types d’enregistrements appropriés, le rapport peut afficher des données incomplètes ou dont le rendu échoue.
 
-1. Suivez les étapes ci-dessous pour configurer la section **Créer un KPI** :
+1. Suivez les étapes ci-dessous pour configurer la section **Créer l&#39;indicateur de performance clé** :
 
    1. Dans le panneau de gauche, cliquez sur l’icône **Créer un indicateur de performance clé** ![Créer un indicateur de performance clé](assets/build-kpi-icon.png).
 
-   1. Cliquez sur **Sélectionner un champ** puis spécifiez le champ que vous souhaitez ajouter au rapport.
+   1. Cliquez sur **Champ Select**, puis spécifiez le champ que vous souhaitez ajouter au rapport.
 
-   1. Dans le menu déroulant **Type d’agrégation**, sélectionnez la manière dont les données sont cumulées pour produire la sortie d’indicateurs de performance clés. Les options de ce champ varient en fonction du type de champ sélectionné à l’étape précédente.
+   1. Dans le menu déroulant **Type d’agrégation**, sélectionnez la manière dont les données sont cumulées pour produire la sortie de KPI. Les options de ce champ varient en fonction du type de champ sélectionné à l’étape précédente.
 
 1. Dans le panneau de gauche, cliquez sur l’icône **Filtrer** ![Icône Filtrer](assets/filter-icon.png), puis configurez les conditions qui déterminent les données à afficher.
 
-   Pour plus d’informations, voir [Filtrer un rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
+   Pour plus d&#39;informations, voir [Filtrer un rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
 
-1. Suivez les étapes ci-dessous pour configurer la section **Paramètres des colonnes d’analyse** :
+1. Suivez les étapes ci-dessous pour configurer la section **Paramètres de colonne d&#39;exploration** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Icône Colonnes d’analyse](assets/drilldown-column.png). Les champs de votre graphique s’affichent automatiquement sous forme de colonnes dans la section de prévisualisation à droite.
+   1. Dans le panneau de gauche, cliquez sur l’icône **Colonnes d’analyse** ![Colonnes d’analyse](assets/drilldown-column.png). Les champs de votre graphique s’affichent automatiquement sous forme de colonnes dans la section de prévisualisation à droite.
 
-   1. (Facultatif) Pour mettre à jour l’une des configurations de colonne existantes, sélectionnez la colonne à mettre à jour dans la section **Colonnes actives** puis mettez à jour les informations souhaitées (par exemple, le libellé, le statut lié et les règles de mise en forme).
+   1. (Facultatif) Pour mettre à jour l’une des configurations de colonne existantes, sélectionnez la colonne à mettre à jour dans la section **Colonnes actives** , puis mettez à jour les informations souhaitées (par exemple, le libellé, le statut lié et les règles de mise en forme).
 
-   1. Cliquez sur **Ajouter une colonne** puis sélectionnez le champ à afficher en tant que colonne dans le tableau. Répétez ce processus pour chaque colonne à ajouter.
+   1. Cliquez sur **Ajouter une colonne**, puis sélectionnez le champ à afficher en tant que colonne dans le tableau. Répétez ce processus pour chaque colonne à ajouter.
 
-1. Dans le panneau de gauche, cliquez sur l’icône **Paramètres de groupe d’analyse** ![Icône de groupe d’analyse](assets/drilldown-group-icon.png), puis ajoutez des regroupements pour le tableau d’analyse.
+   1. <span class="preview">Configurer les options de tri par défaut :</span>
 
-   Pour plus d’informations, voir [Configurer des regroupements d’analyse en profondeur dans les rapports de graphique et d’indicateurs clés de performance](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) dans [Regrouper les données de rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+      1. <span class="preview">Pour activer le tri pour une colonne, dans l&#39;onglet **Colonnes**, cliquez sur l&#39;icône **Trier** ![Icône Trier](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Pour définir l&#39;ordre croissant ou décroissant comme valeur par défaut, cliquez sur l&#39;onglet **Tri** en haut de la page, puis sur l&#39;icône de tri **Ascendant** ![Ascendant](assets/ascending-icon.png) ou **Descendant** ![Icône de tri](assets/descending-icon.png) en regard de la colonne souhaitée. La prévisualisation du tableau est mise à jour pour refléter le nouvel ordre de tri.</span>
+      1. <span class="preview">Pour ne plus pouvoir trier selon une colonne, cliquez sur l&#39;onglet **Trier** en haut de la page, puis cliquez sur l&#39;icône **Supprimer** ![Ascendant](assets/delete.png) en regard de la colonne souhaitée. La prévisualisation du tableau est mise à jour pour refléter le nouvel ordre de tri.</span>
+
+1. Dans le panneau de gauche, cliquez sur l’icône **Paramètres du groupe d’analyse** ![Icône de groupe d’analyse](assets/drilldown-group-icon.png), puis ajoutez des regroupements pour le tableau d’analyse.
+
+   Pour plus d&#39;informations, consultez la section [Configurer des regroupements d&#39;exploration vers le bas dans les rapports de graphique et d&#39;indicateurs clés de performance](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) dans [Regrouper les données de rapport dans un tableau de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
 
 1. Cliquez sur **Enregistrer** pour créer le rapport et l’ajouter au tableau de bord.
 
@@ -143,7 +151,7 @@ De nombreuses options de configuration sont disponibles pour créer un rapport s
 
 Dans cette section, nous allons passer en revue les étapes pour créer un rapport sur les indicateurs de performance clés qui affiche les approbations de documents en attente.
 
-Pour plus d’informations sur les exemples de rapports d’indicateurs clés de performance, voir [Créer un tableau de bord de rapport pour révision et approbation](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md).
+Pour plus d&#39;informations sur les exemples de rapports sur les indicateurs de performance clés, voir [Créer un tableau de bord de rapports pour révision et approbation](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md).
 
 {{step1-to-dashboards}}
 
@@ -157,34 +165,34 @@ Pour plus d’informations sur les exemples de rapports d’indicateurs clés de
 
 1. Dans le coin supérieur droit, cliquez sur **Créer un rapport**.
 
-1. Pour configurer la section **Détails**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Détails** :
 
    1. Saisissez *En attente* dans le champ **Nom**.
    1. Saisissez *Approbations en attente* dans le champ **Description**. S’affiche sous la valeur de l’indicateur de performance clé sous forme de légende.
 
-1. Suivez les étapes ci-dessous pour configurer la section **Créer un KPI** :
+1. Suivez les étapes ci-dessous pour configurer la section **Créer l&#39;indicateur de performance clé** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Créer un KPI** ![Créer un KPI](assets/build-kpi-icon.png).
+   1. Dans le panneau de gauche, cliquez sur l’**icône Créer un indicateur de performance clé** ![Créer un indicateur de performance clé](assets/build-kpi-icon.png).
 
-   1. Cliquez sur **Sélectionner un champ**.
+   1. Cliquez sur le champ **Select**.
 
    1. Recherchez et sélectionnez le dossier **Approbation du document**.
 
-   1. Sélectionnez **Statut**.
+   1. Select **Statut**.
 
    1. Dans le menu déroulant **Type d’agrégation**, sélectionnez **Comptage**.
 
-1. Pour configurer la section **Filtre**, procédez comme suit :
+1. Suivez les étapes ci-dessous pour configurer la section **Filtre** :
 
-   1. Dans le panneau de gauche, cliquez sur l’icône **Filtrer** ![Icône Filtrer](assets/filter-icon.png).
+   1. Dans le panneau de gauche, cliquez sur l’icône **Filtre** ![Icône Filtre](assets/filter-icon.png).
 
-   1. Sélectionnez **Modifier le filtre**.
+   1. Select **Modifier le filtre**.
 
    1. Cliquez sur **Ajouter une condition**.
 
    1. Cliquez dans le filtre de condition vide, cliquez sur **Choisir un champ**, puis choisissez **Statut**.
    1. Laissez l’opérateur sur **Égal**, puis saisissez _en attente de révision_ dans la zone de texte.
-      ![Exemple de filtre KPI en attente](assets/pending-kpi-filter.png)
+      ![Exemple de filtre de KPI en attente](assets/pending-kpi-filter.png)
 1. Cliquez sur **Enregistrer** dans le coin supérieur droit de l’écran.
 
 ## Remarques concernant la création d’un rapport sur les indicateurs de performance clés
@@ -201,9 +209,9 @@ Il s’agit d’une limite connue et nous prévoyons d’y remédier à l’aven
 
 ### Utilisation du sélecteur de champ
 
-La liste déroulante **Sections** de la section **Créer un indicateur de performance clé** est conçue pour limiter les choix d&#39;un sélecteur de champ afin de faciliter la recherche d&#39;un objet lors de la création d&#39;un rapport de tableau. Pour commencer, sélectionnez un objet d’entité de base.
+La liste déroulante **Sections** de la section **Créer un indicateur de performance clé** est conçue pour réduire les choix dans un sélecteur de champ afin de faciliter la recherche d&#39;un objet lors de la création d&#39;un rapport de tableau. Pour commencer, sélectionnez un objet d’entité de base.
 
-* **Toutes les sections** : tous les types d’objet dans Workfront et Workfront Planning.
+* **Toutes les sections** : tous les types d&#39;objets dans Workfront et Workfront Planning.
 * **Objets Workfront** : objets Workfront natifs.
 * **Types d’enregistrements Planning** : types d’enregistrements personnalisés définis dans Workfront Planning.
 
@@ -212,12 +220,12 @@ La liste déroulante **Sections** de la section **Créer un indicateur de perfor
 Une fois l’objet d’entité de base sélectionné, la liste déroulante **Sections** est mise à jour avec les options de type de champ applicables parmi lesquelles choisir.
 
 * **Toutes les sections** : champs natifs, champs personnalisés et objets associés.
-* **Tous les champs** : champs natifs et personnalisés (sans les relations).
+* **Tous les champs** : champs natifs et personnalisés (excluant les relations).
 * **Champs personnalisés** : champs définis par le client sur un formulaire personnalisé ou un enregistrement Planning.
 * **Champs Workfront** : champs natifs uniquement.
 * **Relations** : enregistrements connectés.
 
-![Sélection d&#39;objets à déclarer](assets/reportable-objects-selection.png)
+![Sélection d&#39;objets à signaler](assets/reportable-objects-selection.png)
 
 ### Référencer des objets enfants
 
