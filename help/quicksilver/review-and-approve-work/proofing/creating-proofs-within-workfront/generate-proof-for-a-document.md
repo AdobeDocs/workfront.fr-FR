@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 98%
+source-wordcount: '651'
+ht-degree: 92%
 ---
 # Créer une épreuve pour un document
 
@@ -83,12 +83,13 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 1. Accédez au projet, à la tâche ou au problème pour qui vous souhaitez créer une épreuve.
 1. Cliquez sur l’onglet **Documents**.
-1. Cliquez sur Documents ![icône Documents](assets/document-icon.png) dans le panneau de gauche.
+1. Cliquez sur l’icône Documents ![Documents](assets/document-icon.png) dans le panneau de gauche.
 1. Cliquez sur **Ajouter**, puis sur **Épreuve** dans le menu qui apparaît.
 
    >[!TIP]
    >
-   >Vous pouvez activer le paramètre **Générer automatiquement des épreuves lors du chargement de documents** dans votre profil d’utilisateur ou d’utilisatrice pour automatiser ce processus. Pour plus d’informations, voir [Configurer mes paramètres](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+   >Vous pouvez activer le paramètre **Générer automatiquement des épreuves lors du chargement de documents** dans votre profil d’utilisateur ou d’utilisatrice pour automatiser ce processus. Pour plus d&#39;informations, voir [Configurer mes paramètres](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md). <br>
+   >Ce paramètre ne fonctionne pas si le document est téléchargé dans un dossier lié à Adobe Experience Manager Assets. Pour plus d’informations, voir [Vérifier une ressource liée pour Experience Manager Assets ou Assets Essentials](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md).
 
 1. Dans la page **Nouvelle épreuve** qui s’affiche, vous pouvez effectuer ce qui suit :
 
