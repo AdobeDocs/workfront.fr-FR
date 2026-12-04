@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1551'
 ht-degree: 4%
 ---
 
@@ -135,12 +135,7 @@ Pour plus d’informations sur les exigences d’accès à Workfront, consultez 
 
 * Vous pouvez exiger que les utilisateurs aient accès aux données financières dans leur niveau d&#39;accès avant de pouvoir accéder à un champ de type devise.
 
-  Voici une liste des accès dont ils auront besoin pour accéder aux données financières et des autorisations qu’ils recevront sur le champ :
-
-  * **Aucune autorisation requise** : ils n’auront pas besoin d’accéder aux données financières pour accéder au champ.
-  * **Général** : s’il dispose de l’accès **Afficher les finances générales**, il peut afficher le champ ; s’il dispose de l’accès **Modifier les finances générales**, il peut modifier les valeurs du champ.
-  * **Facturation** : s’ils ont un accès de niveau **Afficher les taux de facturation**, ils peuvent afficher le champ ; s’ils ont un accès de niveau **Modifier les taux de facturation**, ils peuvent modifier les valeurs de champ.
-  * **Coût** : s’ils ont un accès de niveau **Afficher les taux de coût**, ils peuvent afficher le champ ; s’ils ont un accès de niveau **Modifier les taux de coût**, ils peuvent modifier les valeurs de champ.
+  Pour plus d’informations, consultez la section « Devise » de l’article [Créer des champs](/help/quicksilver/planning/fields/create-fields.md).
 
   >[!NOTE]
   >

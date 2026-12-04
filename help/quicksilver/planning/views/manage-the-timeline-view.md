@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 27%
@@ -689,8 +689,12 @@ Mettez à jour les paramètres de la vue chronologique pour indiquer le type d�
 
 1. <span class="preview">(Conditionnel et facultatif) Si vous êtes un administrateur système, cliquez sur l&#39;une des options suivantes pour accéder à la zone Configuration et configurer des événements ou des calendriers de vacances :</span>
 
-   * <span class="preview">**Modifier les calendriers d&#39;événements**</span>
-   * <span class="preview">**Modifier les calendriers des jours fériés**</span>
+   <div class="preview">
+
+   * **Modifier les calendriers d&#39;événements**
+   * **Modifier les calendriers des jours fériés**
+
+   </div>
 
    Pour plus d&#39;informations, voir [Configurer des trimestres personnalisés pour Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 

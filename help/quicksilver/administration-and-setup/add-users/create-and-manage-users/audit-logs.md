@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
-ht-degree: 88%
+source-wordcount: '1589'
+ht-degree: 82%
 ---
 # Vue d’ensemble des journaux d’audit
 
@@ -80,6 +80,7 @@ Les champs suivants sont enregistrés dans chaque entrée du journal d’audit 
 
 ## Types de journaux d’audit et actions qui les déclenchent
 
+* [Tous les types de journaux](#all-log-types)
 * [Niveau d’accès](#access-level)
 * [Profils professionnels](#business-profiles)
 * [Règles métier](#business-rules)
@@ -98,6 +99,20 @@ Les champs suivants sont enregistrés dans chaque entrée du journal d’audit 
 * [Préférences des tâches et des problèmes](#tasks-issues-preferences)
 * [l’utilisateur ou de l’utilisatrice](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### Tous les types de journaux
+
+Les journaux d’audit enregistrent les éléments suivants :
+
+* Une connexion réussie
+* Une déconnexion explicite
+* Un événement d’échec de connexion traité par Workfront, y compris les événements reçus de son service d’authentification après l’intégration à Adobe Admin Console.
+
+La couverture dépend du flux d’authentification. Ces journaux ne constituent pas un enregistrement complet des échecs des tentatives d’authentification d’Adobe IMS ou de fournisseurs d’identité externes. En outre, toutes les expirations ou terminaisons de session ne sont pas nécessairement enregistrées.
+
+Les entrées ne font pas la distinction entre activité de navigateur et activité mobile et ne représentent pas nécessairement une nouvelle connexion interactive.
+
+Lorsqu’un administrateur Workfront utilise Connexion en tant que , l’entrée d’audit de connexion résultante affiche Système dans le champ Nom d’utilisateur plutôt que le nom d’un utilisateur individuel. L’attribution système est également utilisée pour d’autres événements système et n’identifie pas, en elle-même, une action « Connexion en tant que ».
 
 ### Niveau d’accès {#access-level}
 
@@ -277,21 +292,29 @@ Le système génère une entrée de journal d’audit Fonctions lorsqu’un util
 
 Pour plus d’informations sur la configuration des fonctions, voir [Créer et gérer des fonctions](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
-### Tentative de connexion {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-Le système génère une entrée de journal d’audit Tentative de connexion lorsqu’un utilisateur ou une utilisatrice effectue l’une des actions suivantes :
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* Se connecte, se déconnecte ou effectue une tentative de connexion qui échoue dans Workfront (dans un navigateur et dans l’application mobile).
-* Se connecte, se déconnecte ou échoue lors d’une tentative de connexion dans toute intégration de Workfront (telle que Workfront pour Slack)
-* Se connecte ou se déconnecte de l’API Workfront.
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Les journaux de tentative de connexion n’enregistrent pas lorsqu’un administrateur ou une administratrice Workfront utilise la fonction Connexion en tant que.
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### Priorité {#priority}
 

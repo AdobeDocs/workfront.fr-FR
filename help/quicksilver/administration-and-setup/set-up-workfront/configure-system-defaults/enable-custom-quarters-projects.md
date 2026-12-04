@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
-ht-degree: 35%
+source-wordcount: '550'
+ht-degree: 34%
 ---
 # Activer les trimestres personnalisés pour les projets Workfront
 
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. Dans l’environnement de production, cliquez sur **[!UICONTROL Trimestres personnalisés]**.
 
-1. <span class="preview">(Conditionnel) Dans l’environnement Aperçu, cliquez sur **[!UICONTROL Dates et événements]**</span>
+1. <span class="preview">(Conditionnel) Dans l’environnement Aperçu, cliquez sur **[!UICONTROL Dates et événements]**.</span>
 
    <span class="preview">La page **Trimestres personnalisés** s’ouvre dans la section **Dates et événements**.</span>
 
@@ -157,7 +157,7 @@ When we release fiscal weeks, replace the table above with this:
    >
    > Si votre société a acheté [!DNL Workfront Planning], vous ne pouvez pas enregistrer vos trimestres personnalisés en cas d&#39;écart ou de chevauchement entre les trimestres.
    >![Trimestres personnalisés avec avertissement de chevauchement](assets/custom-quarters-with-overlap-warning.png)
-   >Les écarts et les chevauchements entre les trimestres sont autorisés pour [!DNL Workfront] clients uniquement.
+   >Les écarts et les chevauchements entre les trimestres sont autorisés pour [!DNL Workfront] uniquement les clients qui ne disposent pas d&#39;un package Planning.
 
 1. (Facultatif et conditionnel) Si votre société a acheté uniquement [!DNL Workfront], sans [!DNL Workfront Planning], créez un élément de rapport qui fait référence aux trimestres fiscaux.
 

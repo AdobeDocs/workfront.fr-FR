@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
-ht-degree: 16%
+source-wordcount: '652'
+ht-degree: 17%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
 
@@ -80,7 +80,7 @@ Le tableau suivant indique les limites du nombre d’objets que vous pouvez cré
 | <span class="preview">Nombre de champs de recherche de texte long par type d’enregistrement</span> | 5 |
 | <span class="preview">Nombre de caractères dans la valeur d&#39;une seule cellule de champ de recherche de texte long (en mode Tableau)</span> | 50 000 caractères |
 | <span class="preview">Nombre d&#39;espaces de travail dans lesquels un type d&#39;enregistrement global peut être importé(e) dans </span> | 100 |
-| <span class="preview">Nombre de champs qu’un type d’enregistrement global peut avoir </span> | <span class="preview">500 dans l’espace de travail d’origine principal <br> 100 champs locaux dans tous les autres espaces de travail secondaires</span> |
+| <span class="preview">Nombre de champs qu’un type d’enregistrement global peut avoir </span> | <span class="preview">500 dans l’espace de travail d’origine principal <br> 100 champs locaux dans un espace de travail secondaire</span> |
 
 
 

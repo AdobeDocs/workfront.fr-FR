@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 33%
 ---
 <!--
@@ -494,13 +494,13 @@ Vous pouvez utiliser un champ de date pour capturer des informations supplément
      * **Court** : 6/9/26
      * **Medium** : 9 Juin 2026
      * **Long** 9 Juin 2026
-     * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+     * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
    * Sélectionnez l’une des options suivantes :
 
      * **24h** : par exemple : 18:00
      * **12h** : par exemple : 18h00
-     * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : sélectionnez cette option si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
+     * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : Select ceci si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
    * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
@@ -612,12 +612,12 @@ Les types de champ de devise capturent les informations dans un format numériqu
      * **Facturation** : s’il dispose de **Afficher les taux de facturation**, il peut afficher le champ ; s’il dispose de **Modifier les taux de facturation**, il peut modifier les valeurs du champ.
      * **Coût** : s’il dispose de **Afficher les taux de coût**, il peut afficher le champ ; s’il dispose de **Modifier les taux de coût**, il peut modifier les valeurs du champ.
 
-     >[!NOTE]
-     >
-     >Seuls les champs de type Devise nécessitent des autorisations pour les données financières. Pour plus d&#39;informations, voir [Accorder l&#39;accès aux données financières](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">Seuls les champs de type Devise nécessitent des autorisations pour les données financières. Pour plus d&#39;informations, voir [Accorder l&#39;accès aux données financières](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
+
 
    * **Autoriser les nombres négatifs** : sélectionnez cette option si vous souhaitez autoriser les valeurs de devise négatives dans ce champ. Cette option n’est pas sélectionnée par défaut.
    * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
@@ -715,6 +715,9 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
      >[!WARNING]
      >
      >Si le résultat de la formule ne correspond pas au format sélectionné, le champ affiche un message d’erreur à l’endroit où il s’affiche.
+
+1. &#x200B;
+   * Mettez à jour le champ **Accès au champ** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
 
@@ -851,7 +854,7 @@ Vous pouvez utiliser le type de champ Date de dernière modification pour ajoute
      * **Long** : 16 mai 2023
      * **Européen** : 16/05/2023
      * **ISO** : 2023-05-16
-   * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+   * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
      Sélectionnez l’une des options suivantes :
 
