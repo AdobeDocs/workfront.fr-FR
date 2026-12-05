@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 98%
+source-wordcount: '520'
+ht-degree: 90%
 ---
 # Envoyer un rapport dans l’environnement de prévisualisation de sandbox
 
@@ -88,22 +88,13 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 
 ## Planifier des rapports dans l’environnement de prévisualisation
 
-* [Planifier des rapports dans l’environnement de prévisualisation](#schedule-reports-in-the-preview-environment)
-
-### Planifier des rapports dans l’environnement de prévisualisation
-
-La production ou non d’un rapport dans l’environnement de prévisualisation dépend de l’activation ou non de l’option **Recevoir des e-mails de cet environnement de test**.
-
-Pour plus d’informations sur l’activation des e-mails à partir de l’environnement Sandbox, voir [Activer la diffusion d’e-mails à partir de l’environnement de prévisualisation de sandbox](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md).
-
-![Option Recevoir des e-mails de la sandbox](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 La planification des rapports pour une diffusion dans l’environnement de prévisualisation est identique à la planification des rapports dans l’environnement de production. Pour plus d’informations sur la planification de la diffusion d’un rapport, voir [Vue d’ensemble de la diffusion des rapports](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
-Lorsque vous planifiez la diffusion d’un rapport dans l’environnement de prévisualisation, les scénarios suivants se présentent :
+>[!IMPORTANT]
+>
+>Lorsque vous planifiez la diffusion d’un rapport dans l’environnement de Prévisualisation, le système n’envoie pas d’e-mail à l’utilisateur qui reçoit le rapport et aucun fichier n’est généré, même si le paramètre Recevoir les e-mails de cet environnement de test est activé.
 
-* Lorsque **Recevoir des e-mails de cet environnement de test** est désactivé pour la personne qui reçoit le rapport, aucun fichier n’est produit lors de la planification de la diffusion du rapport.
-* Lorsque **Recevoir des e-mails de cet environnement de test** est activé pour la personne qui reçoit le rapport, le fichier produit lors de la planification de la diffusion du rapport est ajouté dans l’onglet Documents de l’utilisateur ou de l’utilisatrice.
 
 ## Planifier des rapports dans l’environnement de sandbox à actualisation personnalisée
 
