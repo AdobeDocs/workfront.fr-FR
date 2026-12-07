@@ -40,7 +40,7 @@ Lorsque vous enregistrez un document comportant un workflow d’approbation, Wor
 * Ouvrez des dossiers et des documents de projet Workfront directement dans Photoshop, Illustrator ou InDesign. Tous les projets Workfront auxquels vous avez accès s’affichent dans le panneau Projets .
 * Modifiez un fichier et réenregistrez vos modifications dans le projet Workfront.
 
-Pour plus d’informations, voir [Utiliser des documents Workfront dans les applications Creative Cloud](/help/quicksilver/documents/adobe-creative-cloud-projects/use-wf-documents-in-cc-apps.md).
+Pour plus d&#39;informations, voir [Utiliser des documents Workfront dans les applications Creative Cloud](/help/quicksilver/documents/adobe-creative-cloud-projects/use-wf-documents-in-cc-apps.md).
 
 >[!NOTE]
 >

@@ -16,7 +16,7 @@ role_v2:
     internal-label: User
 source-git-commit: 485b9a47cb2d5dee9dfbb77f3f6da76995df88ad
 workflow-type: tm+mt
-source-wordcount: '667'
+source-wordcount: '662'
 ht-degree: 3%
 ---
 # Utilisation de documents Workfront dans les applications Creative Cloud
@@ -66,7 +66,7 @@ La structure de dossiers Documents d’un projet Workfront est mise en miroir da
 Pour accéder à un projet Workfront dans Photoshop, Illustrator ou InDesign :
 
 1. Ouvrez Photoshop, Illustrator ou InDesign.
-1. Dans le panneau **Projets** sur le côté gauche de l’application, sélectionnez le projet Workfront à ouvrir.
+1. Dans le panneau **Projets** sur le côté gauche de l’application, sélectionnez le projet Workfront que vous souhaitez ouvrir.
 
    ![Projets Workfront répertoriés dans le panneau Projets](assets/cc-projects.png)
 
@@ -86,7 +86,7 @@ Pour enregistrer un nouveau document dans Workfront :
 1. Ouvrez Photoshop, Illustrator ou InDesign et créez un fichier .
 1. Dans le menu supérieur, effectuez l’une des opérations suivantes :
    * Pour enregistrer un nouveau fichier, cliquez sur **Enregistrer**.
-   * Pour enregistrer une nouvelle copie d’un fichier existant, cliquez sur **Enregistrer sous**.
+   * Pour enregistrer une nouvelle copie d&#39;un fichier existant, cliquez sur **Enregistrer sous**.
 1. Dans la boîte de dialogue **Enregistrer sous**, sélectionnez **Enregistrer dans les documents cloud**, puis choisissez le projet Workfront dont vous avez besoin.
 
    >[!NOTE]
@@ -94,15 +94,15 @@ Pour enregistrer un nouveau document dans Workfront :
    >Lors de l’enregistrement d’un document déjà dans le projet Workfront, la boîte de dialogue Enregistrer sous ne s’ouvre pas. Vous pouvez sélectionner un projet Workfront, l’enregistrer dans un autre dossier ou choisir un autre projet Workfront.
 
 
-   ![enregistrer le nouveau document dans workfront](assets/save-new-to-wf.png)
+   ![enregistrer un nouveau document dans workfront](assets/save-new-to-wf.png)
 
 1. Choisissez un dossier de documents, puis cliquez sur **Enregistrer**. Si vous ne choisissez pas de dossier, le document est enregistré dans le dossier racine du projet.
 
-   ![choisissez le dossier pour enregistrer le nouveau document dans workfront](assets/save-to-folder.png)
+   ![choisir un dossier pour enregistrer le nouveau document dans workfront](assets/save-to-folder.png)
 
 ## Demander l&#39;approbation d&#39;un document
 
-Vous pouvez ajouter une approbation de document dans Workfront à tout document téléchargé à partir de Photoshop, Illustrator ou InDesign, ou à partir d’Adobe Cloud Drive, de la même manière que pour tout autre document. Pour plus d’informations, voir [Créer un processus d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
+Vous pouvez ajouter une approbation de document dans Workfront à tout document téléchargé à partir de Photoshop, Illustrator ou InDesign, ou à partir d’Adobe Cloud Drive, de la même manière que pour tout autre document. Pour plus d&#39;informations, voir [Créer un workflow d&#39;approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
 
 
 
@@ -110,7 +110,7 @@ Vous pouvez ajouter une approbation de document dans Workfront à tout document 
 
 Lorsque vous enregistrez un document à partir de Photoshop, Illustrator ou InDesign vers Workfront, les modifications que vous enregistrez apparaissent dans le fichier actuel sur l’onglet Versions et sont marquées d’un badge « Nouvelles mises à jour ».
 
-Vous pouvez demander une approbation sur le fichier actuel plutôt que de charger une nouvelle version du document. Pour plus d&#39;informations, voir [Demander une approbation sur le fichier actuel](#request-approval-on-the-current-file).
+Vous pouvez demander une approbation sur le fichier actuel plutôt que de charger une nouvelle version du document. Pour plus d&#39;informations, voir [Demander une approbation pour le fichier actuel](#request-approval-on-the-current-file).
 
 ![fichier actuel avec le badge nouvelles modifications](assets/current-file.png)
 
@@ -121,7 +121,7 @@ Pour demander une approbation sur le fichier actuel d’un document dans Workfro
 1. Accédez au projet dans Workfront contenant le document sur lequel vous souhaitez demander une approbation.
 1. Ouvrez le document et accédez à l’onglet **Versions**.
 1. Dans le fichier actuel, cliquez sur le menu **Plus**, puis sur **Demander l&#39;approbation**.
-1. Dans la boîte de dialogue **Demander l’approbation**, suivez les étapes de la section [Créer un workflow d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md) pour créer l’approbation.
+1. Dans la boîte de dialogue **Demander l’approbation**, suivez les étapes de [Création d’un workflow d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md) pour créer l’approbation.
 
-   ![demande d&#39;approbation sur le fichier actuel](assets/request-update-on-current-file.png)
+   ![demander l&#39;approbation du fichier actuel](assets/request-update-on-current-file.png)
 

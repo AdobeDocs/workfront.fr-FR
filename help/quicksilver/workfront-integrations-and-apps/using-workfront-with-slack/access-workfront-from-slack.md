@@ -2,7 +2,7 @@
 product-area: workfront-integrations
 navigation-topic: workfront-for-slack
 title: Accéder à [!DNL Adobe Workfront] à partir de [!DNL Slack]
-description: L’intégration de [!DNL Adobe Workfront] à [!DNL Slack] vous permet d’accéder aux [!DNL Workfront] à partir de Slack ou d’effectuer certaines actions dans [!DNL Workfront] à l’aide d’une barre oblique. L’intégration peut être utilisée à partir de n’importe quel environnement [!DNL Slack], notamment l’application mobile [!DNL Slack].
+description: L'intégration de [!DNL Adobe Workfront] à [!DNL Slack] vous permet d'accéder à [!DNL Workfront] à partir de Slack ou d'effectuer certaines actions dans [!DNL Workfront] à l'aide d'une barre oblique. L’intégration peut être utilisée à partir de n’importe quel environnement [!DNL Slack], notamment l’application mobile [!DNL Slack].
 author: Becky
 feature: Workfront Integrations and Apps
 exl-id: 5f531217-3bd6-4156-8b9f-eabc95d4df10
@@ -72,7 +72,7 @@ Vous pouvez accéder à votre instance [!DNL Workfront] à partir de [!DNL Slack
 
 Rappelez-vous ce qui suit lorsque vous utilisez une commande de barre oblique dans [!DNL Slack] pour accéder à [!DNL Workfront] :
 
-* Les commandes de barre oblique sont sensibles à la casse.
+* Les commandes de barre oblique respectent la casse.
 * Les commandes pour [!DNL Workfront] ne sont visibles que par vous, quel que soit le canal dans lequel vous les saisissez.
 * La commande doit toujours commencer par `/workfront` ou `/wf`, suivie d’un espace et du nom de l’action que vous souhaitez effectuer dans [!DNL Workfront].
 

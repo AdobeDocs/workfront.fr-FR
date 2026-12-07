@@ -62,9 +62,9 @@ Pour que votre pare-feu ne bloque pas les payloads d’abonnement aux événemen
 
 Pour créer, interroger ou supprimer un abonnement à un événement, votre utilisateur ou utilisatrice Workfront a besoin des éléments suivants :
 
-* Un niveau d’accès **Administrateur système**
+* Un niveau d&#39;accès de **Administrateur système**
 
   Les administrateurs système sont créés dans le Adobe Admin Console.
-  Pour en savoir plus, consultez la section [Créer des administrateurs système dans Workfront avec Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md#create-system-administrators-in-workfront-with-the-adobe-admin-console). dans l’article Gestion des utilisateurs dans le Adobe Admin Console. ou [accorder aux utilisateurs un accès administratif à certaines zones](../../administration-and-setup/add-users/configure-and-grant-access/grant-users-admin-access-certain-areas.md).
+  Pour en savoir plus, consultez la section [Créer des administrateurs système dans Workfront avec le Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md#create-system-administrators-in-workfront-with-the-adobe-admin-console). dans l’article Gestion des utilisateurs dans le Adobe Admin Console. ou [Accorder aux utilisateurs un accès administratif à certaines zones](../../administration-and-setup/add-users/configure-and-grant-access/grant-users-admin-access-certain-areas.md).
 
 * Si votre organisation utilise Adobe IMS (système Identity Management), incluez un jeton d’utilisateur IMS transmis dans l’en-tête `X-User-Token`.
