@@ -2,7 +2,7 @@
 product-area: workfront-integrations
 navigation-topic: workfront-for-slack
 title: Rechercher des éléments sur [!DNL Adobe Workfront] à partir de [!DNL Slack]
-description: Vous pouvez rechercher des éléments [!DNL Adobe Workfront] à partir de [!DNL Slack], si l’application [!DNL Workfront] a été installée sur votre instance de Slack.
+description: Vous pouvez rechercher [!DNL Adobe Workfront] éléments à partir de [!DNL Slack], si l’application [!DNL Workfront] a été installée sur votre instance de Slack.
 author: Becky
 feature: Workfront Integrations and Apps
 exl-id: 85821f21-d4fd-4f28-bd7a-0c109a4433a8
@@ -82,7 +82,7 @@ Avant de pouvoir rechercher des éléments [!DNL Workfront] à partir de [!DNL S
 
    >[!NOTE]
    >
-   >Les commandes respectent la casse. Le mot-clé n’est pas sensible à la casse et doit être saisi sans crochets ni guillemets.
+   >Les commandes respectent la casse. Le mot-clé ne respecte pas la casse et doit être saisi sans crochets ni guillemets.
 
 1. Dans le champ qui s’affiche, sélectionnez un type d’objet parmi les suivants :
 

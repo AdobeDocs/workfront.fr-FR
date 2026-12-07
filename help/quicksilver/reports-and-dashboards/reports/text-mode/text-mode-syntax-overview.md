@@ -296,6 +296,6 @@ Vous pouvez utiliser les éléments suivants pour créer des filtres et des invi
 
     >[!TIP]
     >
-    >Les connecteurs d’instruction sont sensibles à la casse et toujours écrits en majuscules. Le connecteur « AND » peut être omis en mode texte.
+    >Les connecteurs d’instruction respectent la casse et sont toujours écrits en majuscules. Le connecteur « AND » peut être omis en mode texte.
 
 * Des caractères génériques pour rendre les filtres plus dynamiques et les personnaliser en fonction de l’heure actuelle ou de la personne connectée. Pour plus d’informations sur les caractères génériques, consultez la section [Vue d’ensemble des variables de filtrage des caractères génériques](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).

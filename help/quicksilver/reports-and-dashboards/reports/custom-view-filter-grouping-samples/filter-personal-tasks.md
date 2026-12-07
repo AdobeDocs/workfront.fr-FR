@@ -39,9 +39,9 @@ Ce filtre de tâches renvoie les demandes de travail ad hoc envoyées à un util
 
 Les demandes de travail ad hoc et les tâches à effectuer sont enregistrées dans Adobe Workfront en tant que tâches personnelles.
 
-Les tâches personnelles ne sont pas liées à un projet, mais elles peuvent être déplacées vers un projet, si nécessaire. Pour plus d’informations, voir [Créer des tâches personnelles](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/create-personal-tasks.md).
+Les tâches personnelles ne sont pas liées à un projet, mais elles peuvent être déplacées vers un projet, si nécessaire. Pour plus d&#39;informations, voir [Créer des tâches personnelles](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/create-personal-tasks.md).
 
-![Rapport des tâches personnelles](assets/personal-tasks-report.png)
+![Rapport sur les tâches personnelles](assets/personal-tasks-report.png)
 
 ## Conditions d’accès
 
@@ -83,10 +83,10 @@ Pour créer ce filtre :
 1. Accédez à une liste de tâches ou à un rapport de tâche.
 1. Dans le menu déroulant **Filtre**, cliquez sur **Nouveau filtre**.
 1. (Conditionnel) Cliquez sur **Ajouter une règle de filtrage** si vous accédez au filtre à partir d’un rapport ou commencez à sélectionner vos critères de filtre dans le premier champ, si vous accédez au filtre à partir d’une liste.
-1. (Conditionnel) Sélectionnez les critères de filtrage suivants :
+1. (Conditionnel) Select les critères de filtrage suivants :
 
    * À partir d’un filtre de liste : **Tâche** > **Personnel** **Est vrai**
-   * À partir d’un filtre de rapport : **Tâche** > **Personnel** > **Égal à (sensible à la casse)** > **Vrai**.
+   * À partir d&#39;un filtre de rapport : **Tâche** > **Personnel** > **Égal à (sensible à la casse)** > **Vrai**.
 1. Enregistrez le filtre.
 
    La liste affiche uniquement les tâches personnelles qui ne font partie d’aucun projet.

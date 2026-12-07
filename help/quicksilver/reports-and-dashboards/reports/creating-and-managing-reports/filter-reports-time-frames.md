@@ -86,9 +86,9 @@ Pour plus d’informations sur la création de rapports, consultez [Créer un ra
 
 1. Sur la page **Nouveau rapport**, sélectionnez l’onglet **Filtres**.
 
-1. Cliquez sur **Ajouter une règle de filtrage** puis **Sélectionner un champ**.
+1. Cliquez sur **Ajouter une règle de filtrage**, puis sur **Select un champ**.
 
-1. Dans la boîte de dialogue **Sélectionner un champ**, sélectionnez **Heure**, puis **Date de saisie**.
+1. Dans la boîte de dialogue **Select un champ**, sélectionnez **Heure**, puis **Date d’entrée**.
    ![Filtrage du rapport sur les heures par période](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
 
 1. Dans la liste déroulante qui s’affiche, sélectionnez l’une des options suivantes :
@@ -98,12 +98,12 @@ Pour plus d’informations sur la création de rapports, consultez [Créer un ra
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">Égal à</td> 
+      <td role="rowheader">Égal à (respect de la casse)</td> 
       <td>Après avoir sélectionné ce modificateur, indiquez la date à laquelle les heures ont été saisies.</td> 
      </tr>
 
    <tr> 
-      <td role="rowheader">Non égal à</td> 
+      <td role="rowheader">Non égal à (respect de la casse)</td> 
       <td>Après avoir sélectionné ces conditions commerciales, indiquez la date de saisie des heures pour exclure cette date de votre état. Le rapport affiche les heures enregistrées à toutes les dates, à l’exception de la date que vous avez spécifiée.</td> 
      </tr>
 

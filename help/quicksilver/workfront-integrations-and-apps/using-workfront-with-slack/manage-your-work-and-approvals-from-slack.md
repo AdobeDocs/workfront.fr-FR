@@ -180,7 +180,7 @@ Avant de pouvoir gérer votre travail et vos approbations à partir de [!DNL Sla
 
 ## Gérer vos approbations à partir de [!DNL Slack] {#manage-your-approvals-from-slack}
 
-Les approbations font référence aux approbations de documents hérités. Les approbations de documents unifiés ne sont actuellement pas prises en charge dans [!DNL Microsoft Teams]. Pour plus d’informations sur les différents systèmes d’approbation dans Workfront, voir [Fonctionnalité disponible pour les approbations de documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md).
+Les approbations font référence aux approbations de documents hérités. Les approbations de documents unifiés ne sont actuellement pas prises en charge dans [!DNL Microsoft Teams]. Pour plus d&#39;informations sur les différents systèmes d&#39;approbation dans Workfront, consultez [Fonctionnalité disponible pour les approbations de documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md).
 
 1. Connectez-vous à [!DNL Slack], puis à [!DNL Workfront] à partir de [!DNL Slack].\
    Pour plus d’informations sur la connexion à [!DNL Workfront] à partir de [!DNL Slack], consultez la section « Se connecter à [!DNL Workfront] à partir de [!DNL Slack] » sur la page [Accéder à  [!DNL Adobe Workfront]  à partir de  [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).

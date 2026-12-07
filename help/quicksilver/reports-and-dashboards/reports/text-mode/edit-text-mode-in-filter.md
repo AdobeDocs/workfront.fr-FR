@@ -98,11 +98,11 @@ Pour plus d’informations sur la création d’un rapport, voir [Créer un rapp
 
 1. Utilisez l’une des méthodes suivantes :
 
-   Pour accéder au filtre depuis une liste, accédez à la liste et cliquez sur l’icône **Filtre**, puis pointez sur le filtre du panneau latéral **Filtres** que vous souhaitez modifier, puis cliquez sur l’icône **Modifier** ![Icône Modifier](assets/edit-icon.png). Le panneau latéral **Filtres** affiche le filtre sélectionné ou le créateur de filtres hérité s’ouvre.
+   Pour accéder au filtre à partir d’une liste, accédez à la liste et cliquez sur l’icône **Filtre**, puis pointez sur le filtre dans le panneau latéral **Filtres** que vous souhaitez modifier et cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png). Le panneau latéral **Filtres** affiche le filtre sélectionné ou le créateur de filtres hérité s’ouvre.
 
    OU
 
-   Pour accéder au filtre à partir d’un rapport, accédez au rapport, puis cliquez sur l’onglet **Actions du rapport** > **Modifier** > **Filtres** .
+   Pour accéder au filtre à partir d’un rapport, accédez au rapport, puis cliquez sur l’onglet **Actions du rapport** > **Modifier** > **Filtres**.
 
 1. Utilisez l’une des méthodes suivantes :
 
@@ -110,7 +110,7 @@ Pour plus d’informations sur la création d’un rapport, voir [Créer un rapp
 
    OU
 
-   Si vous utilisez l’ancien créateur de filtres ou dans un rapport, cliquez sur **Ajouter une règle de filtre** pour commencer à ajouter les conditions de votre filtre. Cliquez ensuite sur **Passer en mode texte** puis **Modifier le mode texte** sur le côté droit du créateur.
+   Si vous utilisez l’ancien créateur de filtres ou dans un rapport, cliquez sur **Ajouter une règle de filtre** pour commencer à ajouter les conditions de votre filtre. Cliquez ensuite sur **Passer en mode texte** puis sur **Modifier le mode texte** sur le côté droit du créateur.
 
 1. Ajoutez des instructions de filtre à l’aide du mode texte. Chaque instruction de filtre peut contenir les lignes suivantes et des informations supplémentaires :
 
@@ -146,7 +146,7 @@ Pour plus d’informations sur la création d’un rapport, voir [Créer un rapp
      <tr> 
       <td> <p>Opérateur d’instruction. Par défaut, chaque instruction de filtre est connectée par l’opérateur « AND ». Cela ne s’affiche pas dans l’interface en mode texte. Vous pouvez également ajouter un opérateur « OR » entre deux instructions pour indiquer que vous souhaitez filtrer les objets pouvant remplir l’une ou l’autre des deux conditions.</p> <p>Les opérateurs de filtre ne sont requis que pour les filtres comportant plusieurs instructions.</p> <p>Conseil :   
         <ul> 
-         <li> <p>« OR » est sensible à la casse et doit toujours être en majuscules.</p> </li> 
+         <li> <p>« OR » respecte la casse et doit toujours être en majuscules.</p> </li> 
          <li> <p>Lorsque vous changez votre opérateur de AND en OR, le nombre d’éléments de la liste peut augmenter.</p> </li> 
         </ul> </p> </td> 
       <td> <p><code>&lt;first field name in camel case&gt;=&lt;value&gt;</code> </p> <p><code>&lt;first field name in camel case&gt;_Mod=&lt;modifier value&gt;</code> </p> <p><code>OR:1:&lt;second field name in camel case&gt;=&lt;value&gt;</code> </p> <p><code>OR:1:&lt;second field name in camel case&gt;_Mod=&lt;modifier value&gt;</code> </p> 

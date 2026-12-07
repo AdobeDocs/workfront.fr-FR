@@ -152,7 +152,7 @@ Pour plus d’informations sur la création d’un rapport, voir [Créer un rapp
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>Couleur du texte</strong></td> 
-      <td> <p>Sélectionnez la couleur dans laquelle le texte est affiché à l’aide du sélecteur de couleurs.</p> <p><b>NOTE</b></p> <p> Si le champ contient un lien hypertexte, les sélections de couleur du texte ne sont pas appliquées à ce champ.</p> </td> 
+      <td> <p>Select couleur dans laquelle le texte est affiché à l’aide du sélecteur de couleurs.</p> <p><b>NOTE</b></p> <p> Si le champ contient un lien hypertexte, les sélections de couleur du texte ne sont pas appliquées à ce champ.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Format du texte</strong></td> 
@@ -164,7 +164,7 @@ Pour plus d’informations sur la création d’un rapport, voir [Créer un rapp
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Contexte</strong></td> 
-      <td>Sélectionnez la couleur d’arrière-plan du texte à l’aide du sélecteur de couleurs.</td> 
+      <td>Select la couleur d’arrière-plan du texte à l’aide du sélecteur de couleurs.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Afficher l’icône</strong></td> 
@@ -172,7 +172,7 @@ Pour plus d’informations sur la création d’un rapport, voir [Créer un rapp
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Afficher le texte</strong></td> 
-      <td> <p>Sélectionnez cette option pour afficher un libellé personnalisé pour cette colonne, au lieu de sa valeur réelle. Indiquez le texte à afficher à la place de la valeur dans le champ fourni.</p> <p><b>IMPORTANT</b></p> <p>Sélectionner <strong>Afficher le texte</strong> désactive la possibilité de modifier le texte sur la ligne dans cette colonne.<br>En outre, vous ne pouvez pas modifier la valeur d’une colonne antérieure, car elle contient une logique intégrée.</p> </td> 
+      <td> <p>Sélectionnez cette option pour afficher un libellé personnalisé pour cette colonne, au lieu de sa valeur réelle. Indiquez le texte à afficher à la place de la valeur dans le champ fourni.</p> <p><b>IMPORTANT</b></p> <p>Sélectionner <strong>Afficher le texte</strong> désactive la possibilité de modifier le texte sur la ligne dans cette colonne.<br>Vous ne pouvez pas non plus modifier la valeur d'une colonne antérieure, car elle contient une logique intégrée.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Appliquer à toute la ligne</strong></td> 
