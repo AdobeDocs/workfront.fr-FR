@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
-ht-degree: 90%
-
+source-wordcount: '1248'
+ht-degree: 83%
 ---
-
 # Comprendre les mesures du projet
 
 Les mesures de projet vous offrent une vue d’ensemble, sous forme de graphique, du déroulement d’un projet.
@@ -123,7 +121,9 @@ Dans la zone Mesures, vous pouvez consulter l’intégrité globale d’un proje
 * Les personnes auxquelles des éléments de travail ouverts ont été affectés.
 * Les détails sur les tâches ou problèmes en retard ou proches de la date d’achèvement prévue.
 
-Vous pouvez également approfondir chaque graphique pour examiner de plus près les tâches ou problèmes d’une catégorie spécifique.
+les tâches terminées, incomplètes et en retard, le graphique à barres des tâches, le graphique en anneau, le graphique à barres de la personne désignée et les listes s’ouvrent lorsque vous cliquez dessus ;
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 Pour en savoir plus sur l’examen de ces tâches ou problèmes, voir [Afficher les détails des mesures](#view-metrics-details).
 
@@ -143,11 +143,12 @@ Les indicateurs clés de performance (KPI) s’affichent en haut de la zone Mesu
 
 Ces KPI sont répartis dans les catégories suivantes :
 
-| Tâches terminées | **Tâches terminées** indique le nombre de tâches dont le statut est Terminé. Ce nombre inclut également les tâches dont le statut personnalisé correspond à « Terminé ». |
+| Catégories d’indicateurs de performance clés | Définition |
 |---|---|
+| Tâches terminées | **Tâches terminées** indique le nombre de tâches dont le statut est Terminé. Ce nombre inclut également les tâches dont le statut personnalisé correspond à « Terminé ». |
 | Tâches incomplètes | **Tâches incomplètes** indique le nombre de tâches dont le statut n’est pas Terminé ou Clos, ni un statut équivalent à Terminé. |
 | Tâches en retard | **Tâches en retard** indique le nombre de tâches dont la date d’achèvement prévue est dépassée et dont le statut n’est pas Terminé ou Clos, ou équivalent. |
-| Total de tâches | **Total de tâches** indique le nombre total de tâches dans le projet. |
+| Total de tâches | **Nombre total de tâches** indique le nombre de tâches du projet qui n&#39;ont pas de sous-tâches. Les tâches parents ne sont pas comptabilisées. <!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -161,7 +162,7 @@ Dans le graphe à barres qui apparaît sous les KPI du projet, vous pouvez consu
 
 Lorsque le statut est sélectionné dans ce graphe, vous pouvez visualiser tous les statuts des tâches ou des problèmes d’un projet. Chaque statut est représenté par une barre dans le graphe. Tous les statuts du système par défaut et personnalisés s’affichent dans ce graphe.
 
-![Événement de tâche par statut](assets/project-metrics-task-issue-by-status-350x120.png)
+![Problème de tâche par statut](assets/project-metrics-task-issue-by-status-350x120.png)
 
 Lorsque la priorité est sélectionnée dans ce graphe, vous pouvez visualiser toutes les priorités des tâches ou des problèmes d’un projet.
 
@@ -170,25 +171,26 @@ Lorsque la priorité est sélectionnée dans ce graphe, vous pouvez visualiser t
 >[!TIP]
 >
 >Pour afficher une liste des éléments de travail ayant un statut ou une priorité spécifique, cliquez sur une barre du graphique. Dans cette liste, vous pouvez cliquer sur un élément de travail spécifique pour afficher plus de détails dans un nouvel onglet.\
->![Zone Tâches terminées](assets/completed-tasks-dialog-350x75.png)\
+>![Zone des tâches terminées](assets/completed-tasks-dialog-350x75.png)\
 >Pour plus d’informations, consultez la section [Afficher les détails des mesures](#view-metrics-details).
 
 ## Graphe en anneau
 
 Le graphe en anneau situé sous les KPI du projet vous permet d’évaluer le rapport entre les éléments de travail terminés et les éléments de travail incomplets dans un projet.
 
-![Tâches ou événements par statut terminé](assets/tasks-issues-by-complete-status-350x250.png)
+![Tâches ou événements par statut d&#39;achèvement](assets/tasks-issues-by-complete-status-350x250.png)
 
-Dans le menu déroulant au-dessus du graphe, vous pouvez sélectionner ce qui suit :
+Dans le menu déroulant situé au-dessus du graphique, vous pouvez sélectionner les objets suivants :
 
-| Toutes les tâches | La sélection de **tâches** vous indique le nombre total de tâches dans le projet, ainsi que le rapport entre les tâches terminées et les tâches incomplètes. |
+| Objet | Description |
 |---|---|
+| Toutes les tâches | La sélection de **tâches** affiche le nombre de tâches du projet qui n&#39;ont pas de sous-tâches <!--old: shows you the total number of tasks in the project-->, ainsi que le ratio entre les tâches terminées et les tâches incomplètes. Les tâches parents ne sont pas comptabilisées. |
 | Tous les problèmes | La sélection de **problèmes** vous indique le nombre total de problèmes dans le projet, ainsi que le rapport entre les problèmes terminés et incomplets. |
 
 >[!TIP]
 >
 >Pour afficher une liste des éléments de travail terminés ou incomplets, cliquez sur la section appropriée dans le graphe en anneau. Dans cette liste, vous pouvez cliquer sur un élément de travail spécifique pour afficher plus de détails dans un nouvel onglet.\
->![Zone Tâches terminées](assets/completed-tasks-dialog-350x75.png)\
+>![Zone des tâches terminées](assets/completed-tasks-dialog-350x75.png)\
 >Pour plus d’informations, consultez la section [Afficher les détails des mesures](#view-metrics-details).
 
 ## Graphe à barres des personnes cessionnaires
@@ -208,7 +210,7 @@ Vous pouvez choisir de consulter les affectations de tâches d’un projet dans 
 >[!TIP]
 >
 >Pour afficher la liste des éléments de travail de la catégorie sélectionnée qui sont affectés à une personne spécifique, cliquez sur la barre située en regard du nom de la personne dans le tableau. Dans cette liste, vous pouvez cliquer sur un élément de travail spécifique pour afficher plus de détails dans un nouvel onglet.\
->![Zone Tâches terminées](assets/completed-tasks-dialog-350x75.png)\
+>![Zone des tâches terminées](assets/completed-tasks-dialog-350x75.png)\
 >Pour plus d’informations, consultez la section [Afficher les détails des mesures](#view-metrics-details).
 
 ## Afficher les détails des mesures {#view-metrics-details}
@@ -220,7 +222,7 @@ Vous pouvez interagir avec les graphes de la zone Mesures pour visualiser le con
    Les graphes de la zone Mesures affichent par défaut des informations sur les tâches.\
    ![Section Mesures](assets/metrics-section-350x298.png)
 
-1. (Conditionnel) Si une flèche déroulante s’affiche sur un graphique, cliquez sur l’icône **Flèche déroulante** ![Flèche déroulante](assets/dropdown-arrow.png) du graphique et sélectionnez l’option de votre choix dans le menu.\
+1. (Conditionnel) Si une flèche déroulante s&#39;affiche sur un graphique, cliquez sur l&#39;icône **Flèche déroulante** ![Flèche déroulante](assets/dropdown-arrow.png) du graphique et sélectionnez l&#39;option souhaitée dans le menu.\
    Pour plus d’informations sur les options disponibles dans les menus de chaque graphe, consultez la section correspondante ci-dessus.
 
 1. (Facultatif) Pour examiner de plus près les tâches ou les problèmes relatifs à n’importe quelle mesure de la page, procédez comme suit :
@@ -229,7 +231,7 @@ Vous pouvez interagir avec les graphes de la zone Mesures pour visualiser le con
 
       Une liste de tâches ou de problèmes s’affiche.
 
-      ![Zone Tâches terminées](assets/completed-tasks-dialog-350x75.png)
+      ![Zone des tâches terminées](assets/completed-tasks-dialog-350x75.png)
 
    1. Utilisez les flèches en bas de la liste pour localiser la tâche ou le problème que vous souhaitez examiner.
 
@@ -237,7 +239,7 @@ Vous pouvez interagir avec les graphes de la zone Mesures pour visualiser le con
 
       Sélectionnez un numéro de page spécifique pour afficher les tâches ou les problèmes sur la page correspondante.
 
-      ![&#x200B; Pagination &#x200B;](assets/pagination-300x152.png)
+      ![Pagination](assets/pagination-300x152.png)
 
    1. Sélectionnez une tâche ou un problème pour afficher plus de détails.
 
