@@ -148,7 +148,7 @@ Pour exporter un modèle Kickstart, procédez comme suit :
      <tr> 
       <td> <p>Equipe</p> </td> 
       <td scope="col"> <p>Exporte sous forme de fichier Excel.</p> </td> 
-      <td> <p> Membre d'équipe</p> <p>Équipe</p> <p>Préférences </p> </td> 
+      <td> <p> Membre de l’équipe</p> <p>Équipe</p> <p>Préférences </p> </td> 
      </tr> 
      <tr> 
       <td> <p>l’utilisateur ou de l’utilisatrice</p> </td> 
@@ -331,8 +331,8 @@ Chaque ligne de la feuille correspond à un objet unique.
 
 1. Ajoutez des informations dans la colonne **isNew** :
 
-   * Si l’objet que vous importez est nouveau, saisissez **TRUE** pour importer les données dans la ligne. Cette valeur est sensible à la casse et doit toujours être saisie en majuscules.
-   * Si l’objet se trouve déjà dans Workfront, saisissez **FALSE** dans la colonne **isNew** pour ignorer la ligne. Cette valeur est sensible à la casse et doit toujours être saisie en majuscules.
+   * Si l’objet que vous importez est nouveau, saisissez **TRUE** pour importer les données dans la ligne. Cette valeur respecte la casse et doit toujours être saisie en majuscules.
+   * Si l’objet se trouve déjà dans Workfront, saisissez **FALSE** dans la colonne **isNew** pour ignorer la ligne. Cette valeur respecte la casse et doit toujours être saisie en majuscules.
 
      * Les enregistrements qui existent déjà dans Workfront ne sont pas mis à jour.
      * Si vous avez téléchargé un modèle contenant des données provenant de Workfront, la valeur **FALSE** est déjà indiquée pour les objets existants.

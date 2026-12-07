@@ -51,7 +51,7 @@ Vous pouvez supprimer des types d’enregistrement lorsqu’ils ne sont plus per
 
 Cependant, la suppression des types d’enregistrement supprime également toutes les informations associées aux types d’enregistrement. Pour plus d’informations, consultez la section [Remarques concernant la suppression de types d’enregistrement](#considerations-when-deleting-record-types) de cet article.
 
-Pour plus d’informations sur les types d’enregistrements, voir [&#x200B; Présentation des types d’enregistrements &#x200B;](/help/quicksilver/planning/architecture/overview-of-record-types.md).
+Pour plus d’informations sur les types d’enregistrements, consultez [Présentation des types d’enregistrements](/help/quicksilver/planning/architecture/overview-of-record-types.md).
 
 <!-- last sentence might need to be deleted when we can recover or replace deleted record types-->
 
@@ -107,7 +107,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -209,14 +209,14 @@ Old:
    L’espace de travail et les types d’enregistrement s’affichent.
 1. Utilisez l’une des méthodes suivantes :
 
-   * Pointez sur la carte de type d’enregistrement, cliquez sur le menu **Plus**, puis **Supprimer**.
+   * Pointez sur la carte de type d’enregistrement, cliquez sur le menu **Plus**, puis sur **Supprimer**.
    * Cliquez sur la carte du type d’enregistrement à supprimer, puis, dans la page du type d’enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom du type d’enregistrement, puis cliquez sur **Supprimer**.
 
      >[!TIP]
      >
      >Vous ne pouvez pas supprimer un type d’enregistrement global de l’espace de travail secondaire où il a été ajouté à partir de la page du type d’enregistrement. Vous pouvez uniquement la supprimer de la carte de type d’enregistrement dans l’espace de travail.
 
-     ![Confirmation de suppression définitive du type d’enregistrement](assets/permanently-delete-record-type-confirmation.png)
+     ![Confirmation de suppression définitive du type d&#39;enregistrement](assets/permanently-delete-record-type-confirmation.png)
 
 
 1. Saisissez **delete** dans la zone de confirmation, puis cliquez sur **Supprimer définitivement**. Cette opération n’est pas sensible à la casse.
@@ -246,7 +246,7 @@ Tous les enregistrements et champs sont également supprimés et ne peuvent pas 
 
      Pour plus d’informations, consultez la section [Supprimer un type d’enregistrement global d’un espace de travail secondaire](#delete-a-global-record-type-from-a-secondary-workspace) dans cet article.
 
-1. (Conditionnel) Continuez la suppression du type d’enregistrement, comme décrit dans la section [Supprimer des types d’enregistrement](#delete-record-types-1) de cet article.
+1. (Conditionnel) Continuez la suppression du type d’enregistrement, comme décrit dans la section [Supprimer des types d’enregistrement](#delete-record-types-1) dans cet article.
 
    Les événements suivants se produisent :
 
@@ -287,7 +287,7 @@ Pour supprimer un type d’enregistrement global d’un espace de travail second
    * Le type d’enregistrement créé à partir d’un type d’enregistrement global est supprimé de l’espace de travail secondaire sélectionné.
    * Le type d’enregistrement d’origine et ses champs restent dans leur espace de travail d’origine.
    * Le type d’enregistrement reste dans tous les autres espaces de travail où il a été ajouté.
-   * Les enregistrements <!--and fields--> ajoutés au type d’enregistrement de l’espace de travail secondaire sont supprimés. Tous les autres enregistrements ajoutés à partir d’espaces de travail supplémentaires où le type d’enregistrement global a été ajouté sont conservés dans leurs espaces de travail respectifs et dans l’espace de travail d’origine.
+   * Les enregistrements <!--and fields--> ajoutés au type d&#39;enregistrement de l&#39;espace de travail secondaire sont supprimés. Tous les autres enregistrements ajoutés à partir d’espaces de travail supplémentaires où le type d’enregistrement global a été ajouté sont conservés dans leurs espaces de travail respectifs et dans l’espace de travail d’origine.
 
      <!--Fields are preserved in the workspaces where they were added.-->
 

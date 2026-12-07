@@ -133,11 +133,11 @@ Lorsque vous réinitialisez les préférences d’un utilisateur ou d’une util
 1. Sélectionnez **Connexion en tant que**.
 1. Commencez à saisir le nom de l’utilisateur ou de l’utilisatrice dont vous souhaitez réinitialiser les préférences, puis cliquez sur son nom lorsqu’il apparaît dans la liste déroulante.
 1. Sélectionnez **Se connecter**.
-1. Dans le champ URL situé en haut de votre navigateur web, ajoutez le `/resetUser` après la `workfront`.
+1. Dans le champ URL en haut de votre navigateur web, ajoutez `/resetUser` après `workfront`.
 
    >[!NOTE]
    >
-   >Ce champ est sensible à la casse. Le U doit être en majuscule et les autres caractères doivent être en minuscules. Par exemple :
+   >Ce champ respecte la casse. Le U doit être en majuscule et les autres caractères doivent être en minuscules. Par exemple :
    >
    >`https://experience.adobe.com/#/@company/so:(domain)-(environment)/workfront/resetUser`
 
@@ -147,4 +147,4 @@ Lorsque vous réinitialisez les préférences d’un utilisateur ou d’une util
 
    Ou
 
-   Pour réinitialiser le volet de navigation de gauche de l’utilisateur à la configuration du modèle de mise en page d’origine, cliquez sur **Réinitialiser le volet de navigation de gauche**.
+   Pour réinitialiser le volet de navigation de gauche de l&#39;utilisateur à la configuration d&#39;origine du modèle de mise en page, cliquez sur **Réinitialiser le volet de navigation de gauche**.

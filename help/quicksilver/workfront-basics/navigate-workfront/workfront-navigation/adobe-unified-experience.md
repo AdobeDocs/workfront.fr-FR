@@ -58,7 +58,7 @@ Pour plus d’informations, consultez la section [Conditions d’accès dans la 
 
 ## Conditions préalables
 
-L’instance d’[!DNL Workfront] de votre organisation doit être intégrée à l’[!DNL Adobe Business Platform] ou à l’[!DNL Adobe Admin Console].
+L’instance de votre organisation de [!DNL Workfront] doit être intégrée à [!DNL Adobe Business Platform] ou à [!DNL Adobe Admin Console].
 
 Si vous avez des questions sur l’intégration [!DNL Adobe Admin Console], voir les [[!DNL Adobe Unified Experience] Questions fréquentes](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/unified-experience-faq.md).
 
@@ -66,9 +66,9 @@ Si vous avez des questions sur l’intégration [!DNL Adobe Admin Console], voir
 
 Dans le cadre de la migration vers l’expérience unifiée Adobe, votre entreprise utilise désormais le système Identity Management d’Adobe pour authentifier les utilisateurs. Cela signifie que vous vous connectez à Workfront via Adobe, au lieu de vous connecter directement à Workfront. Adobe IMS exige également que les administrateurs Workfront gèrent la gestion des utilisateurs dans Adobe Admin Console, plutôt que dans Workfront.
 
-Pour plus d’informations sur la connexion à Workfront dans l’expérience unifiée Adobe, voir [Connexion à Adobe CX Enterprise](#log-in-to-adobe-cx-enterprise) dans cet article.
+Pour plus d’informations sur la connexion à Workfront dans l’expérience unifiée Adobe, consultez [Connexion à Adobe CX Enterprise](#log-in-to-adobe-cx-enterprise) dans cet article.
 
-Pour plus d’informations sur la gestion des utilisateurs dans Adobe Admin Console, consultez l’article [Gestion des utilisateurs dans Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
+Pour plus d’informations sur la gestion des utilisateurs dans Adobe Admin Console, consultez l’article [Gérer les utilisateurs dans Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
 
 ## Se connecter à [!DNL Adobe CX Enterprise]
 
@@ -97,10 +97,10 @@ Après la connexion à [!DNL Adobe CX Enterprise], vous pouvez afficher l’ense
 
 ## Parcourir [!DNL Workfront]
 
-Utilisez l’icône [!UICONTROL Menu principal] ![icône du menu principal](assets/main-menu-icon-left-nav.png) située à gauche de la barre de navigation [!DNL Workfront] pour accéder à toutes les pages auxquelles vous avez accès. Les options disponibles dans le [!UICONTROL Menu principal] dépendent des éléments suivants :
+Utilisez l’icône [!UICONTROL Menu principal] ![icône de menu principal](assets/main-menu-icon-left-nav.png) sur la gauche de la barre de navigation [!DNL Workfront] pour accéder à toutes les pages auxquelles vous avez accès. Les options disponibles dans le [!UICONTROL Menu principal] dépendent des éléments suivants :
 
 * **Configurations des modèles de mise en page** : pour savoir comment une équipe d’administration [!DNL Workfront] peut modifier le [!UICONTROL Menu principal] à partir d’un modèle de mise en page, voir [Personnaliser le [!UICONTROL Menu principal] à l’aide d’un modèle de mise en page](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-main-menu.md).
-* **Type de licence** : pour connaître les configurations par défaut des différents types de licence, voir [Comprendre la navigation pour un utilisateur [!UICONTROL light]-license](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/reviewer-global-navigation-bar.md) ou [Comprendre la navigation pour un utilisateur [!UICONTROL work]-license](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/worker-global-navigation-bar.md).
+* **Type de licence** : pour connaître les configurations par défaut des différents types de licence, voir [Comprendre la navigation pour un utilisateur de licence [!UICONTROL light]](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/reviewer-global-navigation-bar.md) ou [Comprendre la navigation pour un utilisateur de licence [!UICONTROL professionnelle]](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/worker-global-navigation-bar.md).
 
 ![Menu principal](assets/main-menu-options-2026.png)
 
@@ -117,10 +117,10 @@ Ce menu vous permet d’effectuer les opérations suivantes :
 
   >[!NOTE]
   >
-  >Vos paramètres de date sont basés sur vos paramètres de langue principale. Par exemple, si vous sélectionnez **Anglais (États-Unis)** les dates sont au format MM/JJ/AAAA, tandis que si vous sélectionnez **Anglais (Royaume-Uni)** les dates sont au format JJ/MM/AAAA.
+  >Vos paramètres de date sont basés sur vos paramètres de langue principale. Par exemple, si vous sélectionnez **Anglais (États-Unis)**, les dates apparaissent au format MM/JJ/AAAA, tandis que si vous sélectionnez **Anglais (Royaume-Uni)**, les dates apparaissent au format JJ/MM/AAAA.
 
 * Accédez à votre profil **[!UICONTROL [!DNL Workfront]]**. Une fois que vous êtes sur le profil, cliquez sur le menu **[!UICONTROL Plus]** ![Plus](assets/more-icon.png) et sélectionnez **[!UICONTROL Modifier]**. Pour plus d’informations sur le profil, voir [Configurer mes paramètres](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
-* **[!UICONTROL Déconnectez-vous]** de [!DNL Adobe CX Enterprise].
+* **[!UICONTROL Se déconnecter]** de [!DNL Adobe CX Enterprise].
 
 ## Gérer votre mot de passe
 

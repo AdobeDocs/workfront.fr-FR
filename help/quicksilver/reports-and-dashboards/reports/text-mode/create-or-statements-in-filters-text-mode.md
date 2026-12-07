@@ -90,7 +90,7 @@ La syntaxe du mode texte d’un filtre OR doit contenir les éléments suivants�
 
   >[!TIP]
   >
-  >L’opérateur OR est sensible à la casse et il est toujours en majuscules.
+  >L’opérateur OR respecte la casse et il est toujours en majuscules.
 
   Un filtre peut contenir plusieurs instructions OR. Dans ce cas, chaque instruction OR reçoit un nombre, dans l’ordre où vous souhaitez que les instructions soient appliquées.
 

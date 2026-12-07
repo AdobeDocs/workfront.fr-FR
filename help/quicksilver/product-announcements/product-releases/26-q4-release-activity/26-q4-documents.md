@@ -22,7 +22,7 @@ ht-degree: 3%
 
 Cette page décrit les améliorations apportées aux documents avec la version du quatrième trimestre 2026 dans l’environnement de Prévisualisation. Ces améliorations seront rendues disponibles comme indiqué, dans l’environnement de production.
 
-Pour obtenir la liste de toutes les modifications disponibles à ce stade du cycle de publication du quatrième trimestre 2026, voir [présentation de la version du quatrième trimestre 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md).
+Pour obtenir la liste de toutes les modifications disponibles à ce stade du cycle de publication du quatrième trimestre 2026, consultez la [Présentation de la version du quatrième trimestre 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md).
 
 ## Accès aux projets Workfront à partir d’applications Creative Cloud
 
@@ -81,7 +81,7 @@ Les validations groupées prennent en charge les modes De base et Avancé, plusi
 
 Les approbations groupées sont disponibles uniquement dans la zone Nouveaux documents, qui s’affiche lorsque votre organisation utilise une version de Workfront qui prend en charge l’espace de stockage dans le cloud Adobe.
 
-Pour plus d’informations, voir [Créer une validation groupée](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-grouped-approval.md).
+Pour plus d&#39;informations, voir [Créer une approbation groupée](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-grouped-approval.md).
 
 ## Ajouter un lien web en tant que document
 
@@ -94,7 +94,7 @@ Pour plus d’informations, voir [Créer une validation groupée](/help/quicksil
 
 Vous pouvez désormais ajouter un site web à Adobe Workfront sous la forme d’un lien web dans la zone des nouveaux documents. Après l’avoir ajouté, vous pouvez demander une approbation sur la page web active de la même manière que vous demandez une approbation sur un fichier chargé.
 
-Pour plus d’informations, voir <!-- [Add a web link as a document](/help/quicksilver/documents/adding-documents-to-workfront/add-live-url.md) and  -->[Créer un processus d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
+Pour plus d&#39;informations, voir <!-- [Add a web link as a document](/help/quicksilver/documents/adding-documents-to-workfront/add-live-url.md) and  -->[Créer un workflow d&#39;approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
 
 ## Contrôler qui peut consulter et utiliser les modèles d&#39;approbation
 
@@ -112,7 +112,7 @@ Cette modification s’applique aux modèles nouveaux et existants, et l’accè
 
 Pour plus d’informations, voir :
 
-* [Partager un modèle](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md#share-a-template) dans Création d’un modèle de workflow d’approbation pour les documents
+* [Partager un modèle](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md#share-a-template) dans Créer un modèle de workflow d’approbation pour les documents
 * [Créer un workflow d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md)
 
 ## Accès complet des administrateurs système aux modèles d&#39;approbation
@@ -126,7 +126,7 @@ Pour plus d’informations, voir :
 
 Les administrateurs et administratrices système peuvent désormais afficher, modifier, supprimer et supprimer en bloc chaque modèle d’approbation du compte, quelle que soit la personne qui l’a créé ou partagé. Auparavant, les administrateurs système étaient soumis aux mêmes règles de partage que les autres utilisateurs et ne pouvaient afficher ou gérer que les modèles qu’ils créaient ou qui étaient partagés avec eux.
 
-Pour plus d’informations, voir [Gérer les modèles d’approbation](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/manage-approval-templates.md).
+Pour plus d&#39;informations, voir [Gérer les modèles d&#39;approbation](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/manage-approval-templates.md).
 
 ## Visibilité des commentaires Frame.io dans Workfront
 
@@ -188,7 +188,7 @@ Une fois qu’un projet est créé à partir du modèle, son champ d’espace de
 
 Si vous ne disposez pas d’une licence d’entreprise Frame.io, les projets continuent d’accéder à l’espace de travail par défaut pour Workfront.
 
-Pour plus d’informations, voir [Modifier les modèles de projet](/help/quicksilver/manage-work/projects/create-and-manage-templates/edit-templates.md) et [Gérer les informations dans la zone Présentation du projet](/help/quicksilver/manage-work/projects/manage-projects/understand-project-overview-area.md).
+Pour plus d&#39;informations, voir [Modifier les modèles de projet](/help/quicksilver/manage-work/projects/create-and-manage-templates/edit-templates.md) et [Gérer les informations dans la zone Aperçu du projet](/help/quicksilver/manage-work/projects/manage-projects/understand-project-overview-area.md).
 
 <!--
 
@@ -225,7 +225,7 @@ For more information, see [Review and approve documents](/help/quicksilver/docum
 
 Lorsque vous définissez un message personnalisé lors de l’approbation d’un document, ce message apparaît désormais également dans l’objet de l’e-mail de demande d’approbation, avec en tête la date d’échéance à laquelle le message est défini. Cela permet aux réviseurs et aux réviseuses de voir ce qui nécessite une attention et à quel moment directement depuis leur boîte de réception, sans ouvrir l’e-mail.
 
-Pour plus d’informations, voir [Créer un processus d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
+Pour plus d&#39;informations, voir [Créer un workflow d&#39;approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
 
 ## Panneau Versions repensées dans la zone des nouveaux documents
 
@@ -261,7 +261,7 @@ Si votre entreprise utilise l’espace de stockage Adobe dans le cloud, le panne
 
 Auparavant, le panneau Approbations affichait uniquement le workflow de la version actuelle.
 
-Pour plus d’informations, voir [Créer un processus d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
+Pour plus d&#39;informations, voir [Créer un workflow d&#39;approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
 
 ## Joindre des images aux commentaires sur les objets d’espace de stockage dans le cloud Adobe
 
@@ -290,7 +290,7 @@ Si votre entreprise utilise l’espace de stockage Adobe, vous pouvez lier des r
 
 La liaison est optimisée par le gestionnaire d’accès. Vous obtenez ainsi également des Recherche optimisée par l&#39;IA, des suggestions intelligentes, une analyse de résumés de campagne, etc. lors de la sélection de contenu.
 
-Pour plus d’informations, voir [Lier du contenu de Experience Manager Assets avec l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/use-aem-with-frame.md#link-content-from-experience-manager-assets).
+Pour plus d&#39;informations, voir [Lier du contenu de Experience Manager Assets avec l&#39;espace de stockage Adobe](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/use-aem-with-frame.md#link-content-from-experience-manager-assets).
 
 <!--
 

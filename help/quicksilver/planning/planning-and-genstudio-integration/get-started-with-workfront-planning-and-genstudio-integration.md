@@ -138,7 +138,7 @@ Ou
    <td role="rowheader"><p>Rôles utilisateur Adobe GenStudio for Performance Marketing</p></td> 
    <td><p><ul><li>Tout rôle d’utilisateur GenStudio pour accéder aux campagnes, aux produits et aux rôles</li>
    <li>GenStudio System Manager pour accéder aux activations <!--and Events--></li></ul>
-   Pour plus d’informations, voir <a href="https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles"> Rôles utilisateur et autorisations </a>. 
+   Pour plus d'informations, voir <a href="https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">Rôles utilisateur et autorisations</a>. 
    </p>
   </td> 
   </tr>   
@@ -159,7 +159,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur l’accès à Adobe Workfront Planning, consultez [Présentation de l’accès à Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
+Pour plus d’informations sur l’accès à Adobe Workfront Planning, consultez [Aperçu de l’accès à Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 
 Pour plus d’informations sur Adobe GenStudio for Performance Marketing, consultez le [Guide de l’utilisateur d’Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/home).
 
@@ -256,7 +256,7 @@ Old for the second row in the table:
 <p>Workfront administrators cannot grant Manage permissions to the GenStudio workspace to anyone</p>
 -->
 
-Pour plus d’informations sur les autorisations Workfront Planning, voir [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
+Pour plus d’informations sur les autorisations de Workfront Planning, consultez la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
 
 Les sections ci-dessous décrivent les éléments suivants :
 
@@ -274,7 +274,7 @@ Les sections ci-dessous décrivent les éléments suivants :
 
   ![Carte GenStudio dans Planning](assets/genstudio-card-with-tag-highlighted.png)
 
-  Pour plus d’informations, voir [Gérer l’espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
+  Pour plus d&#39;informations, consultez [Gestion de l&#39;espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
 * L’espace de travail GenStudio est automatiquement partagé avec tous les utilisateurs de GenStudio qui ont également accès à Workfront lors de sa création dans Workfront Planning.
 * En tant que gestionnaire d’espace de travail pour l’espace de travail GenStudio dans Planning, vous pouvez :
 
@@ -460,16 +460,16 @@ Lorsque des types d’objet AEM (ressources et fragments de contenu) sont connec
 * les informations sur les ressources et les fragments de contenu d’AEM s’affichent dans l’espace de travail GenStudio dans les champs de recherche ajoutés lorsque les types d’enregistrements sont connectés.
 * Les informations d’enregistrement GenStudio s’affichent sur la ressource AEM dans l’onglet Campagne ou sur le fragment de contenu dans l’onglet Métadonnées d’AEM.
 
-  Pour plus d’informations, voir [Gérer l’espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
+  Pour plus d&#39;informations, consultez [Gestion de l&#39;espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
 
 ### Formulaires de demande et automatisations dans le type d’enregistrement GenStudio
 
 * Vous pouvez ajouter des formulaires de demande à un type d’enregistrement GenStudio dans Workfront Planning. Vous pouvez ajouter des champs de connexion Planning sur un formulaire de demande associé à un type d’enregistrement d’espace de travail GenStudio.
 
-  Pour plus d’informations, voir [Création et gestion d’un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+  Pour plus d&#39;informations, voir [Création et gestion d&#39;un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 * Vous pouvez configurer des automatisations pour un type d’enregistrement GenStudio dans Workfront Planning.
 
-  Pour plus d’informations, voir [Configuration des automatisations d’Adobe Workfront Planning](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
+  Pour plus d&#39;informations, voir [Configurer les automatisations d&#39;Adobe Workfront Planning](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
 
 ### Connexion à GenStudio Brands à partir des espaces de travail Workfront Planning
 

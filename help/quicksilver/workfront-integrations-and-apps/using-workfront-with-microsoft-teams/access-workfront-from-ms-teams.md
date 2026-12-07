@@ -1,8 +1,8 @@
 ---
 product-area: workfront-integrations;agile-and-teams;user-management
 navigation-topic: workfront-for-microsoft-teams
-title: Accès aux [!DNL Adobe Workfront] de [!DNL Microsoft] Teams
-description: Vous pouvez accéder aux [!DNL Adobe Workfront] à partir de [!DNL Microsoft Teams] et effectuer plusieurs actions dans [!DNL Workfront] en saisissant des commandes dans le canal de robot Workfront ou tout autre canal d’équipe.
+title: Accéder à [!DNL Adobe Workfront] depuis [!DNL Microsoft] équipes
+description: Vous pouvez accéder à [!DNL Adobe Workfront] à partir de [!DNL Microsoft Teams] et effectuer plusieurs actions dans [!DNL Workfront] en saisissant des commandes dans le canal de robot Workfront ou tout autre canal d’équipe.
 author: Becky
 feature: Workfront Integrations and Apps
 exl-id: a12277e8-2c2e-4b53-990f-6ee9a6541492
@@ -109,11 +109,11 @@ Une connexion à Workfront est requise.
 
 1. Utilisez l’une des méthodes suivantes :
 
-   * Cliquez sur **[!UICONTROL Que puis-je faire ?]**, puis **[!UICONTROL Connexion]** ou **[!UICONTROL Déconnexion]** sur [!DNL Workfront], créez une **[!UICONTROL Nouvelle tâche]** (tâche personnelle) dans [!DNL Workfront] ou obtenez **[!UICONTROL Aide]** en répertoriant les commandes disponibles.
+   * Cliquez sur **[!UICONTROL Que puis-je faire ?]**, puis **[!UICONTROL Connectez-vous]** ou **[!UICONTROL Déconnectez-vous]** de [!DNL Workfront], créez une **[!UICONTROL nouvelle tâche]** (tâche personnelle) dans [!DNL Workfront] ou obtenez **[!UICONTROL de l&#39;aide]** en répertoriant les commandes disponibles.
 
    * Accédez directement à [!DNL Workfront] en saisissant une commande dans le champ **[!UICONTROL Saisissez vos questions ici]**.
 
-     Les commandes ne sont pas sensibles à la casse.
+     Les commandes ne respectent pas la casse.
 
      Le robot [!DNL Workfront] répond à votre question dans le canal de discussion du robot [!DNL Workfront].
 
@@ -128,7 +128,7 @@ Une connexion à Workfront est requise.
    Pour plus d’informations sur la recherche d’éléments, consultez l’article [Recherche et partage d’éléments  [!DNL Adobe Workfront]  dans les éléments  [!DNL Microsoft Teams]](../../workfront-integrations-and-apps/using-workfront-with-microsoft-teams/search-for-and-share-wf-items-in-ms-teams.md) section in the [Search for and share [!DNL Adobe Workfront]  dans  [!DNL Microsoft Teams]](../../workfront-integrations-and-apps/using-workfront-with-microsoft-teams/search-for-and-share-wf-items-in-ms-teams.md).
 
 1. Saisissez l’une des commandes suivantes pour effectuer ces actions dans Workfront.\
-   Les commandes ne sont pas sensibles à la casse :
+   Les commandes ne respectent pas la casse :
 
    * **[!UICONTROL Connexion]** pour se connecter à [!DNL Workfront]
    * **[!DNL Log out]** pour se déconnecter de Workfront

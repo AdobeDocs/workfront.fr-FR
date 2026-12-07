@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: workfront-navigation
 title: Glossaire de la terminologie [!DNL Adobe Workfront]
-description: Le glossaire [!DNL Adobe Workfront] répertorie les termes couramment utilisés dans [!DNL Adobe Workfront]. Vous pouvez utiliser le glossaire lorsque vous souhaitez retrouver la définition des concepts que vous voyez dans l'interface de , les rapports, ou lorsque vous essayez de comprendre la signification de [!DNL Workfront] concepts définis dans la documentation [!DNL Workfront].
+description: Le glossaire [!DNL Adobe Workfront] répertorie les termes couramment utilisés dans [!DNL Adobe Workfront]. Vous pouvez utiliser le glossaire lorsque vous souhaitez trouver la définition des concepts que vous voyez dans l'interface [!UICONTROL Workfront], les rapports, ou lorsque vous essayez de comprendre la signification de [!DNL Workfront] concepts définis dans la documentation [!DNL Workfront].
 author: Alina
 feature: Get Started with Workfront
 exl-id: 758072b3-775e-4771-9ae9-da0b38580c93
@@ -746,7 +746,7 @@ Le tableau suivant répertorie les termes fréquemment utilisés dans Adobe Wor
   </tr> 
   <tr> 
    <td>[!UICONTROL Cost]</td> 
-   <td> <p>Le montant à dépenser pour la réalisation d’un projet, d’une tâche ou d’un problème. </p> <p>Vous pouvez suivre différents types de coûts liés à la main-d’œuvre, aux dépenses, aux risques liés au projet.Pour plus d’informations sur le suivi des coûts dans [!DNL Workfront], voir <a href="../../../manage-work/projects/project-finances/track-costs.md">Suivi des coûts</a>.</p> 
+   <td> <p>Le montant à dépenser pour la réalisation d’un projet, d’une tâche ou d’un problème. </p> <p>Vous pouvez suivre différents types de coûts liés à la main-d’œuvre, aux dépenses, aux risques liés au projet.Pour plus d’informations sur le suivi des coûts dans [!DNL Workfront], consultez <a href="../../../manage-work/projects/project-finances/track-costs.md">Suivi des coûts</a>.</p> 
    </td> 
   </tr> 
   <tr> 
@@ -1455,7 +1455,7 @@ The designated full time equivalency for users. A full-time user should have 100
    <td>[!UICONTROL Nombre d'enfants]</td> 
    <td> <p>Dans un rapport [!UICONTROL Project], il s'agit du nombre d'enfants ou de sous-tâches d'une tâche. 
    <p><b>CONSEIL</b></p>
-   Vous pouvez ajouter le calcul <code>{numberOfChildren}</code> à un champ personnalisé calculé du formulaire personnalisé de tâche pour afficher dans un champ personnalisé le nombre d’enfants de la tâche. Pour plus d’informations, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md"> Ajouter un champ calculé à un formulaire </a>. 
+   Vous pouvez ajouter le calcul <code>{numberOfChildren}</code> à un champ personnalisé calculé du formulaire personnalisé de tâche pour afficher dans un champ personnalisé le nombre d’enfants de la tâche. Pour plus d'informations, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md">Ajouter un champ calculé à un formulaire</a>. 
     </td> 
   </tr> 
   <tr> 
@@ -1513,7 +1513,7 @@ The designated full time equivalency for users. A full-time user should have 100
    <li>Tâches de modèles</li></ul>
    <p>Seuls les projets, portfolios, programmes et modèles peuvent afficher l’icône Sur l’espace de stockage Workfront hérité . </p>
    <p>Votre instance Workfront peut ne pas avoir les deux types de stockage de documents. 
-  <p>Pour plus d’informations, voir <a href="/help/quicksilver/review-and-approve-work/esm-overview.md">Présentation de l’espace de stockage dans le cloud </a>. </p>
+  <p>Pour plus d’informations, voir <a href="/help/quicksilver/review-and-approve-work/esm-overview.md">Présentation de l’espace de stockage dans le cloud Adobe</a>. </p>
 
 </td> 
   </tr> 
@@ -1710,7 +1710,7 @@ The designated full time equivalency for users. A full-time user should have 100
      <li> <p>Pour les problèmes, vous pouvez mettre à jour ce champ manuellement. Le nombre d’heures prévues du problème n’est pas ajouté à celui du projet. </p> <p><b>CONSEIL</b></p> <p>Dans un rapport sur un problème, l’un des champs [!UICONTROL Planned Hours] est remplacé par le champ [!UICONTROL Work]. Le champ affiche le nombre d’heures prévues sur le problème. Pour plus d’informations, consultez les champs « travail » ou « [!UICONTROL Work] » de ce tableau. </p> </li> 
     </ul> 
     <ul> 
-     <li> <p>Pour les tâches, vous pouvez mettre à jour manuellement ce champ lorsque le [!UICONTROL Duration Type] de la tâche est [!UICONTROL Calculated Assignment] ou [!UICONTROL Simple]. Ce champ est calculé par [!DNL Workfront] lorsque le [!UICONTROL Duration Type] de la tâche est [!UICONTROL Calculated Work] ou [!UICONTROL Effort Driven].<br>Pour plus d'informations sur [!UICONTROL Durée de la tâche], consultez l'article <a href="../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md" class="MCXref xref">Présentation de la tâche [!UICONTROL Duration] et [!UICONTROL Duration Type]</a>.</p> </li> 
+     <li> <p>Pour les tâches, vous pouvez mettre à jour manuellement ce champ lorsque le [!UICONTROL Duration Type] de la tâche est [!UICONTROL Calculated Assignment] ou [!UICONTROL Simple]. Ce champ est calculé par [!DNL Workfront] lorsque le [!UICONTROL Duration Type] de la tâche est [!UICONTROL Calculated Work] ou [!UICONTROL Effort Driven].<br>Pour plus d'informations sur [!UICONTROL Durée de la tâche], consultez l'article <a href="../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md" class="MCXref xref">Aperçu de la tâche [!UICONTROL Durée] et [!UICONTROL Duration Type]</a>.</p> </li> 
     </ul> 
     <ul> 
      <li> <p>Pour les projets, [!DNL Workfront] calcule le nombre d’heures prévues en ajoutant toutes les heures prévues de toutes les tâches du projet. </p> </li> 

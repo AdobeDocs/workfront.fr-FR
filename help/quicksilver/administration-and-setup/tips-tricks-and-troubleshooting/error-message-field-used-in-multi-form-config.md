@@ -86,7 +86,7 @@ Cet article explique comment trouver l’objet puis résoudre le problème de l�
 
    **Exemple :** Champ 1 sur le Formulaire 1 = Oui, Champ 2 sur le Formulaire 2 = Oui, Champ 3 sur le Formulaire 3 = Oui. Cela signifie : « Le champ personnalisé calculé existe sur le Formulaire 1 » ou « Le champ personnalisé calculé existe sur le Formulaire 2 », etc.
 
-1. Dans l’**[!UICONTROL icône Rechercher]** ![icône Rechercher](assets/search-icon.png) dans le coin supérieur droit de l’écran, cliquez sur **[!UICONTROL Recherche avancée]**.
+1. Dans l’icône **[!UICONTROL Rechercher]** ![Icône Rechercher](assets/search-icon.png) dans le coin supérieur droit de l’écran, cliquez sur **[!UICONTROL Recherche avancée]**.
 1. Cliquez sur l’objet de votre formulaire personnalisé (tel que Problème), puis sur **[!UICONTROL Filtrer vos résultats]**, puis cliquez sur **[!UICONTROL Ajouter un filtre]**.
 1. Commencez à saisir le nom d’un champ de case à cocher dans le champ **[!UICONTROL Saisissez le nom du champ]** et sélectionnez-le lorsqu’il s’affiche dans la liste, puis sélectionnez **[!UICONTROL Égal]** et saisissez **[!UICONTROL Oui]** (sans guillemets) dans la case suivante.
 

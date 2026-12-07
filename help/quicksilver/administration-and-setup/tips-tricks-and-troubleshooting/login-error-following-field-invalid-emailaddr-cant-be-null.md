@@ -4,7 +4,7 @@ content-type: tips-tricks-troubleshooting
 product-area: system-administration
 navigation-topic: tips-tricks-troubleshooting-setup-admin
 title: 'Erreur de connexion : les champs suivants ne sont pas valides : emailAddr ne peut pas être nul.'
-description: Lorsque j’essaie de me connecter [!DNL Adobe Workfront] l’URL de mon domaine, on me redirige vers le portail de connexion SAML, puis on me redirige vers [!DNL Workfront] avec une erreur indiquant que le champ emailAddr ne peut pas être nul.
+description: Lorsque j’essaie de me connecter à [!DNL Adobe Workfront] avec l’URL de mon domaine, je suis redirigé vers le portail de connexion SAML, puis redirigé vers [!DNL Workfront] avec une erreur indiquant que le champ emailAddr ne peut pas être nul.
 author: Lisa
 feature: System Setup and Administration
 role: Admin

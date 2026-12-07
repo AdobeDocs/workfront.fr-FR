@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
 workflow-type: tm+mt
-source-wordcount: 1417
+source-wordcount: '1417'
 ht-degree: 46%
-
 ---
-
 # Déplacer les tâches
 
 <!--Audited: 5/2025-->
@@ -135,19 +133,19 @@ Tenez compte des points suivants lors du déplacement d’une tâche :
 
 * Vous pouvez déplacer certains éléments associés à la tâche vers la tâche déplacée au cours du processus de déplacement. Toutefois, par défaut, les objets suivants sont transférés vers la tâche déplacée :
 
-   * Problèmes
-   * Heures consignées
-   * Commentaires des utilisateurs et des utilisatrices
-   * Formulaires personnalisés et informations sur les champs personnalisés
-   * Sous-tâches
+  * Problèmes
+  * Heures consignées
+  * Commentaires des utilisateurs et des utilisatrices
+  * Formulaires personnalisés et informations sur les champs personnalisés
+  * Sous-tâches
 
 * Par défaut, les éléments suivants ne se déplacent pas avec la tâche :
 
-   * Jalons
+  * Jalons
 
 * Lorsque votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe hérité, vous ne pouvez pas déplacer les tâches entre les projets qui utilisent différents types de stockage.
 
-  Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d&#39;informations, consultez [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
 
 ## Déplacer des tâches dans une liste
 
@@ -155,7 +153,7 @@ Tenez compte des points suivants lors du déplacement d’une tâche :
 
 1. Sur la page **Projets**, sélectionnez le projet contenant la ou les tâches à déplacer.
 1. Cliquez sur **Tâche** dans le panneau de gauche pour afficher la liste des tâches.
-1. Cliquez sur l’icône **Mode Plan** ![Icône Mode Plan](assets/plan-mode.png) et assurez-vous que le bouton (bascule) **Enregistrement automatique** est activé, puis sélectionnez la ou les tâches à déplacer.
+1. Cliquez sur l’icône **Mode de planification** ![Icône de mode de planification](assets/plan-mode.png) et assurez-vous que le bouton d’activation **Enregistrement automatique** est activé, puis sélectionnez la ou les tâches à déplacer.
 
    ![Option d’enregistrement automatique](assets/autosave-icon.png)
 
@@ -167,11 +165,11 @@ Tenez compte des points suivants lors du déplacement d’une tâche :
 
 1. (Le cas échéant) Sélectionnez la ou les tâches à déplacer, puis effectuez l’une des opérations suivantes :
 
-   * Cliquez sur le menu **Plus** ![icône Plus](assets/main-more-icon.png) en haut de la liste des tâches, puis cliquez sur **Déplacer vers**.
+   * Cliquez sur le menu **Plus** ![Icône Plus](assets/main-more-icon.png) en haut de la liste des tâches, puis cliquez sur **Déplacer vers**.
    * Cliquez avec le bouton droit sur les tâches sélectionnées, puis cliquez sur **Déplacer vers**.
-   * Lors de la sélection d’une tâche, cliquez sur le menu **Plus** ![icône Plus dans la liste des tâches](assets/more-icon-task-list.png) en regard du nom de la tâche dans la liste, puis cliquez sur **Déplacer vers**.
+   * Lors de la sélection d&#39;une tâche, cliquez sur l&#39;icône **Plus** ![Plus dans la liste des tâches](assets/more-icon-task-list.png) à côté du nom de la tâche dans la liste, puis cliquez sur **Déplacer vers**.
 
-   La zone **Déplacer la tâche** s’affiche.
+   La zone **Déplacer la tâche** s&#39;affiche.
 
 1. Continuez à déplacer la tâche comme décrit dans la section [Déplacer une tâche au niveau de la tâche](#move-a-task-at-the-task-level) dans cet article.
 
@@ -185,18 +183,18 @@ Outre le déplacement de tâches à partir d’une liste de tâches, vous pouvez
 
 1. Accédez à une tâche dans votre système Workfront en la recherchant.
 1. Cliquez sur le nom de la tâche pour l’ouvrir.
-1. Cliquez sur le menu déroulant **Plus** ![icône Plus](assets/main-more-icon.png) en regard du nom de la tâche, puis cliquez sur **Déplacer vers**. Le panneau latéral **Déplacer la tâche** s’affiche.
+1. Cliquez sur l’icône ![Plus](assets/main-more-icon.png) du menu déroulant **Plus** en regard du nom de la tâche, puis cliquez sur **Déplacer vers**. Le panneau latéral **Déplacer la tâche** s’affiche.
 
 1. (Facultatif) Mettez à jour le **Nom de la tâche**. La tâche est déplacée avec le nouveau nom au nouvel emplacement.
 
    >[!TIP]
    >
-   >Le champ **Nom de la tâche** est grisé et n’est pas modifiable lorsque vous choisissez de déplacer plusieurs tâches dans une liste. Vous pouvez pointer sur le champ **Nom de la tâche** pour afficher la liste de toutes les tâches sélectionnées.
+   >Le champ **Nom de la tâche** est grisé et non modifiable lorsque vous choisissez de déplacer plusieurs tâches dans une liste. Vous pouvez pointer sur le champ **Nom de la tâche** pour afficher la liste de toutes les tâches sélectionnées.
    >
    >
    >![Afficher les noms des tâches](assets/move-task-multiple-tasks-box-with-list-of-task-names-nwe-350x142.png)
 
-1. Dans le champ **Sélectionner le projet de destination**, saisissez le nom du projet vers lequel vous souhaitez déplacer la tâche. Si vous souhaitez déplacer la tâche dans le même projet, saisissez le nom du projet actif.
+1. Dans le champ **Projet de destination Select**, saisissez le nom du projet vers lequel vous souhaitez déplacer la tâche. Si vous souhaitez déplacer la tâche dans le même projet, saisissez le nom du projet actif.
 
    >[!TIP]
    >
@@ -204,10 +202,10 @@ Outre le déplacement de tâches à partir d’une liste de tâches, vous pouvez
    >* Vous pouvez rechercher un projet en saisissant son numéro de référence ou son identifiant. Cela peut vous aider à faire la distinction entre les projets portant des noms identiques.
    >* Seuls 100 projets s’affichent dans la liste.
 
-1. (Conditionnel) Si vous n’avez pas accès au projet, cliquez sur **Demander l’accès**.
+1. (Conditionnel) Si vous n&#39;avez pas accès au projet, cliquez sur **Demander l&#39;accès**.
 1. (Conditionnel) Continuez à déplacer la tâche vers le projet de destination sans demander l’accès si vous avez accès à l’ajout de tâches à l’une des tâches du projet de destination.
 
-   ![Déplacer une tâche sans demander l’accès](assets/move-task-request-access-from-project-nwe-350x120.png)
+   ![Déplacement d&#39;une tâche sans demande d&#39;accès](assets/move-task-request-access-from-project-nwe-350x120.png)
 
    >[!TIP]
    >
@@ -217,7 +215,7 @@ Outre le déplacement de tâches à partir d’une liste de tâches, vous pouvez
 
    >[!IMPORTANT]
    >
-   >La désélection d’éléments dans la liste **Options** entraîne une perte de données. Les informations de la tâche existante seront supprimées et ne pourront pas être récupérées.
+   >La désélection des éléments dans la liste **Options** entraîne une perte de données. Les informations de la tâche existante seront supprimées et ne pourront pas être récupérées.
 
    <table style="table-layout:auto"> 
     <col> 
@@ -288,7 +286,7 @@ Outre le déplacement de tâches à partir d’une liste de tâches, vous pouvez
 
 
 
-1. (Facultatif) Dans la section **Sélectionner le parent**, sélectionnez la tâche du projet de destination qui deviendra le parent de la tâche déplacée.
+1. (Facultatif) Dans la section **Parent Select**, sélectionnez la tâche du projet de destination qui deviendra le parent de la tâche déplacée.
 
    >[!TIP]
    >

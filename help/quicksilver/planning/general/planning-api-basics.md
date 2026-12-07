@@ -57,21 +57,21 @@ L’API Workfront Planning utilise OAuth 2.0 pour l’authentification. Les info
 
 Nous prenons en charge les deux flux suivants en fonction de votre type d’intégration :
 
-* **Authentification de serveur à serveur (JWT)** : pour les intégrations automatisées et les services back-end sans interaction utilisateur. Utilise les informations d’identification de serveur à serveur OAuth (octroi des informations d’identification client — votre application s’authentifie directement à l’aide de son identifiant client et de son secret pour obtenir un jeton d’accès, sans connexion de l’utilisateur ni étape de consentement).
+* **Authentification serveur à serveur (JWT)** : pour les intégrations automatisées et les services principaux sans interaction de l’utilisateur. Utilise les informations d’identification de serveur à serveur OAuth (octroi des informations d’identification client — votre application s’authentifie directement à l’aide de son identifiant client et de son secret pour obtenir un jeton d’accès, sans connexion de l’utilisateur ni étape de consentement).
 
-  Pour plus d’informations, voir [Authentification de serveur à serveur](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/).
+  Pour plus d&#39;informations, consultez [Authentification serveur à serveur](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/).
 
-* **Authentification de l’utilisateur (flux de code d’autorisation)** : pour les intégrations agissant pour le compte d’un utilisateur spécifique. Utilise les informations d’identification de l’application web OAuth ou de l’application monopage (octroi du code d’autorisation : l’utilisateur se connecte et donne son consentement, après quoi votre application reçoit un code d’autorisation qu’elle échange contre un jeton d’accès).
+* **Authentification de l’utilisateur (flux du code d’autorisation)** : pour les intégrations agissant au nom d’un utilisateur spécifique. Utilise les informations d’identification de l’application web OAuth ou de l’application monopage (octroi du code d’autorisation : l’utilisateur se connecte et donne son consentement, après quoi votre application reçoit un code d’autorisation qu’elle échange contre un jeton d’accès).
 
-  Pour plus d’informations, voir [Authentification utilisateur](https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/).
+  Pour plus d&#39;informations, voir [Authentification utilisateur](https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/).
 
 Pour commencer, créez un projet dans Adobe Developer Console et ajoutez l’API Workfront Planning pour obtenir vos informations d’identification.
 
-Pour obtenir des conseils sur l&#39;authentification, consultez Présentation de l&#39;authentification Adobe Developer Console [&#128279;](https://developer.adobe.com/developer-console/docs/guides/authentication/).
+Pour obtenir des conseils sur l&#39;authentification, consultez [Présentation de l&#39;authentification Adobe Developer Console](https://developer.adobe.com/developer-console/docs/guides/authentication/).
 
 >[!NOTE]
 >
->Le point d’entrée `/login` et l’authentification par clé API ne sont pas pris en charge pour Workfront Planning. N’utilisez pas de paramètres `sessionID` ou `apiKey`.
+>Le point d’entrée `/login` et l’authentification par clé API ne sont pas pris en charge pour Workfront Planning. N’utilisez pas les paramètres `sessionID` ou `apiKey`.
 
 
 ## Contrôle de version des API
@@ -95,7 +95,7 @@ Voici les versions actuellement prises en charge :
 >
 >Le connecteur Workfront Planning pour Workfront Fusion n’a pas été mis à jour vers la version 2 de l’API et continuera à utiliser la version 1 jusqu’à nouvel ordre.
 
-Pour plus d’informations sur les versions actuellement prises en charge, consultez l’article [Documentation destinée aux développeurs et développeuses de l’API Workfront Planning](https://developer.adobe.com/wf-planning).
+Pour plus d’informations sur les versions actuellement prises en charge, consultez l’article [Documentation destinée aux développeurs et développeuses de l’API Planning Workfront](https://developer.adobe.com/wf-planning).
 
 Nous vous recommandons de cibler explicitement une version dans toutes les intégrations :
 
@@ -122,7 +122,7 @@ Les objets sont manipulés en envoyant une requête HTTP à leur URI unique. L�
 
 >[!NOTE]
 >
->**Remarque pour la version 1 :** `PATCH` n’est pas pris en charge dans la version 1. Utilisez `PUT` pour toutes les mises à jour.
+>**Note de la version 1 :** `PATCH` n&#39;est pas pris en charge dans la version 1. Utiliser `PUT` pour toutes les mises à jour.
 
 
 Pour obtenir des chemins d’accès complets aux points d’entrée et des exemples de requête/réponse, consultez la **référence d’API** à l’adresse [developer.adobe.com/wf-planning](https://developer.adobe.com/wf-planning).
@@ -146,7 +146,7 @@ L’API Planning renvoie des codes d’état HTTP standard :
 
 >[!NOTE]
 >
->**Remarque sur la version 1 :** la version 1 renvoie des `200 OK` pour toutes les opérations réussies, y compris POST et DELETE.
+>**Note de la version 1 :** la version 1 renvoie `200 OK` pour toutes les opérations réussies, y compris POST et DELETE.
 
 
 ## Gestion des erreurs
@@ -169,15 +169,15 @@ json
 }
 ```
 
-Utilisez `errorCode` (non `status`) pour piloter la gestion des erreurs de programmation. Il fournit la classification la plus spécifique de l’échec.
+Utilisez `errorCode` (et non `status`) pour piloter la gestion des erreurs de programmation. Il fournit la classification la plus spécifique de l’échec.
 
 >[!NOTE]
 >
->**Note de la version 1 :** les réponses d’erreur de la version 1 utilisent un champ de `type` numérique (par exemple, `40001`) au lieu d’un `errorCode` de chaîne, et encapsulent les détails dans un objet `report` plutôt que dans un champ de `detail` de niveau supérieur.
+>**Note de la version 1 :** les réponses d’erreur de la version 1 utilisent un champ `type` numérique (par exemple `40001`) au lieu d’une chaîne `errorCode`, et encapsulent les détails dans un objet `report` plutôt que dans un champ `detail` de niveau supérieur.
 
 ## Filtrer les enregistrements
 
-Utilisez le paramètre `filter` dans les demandes de recherche d’enregistrements pour renvoyer uniquement les enregistrements correspondant à des critères spécifiques. Pour les requêtes POST, `filter` est une propriété JSON dans le corps de la requête. Pour les requêtes GET, `filter` est un paramètre de requête contenant un groupe de filtres codés JSON. Les filtres utilisent une structure composite typée avec des opérateurs logiques explicites.
+Utilisez le paramètre `filter` dans les requêtes de recherche d’enregistrements pour renvoyer uniquement les enregistrements correspondant à des critères spécifiques. Pour les requêtes POST, `filter` est une propriété JSON dans le corps de la requête. Pour les requêtes GET, `filter` est un paramètre de requête contenant un groupe de filtres codés JSON. Les filtres utilisent une structure composite typée avec des opérateurs logiques explicites.
 
 ```
 json
@@ -192,7 +192,7 @@ json
 }
 ```
 
-Les filtres peuvent être imbriqués à l’aide d’opérateurs `AND`/`OR` pour créer des conditions composites :
+Les filtres peuvent être imbriqués à l’aide d’opérateurs `AND` / `OR` pour créer des conditions composites :
 
 ```
 json
@@ -221,14 +221,14 @@ json
 
 >[!NOTE]
 >
->**Remarque sur la version 1 :** la version 1 utilise des opérateurs non typés de style Mongo dans un objet `filters`. Les opérateurs sont précédés du préfixe `$` (par exemple, `$and`, `$or`, `$is`, `$contains`, `$isBetween`). Les paramètres de pagination (`offset`, `limit`) et `recordTypeId` sont transmis dans le corps de la requête plutôt que comme chemin d’URL et paramètres de requête.
+>**Note de la version 1 :** la version 1 utilise des opérateurs non typés de style Mongo dans un objet `filters`. Les opérateurs sont précédés de `$` (par exemple, `$and`, `$or`, `$is`, `$contains`, `$isBetween`). Les paramètres de pagination (`offset`, `limit`) et `recordTypeId` sont transmis dans le corps de la requête plutôt que comme chemin d’URL et paramètres de requête.
 
 
 ## Types de champs et modificateurs de recherche
 
 Vous pouvez utiliser des modificateurs et des filtres avec des champs pour contrôler les données qui seront renvoyées dans les résultats.
 
-Pour obtenir des exemples, consultez la documentation du développeur de l’API Workfront Planning [&#128279;](https://developer.adobe.com/wf-planning/).
+Pour obtenir des exemples, consultez la [documentation destinée aux développeurs de l’API Workfront Planning](https://developer.adobe.com/wf-planning/).
 
 ### Utilisation des modificateurs de recherche
 
@@ -272,7 +272,7 @@ Workfront Planning prend en charge les modificateurs de recherche suivants :
 
 >[!NOTE]
 >
->Note de la version 1 : les noms de modificateurs V1 utilisent `$-prefixed camelCase` (par exemple `$contains`, `$isNot`, `$isEmpty`, `$greaterThan`, `$greaterThanOrEqual`, `$lessThan`, `$lessThanOrEqual`, `$isBetween`, `$isNotBetween`, `$isAnyOf`, `$hasAllOf`). Le comportement de chaque modificateur est le même.
+>Remarque concernant la version 1 : les noms de modificateurs V1 utilisent `$-prefixed camelCase` (par exemple `$contains`, `$isNot`, `$isEmpty`, `$greaterThan`, `$greaterThanOrEqual`, `$lessThan`, `$lessThanOrEqual`, `$isBetween`, `$isNotBetween`, `$isAnyOf`, `$hasAllOf`). Le comportement de chaque modificateur est le même.
 
 
 ## Conditions de filtrage prises en charge par type de champ
@@ -295,7 +295,7 @@ Workfront Planning prend en charge les modificateurs de recherche suivants :
 
 >[!NOTE]
 >
->**Remarque sur la version 1 :** la version 1 utilise des noms d’opérateurs avec préfixe `$` (par exemple `$contains`, `$greaterThan`, `$isAnyOf`, `$hasAllOf`). L’ensemble des conditions prises en charge par type de champ est le même.
+>Remarque concernant la version 1 de **:** version 1 utilise des noms d’opérateurs précédés de `$` (par exemple, `$contains`, `$greaterThan`, `$isAnyOf`, `$hasAllOf`). L’ensemble des conditions prises en charge par type de champ est le même.
 
 ## Filtrer par champs Personnes
 
@@ -326,7 +326,7 @@ Pour définir le type d’identifiant afin de vérifier l’ID utilisateur Workf
 
 ## Filtrer les champs de référence externes par ID externe
 
-Les champs de référence externes lient les enregistrements aux objets d’autres systèmes Adobe (tels que les projets Workfront ou AEM Assets). En interne, Planning affecte des ID d&#39;enregistrement Planning à ces objets. Pour filtrer ces champs directement en fonction de leur ID d’objet d’origine, ajoutez des `"matchExternalId": true` à une condition de filtre.
+Les champs de référence externes lient les enregistrements aux objets d’autres systèmes Adobe (tels que les projets Workfront ou AEM Assets). En interne, Planning affecte des ID d&#39;enregistrement Planning à ces objets. Pour filtrer ces champs directement en fonction de leur ID d’objet d’origine, ajoutez `"matchExternalId": true` à une condition de filtre.
 
 Cet indicateur n&#39;est valide que pour les champs de référence où `referenceOptions.isExternal` est `true` ; il est ignoré pour les champs de référence non externes. Si une valeur de chaîne unique ne peut pas être résolue, la requête échoue avec `400 Bad Request`. Si une valeur de liste est fournie, les entrées non résolues passent inchangées et ne correspondent tout simplement pas.
 
@@ -357,7 +357,7 @@ Cet indicateur n&#39;est valide que pour les champs de référence où `referenc
 
 Les types d&#39;enregistrements Planning peuvent héberger des champs de référence externes qui lient des enregistrements à des objets dans d&#39;autres systèmes Adobe au lieu d&#39;autres types d&#39;enregistrements Planning.
 
-Pour créer un champ de référence externe via l’API, définissez `referenceOptions.recordTypeId` sur un nouveau champ de `REFERENCE` l’identifiant du type d’enregistrement externe souhaité. Le serveur dérive automatiquement les `referenceOptions.isExternal=true` et les métadonnées de connexion (`connectionName, objectName`) du type d’enregistrement cible.
+Pour créer un champ de référence externe via l’API, définissez `referenceOptions.recordTypeId` sur un nouveau champ `REFERENCE` sur l’ID du type d’enregistrement externe souhaité. Le serveur dérive automatiquement `referenceOptions.isExternal=true` et les métadonnées de connexion (`connectionName, objectName`) du type d&#39;enregistrement cible.
 
 Les types d’objets externes pris en charge comprennent les objets Workfront (projets, tâches, programmes, portfolios, entreprises, groupes, équipes, utilisateurs) et AEM Assets (ressources, fragments de contenu).
 
@@ -368,7 +368,7 @@ Les types d’objets externes pris en charge comprennent les objets Workfront (p
 
 ## Tri
 
-Triez les résultats en fonction de n’importe quel champ en incluant un tableau de `sort` dans votre requête :
+Triez les résultats en fonction de n’importe quel champ en incluant un tableau `sort` dans votre requête :
 
 ```
 json
@@ -393,7 +393,7 @@ Pour regrouper des résultats, incluez un tableau de groupe à côté de trier :
 
 >[!NOTE]
 >
->Remarque concernant la version 1 : la version 1 utilise `sorting` (non `sort`), `groupingFieldIds` (tableau d’identifiants de champ et non d’objets `group`) et la `rowOrderViewId` désormais obsolète pour appliquer l’ordre des lignes d’une vue existante. Aucun de ces paramètres V1 n’est pris en charge dans la version
+>Remarque concernant la version 1 : la version 1 utilise `sorting` (et non `sort`), `groupingFieldIds` (tableau d’ID de champ, et non `group` d’objets) et le `rowOrderViewId` désormais obsolète pour appliquer l’ordre des lignes d’une vue existante. Aucun de ces paramètres V1 n’est pris en charge dans la version
 
 ## Projection de champ
 
@@ -401,13 +401,13 @@ Pour limiter les champs renvoyés dans une réponse, utilisez les paramètres de
 
 >[!NOTE]
 >
->**Note pour la version 1 :** la version 1 utilise le `?attributes=` pour la projection (par exemple `?attributes=data,createdBy`) plutôt que le `?fieldIds=` ou le `?fieldAliases=`.
+>**Note de la version 1 :** la version 1 utilise `?attributes=` pour la projection (par exemple `?attributes=data,createdBy`) plutôt que `?fieldIds=` ou `?fieldAliases=`.
 
 ## Pagination
 
 L’API Planning prend en charge les réponses paginées pour gérer les jeux de données volumineux.
 
-* La **pagination basée sur le curseur** est utilisée pour les espaces de travail, les types d’enregistrements, les champs et les vues. Transmettez une valeur `cursor` de la réponse précédente pour récupérer la page suivante. Les réponses basées sur le curseur incluent un indicateur hasMore pour indiquer s’il y a d’autres pages ou non.
+* **La pagination basée sur le curseur** est utilisée pour les espaces de travail, les types d’enregistrements, les champs et les vues. Transmettez une valeur `cursor` à partir de la réponse précédente pour récupérer la page suivante. Les réponses basées sur le curseur incluent un indicateur hasMore pour indiquer s’il y a d’autres pages ou non.
 * La **pagination basée sur la page** est utilisée pour la recherche d’enregistrements. Utilisez `page` et `size` comme paramètres de requête. Appliquez toujours un tri lors de la pagination afin de garantir un ordre cohérent sur toutes les pages. Notez que la pagination est basée sur zéro. Par conséquent, pour récupérer les résultats de la deuxième page, utilisez « `page=1` » comme paramètre.
 
 Par exemple, utilisez la requête suivante pour récupérer la deuxième page de 500 enregistrements à partir d’une recherche d’enregistrements :
@@ -426,15 +426,15 @@ Toutes les réponses paginées incluent une enveloppe structurée indiquant si d
 
 >[!NOTE]
 >
-> **Note pour la version 1 :** la version V1 utilise `offset` et `limit` transmises dans le corps de la requête (500 par défaut, 2 000 max.). Pour récupérer les enregistrements 2001-4000, définissez « `offset` »: « `2000` », « `limit` »: « `2000` » dans le corps de la requête. La réponse renvoie un tableau d’enregistrements plats avec un champ `totalCount`.
+> **Note de la version 1 :** V1 utilise `offset` et `limit` transmis dans le corps de la requête (500 par défaut, 2 000 max.). Pour récupérer les enregistrements 2001-4000, définissez « `offset` » : « `2000` », « `limit` » : « `2000` » dans le corps de la requête. La réponse renvoie un tableau d’enregistrements plats avec un champ `totalCount`.
 
 ## Opérations en masse
 
-L’API Planning prend en charge la création, la mise à jour, l’application de correctifs et la suppression en bloc d’enregistrements dans une seule requête. Consultez la **référence d’API** à l’adresse [developer.adobe.com/wf-planning](https://developer.adobe.com/wf-planning) pour connaître les chemins de point d’entrée, les formats de requête et les limites d’enregistrement par opération.
+L’API Planning prend en charge la création, la mise à jour, l’application de correctifs et la suppression en bloc d’enregistrements dans une seule requête. Consultez la **référence de l’API** à l’adresse [developer.adobe.com/wf-planning](https://developer.adobe.com/wf-planning) pour les chemins de point d’entrée, les formats de requête et les limites d’enregistrement par opération.
 
 >[!NOTE]
 >
->**Remarque sur la version 1 :** les opérations en bloc ne sont pas disponibles dans la version 1.
+>**Note de la version 1 : les opérations en bloc** ne sont pas disponibles dans la version 1.
 
 
 ## Autorisations
@@ -443,17 +443,17 @@ Les autorisations d’entités sont gérées par le biais d’une API d’autori
 
 >[!NOTE]
 >
->**Remarque sur la version 1 :** la version 1 n’expose pas d’API d’autorisations publiques. Le niveau d’autorisation est directement incorporé dans les DTO de réponse de ressource.
+>**Note de la version 1 :** la version 1 n’expose pas d’API d’autorisations publiques. Le niveau d’autorisation est directement incorporé dans les DTO de réponse de ressource.
 
 ## Utilisation de l’API Planning avec des formulaires personnalisés Workfront
 
-Vous pouvez appeler l’API Planning à partir d’un champ de recherche externe dans un formulaire personnalisé Workfront pour faire apparaître les données Planning directement dans les objets Workfront. Pour plus d’informations, voir [Exemples du champ de recherche externe dans un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/external-lookup-examples.md).
+Vous pouvez appeler l’API Planning à partir d’un champ de recherche externe dans un formulaire personnalisé Workfront pour faire apparaître les données Planning directement dans les objets Workfront. Pour plus d’informations, consultez [Exemples du champ de recherche externe dans un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/external-lookup-examples.md).
 
 ## Ressources connexes
 
 Pour plus d’informations sur les API, consultez également les articles suivants :
 
-* [API Workfront Planning](https://developer.adobe.com/wf-planning) documentation et référence pour les développeurs
+* [Documentation et référence pour les développeurs de l’API Workfront Planning](https://developer.adobe.com/wf-planning)
 * [Commencer à utiliser Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md)
 * [Vue d’ensemble de l’accès à Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md)
 * [Présentation de l’authentification Adobe Developer Console](https://developer.adobe.com/developer-console/docs/guides/authentication/)

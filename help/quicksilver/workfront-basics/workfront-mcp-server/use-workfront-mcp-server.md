@@ -19,11 +19,11 @@ ht-degree: 0%
 
 # Utiliser le serveur MCP Adobe Workfront
 
-Le serveur MCP [!DNL Adobe Workfront] vous permet de rechercher, créer, mettre à jour et gérer des éléments Workfront en demandant à une plateforme agentique d’IA de vous fournir des informations en langage naturel. La plateforme décide des actions Workfront à appeler et gère la conversation avec Workfront pour vous.
+Le serveur MCP [!DNL Adobe Workfront] vous permet de rechercher, de créer, de mettre à jour et de gérer des éléments Workfront en demandant à une plateforme agentique d’IA de vous fournir des informations en langage naturel. La plateforme décide des actions Workfront à appeler et gère la conversation avec Workfront pour vous.
 
 ## Conditions préalables
 
-* Vous devez configurer la connexion entre votre plateforme IA agentic et le serveur Workfront MCP. Pour obtenir des instructions de configuration, voir [Configuration du serveur MCP Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+* Vous devez configurer la connexion entre votre plateforme IA agentic et le serveur Workfront MCP. Pour obtenir des instructions de configuration, consultez [Configuration du serveur MCP Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
 * Votre instance Workfront doit être activée sur le système Adobe Identity Management (IMS).
 * Vous devez disposer d’un compte Workfront avec le niveau d’accès et les autorisations d’objet nécessaires pour les éléments que vous souhaitez utiliser.
 * Pour utiliser MCP avec Workfront Planning, votre entreprise doit disposer d’un package Workfront incluant Adobe Workfront Planning.
@@ -38,9 +38,9 @@ La disponibilité des outils dépend des droits sur les produits de votre entrep
 
 >[!IMPORTANT]
 >
->Lorsque vous connectez une plateforme IA agentic à Workfront, celle-ci agit dans Workfront à l’aide de votre compte et de vos autorisations Workfront. Les actions de la plateforme ont le même effet que les actions que vous effectuez directement dans l’interface de Workfront.<br>
+>Lorsque vous connectez une plateforme IA agentic à Workfront, celle-ci agit dans Workfront à l’aide de votre compte et de vos autorisations Workfront. Les actions de la plateforme ont le même effet que les actions que vous effectuez directement dans l&#39;interface de Workfront.<br>
 >
->Vous et votre fournisseur de plateforme agentic d’IA êtes responsables des actions de la plateforme dans Workfront. Adobe n’est pas responsable des modifications apportées par la plateforme AI agentic à vos données Workfront.<br>
+>Vous et votre fournisseur de plateforme agentic d’IA êtes responsables des actions de la plateforme dans Workfront. Adobe n&#39;est pas responsable des modifications apportées par la plateforme AI agentic à vos données Workfront.<br>
 >
 >Avant de laisser la plateforme agentique d’IA traiter une demande, vérifiez que vous comprenez ce qu’elle a l’intention de faire, en particulier pour les actions qui modifient ou suppriment des données.
 
@@ -81,17 +81,17 @@ Une fois la connexion établie, saisissez les requêtes en langage naturel dans 
 
 Pour rechercher dans Workfront des éléments qui correspondent à ce que vous recherchez, demandez :
 
-* *Afficher tous les projets actifs pour l’équipe Brand Marketing.*
-* *Obtenez-moi toutes les tâches assignées à Joan Harris.*
-* *Afficher tous les événements du projet « Reconception de site web » dans la catégorie « Technique ».*
+* *Afficher tous les projets actifs pour l&#39;équipe Brand Marketing.*
+* *Obtenez-moi toutes les tâches affectées à Joan Harris.*
+* *Affichez-moi tous les événements du projet « Reconception de site web » dans la catégorie « Technique ».*
 
 ### Créer des éléments
 
 Pour créer des projets, des tâches ou d’autres éléments Workfront, demandez :
 
 * *Créez un projet vierge appelé « Sandbox d’innovation du 2e trimestre » à partir du 10 mars et jusqu’au 30 avril. Me définir comme propriétaire.*
-* *Ajoutez une nouvelle tâche appelée « AQ de la page de destination » au projet et planifiez-la du 22 au 26 avril.*
-* *Créez un nouvel enregistrement de campagne appelé « Vente d’été 2026 »*
+* *Ajoutez une nouvelle tâche appelée « Assurance qualité de la page de destination » au projet et planifiez-la du 22 au 26 avril.*
+* *Créez un enregistrement de campagne appelé « Soldes d’été 2026 ».*
 
 ### Mettre à jour les éléments existants
 
@@ -99,15 +99,15 @@ Pour apporter des modifications à des éléments déjà dans Workfront, demande
 
 * *Mettez à jour la tâche « Révision de la conception » pour qu’elle se termine le 18 avril et affectez-la à l’équipe créative.*
 * *Pour le projet « Lucent AI Launch - NA », repoussez l&#39;arrivée à la mi-avril et augmentez le budget à 150 000 $.*
-* *Mettez à jour le champ du budget dans l’enregistrement « Campagne d’été » à 75 000,* $
+* *Mettez à jour le champ budgétaire de l&#39;enregistrement « Campagne d&#39;été » à 75 000 $.*
 
 ### Supprimer les éléments
 
 Pour supprimer des éléments Workfront, demandez :
 
-* *Supprimez le projet appelé « Campagne de test Q1 »*
+* *Supprimez le projet appelé « Campagne de test Q1 ».*
 * *Supprimez la tâche « Imprimer la production de ressources » du projet.*
-* *Supprimez l’enregistrement de la campagne nommé « Ancienne promotion »*
+* *Supprimez l’enregistrement de campagne nommé « Ancienne promotion ».*
 
 >[!WARNING]
 >
@@ -117,9 +117,9 @@ Pour supprimer des éléments Workfront, demandez :
 
 Pour gérer les approbations de documents et de ressources, demandez :
 
-* *Ajouter Sarah Chen et Miguel Alvarez en tant qu&#39;approbateurs sur le document actuel.*
-* *Envoyez un rappel aux approbateurs de la ressource « Vidéo de campagne de printemps » qui n’ont pas répondu.*
-* *Appliquer le modèle d’approbation « Lancement marketing » à la ressource « Vidéo de campagne de printemps »*
+* *Ajoutez Sarah Chen et Miguel Alvarez en tant qu&#39;approbateurs sur le document actuel.*
+* *Envoyez un rappel aux approbateurs de la ressource « Vidéo de campagne de printemps » qui n&#39;ont pas répondu.*
+* *Appliquez le modèle d’approbation « Lancement marketing » à la ressource « Vidéo de campagne du printemps ».*
 
 <!--
 * *Remove Anna Jones from all approvals in this project, and replace with Sione Carter.*
@@ -134,7 +134,7 @@ Pour gérer les approbations de documents et de ressources, demandez :
 
 Pour gérer les enregistrements de planification, demandez :
 
-* *Créez un enregistrement de planification appelé « Plan marketing T2 » pour l’équipe Brand Marketing.*
+* *Créez un enregistrement de planification appelé « Plan marketing Q2 » pour l’équipe Brand Marketing.*
 * *Ajoutez un nouveau projet appelé « Audit des médias sociaux » à l’enregistrement de planification.*
 * *Mettez à jour le projet « Audit des médias sociaux » pour qu’il se termine le 18 avril et affectez ses tâches à l’équipe Creative.*
 <!--
@@ -147,17 +147,17 @@ Pour gérer les enregistrements de planification, demandez :
 
 Pour gérer le workflow, demandez :
 
-* *Acheminer le projet « Q2 Innovation Sandbox » au Conseil d&#39;examen de l&#39;innovation.*
-* *Mettre à jour l’enregistrement « Campagne d’été » vers le statut « Prêt pour le lancement »*
-* *Valider l’enregistrement « Campagne d’été ».*
+* *Acheminer le projet « Q2 Innovation Sandbox » au Comité d&#39;examen des innovations.*
+* *Mettez à jour l&#39;enregistrement « Campagne d&#39;été » vers le statut « Prêt pour le lancement ».*
+* *Valider l&#39;enregistrement « Campagne d&#39;été ».*
 
 
 ### Chaîner les requêtes à travers une conversation
 
 Vous pouvez enchaîner les demandes dans une seule conversation. La plateforme agentic d’IA conserve le contexte, de sorte que chaque requête peut s’appuyer sur la précédente. Par exemple :
 
-1. Demander un ensemble d&#39;éléments : *Rechercher mes tâches en retard.*
-1. Après avoir obtenu la liste, demandez une action sur les résultats : *Mettez-les tous à jour vers vendredi prochain.*
+1. Demander un ensemble d&#39;éléments : *Trouver mes tâches en retard.*
+1. Après avoir obtenu la liste, demandez une action sur les résultats : *Mettez-les tous à jour jusqu&#39;à vendredi prochain.*
 
 
 ## Considérations
@@ -170,7 +170,7 @@ Les plateformes d’intelligence artificielle réutilisent parfois des données 
 
 Pour forcer la plateforme agentique d’IA à récupérer des données récentes, demandez-les explicitement. Par exemple :
 
-* *Obtenez les dernières données de Workfront. Ne pas utiliser les résultats mis en cache.*
+* *Obtenez les données les plus récentes de Workfront. Ne pas utiliser les résultats mis en cache.*
 
 ### Les données d’informations sont en temps quasi réel et non instantanées.
 
@@ -212,7 +212,7 @@ Workfront n’a pas de contrôle sur la manière dont le fournisseur de platefor
 | Une mise à jour ou une suppression n’a pas pris effet dans Workfront. | Votre administrateur Workfront a désactivé les actions d’écriture pour le serveur MCP Workfront ou vous n’êtes pas autorisé à effectuer l’action sur l’élément spécifique. | Confirmez auprès de la plateforme d’agence IA que l’action a exécutée. Vérifiez ensuite que les actions d’écriture sont activées pour le serveur MCP Workfront et que vous êtes autorisé à modifier l’élément. |
 | Un outil qu’un autre client peut utiliser ne s’affiche pas pour moi. | Votre entreprise n’est pas autorisée à accéder à cette zone produit ou vous avez démarré la connexion avant qu’une modification des droits ne prenne effet. | Vérifiez pour quels produits Workfront votre entreprise dispose d’une licence. Si les droits ont été modifiés récemment, démarrez une nouvelle connexion MCP et vérifiez à nouveau la liste des outils. |
 
-Pour plus d’informations sur les problèmes de configuration et d’authentification, voir [Dépannage de la configuration et de l’authentification](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication) dans [Configuration du serveur MCP Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+Pour plus d’informations sur les problèmes d’installation et d’authentification, voir [Résolution des problèmes d’installation et d’authentification](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication) dans [Configuration du serveur MCP Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 +++
 
@@ -285,7 +285,7 @@ Vous connaissez déjà l’API Workfront. Les actions se sentiront familières, 
 
 ### Mes données Workfront sont-elles envoyées au fournisseur de plateformes d’agence IA ou stockées par celui-ci ?
 
-Pour plus d’informations, voir [Données et sécurité](#data-and-security) dans cette
+Pour plus d&#39;informations, voir [Données et sécurité](#data-and-security) dans ce
 article.
 
 ### Que se passe-t-il lorsqu’une nouvelle version du serveur MCP Workfront est publiée ?

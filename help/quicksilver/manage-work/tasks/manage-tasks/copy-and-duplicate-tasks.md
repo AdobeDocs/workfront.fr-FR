@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
-ht-degree: 85%
-
+source-wordcount: '1781'
+ht-degree: 86%
 ---
-
 # Copier et dupliquer des tâches
 
 Vous pouvez copier une tâche d’un projet vers un autre projet ou dupliquer une tâche au sein du même projet.
@@ -119,19 +117,19 @@ Tenez compte des points suivants lors de la copie d’une tâche :
 * Lorsque vous copiez une tâche d’un projet vers un autre, les dates de la tâche peuvent être recalculées. Le nouveau calcul prendra en compte le planning utilisé par le nouveau projet, ainsi que les informations « Planifier à partir de » du projet.
 * Les formulaires personnalisés sont copiés avec la tâche. Les informations contenues dans les champs personnalisés ne sont transférées aux tâches copiées que lorsque vous choisissez de copier les données personnalisées lors de la copie de la tâche.
 * Vous avez la possibilité de choisir de copier certains éléments associés à la tâche dans la tâche copiée au cours du processus de copie. Cependant, par défaut, les objets suivants ne sont pas transférés vers la tâche copiée :
-   * Problèmes
-   * Heures consignées
-   * Commentaires des utilisateurs et utilisatrices <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * Problèmes
+  * Heures consignées
+  * Commentaires des utilisateurs et utilisatrices <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * Par défaut, les éléments suivants sont déplacés vers la tâche copiée :
 
-   * Les jalons sont transférés vers la tâche copiée et supprimés de la tâche d’origine.
-   * Les sous-tâches sont transférées vers la nouvelle tâche.
+  * Les jalons sont transférés vers la tâche copiée et supprimés de la tâche d’origine.
+  * Les sous-tâches sont transférées vers la nouvelle tâche.
 
 * Vous pouvez copier une ou plusieurs tâches à la fois lorsque vous modifiez des tâches dans une liste.
 
 * Lorsque votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe hérité, vous ne pouvez pas copier de tâches entre des projets qui utilisent différents types de stockage.
 
-  Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d&#39;informations, consultez [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
 
 ## Copier des tâches dans une liste {#copy-tasks-in-a-list}
 
@@ -144,7 +142,7 @@ Tenez compte des points suivants lors de la copie d’une tâche :
 1. (Le cas échéant) Cliquez sur **Tâches** dans le panneau de gauche, si vous avez ouvert le projet qui contient les tâches.
 1. Cliquez sur l’icône **Mode Plan** ![Mode Liste ou icône de mode d’enregistrement](assets/qs-list-mode-or-save-mode-icon-small.png) et assurez-vous que l’option **Enregistrement automatique** est activée.
 
-   ![Icône d’enregistrement automatique activée et mise en surbrillance](assets/autosave-icon-on-highlighted-350x202.png)
+   ![Icône d&#39;enregistrement automatique activée et mise en surbrillance](assets/autosave-icon-on-highlighted-350x202.png)
 
    >[!IMPORTANT]
    >
@@ -154,7 +152,7 @@ Tenez compte des points suivants lors de la copie d’une tâche :
 
    * Cliquez sur le **Menu Plus** en haut de la liste des tâches, puis cliquez sur **Copier vers**.
    * Cliquez avec le bouton droit de la souris sur les tâches sélectionnées, puis cliquez sur **Copier vers**.
-   * Lors de la sélection d’une tâche, cliquez sur le menu **Plus** ![icône Plus dans la liste des tâches](assets/more-icon-task-list.png) en regard du nom de la tâche dans la liste, puis cliquez sur **Copier dans**.
+   * Lors de la sélection d’une tâche, cliquez sur l’icône **Plus** ![Plus dans la liste des tâches](assets/more-icon-task-list.png) en regard du nom de la tâche dans la liste, puis cliquez sur **Copier dans**.
 
    ![Copier la tâche dans la liste](assets/copy-task-in-list-nwe-350x131.png)
 
@@ -170,9 +168,9 @@ Outre la copie de tâches dans une liste de tâches, vous pouvez également copi
 
 1. Accédez à une tâche dans votre système Workfront en la recherchant.
 1. Cliquez sur le nom de la tâche pour l’ouvrir.
-1. Cliquez sur le menu déroulant **Plus** ![Menu plus](assets/qs-more-menu.png) en regard du nom de la tâche, puis cliquez sur **Copier dans**.
+1. Cliquez sur le menu déroulant **Plus** ![Plus](assets/qs-more-menu.png) en regard du nom de la tâche, puis cliquez sur **Copier dans**.
 
-   ![Option Copier dans au niveau de la tâche](assets/taskcopy-to-at-the-task-level-nwe-350x200.png)
+   ![Option Copier la tâche dans au niveau de la tâche](assets/taskcopy-to-at-the-task-level-nwe-350x200.png)
 
    La zone « Copier la tâche » s’affiche.
 
@@ -188,7 +186,7 @@ Outre la copie de tâches dans une liste de tâches, vous pouvez également copi
 
    >[!TIP]
    >
-   >* Le nom du projet est sensible à la casse.
+   >* Le nom du projet respecte la casse.
    >* Vous pouvez également commencer à saisir le numéro de référence ou l’ID du projet. Cela peut vous aider à distinguer les projets portant des noms identiques.
    >* Seuls 100 projets s’affichent dans la liste.
 
@@ -197,7 +195,7 @@ Outre la copie de tâches dans une liste de tâches, vous pouvez également copi
 1. (Le cas échéant) Cliquez sur **Demander l’accès** pour demander l’accès au projet, si vous n’avez pas accès au projet sélectionné.
 1. (Le cas échéant) Continuez à copier la tâche vers le projet de destination sélectionné sans demander l’accès si vous avez accès à l’une des tâches du projet de destination.
 
-   ![Copier l&#39;accès de la demande de tâche à partir du projet](assets/copy-task-request-access-from-project-nwe-350x125.png)
+   ![Copier l&#39;accès à la demande de tâche à partir du projet](assets/copy-task-request-access-from-project-nwe-350x125.png)
 
    >[!TIP]
    >
@@ -286,7 +284,7 @@ Outre la copie de tâches dans une liste de tâches, vous pouvez également copi
    Ou
 
    Cliquez sur **Copier les tâches** lorsque vous sélectionnez plusieurs tâches dans une liste.
-Les tâches copiées se trouvent maintenant dans le projet spécifié et sont soit des sous-tâches de la tâche parent sélectionnée, soit les dernières tâches du projet.
+   Les tâches copiées se trouvent désormais sur le projet spécifié et sont soit des sous-tâches à la tâche parent sélectionnée, soit les dernières tâches du projet.
 
 ## Dupliquer des tâches
 
@@ -302,14 +300,14 @@ Vous pouvez rapidement dupliquer une tâche dans une liste de tâches, si vous a
 * Vous ne pouvez pas sélectionner les informations qui sont dupliquées vers la nouvelle tâche. Presque toutes les informations de la tâche d’origine seront transférées par défaut à la tâche dupliquée, y compris la relation parent.
 * Les éléments suivants ne sont pas transférés vers la nouvelle tâche :
 
-   * Heures consignées
-   * Notes
-   * Problèmes
-   * Seules les tâches antérieures appartenant au même groupe de tâches copiées sont également copiées avec leurs tâches ultérieures.
+  * Heures consignées
+  * Notes
+  * Problèmes
+  * Seules les tâches antérieures appartenant au même groupe de tâches copiées sont également copiées avec leurs tâches ultérieures.
 
-     **EXEMPLE**
+    **EXEMPLE**
 
-     Par exemple, si vous copiez simultanément la tâche 2 et sa tâche antérieure, la tâche 1, vous disposez alors de deux copies : une de la tâche 2 et une de la tâche 1. La copie de la tâche 1 est antérieure à celle de la tâche 2. Mais si vous copiez uniquement la tâche 2 sans copier sa tâche antérieure, sa copie n’a pas de tâche antérieure.
+    Par exemple, si vous copiez simultanément la tâche 2 et sa tâche antérieure, la tâche 1, vous disposez alors de deux copies : une de la tâche 2 et une de la tâche 1. La copie de la tâche 1 est antérieure à celle de la tâche 2. Mais si vous copiez uniquement la tâche 2 sans copier sa tâche antérieure, sa copie n’a pas de tâche antérieure.
 
 * Lorsque vous dupliquez une tâche parent, toutes les tâches enfant sont également dupliquées, même si les tâches enfant ne sont pas sélectionnées.
 * Vous pouvez dupliquer une ou plusieurs tâches en même temps.
@@ -324,16 +322,16 @@ Vous pouvez rapidement dupliquer une tâche dans une liste de tâches, si vous a
 1. Cliquez sur **Tâches** dans le panneau de gauche.
 1. Utilisez l’une des méthodes suivantes :
 
-   * (Conditionnel) Cliquez sur l’icône **Mode Plan** ![Mode Liste ou petite icône du mode d’enregistrement](assets/qs-list-mode-or-save-mode-icon-small.png) et assurez-vous que l’option **Enregistrement automatique** est activée, sélectionnez les tâches à dupliquer, puis cliquez sur le **menu Plus** ![menu Plus](assets/qs-more-menu-29x11.png) > **Dupliquer**.
+   * (Conditionnel) Cliquez sur l’icône **Mode Plan** ![Mode Liste ou petite icône du mode d’enregistrement](assets/qs-list-mode-or-save-mode-icon-small.png) et assurez-vous que l’option **Enregistrement automatique** est activée, sélectionnez les tâches à dupliquer, puis cliquez sur le **menu Plus** ![Menu Plus](assets/qs-more-menu-29x11.png) > **Dupliquer**.
 
-     ![Dupliquer des tâches dans un élément de menu de liste](assets/duplicate-tasks-in-list-nwe-350x196.png)
+     ![Tâches en double dans l&#39;élément de menu Liste](assets/duplicate-tasks-in-list-nwe-350x196.png)
 
-   * (Conditionnel) Cliquez sur l’icône **Mode Plan** ![Mode Liste ou petite icône du mode d’enregistrement](assets/qs-list-mode-or-save-mode-icon-small.png) > **Enregistrement manuel** > **Standard** ou **Planification de la chronologie**, puis procédez comme suit :
+   * (Conditionnel) Cliquez sur l’icône **Mode de planification** ![Mode de liste ou petite icône du mode d’enregistrement](assets/qs-list-mode-or-save-mode-icon-small.png) > **Enregistrement manuel** > **Standard** ou **Planification de la chronologie**, puis procédez comme suit :
 
-      1. Sélectionnez la ou les tâches à dupliquer, puis cliquez sur **Dupliquer**.
-      1. (Facultatif) Cliquez sur **Annuler** pour annuler vos modifications et ne pas dupliquer les tâches.
-      1. (Facultatif et le cas échéant) Cliquez sur **Rétablir** si vous avez précédemment cliqué sur **Annuler**, pour conserver les modifications et dupliquer les tâches.
+     1. Sélectionnez la ou les tâches à dupliquer, puis cliquez sur **Dupliquer**.
+     1. (Facultatif) Cliquez sur **Annuler** pour annuler vos modifications et ne pas dupliquer les tâches.
+     1. (Facultatif et le cas échéant) Cliquez sur **Rétablir** si vous avez précédemment cliqué sur **Annuler**, pour conserver les modifications et dupliquer les tâches.
 
-      1. Cliquez sur **Enregistrer** pour enregistrer les modifications.
+     1. Cliquez sur **Enregistrer** pour enregistrer les modifications.
 
-         Les tâches sont dupliquées et ajoutées au même projet que les tâches d’origine.
+        Les tâches sont dupliquées et ajoutées au même projet que les tâches d’origine.

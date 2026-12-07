@@ -95,7 +95,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -170,20 +170,20 @@ Old:
 
 1. (Conditionnel) Si vous êtes un administrateur Workfront, cliquez sur l’une des options suivantes :
 
-   * **Espaces de travail sur lesquels je travaille** pour accéder aux espaces de travail que vous avez créés
+   * **Espaces de travail sur lesquels je me trouve** pour accéder aux espaces de travail que vous avez créés
    * **Tous les espaces de travail** pour accéder aux espaces de travail partagés avec vous ou que vous avez créés
 
    >[!NOTE]
    >
    >Vous ne pouvez pas supprimer les espaces de travail dans l’onglet **Exemples d’espaces de travail**. Nous vous recommandons d’utiliser le lot de modèle multi-espace de travail pour créer des espaces de travail similaires à ceux de l’onglet Exemple d’espace de travail . Pour plus d’informations, voir [Créer des espaces de travail](/help/quicksilver/planning/architecture/create-workspaces.md).
 
-1. (Facultatif) Cliquez sur **Tout afficher** pour afficher des espaces de travail supplémentaires. Le lien **Tout afficher** s’affiche uniquement lorsque vous disposez de plus de deux lignes de cartes d’espace de travail.
+1. (Facultatif) Cliquez sur **Tout afficher** pour afficher des espaces de travail supplémentaires. Le lien **Tout afficher** ne s’affiche que lorsque vous disposez de plus de deux lignes de cartes d’espace de travail.
 1. (Facultatif) Cliquez sur K **Afficher moins** pour limiter le nombre d’espaces de travail affichés à l’écran.
 1. Pour supprimer un espace de travail, effectuez l’une des opérations suivantes :
 
    * Pointez sur la carte de l’espace de travail, puis cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) dans le coin supérieur droit de la carte
      Ou
-   * Cliquez sur l’icône **rechercher** ![icône Rechercher](assets/search-icon.png) dans le coin supérieur droit de la page Espaces de travail pour rechercher un espace de travail par nom, puis cliquez sur une carte d’espace de travail pour ouvrir l’espace de travail, puis cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de l’espace de travail.
+   * Cliquez sur l’icône **rechercher** ![icône de recherche](assets/search-icon.png) dans le coin supérieur droit de la page Espaces de travail pour rechercher un espace de travail par nom et cliquez sur une carte d’espace de travail pour ouvrir l’espace de travail, puis cliquez sur le menu **Plus** ![Plus de menu](assets/more-menu.png) à droite du nom de l’espace de travail.
 
    >[!TIP]
    >
@@ -196,7 +196,7 @@ Old:
 
    ![Confirmation de suppression définitive de l’espace de travail](assets/permanently-delete-workspace-confirmation.png)
 
-1. Saisissez « **delete** » dans l’espace prévu à cet effet, puis cliquez sur **Supprimer définitivement**. Cette opération n’est pas sensible à la casse.
+1. Saisissez « **delete** » dans l’espace fourni, puis cliquez sur **Supprimer définitivement**. Cette opération n’est pas sensible à la casse.
 
    L’espace de travail est supprimé de manière irréversible. Les types d’enregistrement, enregistrements, champs et vues qui leur sont associés sont également supprimés. <!--ensure this is right at or before GA-->
 

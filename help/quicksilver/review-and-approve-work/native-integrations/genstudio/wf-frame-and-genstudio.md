@@ -79,7 +79,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 * Workfront et GenStudio for Performance Marketing doivent être déployés sur la même organisation Identity Management System (IMS).
 
-* Le stockage dans le cloud Adobe doit être activé pour l’instance Workfront. Pour plus d’informations, voir [Activation de l’espace de stockage dans le cloud Adobe](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md).
+* Le stockage dans le cloud Adobe doit être activé pour l’instance Workfront. Pour plus d’informations, voir [Activer l’espace de stockage cloud Adobe](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md).
 
 
 ## Utiliser les modèles de validation unifiée Workfront pour définir les workflows de validation
@@ -90,13 +90,13 @@ Si le processus de révision du contenu de votre entreprise est souvent répét�
 
 Vous pouvez créer des modèles simples en une seule étape pour un ou deux réviseurs ou créer des modèles en plusieurs étapes pour des révisions complexes comportant de nombreuses étapes et dépendances.
 
-Pour plus d’informations sur la création de modèles de processus d’approbation dans Workfront, voir [Création d’un modèle de processus d’approbation pour les documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
+Pour plus d’informations sur la création de modèles de processus d’approbation dans Workfront, consultez [Création d’un modèle de processus d’approbation pour les documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
 
 ### Choisir ou modifier le modèle dans GenStudio for Performance Marketing
 
 Lorsque l’utilisateur lance une révision dans GenStudio for Performance Marketing, il choisit simplement le modèle dont il a besoin. Les utilisateurs peuvent facilement modifier n’importe quel modèle de workflow d’approbation unifiée, ajouter ou supprimer des réviseurs et des étapes, à tout moment.
 
-Pour plus d’informations, voir [Demander la révision et l’approbation](https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/approve/request-review).
+Pour plus d&#39;informations, voir [Demande de révision et d&#39;approbation](https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/approve/request-review).
 
 ## Examinez et approuvez le contenu du brouillon GenStudio for Performance Marketing dans la visionneuse Frame.io
 
@@ -108,11 +108,11 @@ Avec la visionneuse Frame.io, vous pouvez :
 * Brouillon de mise en forme pour indiquer ce qui doit être modifié
 * Prendre une décision
 
-Pour plus d&#39;informations sur l&#39;utilisation de la visionneuse Frame.io, voir [Commentaire sur vos médias](https://help.frame.io/en/articles/9105251-commenting-on-your-media).
+Pour plus d&#39;informations sur l&#39;utilisation de la visionneuse Frame.io, consultez [Commentaires sur vos médias](https://help.frame.io/en/articles/9105251-commenting-on-your-media).
 
 
 ## Afficher les décisions de révision dans GenStudio for Performance Marketing pour l’approbation et la publication finales
 
 Une fois que la ressource a passé le processus de révision et d’approbation, vous pouvez afficher la décision de révision et publier le contenu directement depuis GenStudio for Performance Marketing.
 
-Pour plus d’informations, voir [Publication du contenu approuvé](https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/approve/publish-content).
+Pour plus d’informations, voir [Publier le contenu approuvé](https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/approve/publish-content).

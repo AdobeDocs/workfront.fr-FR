@@ -2,7 +2,7 @@
 product-area: workfront-navigation
 navigation-topic: workfront-navigation
 title: Questions fréquentes sur Adobe Unified Experience
-description: Certaines fonctionnalités sont différentes entre [!DNL Workfront] et Adobe Experience Cloud, et vous pourriez avoir des questions à propos de la migration de votre instance [!DNL Workfront] vers l’expérience unifiée.
+description: Quelques fonctionnalités sont différentes entre [!DNL Workfront] et Adobe Experience Cloud, et vous pourriez avoir des questions lorsque votre instance [!DNL Workfront] sera migrée vers l’expérience unifiée.
 author: Courtney
 feature: Get Started with Workfront
 exl-id: b9076fe0-26d7-4f33-80a4-564875ea13ba
