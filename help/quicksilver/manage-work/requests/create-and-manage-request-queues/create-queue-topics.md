@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
-ht-degree: 72%
+source-wordcount: '1012'
+ht-degree: 71%
 ---
 # Créer des rubriques de file d’attente
 
@@ -135,7 +135,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
    Pour plus d’informations sur la création de groupes de rubriques, voir [Créer des groupes de rubriques](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md).
 
 1. Cliquez sur **Rubriques de file d’attente** dans le panneau de gauche.
-1. Cliquez sur **Nouvelle rubrique de file d’attente**.
+1. Cliquez sur **Nouvelle rubrique de file d&#39;attente**.
 1. Sur le formulaire **Nouvelle rubrique de file d’attente**, saisissez le texte suivant :
 
    <table style="table-layout:auto"> 
@@ -152,11 +152,11 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Ajouter au groupe de rubriques</strong> </td> 
-      <td> S'il n'existe aucun groupe de sujets dans le projet, le nom du projet est par défaut un groupe de sujets.<br>Si vous souhaitez créer d'autres groupes de sujets à partir de cet emplacement, sélectionnez <strong>Créer un nouveau groupe de sujets</strong> dans le menu déroulant.<br><img src="assets/create-new-topic-group-within-queue-topic.png" alt="create_new_topic_group_within_queue_topic.png" style="width: 350;height: 203;"></td> 
+      <td> S'il n'existe aucun groupe de sujets dans le projet, le nom du projet est défini par défaut comme un groupe de sujets.<br>Si vous souhaitez créer d'autres groupes de sujets à partir de cet emplacement, sélectionnez <strong>Créer un nouveau groupe de sujets</strong> dans le menu déroulant.<br><img src="assets/create-new-topic-group-within-queue-topic.png" alt="create_new_topic_group_within_queue_topic.png" style="width: 350;height: 203;"></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Formulaires personnalisés</strong> </td> 
-      <td>Sélectionnez les formulaires personnalisés à associer à la rubrique de file d’attente. Vous devez créer des formulaires personnalisés pour les problèmes avant de pouvoir les associer aux rubriques de file d’attente. Pour plus d’informations sur la création de formulaires personnalisés, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Créer un formulaire personnalisé</a>.</td> 
+      <td>Sélectionnez les formulaires personnalisés à associer à la rubrique de file d’attente. Vous devez créer des formulaires personnalisés pour les problèmes avant de pouvoir les associer aux rubriques de file d’attente. Pour plus d'informations sur la création de formulaires personnalisés, voir <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Créer un formulaire personnalisé</a>.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Approbation par défaut</strong></td> 
@@ -197,6 +197,10 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 1. Cliquer sur **Enregistrer**.\
    La rubrique de file d’attente est désormais disponible et visible dans la zone Demandes de Workfront, après la sélection d’une file d’attente de demandes et d’un groupe de rubriques.
+1. (Facultatif) Cliquez sur **Exporter** dans une liste de rubriques de file d&#39;attente pour exporter la liste vers l&#39;un des fichiers suivants :
+
+   * CSV
+   * XLSX
 
 ## Modifier une rubrique de file d&#39;attente
 
@@ -204,9 +208,9 @@ Pour modifier une rubrique de file d&#39;attente existante :
 
 1. Accédez au projet ou au modèle contenant la rubrique de file d&#39;attente à modifier.
 1. Cliquez sur **Rubriques de file d’attente** dans le panneau de gauche.
-1. Cochez la case en regard de la rubrique de file d’attente à modifier, puis cliquez sur **Modifier** dans la barre d’actions bleue située en bas de l’écran.
+1. Select la case à cocher en regard de la rubrique de file d&#39;attente que vous souhaitez modifier, puis cliquez sur **Modifier** dans la barre d&#39;actions bleue en bas de l&#39;écran.
 
-Pour plus d’informations sur les options de modification disponibles, voir [Création d’une rubrique de file d’attente](#create-a-queue-topic) dans cet article.
+Pour plus d’informations sur les options de modification disponibles, consultez [Création d’une rubrique de file d’attente](#create-a-queue-topic) dans cet article.
 
 ## Supprimer une rubrique de file d&#39;attente
 

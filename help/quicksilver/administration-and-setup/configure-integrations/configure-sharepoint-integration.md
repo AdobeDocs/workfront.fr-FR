@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fff5e72b80bf72d3da5648dcce2109c518beb741
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1813'
-ht-degree: 86%
+source-wordcount: '1938'
+ht-degree: 82%
 ---
 # Configurer l’intégration [!DNL SharePoint]
 
@@ -142,6 +142,25 @@ Pour envoyer un document à SharePoint, procédez comme suit :
 
 1. Cliquer sur **Enregistrer**.
 
+## Ajouter une nouvelle intégration SharePoint
+
+1. Cliquez sur l’icône **[!UICONTROL Menu principal]** ![Menu principal](/help/_includes/assets/main-menu-icon-left-nav.png) dans le coin supérieur gauche de Workfront, puis cliquez sur l’icône **[!UICONTROL Configuration]** ![Configuration](/help/_includes/assets/gear-icon-setup.png).
+1. Sélectionnez **[!UICONTROL Documents]** dans le volet de navigation de gauche, puis sélectionnez Intégration **[!UICONTROL [!DNL SharePoint]]**.
+1. Cliquez sur **Ajouter une intégration SharePoint**.
+
+La boîte Intégration de SharePoint s’ouvre.
+
+1. Mettez à jour les champs suivants :
+
+* **Nom** : attribuez un nom à votre intégration SharePoint.
+* **Instance d’hôte SharePoint** : ajoutez une instance d’hôte SharePoint sans protocole. Par exemple, `mycompany.sharepoint.com`.
+* **Domaine d&#39;accès Azure** : domaine `*.onmicrosoft.com` créé lors de votre inscription à votre site Office 365.
+* Authentification des collections de sites : collection de sites utilisée pour l’authentification pour laquelle tous les utilisateurs disposent d’autorisations de gestion. Par exemple, `/sites/attaskAuthenticate`.
+* **ID client SharePoint** : ID client SharePoint reçu lors de l’enregistrement de Workfront avec SharePoint.
+* **Secret client SharePoint** : secret client SharePoint reçu lors de l’enregistrement de Workfront avec SharePoint.
+
+1. Cliquez sur **Confirmer**.
+
 ## Affichage et gestion de l’intégration de SharePoint
 
 Pour afficher et gérer les intégrations [!DNL SharePoint] de votre organisation :
@@ -152,7 +171,7 @@ Pour afficher et gérer les intégrations [!DNL SharePoint] de votre organisatio
    Une liste des intégrations [!DNL SharePoint] de votre organisation s’affiche.
 
 1. (Facultatif) Pour modifier une intégration [!DNL SharePoint], cochez la case en regard de celle-ci, puis cliquez sur **[!UICONTROL Modifier]** dans la barre bleue en bas de l’écran.
-1. (Facultatif) Pour désactiver une intégration [!DNL SharePoint], cochez la case en regard de celle-ci, puis cliquez sur **[!UICONTROL Désactiver]** dans la barre bleue en bas de l&#39;écran.
+1. (Facultatif) Pour désactiver une intégration [!DNL SharePoint], cochez la case en regard de celle-ci, puis cliquez sur **[!UICONTROL Désactiver]** dans la barre bleue en bas de l’écran.
 
 ## Informations sur la sécurité, l’accès et l’autorisation pour l’intégration [!DNL SharePoint]
 

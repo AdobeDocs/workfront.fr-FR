@@ -20,16 +20,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '206'
-ht-degree: 27%
+source-wordcount: '216'
+ht-degree: 25%
 ---
 # Utiliser l’assistant IA pour travailler sur des projets, des tâches et des problèmes
 
 >[!IMPORTANT]
 >
->À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. Pour plus d’informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. AI Assistant ne sera plus disponible après le 15 avril 2027. Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 L’assistant AI peut vous aider à localiser des projets, des tâches et des problèmes dans Workfront.
 
@@ -58,18 +58,18 @@ Pour plus d’informations sur ce tableau, consultez [Conditions d’accès requ
 
 ## Localisation des éléments de travail
 
-1. Cliquez sur l’icône **Assistant AI** ![icône de l’assistant AI](assets/ai-assistant-icon.png) près du coin supérieur droit de l’écran.
+1. Cliquez sur l’icône **Assistant AI** ![Icône Assistant AI](assets/ai-assistant-icon.png) près du coin supérieur droit de l’écran.
 1. Saisissez une invite telle que :
 
    * *Trouver mes tâches dues cette semaine*
-   * *Quels sont les problèmes rencontrés dans le projet « Campagne de printemps »*
-   * *Rechercher les projets au statut actuel*
+   * *Quels sont les problèmes du projet « Campagne de printemps »* ?
+   * *Rechercher des projets à l&#39;état actuel*
 
    >[!NOTE]
    >
    > L’assistant d’IA peut prendre quelques instants pour localiser les informations en fonction de la taille ou de la complexité de l’invite et du nombre d’enregistrements qu’elle doit rechercher.
 1. Affichez la réponse dans le panneau **Assistant IA**.
-1. (Facultatif) Pour accéder à l’élément de travail, cliquez sur le lien dans le panneau **Assistant IA**.
+1. (Facultatif) Pour accéder à l’élément de travail, cliquez sur le lien dans le panneau **Assistant AI**.
 
 
 <!--

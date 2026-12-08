@@ -32,7 +32,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '6327'
 ht-degree: 33%
@@ -305,6 +305,12 @@ Pour plus d’informations, voir [Importer des champs depuis Workfront](/help/qu
     -->
    <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
 
    >[!IMPORTANT]
@@ -500,7 +506,7 @@ Vous pouvez utiliser un champ de date pour capturer des informations supplément
 
      * **24h** : par exemple : 18:00
      * **12h** : par exemple : 18h00
-     * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : Select ceci si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
+     * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : sélectionnez cette option si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
    * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
@@ -854,7 +860,7 @@ Vous pouvez utiliser le type de champ Date de dernière modification pour ajoute
      * **Long** : 16 mai 2023
      * **Européen** : 16/05/2023
      * **ISO** : 2023-05-16
-   * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+   * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
      Sélectionnez l’une des options suivantes :
 
@@ -949,8 +955,31 @@ Vous ne pouvez pas modifier manuellement la valeur d’un champ ID d’enregistr
 
    Le nouveau champ de type ID d’enregistrement est ajouté sous la forme d’une colonne au type d’enregistrement et ses valeurs sont préremplies avec une valeur alphanumérique.
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type

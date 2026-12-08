@@ -3,9 +3,9 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '14801'
+source-wordcount: '14807'
 ht-degree: 90%
 ---
 # Guide Workfront {#using}
@@ -976,6 +976,7 @@ ht-degree: 90%
     * [Vérifier des formules de champ calculées à l’aide de l’assistant IA](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
     * [Utiliser l’assistant IA pour travailler sur des projets, des tâches et des problèmes](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
     * [Activer ou désactiver l’assistant IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
+    * [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
     * [Remplir automatiquement une requête à l’aide de l’IA](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
     * [Vue d’ensemble de l’intégrité du projet](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
   * Serveur MCP Workfront {#workfront-mcp-server}

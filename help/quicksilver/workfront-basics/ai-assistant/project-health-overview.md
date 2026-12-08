@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 4%
 ---
 # Vue d’ensemble de l’intégrité du projet
 
 >[!IMPORTANT]
 >
->* À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. Pour plus d’informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. AI Assistant ne sera plus disponible après le 15 avril 2027. Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 >* La fonctionnalité d’intégrité du projet est actuellement disponible uniquement pour les utilisateurs participant à l’étape bêta.
 
 La fonctionnalité d’intégrité des projets d’Adobe Workfront utilise la puissance de l’assistant d’IA pour vous donner instantanément une évaluation des performances de vos projets, des domaines nécessitant votre attention et de la manière d’éviter les problèmes qui peuvent vous coûter du temps et de l’argent.
@@ -42,7 +42,7 @@ L’assistant AI peut générer une évaluation de l’intégrité du projet pou
 * Un seul programme
 * Projets multiples
 
-Pour plus d’informations sur l’assistant AI, voir [Présentation de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+Pour plus d’informations sur l’assistant AI, consultez la [présentation de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 +++ Développez pour afficher les exigences d’accès aux fonctionnalités de cet article.
 
@@ -55,7 +55,7 @@ Pour plus d’informations sur l’assistant AI, voir [Présentation de l’assi
 <tr> 
    <td role="rowheader"><p>Package Adobe Workfront</p></td> 
    <td> 
-<p>Sélectionner ou supérieur </p> 
+<p>Select ou version ultérieure </p> 
 <p>Workflow Select ou version ultérieure</p>
    </td> 
 <tr> 
@@ -93,15 +93,15 @@ L’assistant AI doit être activé pour que votre entreprise puisse utiliser l�
 
 Pour activer l’assistant AI et l’intégrité du projet pour votre organisation, toutes les conditions suivantes doivent s’appliquer :
 
-* Votre organisation doit disposer d’un package Workfront ou Workflow Select, Prime ou Ultimate.
+* Votre organisation doit disposer d’un package Workfront ou Workflow, Select, Prime ou Ultimate.
 * L’expérience unifiée Adobe doit être activée.
 * Adobe doit disposer d’un contrat Adobe Gen AI signé dans ce fichier.
 * L’administrateur Workfront doit activer l’assistant d’IA pour les utilisateurs de votre entreprise. L’assistant IA est activé par le biais des niveaux d’accès.
 * Les options Activer l’IA et Intégrité du projet doivent être sélectionnées dans la section Préférences de l’IA de la zone Préférences système de la Configuration.
 
-  ![section Préférences IA](assets/ai-preferences.png)
+  ![Section Préférences d’IA](assets/ai-preferences.png)
 
-Pour plus d’informations, consultez [Présentation de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) et [Configuration des préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+Pour plus d’informations, consultez [Aperçu de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) et [Configuration des préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 ## Méthode de calcul de l’intégrité du projet
 
@@ -111,7 +111,7 @@ L’assistant AI vous donne une évaluation rapide de l’état global d’un pr
 * En danger
 * En difficulté
 
-Cet état est calculé à l’aide des composants du projet, tels que l’avancement du projet, le travail sous-estimé, etc. Pour obtenir la liste complète des composants utilisés pour mesurer l’intégrité du projet, reportez-vous à la section [Liste des états du projet et du programme](#project-and-program-states-list).
+Cet état est calculé à l’aide des composants du projet, tels que l’avancement du projet, le travail sous-estimé, etc. Pour obtenir la liste complète des composants utilisés pour mesurer l&#39;intégrité du projet, consultez la section [Liste des états de projet et de programme](#project-and-program-states-list).
 
 Chaque composant de projet se voit attribuer une note de risque numérique comprise entre (0 et 100), qui est ensuite moyennée pour créer l’état d’intégrité global du projet :
 
@@ -152,7 +152,7 @@ Les conditions d’un projet donnent un aperçu de base des performances actuell
 Pour plus d’informations sur les conditions du projet, consultez les articles suivants :
 
 * [Mettre à jour la condition d’un projet](/help/quicksilver/manage-work/projects/updating-work-in-a-project/update-condition-on-project.md)
-* [&#x200B; Conditions personnalisées &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-conditions/custom-conditions.md).
+* [Conditions personnalisées](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-conditions/custom-conditions.md).
 
 ## Liste des états d’intégrité des projets et programmes
 
@@ -248,23 +248,23 @@ Vous pouvez avoir plusieurs configurations d’intégrité de projet dans votre 
 
 {{step-1-to-setup}}
 
-1. Cliquez sur **Préférences du projet** dans le panneau de gauche, puis sélectionnez **Intégrité du projet**.
+1. Cliquez sur **Préférences du projet** dans le panneau de gauche, puis sélectionnez **État du projet**.
 
-1. Dans l’angle supérieur droit de la page, cliquez sur **Nouvelle configuration**.
+1. Dans le coin supérieur droit de la page, cliquez sur **Nouvelle configuration**.
 
    La page **Paramètres d’IA** s’ouvre.
 
 1. (Facultatif) Cliquez dans le titre **Configuration sans titre** pour renommer la configuration.
 
-1. Dans la section **Quels facteurs souhaitez-vous inclure dans l’intégrité du projet**, désélectionnez tout facteur que vous ne souhaitez pas inclure lors de la détermination des critères d’intégrité de votre projet :
-   * **Fluctuation de l’étendue** : pourcentage d’extension de l’étendue du projet depuis son lancement.
+1. Dans la section **Quels facteurs souhaitez-vous inclure dans l&#39;intégrité du projet**, désélectionnez tout facteur que vous ne souhaitez pas inclure lors de la détermination des critères d&#39;intégrité de votre projet :
+   * **Fluctuation de la portée** : pourcentage d’extension de la portée du projet depuis son démarrage.
 
-   * **Champs obligatoires** : si des champs obligatoires sont manquants (par exemple, description du projet). Ces champs obligatoires déterminent l’exhaustivité du projet et sont spécifiés dans le **Quels champs voulez-vous vérifier l’exhaustivité ?** section de configuration ci-dessous.
+   * **Champs obligatoires** : si des champs obligatoires sont manquants (par exemple, une description de projet). Ces champs obligatoires déterminent l&#39;exhaustivité du projet et sont spécifiés dans le champ **Quels champs voulez-vous vérifier l&#39;exhaustivité ?** section de configuration ci-dessous.
 
 
-   * **Modifications de planification** : nombre de modifications de planification qui se sont produites depuis le début du projet.
+   * **Modifications de la planification** : nombre de modifications de planification effectuées depuis le début du projet.
 
-   * **Estimation de la tâche** : Précision du travail estimé pour la tâche (par exemple, aucune tâche en retard n&#39;est actuellement dans le projet).
+   * **Estimation de la tâche** : Précision du calcul du travail de la tâche (par exemple, aucune tâche en retard n&#39;est actuellement dans le projet).
 
    * **Avancement de la tâche** : progression du projet par rapport à la chronologie du projet.
 
@@ -272,15 +272,15 @@ Vous pouvez avoir plusieurs configurations d’intégrité de projet dans votre 
 
    * **Coût** : si le projet dépasse actuellement le budget.
 
-1. Dans la **Quand votre projet démarre-t-il officiellement ?** , sélectionnez l’événement qui signale le début de votre projet dans la liste déroulante.
+1. Dans le **Quand votre projet démarre-t-il officiellement ?** , sélectionnez l’événement qui signale le début de votre projet dans la liste déroulante.
 
 1. Dans le **Comment estimez-vous l&#39;étendue du travail sur un projet ?** , sélectionnez le facteur de projet qui augmentera à mesure que la portée du projet augmente.
 
-1. Dans la **Quel(le) champ(s) voulez-vous vérifier ?** , sélectionnez un ou plusieurs champs qui doivent contenir une valeur pour le projet.
+1. Dans le **Lequel voulez-vous vérifier pour les champs obligatoires ?** , sélectionnez un ou plusieurs champs qui doivent contenir une valeur pour le projet.
 
-   ![Champs obligatoires du projet pour l’intégrité du projet](assets/project-completeness-fields.png)
+   ![Champs obligatoires du projet pour l&#39;intégrité du projet](assets/project-completeness-fields.png)
 
-1. Cliquez sur **Ajouter** pour ajouter d’autres champs de projet ou de tâche natifs ou personnalisés.
+1. Cliquez sur **Ajouter** à d&#39;autres champs de projet ou de tâche natifs ou personnalisés.
 
 1. Cliquez sur **Enregistrer** dans le coin supérieur droit.
 
@@ -296,7 +296,7 @@ Une fois que l’administrateur Workfront a créé une configuration d’intégr
 
 1. Dans le panneau de gauche, cliquez sur **Paramètres du projet**.
 
-1. Dans le champ **Configuration de l’intégrité du projet**, sélectionnez la configuration à appliquer à ce projet.
+1. Dans le champ **Configuration de l’intégrité du projet**, sélectionnez la configuration que vous souhaitez appliquer à ce projet.
 
    ![Champ de configuration de l’intégrité du projet](assets/project-health-configurations.png)
 
@@ -315,30 +315,30 @@ Vous pouvez générer une évaluation de l’intégrité du projet à partir de 
 >* Vous avez besoin d’autorisations d’affichage pour le projet ou le programme afin de générer une évaluation.
 >* Une évaluation de l&#39;intégrité d&#39;un projet ne peut pas être générée tant que le projet n&#39;a pas démarré. Vous pouvez configurer l’événement qui déclenche un projet à démarrer dans les Préférences du projet
 
-Pour plus d’informations, consultez la section [Gérer les configurations d’intégrité du projet](#manage-project-health-configurations) de cet article.
+Pour plus d’informations, consultez la section [Gérer les configurations d’intégrité de projet](#manage-project-health-configurations) de cet article.
 
 Pour générer une évaluation de l&#39;intégrité d&#39;un projet ou d&#39;un programme :
 
 1. Accédez au projet ou programme pour lequel vous souhaitez générer une évaluation de l’intégrité du projet.
 
-1. Sur la page de détails du projet/programme, cliquez sur l’icône **Assistant AI** icône ![Assistant AI](assets/ai-assistant-icon.png) dans le coin supérieur droit de l’écran. L’assistant d’IA s’ouvre.
+1. Sur la page de détails du projet/programme, cliquez sur l’icône **Assistant AI** ![icône Assistant AI](assets/ai-assistant-icon.png) dans le coin supérieur droit de l’écran. L’assistant d’IA s’ouvre.
 
-1. Saisissez ce qui suit dans le champ **Me demander à propos de Workfront** : *Quel est l’état de ce projet ?*
+1. Saisissez ce qui suit dans le champ **Me poser des questions sur Workfront** : *Quel est l&#39;état de ce projet ?*
 
    Ou
 
-   Saisissez ce qui suit dans le champ **Me demander à propos de Workfront** : *Quel est l’état de ce programme ?*
+   Saisissez ce qui suit dans le champ **Me poser des questions sur Workfront** : *Quel est l&#39;état de ce programme ?*
 
    >[!NOTE]
    >
-   >Si vous accédez à l’assistant AI à partir d’une autre page de Workfront, vous pouvez saisir *Quel est l’intégrité du projet [NOM DU PROJET] ?* ou *Quelle est la santé du programme [NOM DU PROGRAMME] ?* <br>
-   >Pour obtenir la liste complète des invites actuelles que vous pouvez saisir, reportez-vous à la section [Liste des invites de l&#39;assistant AI](#ai-assistant-prompts-list) de cet article.
+   >Si vous accédez à l’assistant AI à partir d’une autre page de Workfront, vous pouvez saisir *Quel est l’intégrité du projet [NOM DU PROJET] ?* ou *Quel est l&#39;intégrité du programme [NOM DU PROGRAMME] ?* <br>
+   >Pour obtenir la liste complète des invites actuelles que vous pouvez saisir, consultez la section [Liste des invites de l&#39;assistant AI](#ai-assistant-prompts-list) dans cet article.
 
 1. Cliquez sur l’icône **Envoyer** ![Icône Envoyer](assets/send-icon.png). L’évaluation de l’intégrité du projet génère et s’affiche dans le panneau. Un badge s’affiche en haut de chaque évaluation de l’intégrité du projet, qui reflète l’état actuel du projet.
 
-   ![Évaluation de l’intégrité du projet](assets/health-assessment.png)
+   ![Évaluation de l&#39;intégrité du projet](assets/health-assessment.png)
 
-   Si vous générez une évaluation pour un programme, plusieurs badges seront répertoriés indiquant l&#39;état de chaque projet dans le programme. Pour plus d’informations sur les libellés des badges, consultez la section [Liste des états des projets et des programmes](#project-and-program-states-list) dans cet article.
+   Si vous générez une évaluation pour un programme, plusieurs badges seront répertoriés indiquant l&#39;état de chaque projet dans le programme. Pour plus d’informations sur les libellés des badges, consultez la section [Liste des états de projet et de programme](#project-and-program-states-list) dans cet article.
 
 1. (Facultatif) Cliquez sur l’un des points d’évaluation pour en développer les détails.
 
@@ -352,23 +352,23 @@ Pour générer une évaluation de l&#39;intégrité d&#39;un projet ou d&#39;un 
 
 Vous pouvez générer une évaluation de l’intégrité combinée du projet pour tous les projets pour lesquels vous disposez actuellement d’autorisations d’affichage ou supérieures.
 
-Un projet ne sera inclus dans l&#39;évaluation combinée de l&#39;état de santé du projet que s&#39;il a commencé. Vous pouvez configurer l’événement qui déclenche un projet à démarrer dans les paramètres du projet. Pour plus d’informations, consultez la section [Gérer les configurations d’intégrité du projet](#manage-project-health-configurations) dans cet article.
+Un projet ne sera inclus dans l&#39;évaluation combinée de l&#39;état de santé du projet que s&#39;il a commencé. Vous pouvez configurer l’événement qui déclenche un projet à démarrer dans les paramètres du projet. Pour plus d’informations, consultez la section [Gérer les configurations d’intégrité de projet](#manage-project-health-configurations) dans cet article.
 
-1. Cliquez sur l’icône **Assistant AI** ![icône de l’assistant AI](assets/ai-assistant-icon.png) dans le coin supérieur droit de l’écran. L’assistant d’IA s’ouvre.
+1. Cliquez sur l’icône **Assistant AI** ![Icône Assistant AI](assets/ai-assistant-icon.png) dans le coin supérieur droit de l’écran. L’assistant d’IA s’ouvre.
 
-1. Saisissez ce qui suit dans le champ **Me poser des questions sur Workfront** : *Quel est l’intégrité de mes projets ?*
+1. Saisissez ce qui suit dans le champ **Me poser des questions sur Workfront** : *Quel est l&#39;état de mes projets ?*
 
-   Pour obtenir la liste complète des invites actuelles que vous pouvez saisir, reportez-vous à la section suivante de cet article : [Liste des invites de l&#39;assistant AI](#ai-assistant-prompts-list).
+   Pour obtenir la liste complète des invites actuelles que vous pouvez saisir, consultez la section suivante de cet article : [Liste des invites de l&#39;assistant AI](#ai-assistant-prompts-list).
 
 1. Cliquez sur l’icône **Envoyer** ![Icône Envoyer](assets/send-icon.png). L’évaluation de l’intégrité du projet génère et s’affiche dans le panneau.
 
-   ![Évaluation de projets multiples](assets/multiple-projects-assessment.png)
+   ![Évaluation de plusieurs projets](assets/multiple-projects-assessment.png)
 
    Lors de la génération d’une évaluation pour plusieurs projets, l’assistant AI regroupe les résultats en fonction des performances actuelles des projets.
 
 1. (Facultatif) Cliquez sur l’un des badges de statut d’intégrité du projet pour développer la liste des projets, puis sélectionnez un lien pour un projet spécifique afin d’accéder à la page de détails de ce projet.
 
-1. Après avoir consulté les détails d’intégrité du projet, cliquez sur l’icône **Fermer** ![Icône Fermer](assets/close-icon.png) dans le coin supérieur droit de l’assistant AI pour la fermer.
+1. Après avoir consulté les détails d’intégrité des projets, cliquez sur l’icône **Fermer** ![Icône Fermer](assets/close-icon.png) dans le coin supérieur droit de l’assistant AI pour la fermer.
 
 <!--
 

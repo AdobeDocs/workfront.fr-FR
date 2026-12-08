@@ -15,22 +15,22 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '775'
+source-wordcount: '785'
 ht-degree: 5%
 ---
 # Invites de l’assistant AI et bonnes pratiques
 
 >[!IMPORTANT]
 >
->À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. Pour plus d’informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. AI Assistant ne sera plus disponible après le 15 avril 2027. Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 L’assistant d’IA Workfront est un outil puissant qui peut vous aider à accomplir votre travail plus efficacement en fournissant des informations utiles sur vos données de compte et des types d’objets spécifiques.
 
 Dans cet article, vous découvrirez les bonnes pratiques actuelles pour l’assistant AI, notamment comment écrire des invites claires, sur quels types d’objets vous pouvez demander des informations et comment accéder à des ressources supplémentaires pour vérifier les informations si nécessaire.
 
-Pour plus d’informations sur l’assistant AI, voir [Présentation de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+Pour plus d’informations sur l’assistant AI, consultez [Aperçu de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 >[!NOTE]
 >
@@ -60,9 +60,9 @@ L’assistant AI peut fournir des données pour les types d’objets suivants :
 
 Pour accéder aux informations les plus utiles de l’assistant AI, il est important de créer des invites qui vous donnent la réponse que vous recherchez. La liste suivante contient des principes qui peuvent vous aider à formuler au mieux les invites appropriées :
 
-* **Utilisez un langage clair et spécifique** : en évitant les invites vagues et générales, l&#39;assistant AI sera mieux à même de vous guider vers les données que vous essayez de recevoir.
-* **N’inclure pas de délais** : donner des délais spécifiques à l’assistant d’IA pour un objet permettra de réduire les données à traiter et donnera lieu à des informations plus ciblées dans sa réponse.
-* **Ne demandez qu’une seule chose à la fois** : lorsque plusieurs requêtes non liées sont incluses dans une seule invite, l’assistant AI ne sera pas en mesure de fournir les informations appropriées.
+* **Utilisez un langage clair et spécifique** : en évitant les invites vagues et générales, l&#39;assistant d&#39;IA pourra vous guider vers les données que vous essayez de recevoir.
+* **Inclure des délais** : donner des délais spécifiques à l’assistant d’IA pour un objet permettra de réduire les données qu’il doit traiter et donnera lieu à des informations plus ciblées dans sa réponse.
+* **Ne demandez qu&#39;une seule chose à la fois** : lorsque plusieurs requêtes non liées sont incluses dans une seule invite, l&#39;assistant AI ne sera pas en mesure de fournir les informations appropriées.
 
 Pour plus d’informations sur les invites recommandées, consultez la section suivante de cet article : [Exemples d’invites](#prompt-examples).
 
@@ -89,12 +89,12 @@ Les tableaux ci-dessous contiennent des exemples d’invites que vous pouvez uti
     </tr>
         <tr>
         <td>Projets</td>
-        <td><em>Quelle est la date d'échéance de [NOM DU PROJET] ?</em>
+        <td><em>Quelle est la date d'échéance de [PROJECT NAME] ?</em>
         </td>
     </tr>
     <tr>
         <td>Projets</td>
-        <td><em>Quel est le statut de [PROJECT NAME] ?</em>
+        <td><em>Quel est l'état de [PROJECT NAME] ?</em>
         </td>
     </tr>
     <tr>
@@ -128,7 +128,7 @@ Les tableaux ci-dessous contiennent des exemples d’invites que vous pouvez uti
     </tr>
     <tr>
         <td>Projets</td>
-        <td><em>Comment créer un projet à partir d’un modèle ?</em>
+        <td><em>Comment créer un projet à partir d'un modèle ?</em>
         </td>
     </tr>
     <tr>
@@ -178,7 +178,7 @@ L’assistant d’IA est un outil puissant, mais il existe certains types de que
     </tr>
     <tr>
         <td>Questions sur les configurations personnalisées</td>
-        <td><em>Quelle logique d’intégration personnalisée est en cours d’exécution dans votre instance Workfront ?</em>
+        <td><em>Quelle logique d'intégration personnalisée est en cours d'exécution dans notre instance Workfront ?</em>
         </td>
     </tr>
     <tr>

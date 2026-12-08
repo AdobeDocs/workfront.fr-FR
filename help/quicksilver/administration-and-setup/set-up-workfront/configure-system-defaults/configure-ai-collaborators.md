@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2681'
+source-wordcount: '2674'
 ht-degree: 2%
 ---
 # Configuration des collaborateurs d’IA
@@ -110,7 +110,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 * Votre entreprise doit avoir un contrat Adobe Gen AI signé dans son dossier.
 
-  Pour plus d’informations, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) dans l’article Assistant AI dans Workfront.
+  Pour plus d’informations, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * Vous devez avoir configuré une marque dans Workfront avant de pouvoir l’utiliser pour un réviseur de l’IA.
 
   Pour obtenir des instructions, consultez [Créer et gérer des marques pour le réviseur de l’IA](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).

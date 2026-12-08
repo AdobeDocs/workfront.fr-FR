@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '2139'
+source-wordcount: '2144'
 ht-degree: 6%
 ---
 <!--update metadata with real information at release-->
@@ -330,13 +330,15 @@ Vous devez supprimer leur accès de l’espace de travail si vous souhaitez qu�
 
 Vous ne pouvez pas supprimer un utilisateur des autorisations héritées.
 
+### Supprimer l’autorisation d’un utilisateur d’un enregistrement
+
 {{step1-to-planning}}
 
 1. Ouvrez l’espace de travail dont vous souhaitez arrêter le partage des enregistrements, puis cliquez sur une carte de type d’enregistrement. Cela ouvre la page du type d’enregistrement.
 1. Utilisez l’une des méthodes suivantes :
 
    * Dans la vue Tableau, pointez sur le nom d’un enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png), puis cliquez sur **Partager**.
-   * Dans la vue Tableau, sélectionnez un ou plusieurs enregistrements, puis cliquez sur **Partager** dans la barre d&#39;outils bleue en bas de la liste.
+   * Dans la vue Tableau, sélectionnez un enregistrement, puis cliquez sur **Partager** dans la barre d&#39;outils bleue en bas de la liste.
 
      Vous devez sélectionner les enregistrements qui ont été créés dans le même espace de travail.
    * Depuis n&#39;importe quel affichage, cliquez sur le nom d&#39;un enregistrement, puis cliquez sur **Partager** dans le coin supérieur droit de la page des détails de l&#39;enregistrement.
@@ -351,3 +353,31 @@ Vous ne pouvez pas supprimer un utilisateur des autorisations héritées.
    Les personnes ne disposent plus des autorisations indiquées pour l’enregistrement. Cependant, ils disposent toujours des autorisations sur le type d’enregistrement et l’espace de travail, sauf si vous les supprimez également de ces autorisations.
 
    Les utilisateurs qui ont été supprimés de l’accès à l’enregistrement ne sont pas avertis qu’ils ne disposent plus de ces autorisations.
+
+<!--   
+
+<div class="preview">
+
+### Remove users' record permissions in bulk
+
+{{step1-to-planning}}
+
+1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
+1. From the table view, click to select the records you want to remove permissions for, then click **Share** in the blue bar at the bottom of the view. 
+
+   The **Share** box opens.
+1. Add the name of a user, group, team, company, or job role whose permissions you want to remove, then expand the permissions drop-down menu to the right of their name, and click **Cancel past sharing**. 
+
+   ![Remove record permissions in bulk](assets/remove-record-permissions-in-bulk.png)
+
+   (********************check the ui text above - sent changes to team******************)
+
+1. Click **Save**.
+
+   People no longer have the indicated permissions to the records. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
+   
+   There is no notification for the users that have been removed from accessing the records that they no longer have these permissions.
+
+</div>
+
+-->

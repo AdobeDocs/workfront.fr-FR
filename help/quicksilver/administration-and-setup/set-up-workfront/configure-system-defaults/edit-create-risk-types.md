@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 34%
+source-wordcount: '558'
+ht-degree: 36%
 ---
 # Modifier et créer des types de risques
 
@@ -40,9 +40,11 @@ ht-degree: 34%
 
 <!--remove preview and production references-->
 
-<span class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de façon générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfront dispose de plusieurs types de risques par défaut que vous pouvez associer aux projets au cours de la phase de planification afin d’identifier les obstacles potentiels avant l’approbation de tout travail.
 
@@ -84,7 +86,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 Les types de risques sont des libellés que vous pouvez utiliser pour classer les risques à des fins de création de rapports.
 
-En tant qu&#39;administrateur [!DNL Workfront], vous pouvez créer des [!UICONTROL types de risques] dans la zone [!UICONTROL **Configuration**].
+En tant qu&#39;administrateur [!DNL Workfront], vous pouvez créer [!UICONTROL des types de risques] dans la zone [!UICONTROL **Configuration**].
 
 Après avoir configuré les types de risques, ils sont universels à votre système.
 
@@ -92,7 +94,7 @@ Toutes les personnes propriétaires de projet peuvent utiliser les mêmes types 
 
 ## Modifier et créer des types de risques
 
-Par défaut, certains types de risques sont déjà en [!DNL Workfront].
+Par défaut, certains types de risques sont déjà dans [!DNL Workfront].
 
 
 Pour augmenter le nombre de types de risques dans votre instance Workfront, procédez comme suit :
@@ -106,11 +108,11 @@ Pour augmenter le nombre de types de risques dans votre instance Workfront, proc
 
 1. Cliquez sur **[!UICONTROL Types de risques]**.
 1. Sélectionnez le type de risque à modifier.
-1. Cliquez sur l&#39;icône **[!UICONTROL Edition]**.
+1. Cliquez sur l&#39;icône **[!UICONTROL Modifier]** dans la barre bleue située en bas de la liste.
 
-   La boîte de dialogue [!UICONTROL **Modifier le type de risque**] s&#39;ouvre.
+   La boîte [!UICONTROL **Modifier le type de risque**] s&#39;ouvre.
 
-   ![Zone Modifier le type de risque](assets/edit-risk-type-box.png)
+   ![Modifier la zone de type de risque](assets/edit-risk-type-box.png)
 
    >[!TIP]
    >
@@ -122,34 +124,39 @@ Pour augmenter le nombre de types de risques dans votre instance Workfront, proc
 
 1. Cliquez sur **[!UICONTROL Enregistrer les modifications].**
 
-1. (Facultatif) Pour supprimer un type de risque, sélectionnez-le dans la liste, cliquez sur l&#39;icône [!UICONTROL **Supprimer**], puis sur [!UICONTROL **Oui, supprimer**]. Le type de risque est supprimé et ne peut pas être récupéré.
+1. (Facultatif) Pour supprimer un type de risque, sélectionnez-le dans la liste, cliquez sur l&#39;icône [!UICONTROL **Supprimer**], puis sur [!UICONTROL **Oui, le supprimer**]. Le type de risque est supprimé et ne peut pas être récupéré.
 
-1. (Facultatif) Pour exporter une liste de types de risques, cliquez sur l’icône [!UICONTROL **Exporter**]. Vous pouvez exporter des vers les types de fichiers suivants :
+1. (Facultatif) Pour exporter une liste de types de risques, cliquez sur [!UICONTROL **Exporter**]. Vous pouvez exporter des vers les types de fichiers suivants :
 
-   <!--* In the Production environment:-->
+* Excel (xlsx)
+* CSV
 
-   * PDF
-   * Excel
-   * Excel (xlsx)
-   * Délimité par des tabulations
-   * CSV
-
-   <!--
-    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+  <!--
+      * PDF
+      * Excel
+      * Tab Delimited
     -->
 
-   >[!TIP]
-   >
-   >   Dans l’environnement de production, vous pouvez d’abord sélectionner un nombre limité de types de risques, puis les exporter pour obtenir une liste plus réduite.
-   >
-   > <span class="preview">Cette fonctionnalité a été supprimée de l’environnement de prévisualisation.</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+
+  <!--
+    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
+    -->
+
+<!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### Créer des types de risques {#create-risk-types}
 
@@ -159,27 +166,25 @@ Vous pouvez créer des types de risques, en plus de ceux par défaut.
 
 1. Cliquez sur **[!UICONTROL Types de risques]**.
 
-1. Cliquez sur **[!UICONTROL Nouveau type de risque]** pour ouvrir la boîte de dialogue [!UICONTROL **Nouveau type de risque**]
+1. Cliquez sur **[!UICONTROL Nouveau type de risque]** pour ouvrir la boîte [!UICONTROL **Nouveau type de risque**]
 
    Ou
 
-   Cliquez sur [!UICONTROL **Ajouter d&#39;autres types de risques**] dans le coin inférieur gauche de la liste des types de risques pour ajouter des types de risques intégrés.
+   Cliquez sur [!UICONTROL **Nouvelle ligne**] au bas de la liste des types de risques pour ajouter des types de risques intégrés.
 
-   La boîte **Nouveau type de risque** s&#39;ouvre.
+   ![Nouvelle zone de type de risque](assets/new-risk-type-box.png)
 
-   ![Nouvelle boîte de type de risque](assets/new-risk-type-box.png)
-
-1. Ajoutez un **[!UICONTROL Nom]** (obligatoire) et un **[!UICONTROL Description]** (facultatif) pour le type de risque.
+1. (Conditionnel) Si vous avez ouvert la boîte **Nouveau type de risque**, ajoutez un **[!UICONTROL Nom]** (obligatoire) et une **[!UICONTROL Description]** (facultatif) pour le type de risque.
 
    Les champs **[!UICONTROL Nom]** et **[!UICONTROL Description]** sont limités à 50 caractères.
 
-1. Cliquez sur **[!UICONTROL Créer un type de risque]**,
+1. Cliquez Sur **[!UICONTROL Créer Un Type De Risque]**,
 
    Ou, si vous avez utilisé la modification en ligne pour ajouter votre type de risque, cliquez sur **[!UICONTROL Entrée]** lorsque vous avez terminé.
 
    >[!TIP]
    >
-   >Pour modifier un type de risque personnalisé, consultez la section [[!UICONTROL Modifier les types de risques existants] dans cet article](#edit-existing-risk-types).
+   >Pour modifier un type de risque personnalisé, consultez la section [[!UICONTROL Modifier des types de risque existants]](#edit-existing-risk-types) dans cet article.
 
 ## Attacher des risques à des types de risques sur les projets
 

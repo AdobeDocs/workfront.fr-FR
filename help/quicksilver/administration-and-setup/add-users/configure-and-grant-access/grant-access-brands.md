@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 9%
 ---
 # Octroi de l’accès aux autorisations de marque
@@ -64,7 +64,7 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 * Votre organisation doit disposer de GenStudio Foundation.
   * AI Reviewer dans Workfront fournit les fonctionnalités disponibles dans GenStudio Foundation pour les workflows de révision et d’approbation de ressources. Vous n’avez pas besoin d’accéder directement à GenStudio Foundation pour terminer votre travail. Votre accès aux fonctionnalités de GenStudio Foundation par le biais de l’IA Reviewer est soumis aux conditions de votre contrat Workfront.
 * Adobe doit disposer d’un contrat Adobe Gen AI signé dans ce fichier.
-Pour plus d’informations sur la signature du contrat, voir [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Configuration des autorisations de marque dans Admin Console
 
@@ -80,9 +80,9 @@ Pour attribuer un profil :
 
 1. Accédez au groupe d’utilisateurs nouvellement créé.
 1. Cliquez sur l’onglet **Profils de produit attribués**.
-1. Cliquez sur **Attribuer un profil**.
-1. Dans la fenêtre contextuelle, sélectionnez **&#x200B;**&#x200B;dans la liste de produits, puis cliquez sur **Appliquer**.
-1. Sélectionnez le profil **Éditeurs Adobe GenStudio Foundation**.
+1. Cliquez sur **Attribuer le profil**.
+1. Dans la fenêtre contextuelle, sélectionnez **Adobe GenStudio** dans la liste de produits, puis cliquez sur **Appliquer**.
+1. Select du profil **éditeurs Adobe GenStudio Foundation**.
 1. Cliquez sur **Appliquer**.
 1. Cliquer sur **Enregistrer**.
 
@@ -96,10 +96,10 @@ Pour attribuer aux utilisateurs des autorisations de création, de modification 
 
 Pour ajouter des utilisateurs :
 
-1. Accédez à **&#x200B;**&#x200B;> **Utilisateurs** > **Groupes d’utilisateurs**.
-1. Sélectionnez votre groupe d’utilisateurs.
+1. Accédez à **Admin Console** > **Utilisateurs** > **Groupes d’utilisateurs**.
+1. Select votre groupe d’utilisateurs.
 1. Ajoutez des utilisateurs par nom d’utilisateur ou adresse électronique.
-1. Effectuez un choix parmi les correspondances suggérées pour les utilisateurs existants.
+1. Select à partir des correspondances suggérées pour les utilisateurs existants.
 
 ### Étape 4 : créer un projet Marques
 
@@ -109,8 +109,8 @@ Pour créer un projet :
 
 1. Accédez à l’onglet **Stockage** dans Admin Console.
 1. Cliquez sur **Projets**.
-1. Cliquez sur **Créer un projet**.
-1. Dans la fenêtre contextuelle, saisissez le nom du projet : **Marques**.
+1. Cliquez Sur **Créer Un Projet**.
+1. Dans la fenêtre contextuelle, saisissez le nom du projet : **Marques Adobe GenStudio**.
 
    >[!IMPORTANT]
    >
@@ -122,9 +122,9 @@ Pour créer un projet :
 
 Ajoutez le groupe d’utilisateurs au projet Marques afin qu’ils puissent accéder aux ressources et les gérer.
 
-1. Dans la fenêtre contextuelle **Inviter au projet** ajoutez le groupe d’utilisateurs que vous avez créé.
-1. Sélectionnez **Peut modifier** autorisations.
-1. Cliquez sur **Inviter**.
+1. Dans la fenêtre contextuelle **Inviter au projet**, ajoutez le groupe d’utilisateurs que vous avez créé.
+1. Select **Peut modifier** les autorisations.
+1. Cliquez Sur **Inviter**.
 
 ### Résultat
 
@@ -145,13 +145,13 @@ Pour accorder l’accès aux marques dans les niveaux d’accès Workfront :
 {{step-1-to-setup}}
 
 1. Cliquez sur **Niveaux d’accès** dans le panneau de gauche.
-1. Recherchez le niveau d’accès à modifier, puis cliquez sur l’icône de modification ![icône de modification](assets/edit-icon.png) pour le modifier.
+1. Recherchez le niveau d&#39;accès à modifier, puis cliquez sur l&#39;icône de modification ![icône de modification](assets/edit-icon.png) pour le modifier.
 
    Ou
 
    Cliquez sur **Nouveau niveau d&#39;accès** pour créer un nouveau niveau d&#39;accès. Pour plus d&#39;informations sur la création de niveaux d&#39;accès, voir [Créer ou modifier des niveaux d&#39;accès personnalisés](../../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
-1. Faites défiler jusqu’à **Définir des restrictions supplémentaires**, puis sélectionnez **Autoriser les utilisateurs à accéder à Marques**.
-   ![paramètre autoriser l’accès aux marques](assets/access-for-brands.png)
+1. Faites défiler l’écran jusqu’à **Définir des restrictions supplémentaires**, puis sélectionnez **Autoriser les utilisateurs à accéder aux marques**.
+   ![paramètre d’autorisation d’accès aux marques](assets/access-for-brands.png)
 1. Cliquez sur **Enregistrer**.
 
-Une fois que vous avez configuré les marques, vous pouvez créer un réviseur de l’IA pour réviser les ressources en fonction des directives de la marque dans le workflow de révision et d’approbation. Pour plus d’informations, voir [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Une fois que vous avez configuré les marques, vous pouvez créer un réviseur de l’IA pour réviser les ressources en fonction des directives de la marque dans le workflow de révision et d’approbation. Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).

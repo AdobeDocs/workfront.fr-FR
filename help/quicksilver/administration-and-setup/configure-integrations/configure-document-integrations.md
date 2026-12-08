@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '1184'
 ht-degree: 79%
@@ -104,7 +104,7 @@ Vous pouvez configurer les intégrations suivantes pour la gestion des documents
 
 * [!DNL Workfront Proof]
 
-  La liaison d’épreuves à partir de [!DNL Workfront Proof] vous permet de rendre les épreuves créées à l’origine dans [!DNL Workfront Proof] disponibles dans [!DNL Workfront].
+  La liaison d&#39;épreuves à partir de [!DNL Workfront Proof] vous permet de rendre disponibles dans [!DNL Workfront] les épreuves créées initialement dans [!DNL Workfront Proof].
 
 * [!DNL Microsoft SharePoint]
 
@@ -127,7 +127,7 @@ Vous pouvez configurer les intégrations suivantes pour la gestion des documents
 
 * D’autres fournisseurs de documents (par le biais d’intégrations de documents personnalisés).
 
-En outre, vous pouvez améliorer votre expérience de document [!DNL Workfront] avec des intégrations de gestion des ressources numériques tierces. Les administrateurs doivent activer ces fonctionnalités pour que les utilisateurs puissent lier le service à leur compte [!DNL Workfront].
+En outre, vous pouvez améliorer votre expérience de document [!DNL Workfront] avec des intégrations DAM tierces. Les administrateurs doivent activer ces fonctionnalités pour que les utilisateurs puissent lier le service à leur compte [!DNL Workfront].
 
 ## Configurer les intégrations pour gérer des documents
 
@@ -221,7 +221,7 @@ Une fois l’intégration des documents personnalisés réalisée, vous pouvez l
 
    [!DNL Workfront] utilise cette clé API pour effectuer des appels API autorisés au fournisseur de documents.
 
-1. (Facultatif) <span class="preview">Pour activer la prise en charge des fichiers volumineux, sélectionnez **[!UICONTROL Activer le chargement groupé pour les fichiers volumineux]** dans la section **[!UICONTROL Prise en charge des fichiers volumineux]**, puis saisissez la taille maximale du bloc, en Mo, dans le champ **[!UICONTROL Seuil de chargement groupé (Mo)]**. Ce champ accepte les valeurs jusqu’à 100 Mo. Lorsque cette option est activée, les fichiers de plus de 25 Mo sont chargés par blocs de cette taille au lieu d’être dans une seule requête.</span>
+1. (Facultatif) <span class="preview">Pour activer la prise en charge des fichiers volumineux, sélectionnez **[!UICONTROL Activer le chargement en blocs pour les fichiers volumineux]** dans la section **[!UICONTROL Prise en charge des fichiers volumineux]**, puis saisissez la taille maximale du bloc, en Mo, dans le champ **[!UICONTROL Seuil de chargement en blocs (Mo)]**. Ce champ accepte les valeurs jusqu’à 100 Mo. Lorsqu&#39;ils sont activés, les fichiers de plus de 25 Mo sont chargés par blocs de cette taille au lieu d&#39;être dans une seule demande.</span>
 
 1. Cliquez sur **[!UICONTROL Enregistrer]** pour créer l’intégration.
 
@@ -243,7 +243,7 @@ Les informations ne sont mappées que dans un seul sens, de [!DNL Workfront] à 
 Vous pouvez mapper le même champ [!DNL Workfront] sur plusieurs champs [!DNL Workfront DAM], mais vous ne pouvez pas utiliser le même champ [!DNL Workfront DAM] pour plusieurs champs [!DNL Workfront].
 
 Si vous devez configurer plusieurs champs [!DNL Workfront] pour les exporter vers un champ [!DNL Workfront DAM], créez d’abord un champ personnalisé calculé dans [!DNL Workfront] pour afficher tous les champs personnalisés individuels d’un objet. Mappez ensuite le champ [!DNL Workfront] calculé sur un champ [!DNL Workfront DAM].\
-Pour plus d’informations sur les champs calculés personnalisés, voir [&#x200B; Ajouter des champs calculés à un formulaire &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md).
+Pour plus d&#39;informations sur les champs calculés personnalisés, voir [Ajouter des champs calculés à un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md).
 
 Le mappage affecte tous les documents chargés par n’importe quelle personne de [!DNL Workfront] à [!UICONTROL Workfront] DAM.
 
@@ -288,4 +288,4 @@ Pour configurer [!DNL Workfront] pour envoyer des métadonnées à [!DNL Workfro
   * Vous pouvez créer un dossier Document dans Workfront, puis sélectionner tous les fichiers du dossier Google et les ajouter au dossier Workfront.
 
 
-* L&#39;intégration du document Google Drive prend en charge l&#39;ajout de fichiers depuis la zone My Drive de votre lecteur Google. Vous ne pouvez pas ajouter de dossiers ou d&#39;images à partir d&#39;un lecteur partagé. En savoir plus sur les [lecteurs partagés &#x200B;](https://support.google.com/a/users/answer/7212025?hl=en).
+* L&#39;intégration du document Google Drive prend en charge l&#39;ajout de fichiers depuis la zone My Drive de votre lecteur Google. Vous ne pouvez pas ajouter de dossiers ou d&#39;images à partir d&#39;un lecteur partagé. En savoir plus sur les [lecteurs partagés Google](https://support.google.com/a/users/answer/7212025?hl=en).

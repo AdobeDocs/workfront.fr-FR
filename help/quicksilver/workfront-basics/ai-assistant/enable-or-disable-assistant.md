@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 12%
 ---
 # Activer ou désactiver l’assistant IA.
 
 >[!IMPORTANT]
 >
->À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. Pour plus d’informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. AI Assistant ne sera plus disponible après le 15 avril 2027. Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 En tant qu’administrateur ou administratrice Workfront, vous pouvez contrôler quels utilisateurs et utilisatrices de votre organisation ont activé l’assistant AI. Cela est géré par le biais de niveaux d’accès.
 
@@ -71,14 +71,14 @@ Pour activer l’assistant d’IA pour votre entreprise :
 
 {{step-1-to-setup}}
 
-1. Sélectionnez **Système** dans le volet de navigation de gauche, puis sélectionnez **Préférences**.
-1. Faites défiler l’écran jusqu’à la section **Préférences IA**.
+1. Select **Système** dans le volet de navigation de gauche, puis sélectionnez **Préférences**.
+1. Faites défiler l’écran jusqu’à la section **Préférences d’IA**.
 1. Activez le bouton bascule **Activer l’IA**.
 
 >[!IMPORTANT]
 >
 >Vous devez disposer d’un accord Gen AI signé enregistré avec Adobe avant de pouvoir utiliser l’assistant AI.
->Pour plus d’informations sur le contrat Gen AI, consultez la section [Signer le contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) dans l’article Assistant AI de Workfront.
+>Pour plus d’informations sur le contrat Gen AI, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Activer ou désactiver l’assistant AI pour un niveau d’accès
 
@@ -86,9 +86,9 @@ Pour activer l’assistant AI pour un niveau d’accès donné :
 
 {{step-1-to-setup}}
 
-1. Sélectionnez **Niveaux d’accès** dans le volet de navigation de gauche.
-1. Sélectionnez le niveau d’accès souhaité, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png) au-dessus de la liste.
-1. Dans la zone **Définir des restrictions supplémentaires...** de la case **Modifier le niveau d’accès**, désélectionnez la case **Désactiver l’assistant Workfront AI**.
+1. Select **Niveaux d’accès** dans le volet de navigation de gauche.
+1. Select le niveau d’accès souhaité, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png) au-dessus de la liste.
+1. Dans la zone **Définir des restrictions supplémentaires...** de la case **Modifier le niveau d’accès**, décochez la case **Désactiver l’assistant Workfront AI**.
 1. Cliquer sur **Enregistrer**.
 1. Répétez les étapes 3 à 5 pour chaque niveau d’accès pour lequel vous souhaitez activer l’assistant AI.
 

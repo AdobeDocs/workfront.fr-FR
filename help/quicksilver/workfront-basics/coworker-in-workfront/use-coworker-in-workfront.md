@@ -10,16 +10,12 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4ce90527f9255cab318f64d6a489d0e81822bf4b
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '518'
 ht-degree: 8%
 ---
 # Utilisation de CX Enterprise Coworker dans Workfront
-
->[!IMPORTANT]
->
->CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est disponible pour ces organisations. Pour plus d’informations, voir [&#x200B; Présentation de l’assistant AI &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 Vous pouvez accéder à CX Enterprise Coworker dans Workfront.
 
@@ -61,33 +57,33 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 * Vous devez disposer d’un accès et d’autorisations existants sur un objet Workfront avant de pouvoir interagir avec celui-ci dans Coworker. Par exemple, vous devez avoir au moins un accès en lecture seule à un projet pour afficher des informations à son sujet dans Coworker.
 * Votre administrateur Workfront doit activer l’option Écrire les outils MCP dans les Préférences système de votre entreprise avant de pouvoir apporter des modifications dans Workfront par l’intermédiaire de Coworker. Par défaut, Coworker dispose de fonctionnalités en lecture seule.
 
-  Pour obtenir des informations et des instructions, voir [Configuration des préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+  Pour obtenir des informations et des instructions, consultez [Configurer les préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 
 ## Utiliser un collègue dans Workfront
 
-1. En haut de n’importe quelle page Workfront, cliquez sur l’icône Coworker ![icône Coworker](assets/coworker-icon.png).
+1. En haut d’une page Workfront, cliquez sur l’icône de collègue ![icône de collègue](assets/coworker-icon.png).
 1. Saisissez votre question ou votre prompt dans le panneau situé à droite de l’écran.
 
 1. Si Coworker ne fournit pas la réponse dont vous avez besoin, affinez votre invite et réessayez.
 
-   Pour obtenir des exemples d’invites, consultez les invites de l’article [Utiliser le serveur MCP Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
+   Pour obtenir des exemples d&#39;invites, consultez les invites de l&#39;article [Utiliser le serveur MCP Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
 1. Utilisez l’une des actions de la zone de saisie de conversation :
 
    * **+ (Joindre)** : ouvrez le menu Joindre pour les fonctionnalités suivantes :
      * Commands
      * Joindre un fichier
      * Référencer un objet
-   * **Mode Plan** : demandez à la discussion avec vos collègues de proposer un plan détaillé et de suspendre l’approbation avant qu’il n’agisse. Désactivez-le pour permettre à Coworker Chat d&#39;agir directement.
-   * **Vue Transcription** : contrôlez l’ampleur de l’activité interne du Chat des collègues affichée : normale, mise au point ou détaillée.
-   * **Microphone** : dictez votre message à l’aide de la voix. Sélectionnez à nouveau pour arrêter l’enregistrement.
+   * **Mode de planification** : demandez à la conversation avec vos collègues de proposer un plan détaillé et de mettre en pause votre approbation avant qu’il n’agisse. Désactivez-le pour permettre à Coworker Chat d&#39;agir directement.
+   * **Vue Transcription** : contrôlez le niveau d’affichage de l’activité interne du Chat des collègues : Normal, Focus ou Verbose.
+   * **Microphone** : dictez votre message avec une entrée vocale. Select pour arrêter l’enregistrement.
    * **Envoyer** : envoyez le message. Lorsque le Chat Coworker répond, cela devient un contrôle d’arrêt que vous pouvez utiliser pour interrompre.
 
-   Pour plus d’informations sur ces actions, voir [Zone d’entrée de conversation](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) dans la documentation d’Adobe CX Enterprise Coworker.
+   Pour plus d’informations sur ces actions, consultez [La zone d’entrée de conversation](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) dans la documentation d’Adobe CX Enterprise Coworker.
 
-1. Pour afficher et gérer les conversations précédentes, cliquez sur l’icône Conversations ![icône Conversations](assets/ai-icon.png) dans le panneau Collègue.
+1. Pour afficher et gérer les conversations précédentes, cliquez sur l’icône Conversations ![Icône Conversations](assets/ai-icon.png) dans le panneau Collègue.
 
    Pour plus d’informations sur les conversations, voir [Gérer vos conversations](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) dans la documentation d’Adobe CX Enterprise Coworker.
 1. Pour développer le panneau Collègue, cliquez sur l’icône Développer ![icône Développer](assets/coworker-expand-icon.png).
-1. Pour accéder à l’interface d’Adobe CX Enterprise Coworker, cliquez sur l’icône Applications ![icône Applications](assets/apps-icon.png) dans le coin supérieur droit de la page, puis sélectionnez Collègue dans la liste des applications disponibles.
+1. Pour accéder à l’interface d’Adobe CX Enterprise Coworker, cliquez sur l’icône Applications ![Icône Applications](assets/apps-icon.png) dans le coin supérieur droit de la page, puis sélectionnez Collègue dans la liste des applications disponibles.
 

@@ -31,9 +31,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '623'
 ht-degree: 7%
 ---
 # Créer et gérer des marques pour l’IA Reviewer
@@ -79,12 +79,12 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 * Votre organisation doit disposer de GenStudio Foundation.
   * AI Reviewer dans Workfront fournit les fonctionnalités disponibles dans GenStudio Foundation pour les workflows de révision et d’approbation de ressources. Vous n’avez pas besoin d’accéder directement à GenStudio Foundation pour terminer votre travail. Votre accès aux fonctionnalités de GenStudio Foundation par le biais de l’IA Reviewer est soumis aux conditions de votre contrat Workfront.
 * Adobe doit disposer d’un contrat Adobe Gen AI signé dans ce fichier.
-Pour plus d’informations sur la signature du contrat, voir [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 
 ## Conditions préalables
 
-1. Vous devez accorder l’accès aux autorisations de marque dans les niveaux d’accès Admin Console et Workfront avant de pouvoir créer des marques. Pour obtenir des instructions, voir [Octroi de l’accès aux autorisations de marque](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-brands.md).
+1. Vous devez accorder l’accès aux autorisations de marque dans les niveaux d’accès Admin Console et Workfront avant de pouvoir créer des marques. Pour obtenir des instructions, voir [Accorder l’accès aux autorisations de marque](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-brands.md).
 
 
 ## Création d’une marque à l’aide d’un PDF
@@ -95,7 +95,7 @@ Pour plus d’informations sur la signature du contrat, voir [Signature du contr
 1. Cliquez sur **Ajouter une marque** dans le coin supérieur droit de l’écran.
 1. Nommez la marque.
 1. Cliquez sur **Charger des PDF** pour charger des fichiers de marque.
-   ![télécharger des fichiers pdf de marque](assets/upload-PDF.png)
+   ![charger des fichiers pdf de marque](assets/upload-PDF.png)
 1. Cliquez sur **Continuer**.
 1. Chargez un ou plusieurs fichiers PDF contenant les directives de votre marque, puis cliquez sur **Ajouter une marque**.
 1. Une fois les fichiers chargés, passez en revue les éléments de marque extraits pour vous assurer qu’ils sont conformes à vos directives de marque.
@@ -104,7 +104,7 @@ Pour plus d’informations sur la signature du contrat, voir [Signature du contr
    >
    >Les directives sont générées à l’aide de vos fichiers et de la technologie d’IA générative et peuvent être inexactes. Vérifiez les instructions extraites pour les détails manquants ou incorrects et modifiez-les avant de publier cette marque.
 
-1. Lorsque vous avez terminé, cliquez sur **Publier** pour mettre la marque à la disposition du réviseur de l’IA.
+1. Lorsque vous avez terminé, cliquez sur **Publier** pour rendre la marque disponible pour le réviseur de l’IA.
 
 ## Création manuelle d’une marque
 
@@ -118,7 +118,7 @@ Pour plus d’informations sur la signature du contrat, voir [Signature du contr
 
    <table>
     <tr>
-        <td>Quand l’utiliser</td>
+        <td>Scénarios d’utilisation</td>
         <td>Indiquez aux professionnels du marketing quand utiliser cette marque.</td>
     </tr>
     <tr>
@@ -143,15 +143,15 @@ Pour plus d’informations sur la signature du contrat, voir [Signature du contr
     </tr>
     </table>
 
-   ![ajout manuel d’éléments de marque](assets/brand-elements.png)
+   ![ajouter manuellement des éléments de marque](assets/brand-elements.png)
 
 
-1. Lorsque vous avez terminé, cliquez sur **Publier** pour mettre la marque à la disposition du réviseur de l’IA.
+1. Lorsque vous avez terminé, cliquez sur **Publier** pour rendre la marque disponible pour le réviseur de l’IA.
 
 
 ## Bonnes pratiques relatives à l’écriture de directives de marque
 
-Avant de rédiger vos directives, passez en revue [ce que le réviseur de l’IA évalue](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md#what-ai-reviewer-evaluates) pour les types de directives relatives aux images et à la voix de marque. Les lignes directrices en dehors de ces domaines d&#39;évaluation ne seront pas notées.
+Avant de rédiger vos directives, passez en revue [ce que le réviseur de l’IA évalue](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md#what-ai-reviewer-evaluates) pour les types de directives relatives aux images et à la voix de la marque. Les lignes directrices en dehors de ces domaines d&#39;évaluation ne seront pas notées.
 
 *  Rédiger des directives sur la marque qui décrivent les critères mesurables. Le réviseur de l’IA évalue le contenu littéralement, de sorte que les règles objectives génèrent des scores plus cohérents que les règles subjectives.
 

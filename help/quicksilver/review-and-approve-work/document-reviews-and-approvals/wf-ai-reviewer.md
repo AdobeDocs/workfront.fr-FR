@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '958'
+source-wordcount: '954'
 ht-degree: 4%
 ---
 # Prise en main du réviseur de l’IA dédiée à Workfront
@@ -53,7 +53,7 @@ Tout utilisateur peut ajouter le réviseur d’IA à une demande de révision et
 * Votre organisation doit disposer de GenStudio Foundation.
   * AI Reviewer dans Workfront fournit les fonctionnalités disponibles dans GenStudio Foundation pour les workflows de révision et d’approbation de ressources. Vous n’avez pas besoin d’accéder directement à GenStudio Foundation pour terminer votre travail. Votre accès aux fonctionnalités de GenStudio Foundation par le biais de l’IA Reviewer est soumis aux conditions de votre contrat Workfront.
 * Adobe doit disposer d’un contrat Adobe Gen AI signé dans ce fichier.
-Pour plus d’informations sur la signature du contrat, voir [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * AI Reviewer n’est pas disponible dans les environnements Sandbox.
 
 
@@ -83,7 +83,7 @@ Le réviseur de l’IA Workfront applique les directives de la marque lors de la
 Pour configurer les directives de la marque, les administrateurs système doivent :
 
 1. [Octroi de l’accès aux autorisations de marque](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-brands.md)
-1. [Créer et gérer des marques pour l’AI Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
+1. [Créer et gérer des marques pour le réviseur de l’IA](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
 
 
 ## Créer des outils de révision IA
@@ -92,11 +92,11 @@ Une fois qu’au moins une marque est configurée, les administrateurs de Workfr
 
 * **Image** : ce réviseur d’IA examinera la ressource par rapport aux directives de marque d’image que vous avez configurées dans Workfront. [!BADGE Beta]{type=Positive tooltip="Cette fonctionnalité est actuellement en version bêta."}
   * Les administrateurs système doivent signer l’accord bêta pour activer cette fonctionnalité.
-* **Brand Voice** : le réviseur de l’IA examinera la ressource par rapport aux directives relatives à la voix de marque que vous avez configurées dans Workfront.
+* **Brand Voice** : le réviseur de l’IA examinera la ressource par rapport aux directives relatives à la voix de la marque que vous avez configurées dans Workfront.
 
 Les réviseurs d’IA peuvent ensuite être affectés à des modèles d’approbation et à des demandes de révision et d’approbation individuelles.
 
-Pour plus d’informations, voir [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
 
 ## Ce qu’évalue AI Reviewer {#what-ai-reviewer-evaluates}
 
@@ -106,8 +106,8 @@ Le réviseur de l’IA évalue le contenu différemment selon le type de consign
 
 Le réviseur d’IA évalue :
 
-* **Composition** : Point focal, arrière-plan, recadrage, cadrage créatif
-* **Éclairage et humeur** : Utilisation de la lumière, de la vitalité, de l&#39;optimisme
+* **Composition** : point focal, arrière-plan, recadrage, encadrement créatif
+* **Éclairage et humeur** : Utilisation de la lumière, de la vivacité, de l&#39;optimisme
 * **Diversité et inclusion** : représentation des personnes (race, sexe, âge, capacité)
 
 AI Reviewer n’évalue pas :
@@ -115,22 +115,22 @@ AI Reviewer n’évalue pas :
 * **Utilisation du logo** : emplacement, espace libre, dimensionnement, version correcte du logo
 * **Palette de couleurs** : conformité des couleurs de la marque, évitement des couleurs non approuvées
 * **Typographie** : famille de polices, poids, espacement, alignement
-* **Style d’illustration** : cohérence avec l’approche d’illustration de la marque
-* **Accessibilité** : conformité du contraste, lisibilité
+* **Style d&#39;illustration** : cohérence avec l&#39;approche d&#39;illustration de la marque
+* **Accessibilité** : conformité au contraste, lisibilité
 
 ### Voix de marque
 
 Le réviseur d’IA évalue :
 
 * **Ton de la voix** : Conversationnel, clair, humain, aligné avec la personnalité de la marque
-* **Jargon/formalité** : évitement des mots à la mode, de l’élitisme ou d’une formalité excessive
-* **Message** : Encouragement, honnêteté, positionnement responsable (par exemple, pour les sujets liés à l’IA)
+* **Jargon/formalité** : éviter les mots à la mode, l’élitisme ou une formalité excessive
+* **Message** : encouragement, honnêteté, positionnement responsable (par exemple, pour les sujets liés à l’IA)
 
 AI Reviewer n’évalue pas :
 
 * **Juridique/conformité** : utilisation des marques, clauses de non-responsabilité, règles de localisation
 
-Pour obtenir des conseils sur la rédaction de directives de marque conformes à ce que l’évaluateur d’IA évalue, voir [&#x200B; Créer et gérer des marques pour l’évaluateur d’IA](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
+Pour obtenir des conseils sur la rédaction de directives de marque conformes à ce que l’évaluateur d’IA évalue, consultez [Créer et gérer des marques pour l’évaluateur d’IA](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
 
 ## Ajouter des réviseurs d’IA pour réviser et approuver les demandes
 
@@ -144,24 +144,24 @@ Les utilisateurs peuvent ajouter des réviseurs d’IA aux modèles d’approbat
 
 Une fois créés, les modèles d’approbation peuvent être appliqués aux ressources de la zone Documents d’un projet, d’une tâche ou d’un événement.
 
-Pour plus d’informations, voir [Création d’un modèle de workflow d’approbation pour les documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
+Pour plus d&#39;informations, voir [Créer un modèle de workflow d&#39;approbation pour les documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
 
-![liste de modèles présentant les réviseurs d’IA](assets/ai-review-templates.png)
+![liste de modèles affichant les réviseurs d’IA](assets/ai-review-templates.png)
 
 ### Demande de révision et d’approbation individuelle
 
 Lorsque les utilisateurs créent des demandes de révision et d’approbation individuelles, ils peuvent ajouter un réviseur d’IA dans avec d’autres participants ou créer une seule demande avec uniquement le réviseur d’IA pour vérifier la conformité de la marque.
 
-Pour plus d’informations, voir [Créer un processus d’approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
+Pour plus d&#39;informations, voir [Créer un workflow d&#39;approbation de document](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
 
 
-![Réviseur AI ajouté à une demande d’approbation individuelle](assets/new-stage.png)
+![Le réviseur IA a été ajouté à la demande d’approbation individuelle](assets/new-stage.png)
 
 ## Afficher le score et les commentaires de l’outil de révision IA
 
 Quelques secondes après l’envoi de la demande de révision et d’approbation avec un réviseur d’IA, le score et le retour d’informations du réviseur d’IA sont disponibles dans le panneau Résumé du document, même si d’autres participants sont toujours en train de réviser et de prendre des décisions.
 
-Les propriétaires d’approbation reçoivent également un e-mail les informant qu’une révision de la ressource a été effectuée. Dans l’e-mail, cliquez sur **Accéder à la révision** et consultez le score et les commentaires dans Workfront.
+Les propriétaires d’approbation reçoivent également un e-mail les informant qu’une révision de la ressource a été effectuée. Dans l’e-mail, cliquez sur **Accéder à la révision** et consultez le score et le retour d’informations dans Workfront.
 
 Le réviseur de l’IA n’est pas conçu pour être un décideur dans le workflow de révision et d’approbation. Il ne fournit qu’un score et des recommandations pour aligner la ressource sur les exigences de marque spécifiées.
 

@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
-ht-degree: 88%
+source-wordcount: '689'
+ht-degree: 86%
 ---
 # Configurer l’intégration d’Experience Manager Assets Essentials
 
@@ -54,13 +54,13 @@ Connectez votre travail à votre contenu dans Experience Manager Assets Essen
 
 <table>
   <tr>
-   <td><strong>Package </strong>
+   <td><strong>Package Adobe Workfront</strong>
    </td>
    <td>Tous
    </td>
   </tr>
   <tr>
-   <td><strong>Licences </strong>
+   <td><strong>Licences Adobe Workfront</strong>
    </td>
    <td>
    <p>Standard</p>
@@ -97,8 +97,11 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 
 {{step-1-to-setup}}
 
-1. Sélectionnez **Documents** ![icône de documents](assets/document-icon.png) dans le panneau de gauche, puis sélectionnez **Experience Manager Assets**.
-1. Sélectionnez **Ajouter l’intégration Experience Manager**.
+1. Select **Icône ![documents**](assets/document-icon.png) dans le panneau de gauche, puis sélectionnez **Experience Manager Assets**.
+1. Cliquez sur **Ajouter une intégration Experience Manager**.
+
+La boîte **Experience Manager Assets** s’ouvre.
+
 1. Indiquez les informations suivantes :
 
    <table>
@@ -137,7 +140,7 @@ Mappez les données de l’objet Workfront aux champs de média de la ressource 
 Avant de commencer, vous devez
 
 * Configurez un schéma de métadonnées dans Experience Manager Assets Essentials comme expliqué dans [Configurer le mappage des métadonnées de ressource entre Adobe Workfront et Experience Manager Assets](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/assets/integrations/configure-asset-metadata-mapping).
-* (Facultatif) Configurer les champs de formulaire personnalisés dans Workfront. Workfront dispose de nombreux champs personnalisés intégrés que vous pouvez utiliser. Vous pouvez également créer vos propres champs personnalisés. Pour plus d’informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+* (Facultatif) Configurer les champs de formulaire personnalisés dans Workfront. Workfront dispose de nombreux champs personnalisés intégrés que vous pouvez utiliser. Vous pouvez également créer vos propres champs personnalisés. Pour plus d&#39;informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ## Champs Workfront et Experience Manager Assets pris en charge
 
