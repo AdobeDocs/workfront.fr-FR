@@ -26,19 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
-ht-degree: 88%
-
+source-wordcount: '2393'
+ht-degree: 90%
 ---
-
 # Créer et modifier des plans dans le [!DNL Scenario Planner]
 
-<span class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de façon générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Vous pouvez créer des plans dans le cadre de l’utilisation du [!DNL Workfront Scenario Planner], lorsque vous établissez les priorités de la stratégie de haut niveau de votre entreprise. Pour plus d’informations sur les plans, consultez [Vue d’ensemble des plans dans le  [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
 
@@ -82,9 +81,9 @@ Vous pouvez créer des plans dans le cadre de l’utilisation du [!DNL Workfront
  </tbody> 
 </table>
 
-Pour plus d’informations sur l’accès au planificateur de scénarios, voir [&#x200B; Accès nécessaire pour utiliser le  [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
+Pour plus d&#39;informations sur l&#39;accès au planificateur de scénarios, consultez [Accès nécessaire pour utiliser le [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Documentation sur les exigences d’accès à Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez la [documentation sur les exigences d’accès à Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -147,7 +146,7 @@ Pour créer ou modifier un plan :
 
 Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Scenario Planner].
 
-1. (Facultatif) Cliquez sur l’icône **[!UICONTROL Filtrer]** ![Icône Filtrer](assets/filter-icon-34x37.png) <span class="preview"> ou sur l’icône **Tableau** ![Icône Tableau](assets/table-icon.png)</span> en haut de la liste, puis sélectionnez l’une des options suivantes :
+1. (Facultatif) Dans le menu déroulant **Icône du tableau** ![Icône du tableau](assets/table-icon.png), sélectionnez l’une des options suivantes :
 
    | Filtre | Description |
    |---|---|
@@ -159,15 +158,15 @@ Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Sc
 
 1. (Facultatif) Cliquez sur l’icône **[!UICONTROL Rechercher]** ![Icône Rechercher](assets/search-icon.png) pour saisir un mot-clé et localiser rapidement un plan dans la liste.
 
-1. Cliquez sur le nom d’un plan existant pour le modifier et passer à l’étape 7.<!--is the step still accurate)-->
+1. Cliquez sur le nom d&#39;un plan existant pour le modifier et passer à l&#39;étape 7.<!--is the step still accurate)-->
 
    Ou
 
-   Cliquez sur **[!UICONTROL Nouveau plan]** pour créer un plan et passez à l’étape 5. <!--is the step still accurate-->
+   Cliquez sur **[!UICONTROL Nouveau plan]** pour créer un plan et passer à l’étape 5. <!--is the step still accurate-->
 
-   La zone [!UICONTROL **Nouveau plan**] s’affiche.
+   La zone [!UICONTROL **Nouveau plan**] s&#39;affiche.
 
-   ![Zone Nouveau plan](assets/new-plan-ui-adding-a-new-plan-350x306.png)
+   ![Nouvelle boîte de plan](assets/new-plan-ui-adding-a-new-plan-350x306.png)
 
 1. (Conditionnel) Lorsque vous créez un plan, indiquez les informations suivantes :
 
@@ -220,7 +219,7 @@ Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Sc
 
 1. (Facultatif) Dans le menu déroulant de la chronologie, sélectionnez l’une des options du tableau suivant pour modifier la façon dont vous visualisez la chronologie du plan.
 
-   ![Liste déroulante Mois](assets/month-dropdown-with-all-options.png)
+   ![Liste déroulante mensuelle](assets/month-dropdown-with-all-options.png)
 
    | Option de menu déroulant | Description |
    |---|---|
@@ -231,7 +230,7 @@ Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Sc
 1. (Facultatif) Faites défiler l’écran de gauche à droite pour afficher la durée totale du plan.
 1. (Facultatif) Cliquez sur la ligne de l’indicateur **[!UICONTROL Aujourd’hui]** pour revenir à la journée en cours.
 
-   ![Indicateur du jour](assets/today-indicator-350x160.png)
+   ![Indicateur d&#39;aujourd&#39;hui](assets/today-indicator-350x160.png)
 
 1. Cliquez sur la boîte **[!UICONTROL Fonctions]** dans l’en-tête du plan pour ajouter des fonctions qui seront disponibles pour exécuter le plan.
 
@@ -288,7 +287,7 @@ Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Sc
     </tbody> 
    </table>
 
-1. (Facultatif) Passez la souris sur le nom d’une fonction ou cliquez sur l’onglet après la mise à jour des informations de rôle, puis cliquez sur l’icône **[!UICONTROL corbeille]** ![icône Supprimer](assets/delete.png) pour la supprimer du plan.
+1. (Facultatif) Passez la souris sur le nom d’une fonction ou cliquez sur l’onglet après la mise à jour des informations de rôle, puis cliquez sur l’icône de **[!UICONTROL corbeille]** ![Icône de suppression](assets/delete.png) pour la supprimer du plan.
 1. Cliquez sur **[!UICONTROL Distribution des fonctions]**.
 
    Le panneau de répartition des fonctions affiche tous les mois de la durée du scénario.
@@ -389,7 +388,7 @@ Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Sc
 
    Lorsque le total des montants des budgets mensuels est supérieur au budget annuel, un indicateur d’avertissement **[!UICONTROL En excès]** s’affiche sous la distribution du budget annuel. Ajustez manuellement les montants des budgets mensuels jusqu’à ce qu’ils soient égaux ou inférieurs au budget disponible pour le plan.
 
-   ![Avertissement de budget dépassé](assets/exceeding-budget-warning-on-plan-350x483.png)
+   ![Avertissement de dépassement de budget](assets/exceeding-budget-warning-on-plan-350x483.png)
 
 1. Désactivez le paramètre **[!UICONTROL Inclure les coûts de main-d’œuvre]** pour exclure les coûts associés aux fonctions du calcul du coût global du plan. Les coûts fixes sont toujours pris en compte dans le coût global du plan. Ce paramètre est activé par défaut et affecte tous les scénarios du plan.
 1. Cliquez n’importe où en dehors de la zone [!UICONTROL Éléments financiers] pour la fermer. Les informations que vous avez saisies sont automatiquement enregistrées.
@@ -409,6 +408,6 @@ Une liste des plans que vous avez créés s’affiche dans le [!DNL Workfront Sc
 
    Votre plan est créé ou mis à jour.
 
-1. (Facultatif) Cliquez sur l’**[!UICONTROL icône Favoris]** ![icône Favoris](assets/favorites-icon-small.png) à droite du nom du plan pour ajouter le plan à votre liste de favoris.
+1. (Facultatif) Cliquez sur l’icône **[!UICONTROL Favoris]** ![Icône Favoris](assets/favorites-icon-small.png) à droite du nom du plan pour ajouter le plan à votre liste de favoris.
 
 1. (Facultatif) Copiez l’URL du plan et envoyez-la à toute autre personne qui pourrait avoir besoin de le réviser ou de le mettre à jour. Cette personne doit avoir au moins l’accès [!UICONTROL Afficher] dans leur niveau d’accès pour pouvoir visualiser le plan. Elle doit avoir un accès [!UICONTROL Modifier] pour le modifier. Si elle doit consulter des données financières sur le plan, telles que des informations relatives aux budgets, aux coûts et aux taux des fonctions, elle doit également avoir accès aux [!UICONTROL Données financières] dans son niveau d’accès. Pour plus d’informations sur l’accès nécessaire pour le [!DNL Scenario Planner], voir [Accès nécessaire pour l’utilisation du  [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).

@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 43%
@@ -91,30 +91,30 @@ Pour créer une tâche antérieure pour une tâche de projet :
 
 1. Dans le panneau de gauche, cliquez sur **Prédécesseurs**.
 
-1. Dans la section **Prédécesseurs**, cliquez sur **Ajouter un prédécesseur**. La boîte de dialogue **Ajouter un prédécesseur** s’ouvre.
+1. Dans la section **Prédécesseurs**, cliquez sur **Ajouter un prédécesseur**. La boîte de dialogue **Ajouter un prédécesseur** s&#39;ouvre.
 
 1. (Facultatif) Pour ajouter un projet transversal antérieur, remplacez le nom du projet dans le champ **Projet parent** par un autre projet.
 
-   Pour plus d’informations, voir [Création de projets transversaux antérieurs](../../../manage-work/tasks/use-prdcssrs/cross-project-predecessors.md).
+   Pour plus d&#39;informations, voir [Créer des projets transversaux antérieurs](../../../manage-work/tasks/use-prdcssrs/cross-project-predecessors.md).
 
    >[!TIP]
    >
    >Vous ne pouvez pas créer de prédécesseurs sur plusieurs modèles pour les tâches de modèle.
 
 
-1. Dans le champ **Tâches**, saisissez le nom de la ou des tâches que vous souhaitez désigner comme prédécesseurs, puis sélectionnez-les lorsqu’elles s’affichent dans la liste déroulante.
+1. Dans le champ **Tâches**, saisissez le nom de la ou des tâches que vous souhaitez désigner comme prédécesseurs, puis sélectionnez-les lorsqu&#39;elles apparaissent dans la liste déroulante.
 
 1. Sélectionnez un **Type de dépendance**.
 
-   Pour plus d&#39;informations, voir [Présentation des types de dépendance de tâches](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md).
+   Pour plus d&#39;informations, consultez [Aperçu des types de dépendance de tâches](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md).
 
-1. Saisissez un montant **Décalage**.
+1. Saisissez un montant de **Décalage**.
 
-   &#x200B; Pour plus d’informations, voir Présentation [&#x200B; types décalage](../../../manage-work/tasks/use-prdcssrs/lag-types.md).
+   Pour plus d&#39;informations, consultez &#x200B;[Présentation des types de décalage](../../../manage-work/tasks/use-prdcssrs/lag-types.md).
 
    ![Boîte de dialogue Ajouter le prédécesseur](assets/add-predecessor-dialog-box.png)
 
-1. Cochez la case **Appliquée** si vous souhaitez appliquer la relation de prédécesseur entre les deux tâches.
+1. Cochez la case **Appliqué** si vous souhaitez appliquer la relation du prédécesseur entre les deux tâches.
 
    Pour plus d’informations, voir [Appliquer les prédécesseurs](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md).
 

@@ -25,10 +25,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 59%
+source-wordcount: '868'
+ht-degree: 58%
 ---
 # Créer une carte de performance
 
@@ -39,7 +39,7 @@ ht-degree: 59%
 
 <span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 
 
@@ -47,7 +47,7 @@ Une carte de performance permet de mesurer l’adéquation d’un projet avec le
 
 En tant que gestionnaire de portefeuille, vous pouvez définir les questions et les réponses de la carte de performance afin de vous assurer qu’elles sont significatives et utiles lors de la hiérarchisation et de la sélection des projets.
 
-En tant qu’administrateur [!DNL Adobe Workfront], vous pouvez créer des cartes de performance basées sur les recommandations des gestionnaires de portefeuille.
+En tant qu&#39;administrateur [!DNL Adobe Workfront], vous pouvez créer des cartes de performance basées sur les recommandations des gestionnaires de portefeuille.
 
 Les questions et les réponses choisies pour une carte de performance doivent être quantifiables afin de fournir une valeur d’alignement pour comparer différents projets.
 
@@ -89,7 +89,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 1. Cliquez sur **[!UICONTROL Cartes de performance]**, puis sur **[!UICONTROL Nouvelle carte de performance]**.
 
-   La boîte de dialogue **Nouvelle carte de performance** s’ouvre.
+   La boîte **Nouvelle carte de performance** s’ouvre.
 
    ![Nouvelle zone de carte de performance](assets/new-scorecard-350x173.png)
 
@@ -136,7 +136,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 1. <span class="preview">(Facultatif) Pour modifier une carte de performance, sélectionnez-la dans la liste des cartes de performance, puis cliquez sur **Modifier** ![Modifier la carte de performance](assets/edit-scorecard-icon.png) au bas de la liste. </span>
 
-1. <span class="preview">(Facultatif) Pour supprimer une carte de performance, sélectionnez-la dans la liste des cartes de performance, puis cliquez sur **Supprimer** ![Supprimer la carte de performance](assets/delete-scorecard-icon.png) au bas de la liste. </span>
+1. <span class="preview">(Facultatif) Pour supprimer une carte de performance, sélectionnez-la dans la liste des cartes de performance, puis cliquez sur **Supprimer** ![Supprimer une carte de performance](assets/delete-scorecard-icon.png) au bas de la liste. </span>
 
 ## Copier une carte de performance existante
 
@@ -145,11 +145,11 @@ Vous pouvez créer une carte de performance en copiant et en modifiant une carte
 {{step-1-to-setup}}
 
 1. Cliquez sur **[!UICONTROL Cartes de performance]** dans le panneau de gauche.
-1. Sélectionnez une carte de performance dans la liste, puis cliquez sur **Copier** en haut de la liste des cartes de performance <span class="preview"> ou **Copier** ![Copier l’icône de carte de performance](assets/copy-scorecard-icon.png) en bas de la liste</span>.
+1. Select une carte de performance dans la liste, puis cliquez sur **Copier** en haut de la liste des cartes de performance <span class="preview"> ou **Copier** ![Copier l’icône de la carte de performance](assets/copy-scorecard-icon.png) en bas de la liste</span>.
 
-   La boîte de dialogue **Copier** de la carte de performance s’ouvre.
+   La zone de carte de performance **Copier** s’ouvre.
 
-   ![Zone Copier la carte de performance](assets/copy-scorecard-box.png)
+   ![Copier la zone de la carte de performance](assets/copy-scorecard-box.png)
 
    >[!TIP]
    >
@@ -164,6 +164,7 @@ Vous pouvez créer une carte de performance en copiant et en modifiant une carte
 1. Cliquer sur **Enregistrer**.
 
    Vous créez ainsi une nouvelle carte de performance avec les mêmes informations que la carte d’origine. Les chefs de projet peuvent désormais le joindre à leur dossier commercial de projet.
+1. (Facultatif) Cliquez sur **Exporter**, puis choisissez **CSV** ou **XLSX** pour exporter une liste de cartes de performance vers un fichier Excel ou des cartes séparées par des virgules.
 
 ## Appliquer une carte de performance à un projet
 

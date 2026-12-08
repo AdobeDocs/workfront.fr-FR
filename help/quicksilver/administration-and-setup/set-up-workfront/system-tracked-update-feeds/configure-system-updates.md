@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1032'
+source-wordcount: '1036'
 ht-degree: 46%
 ---
 # Configurer les mises à jour du système
@@ -40,7 +40,7 @@ ht-degree: 46%
 
 <span class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de façon générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
 
-<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activation ou désactivation des versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 [!DNL Adobe Workfront] génère des mises à jour système automatiques dans la zone [!UICONTROL Mises à jour] d’un objet pour enregistrer les événements suivants :
 
@@ -119,7 +119,7 @@ Vous pouvez déterminer les informations suivies par [!DNL Workfront] lorsque le
 
 >[!NOTE]
 >
->* [!DNL Workfront] ne pouvez pas suivre et enregistrer les mises à jour des champs personnalisés calculés.
+>* [!DNL Workfront] ne peut pas suivre et enregistrer les mises à jour des champs personnalisés calculés.
 >* Vous pouvez personnaliser la mise à jour du système pour les projets, tâches, problèmes, portfolios, programmes, utilisateurs et utilisatrices. Vous ne pouvez pas personnaliser la mise à jour du système pour les modèles, les documents ou les feuilles de temps, mais [!DNL Workfront] enregistre les mises à jour du système pour ces objets.
 >
 
@@ -130,22 +130,22 @@ Vous pouvez ajouter les champs que vous souhaitez faire suivre par [!DNL Workfro
 
 >[!NOTE]
 >
->Vous pouvez effectuer le suivi de jusqu’à 300 champs intégrés et personnalisés dans les flux de mise à jour. Si vous suivez le nombre maximal de champs et que vous souhaitez suivre des champs supplémentaires qui ne sont pas affichés dans le sous-onglet [!UICONTROL Tous les champs], vous devez d’abord supprimer certains des champs suivis afin de suivre les nouveaux champs. Pour plus d’informations sur la suppression de champs des champs de mise à jour, voir [Supprimer les champs dont vous ne souhaitez pas le suivi](#remove-fields-you-don-t-want-tracked).
+>Vous pouvez effectuer le suivi de jusqu’à 300 champs intégrés et personnalisés dans les flux de mise à jour. Si vous suivez le nombre maximal de champs et que vous souhaitez suivre d’autres champs qui ne sont pas affichés dans le sous-onglet [!UICONTROL Tous les champs], vous devez d’abord supprimer certains des champs suivis afin de suivre les nouveaux champs. Pour plus d&#39;informations sur la suppression des champs des champs de mise à jour, voir [Supprimer les champs dont vous ne souhaitez pas le suivi](#remove-fields-you-don-t-want-tracked).
 
 {{step-1-to-setup}}
 
 1. Dans le panneau de gauche, cliquez sur **[!UICONTROL Interface]**, puis **[!UICONTROL Mettre à jour les flux]**.
-1. (Facultatif) Dans l’onglet **Champs suivis**, cliquez sur l’un des sous-onglets suivants, selon les types de champs que vous souhaitez suivre dans le flux de mise à jour :
+1. (Facultatif) Dans l’onglet **Champs suivis**, en fonction des types de champs que vous souhaitez suivre dans le flux de mise à jour, sélectionnez l’une des options suivantes dans le menu déroulant :
 
+   * **Tous les champs** : affiche une liste de champs intégrés et personnalisés.
    * **Champs intégrés** : affiche une liste de champs intégrés.
    * **Champs personnalisés** : affiche une liste de champs personnalisés. Vous devez créer les champs personnalisés avant qu’ils ne soient disponibles dans la liste.
-   * **Tous les champs** : affiche une liste de champs intégrés et personnalisés.
 
-1. Cliquez sur **[!UICONTROL Ajouter des champs]**, puis sélectionnez dans la liste déroulante l’objet dont vous souhaitez effectuer le suivi.
+1. Cliquez sur **[!UICONTROL Ajouter des champs]**, puis sélectionnez l’objet dont vous souhaitez effectuer le suivi dans la liste déroulante.
 
    La sélection manuelle des champs n’est pas disponible pour tous les objets qui possèdent une zone Mises à jour.
 
-   Faites votre choix dans les champs des objets suivants :
+   Select des champs pour les objets suivants :
 
    * Projet
    * Tâche
@@ -154,28 +154,28 @@ Vous pouvez ajouter les champs que vous souhaitez faire suivre par [!DNL Workfro
    * Programme
    * l’utilisateur ou de l’utilisatrice
 
-   La zone **Ajouter des champs** s’ouvre pour chaque objet sélectionné.
+   La zone **Ajouter des champs** s&#39;ouvre pour chaque objet sélectionné.
 1. Dans la zone **Ajouter des champs**, commencez à saisir un champ intégré (standard) ou un champ personnalisé pour l’objet, puis sélectionnez-le lorsqu’il apparaît dans la liste.
 
    >[!NOTE]
    >
-   >Si [!DNL Workfront] effectue déjà le suivi du champ, vous ne pouvez pas l’ajouter une deuxième fois à partir de la liste.
+   >Si [!DNL Workfront] effectue déjà le suivi du champ, vous ne pouvez pas l’ajouter une seconde fois à partir de la liste.
 
-1. Après avoir ajouté tous les champs [!DNL Workfront] suivre, cliquez sur **[!UICONTROL Ajouter]**.
+1. Après avoir ajouté tous les champs que vous souhaitez suivre [!DNL Workfront], cliquez sur **[!UICONTROL Ajouter]**.
 Les champs intégrés que vous avez ajoutés s’affichent sous le sous-onglet **[!UICONTROL Champs intégrés]** et les champs personnalisés s’affichent sous le sous-onglet **[!UICONTROL Champs personnalisés]**.
-Le sous-onglet **[!UICONTROL Tous les champs]** affiche les champs intégrés et les champs personnalisés suivis par [!DNL Workfront].
+Le sous-onglet **[!UICONTROL Tous les champs]** affiche les champs intégrés et personnalisés suivis par [!DNL Workfront].
 
 ### Supprimer les champs dont vous ne souhaitez pas le suivi {#remove-fields-you-don-t-want-tracked}
 
-Vous pouvez supprimer des champs dont vous ne souhaitez pas que le système effectue le suivi pour un type d’objet particulier dans l’interface [!DNL Workfront].
+Vous pouvez supprimer les champs que vous ne souhaitez pas que le système suive pour un type d&#39;objet particulier dans l&#39;interface [!DNL Workfront].
 
 {{step-1-to-setup}}
 
 1. Cliquez sur **[!UICONTROL Interface]**, puis sur **[!UICONTROL Mettre à jour les flux]**.
 
-1. Sous l’onglet **[!UICONTROL Champs suivis]**, sélectionnez le sous-onglet **[!UICONTROL Tous les champs]**. Les champs intégrés et personnalisés en cours de suivi s’affichent.
+1. Dans l’onglet **[!UICONTROL Champs suivis]**, sélectionnez le sous-onglet **[!UICONTROL Tous les champs]**. Les champs intégrés et personnalisés en cours de suivi s’affichent.
 
-1. Sélectionnez le champ dont vous souhaitez arrêter le suivi, puis cliquez sur l’icône **[!UICONTROL Supprimer]** ![Icône Supprimer](assets/remove-icon.png).
+1. Select le champ dont vous souhaitez arrêter le suivi, puis cliquez sur l’icône **[!UICONTROL Supprimer]** ![Icône Supprimer](assets/remove-icon.png).
 
 1. Dans la case **[!UICONTROL Supprimer le champ]** qui s’affiche, cliquez sur **[!UICONTROL Oui, supprimer]** pour confirmer.
 
@@ -183,13 +183,13 @@ Vous pouvez supprimer des champs dont vous ne souhaitez pas que le système effe
 
 ## Déterminer les actions suivies par [!DNL Workfront] pour un type d’objet
 
-Vous pouvez demander [!DNL Workfront] suivi des actions que les utilisateurs effectuent sur les objets dans l’interface [!DNL Workfront].
+Vous pouvez avoir [!DNL Workfront] actions de suivi que les utilisateurs effectuent sur des objets dans l’interface [!DNL Workfront].
 
-Par exemple, vous pouvez demander [!DNL Workfront] enregistrer une mise à jour chaque fois qu’un utilisateur modifie une affectation en tâche ou en événement.
+Par exemple, vous pouvez demander à [!DNL Workfront] d&#39;enregistrer une mise à jour chaque fois qu&#39;un utilisateur modifie une affectation pour une tâche ou un événement.
 
 La modification s’affiche alors sous la forme d’une mise à jour du système dans la zone [!UICONTROL Mises à jour] de la tâche ou du problème.
 
-Lorsque vous désactivez une action, toute mise à jour précédemment enregistrée la concernant est conservée dans la zone [!UICONTROL Mises à jour] où elle a été enregistrée. [!DNL Workfront] arrête d’enregistrer les nouvelles mises à jour de l’action désactivée.
+Lorsque vous désactivez une action, toute mise à jour précédemment enregistrée la concernant est conservée dans la zone [!UICONTROL Mises à jour] où elle a été enregistrée. [!DNL Workfront] arrête d&#39;enregistrer les nouvelles mises à jour de l&#39;action désactivée.
 
 Le tableau suivant décrit les actions que vous pouvez suivre sur les objets dans [!DNL Workfront] :
 
@@ -200,7 +200,7 @@ Le tableau suivant décrit les actions que vous pouvez suivre sur les objets dan
  <thead> 
   <tr> 
    <th><strong>Action</strong> </th> 
-   <th><strong>Objets auxquels s’applique l’action</strong> </th> 
+   <th><strong>Objets auxquels l'action s'applique</strong> </th> 
    <th><strong>Statut par défaut</strong> </th> 
   </tr> 
  </thead> 
@@ -266,9 +266,9 @@ Pour configurer les actions que vous souhaitez que [!DNL Workfront] suive, proc�
 
 1. Cliquez sur l’onglet **[!UICONTROL Actions]**.
 
-1. Cochez la case d’une action pour l’activer ou désélectionnez-la pour la désactiver.
+1. Select la case à cocher d’une action pour l’activer, ou désélectionnez-la pour la désactiver.
 1. Cliquer sur **[!UICONTROL Enregistrer]**.
 
-   <span class="preview">Le bouton **Enregistrer** a été supprimé de l’environnement Aperçu et les modifications sont enregistrées automatiquement. </span>
+   <span class="preview">Le bouton **Enregistrer** a été supprimé de l’environnement de prévisualisation et les modifications sont enregistrées automatiquement. </span>
 
 

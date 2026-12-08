@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 74%
+source-wordcount: '577'
+ht-degree: 68%
 ---
 # Créer et gérer des modèles de mise en page
 
@@ -100,16 +100,16 @@ Pour plus d’informations sur les modèles de mise en page, voir [Modèles de m
 
 1. Dans le panneau de gauche, cliquez sur **Interface** > **Modèles de mise en page**.
 
-1. Cliquez sur **Nouveau modèle de mise en page**.
+1. Cliquez sur **Nouveau modèle de disposition**.
 
    Pour modifier un modèle de mise en page :
 
    * Cliquez sur le nom du modèle de mise en page à modifier, ou
-   * <span class="preview">Cochez la case en regard du modèle de mise en page dans la liste, puis cliquez sur **Modifier** dans la barre d’actions située en bas de l’écran.</span>
+   * <span class="preview">Select la case à cocher en regard du modèle de mise en page dans la liste, puis cliquez sur **Modifier** dans la barre d&#39;actions située en bas de l&#39;écran.</span>
 
-     Pour plus d’informations sur la barre d’actions et les autres fonctionnalités des listes améliorées, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+     Pour plus d&#39;informations sur la barre d&#39;actions et d&#39;autres fonctionnalités des listes améliorées, consultez [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-1. Si vous créez un nouveau modèle de mise en page, saisissez le **nom du modèle de mise en page** et (facultatif) sa **description**.
+1. Si vous créez un modèle de mise en page, saisissez un **nom de modèle de mise en page** et (facultatif) une **Description** pour celui-ci.
 
 1. Personnalisez des zones de l’interface d’utilisation, tel que décrit dans les articles suivants :
 
@@ -123,6 +123,10 @@ Pour plus d’informations sur les modèles de mise en page, voir [Modèles de m
    * [Personnaliser la page de destination à l’aide d’un modèle de mise en page](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [Personnaliser les filtres, les vues et les regroupements à l’aide d’un modèle de mise en page](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [Personnaliser la terminologie de l’interface d’utilisation à l’aide d’un modèle de mise en page](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (Facultatif) Cliquez sur Exporter pour exporter une liste de modèles de mise en page dans un fichier des formats suivants :
+
+   * CSV
+   * XLSX
 
 1. Continuez à tester votre modèle de mise en page et mettez-le à la disposition des personnes, comme décrit dans les articles ci-dessous :
 

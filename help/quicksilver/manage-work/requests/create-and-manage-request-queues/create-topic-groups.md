@@ -30,10 +30,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 80%
+source-wordcount: '514'
+ht-degree: 75%
 ---
 # Créer des groupes de sujets
 
@@ -100,6 +100,8 @@ Pour créer un groupe de sujets :
 1. Cliquez sur **Groupes de sujets** dans le panneau de gauche.
 1. Cliquez sur **Nouveau groupe de sujets**.
 
+   La boîte de dialogue **Nouveau groupe de sujets** s&#39;ouvre.
+
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
 1. Indiquez les informations suivantes :
@@ -112,4 +114,9 @@ Pour créer un groupe de sujets :
    Un nouveau groupe de sujets est ainsi créé dans la file d’attente des demandes. Vous pouvez désormais sélectionner des catégories supplémentaires dans le premier menu déroulant sous une file d’attente des demandes.\
    Pour plus d’informations sur l’envoi de requêtes, consultez la section [Créer et envoyer des requêtes Adobe Workfront](../../../manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Pour modifier un groupe de sujets existant, activez la case à cocher en regard du groupe de sujets dans la liste Groupes de sujets, cliquez sur **Modifier** dans la barre d&#39;actions située en bas de l&#39;écran, puis modifiez les détails dans la fenêtre qui s&#39;ouvre. Cliquez sur **Enregistrer** pour enregistrer les modifications.
+1. Pour modifier un groupe de sujets existant, cochez la case en regard du groupe de sujets dans la liste Groupes de sujets, cliquez sur **Modifier** dans la barre d&#39;actions située en bas de l&#39;écran, puis modifiez les détails dans la fenêtre qui s&#39;ouvre. Cliquez sur **Enregistrer** pour enregistrer les modifications.
+
+1. (Facultatif) Cliquez sur **Exporter** dans le coin supérieur droit d&#39;une liste de groupes de rubriques pour exporter la liste vers les types de fichiers suivants :
+
+   * CSV
+   * XLSX

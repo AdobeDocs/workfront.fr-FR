@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cda89e85b94d1669e33aa572dfd21cd9e594def9
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '553'
 ht-degree: 76%
@@ -80,8 +80,8 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 ## Créer une règle de routage
 
 1. Accédez au projet dans lequel vous souhaitez ajouter des règles de routage pour vos requêtes.
-1. Cliquez sur **Règles de transmission** dans le panneau de gauche.
-1. Cliquez sur **Nouvelle règle de transmission** pour ajouter la nouvelle règle. La boîte **Nouvelle règle de transmission** s&#39;ouvre.
+1. Cliquez sur **Règles de routage** dans le panneau de gauche.
+1. Cliquez sur **Nouvelle règle de routage** pour ajouter la nouvelle règle. La boîte **Nouvelle règle de transmission** s&#39;ouvre.
 
    ![Zone Nouvelle règle de routage](assets/new-routing-rule-box.png)
 
@@ -133,7 +133,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
    Ce processus ne définit que la règle de routage. Pour garantir que le problème est acheminé lorsqu’il est soumise à la file d’attente, vous devez sélectionner la règle de transmission dans l’onglet **Détails de la file d’attente** sous **Route par défaut**.
 
    Pour modifier une règle de routage existante, cliquez dans n&#39;importe quelle cellule pour ajouter ou modifier des informations. La règle de transmission est mise à jour automatiquement.
-   La liste des règles de routage est une liste améliorée qui peut avoir des fonctionnalités différentes des autres listes de Workfront. Pour plus d’informations sur les listes améliorées, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+   La liste des règles de routage est une liste améliorée qui peut avoir des fonctionnalités différentes des autres listes de Workfront. Pour plus d&#39;informations sur les listes améliorées, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
    Pour plus d’informations sur l’ajout d’une route par défaut à une file d’attente, voir [Créer une file d’attente](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 

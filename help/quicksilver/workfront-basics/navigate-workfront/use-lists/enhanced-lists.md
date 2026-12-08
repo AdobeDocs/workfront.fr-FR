@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '4290'
+source-wordcount: '4276'
 ht-degree: 2%
 ---
 # Utiliser les listes améliorées
@@ -99,8 +99,9 @@ Vous trouverez ci-dessous certains types de listes d’objets Workfront qui util
 | Vue Administration des forums | Panoramas > Vue Administration |
 | Documents sur l’espace de stockage dans le cloud d’Adobe | Projet, tâche, événement, portefeuille, programme, modèle, tâche de modèle > Documents |
 | Listes des plans de scénario <!--and initiatives--> | Menu principal > Scénarios |
-| Listes d’objectifs et d’indicateurs de progression | <ul><li>Menu principal > Objectifs</li><li>Menu principal > Objectifs > Indicateurs de progression</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
@@ -151,10 +152,10 @@ Selon la liste améliorée que vous consultez, effectuez l’une des opérations
    * Devise : vous devez saisir les informations sous la forme d&#39;un nombre précédé d&#39;un symbole de devise.
    * Date : utilisez le calendrier pour sélectionner une date.
    * Date et heure : utilisez le calendrier pour sélectionner une date et une heure.
-   * Liste déroulante à sélection unique ou multiple : sélectionnez une ou plusieurs options dans un menu déroulant. Si elle est prise en charge sur une liste, vous pouvez créer de nouvelles options directement à partir de la liste déroulante lorsqu’aucun résultat n’est trouvé.
+   * Liste déroulante à sélection unique ou multiple : Select d’une ou de plusieurs options dans un menu déroulant. Si elle est prise en charge sur une liste, vous pouvez créer de nouvelles options directement à partir de la liste déroulante lorsqu’aucun résultat n’est trouvé.
    * Saisie semi-automatique : saisissez le nom d’un objet existant (par exemple, le nom d’un groupe ou d’un projet) et choisissez le nom dans la liste de suggestions.
    * Paragraphe : vous pouvez saisir plusieurs lignes d’informations alphanumériques.
-   * Personne désignée (une ou plusieurs) : sélectionnez un ou plusieurs utilisateurs en tant que personne désignée pour l’élément de liste.
+   * Personne désignée (un ou plusieurs) : Select un ou plusieurs utilisateurs en tant que personne désignée pour l’élément de liste.
    * Sélecteur de couleurs : sélectionnez une couleur dans le sélecteur ou saisissez un code tel qu’un code hexadécimal ou RGB.
 
    Les champs déroulants Désignation, Sélection unique et Sélection multiple prennent en charge les commandes clavier suivantes :
@@ -188,7 +189,7 @@ Dans la liste :
 
 Vous pouvez utiliser la barre d’actions d’une liste améliorée pour modifier des éléments de la liste. Toutes les barres d’actions n’incluent pas les mêmes options. En outre, certaines listes peuvent ne pas vous permettre de sélectionner des éléments et la barre d’actions n’est pas disponible.
 
-1. Cochez la case en regard d’un élément d’une liste améliorée.
+1. Select la case à cocher en regard d’un élément dans une liste améliorée.
 
    La barre d’actions s’affiche en bas de l’écran.
 
@@ -612,9 +613,9 @@ Les regroupements séparent les objets de la liste en zones selon des critères 
 Workfront fournit un nombre limité de regroupements prédéfinis que vous ne pouvez pas modifier.
 
 1. Cliquez sur **Regroupement** au-dessus de la liste.
-1. Sélectionnez un regroupement pour organiser votre liste.
+1. Select un regroupement pour organiser votre liste.
 
-   ![Sélectionner un regroupement](assets/glist-grouping-choose-a-group-by.png)
+   ![Select un regroupement](assets/glist-grouping-choose-a-group-by.png)
 
 1. Cliquez sur **Réduire tout** pour afficher la liste avec tous les regroupements réduits. L&#39;option par défaut consiste à afficher la liste avec tous les regroupements développés.<!--Delete this line at January release-->
 1. Lorsque le regroupement est appliqué, vous pouvez ouvrir à nouveau les options Regroupement pour réduire ou développer tous les regroupements à la fois, modifier le regroupement pour les regrouper selon un autre champ ou effacer tous les regroupements.
