@@ -20,20 +20,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '310'
+source-wordcount: '320'
 ht-degree: 15%
 ---
 # Obtenir de l’aide à partir de l’assistant IA
 
 >[!IMPORTANT]
 >
->À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. Pour plus d’informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail. AI Assistant ne sera plus disponible après le 15 avril 2027. Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 L’assistant d’IA recherche des informations dans la documentation de Workfront, ce qui évite d’avoir à se rendre sur Adobe Experience League pour obtenir l’aide dont vous avez besoin.
 
-Par exemple, si vous demandez à l’assistant AI « Comment créer une file d’attente des demandes ? », il renvoie les instructions de création de la demande, extraites de l’article [&#x200B; Créer et gérer des files d’attente des demandes &#x200B;](/help/quicksilver/manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
+Par exemple, si vous demandez à l’assistant AI « Comment créer une file d’attente des demandes ? », il renvoie les instructions de création de la demande, extraites de l’article [Créer et gérer des files d’attente des demandes](/help/quicksilver/manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
 
 ## Conditions d’accès
@@ -63,7 +63,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 * Votre administrateur Workfront doit avoir activé l’assistant AI pour votre organisation.
 
-  Pour plus d’informations, consultez [Conditions préalables pour l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) dans la présentation de l’assistant AI.
+  Pour plus d’informations, voir [Conditions préalables pour l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) dans la présentation de l’assistant AI.
 * Votre administrateur Workfront doit avoir activé AI Assistant pour votre niveau d’accès.
 
   Pour plus d’informations, voir [Activer ou désactiver l’assistant IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
@@ -72,7 +72,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 Pour obtenir des informations ou des instructions à partir de la documentation Workfront à l’aide de l’assistant AI :
 
-1. Cliquez sur l’icône **Assistant AI** ![icône de l’assistant AI](assets/ai-assistant-icon.png) près du coin supérieur droit de l’écran.
+1. Cliquez sur l’icône **Assistant AI** ![Icône Assistant AI](assets/ai-assistant-icon.png) près du coin supérieur droit de l’écran.
 1. Dans le panneau de l’assistant d’IA, saisissez l’invite dans la zone de texte située en bas du panneau.
 
    L’assistant AI peut prendre quelques instants pour localiser les informations, selon la taille ou la complexité de l’invite. Nous recommandons les invites simples.

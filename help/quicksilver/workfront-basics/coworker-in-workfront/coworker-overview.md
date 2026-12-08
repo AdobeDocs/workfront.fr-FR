@@ -10,16 +10,16 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '287'
 ht-degree: 0%
 ---
 # Présentation de CX Enterprise Coworker dans Workfront
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est disponible pour ces organisations. Pour plus d’informations, consultez [Aperçu de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>AI Assistant ne sera plus disponible après le 15 avril 2027.
 
 Le CX Enterprise Coworker Chat est une interface de conversation qui permet d’effectuer le travail. Il est désormais intégré à Workfront. Vous décrivez un objectif en langage clair, puis un collègue planifie le travail, l’exécute dans Workfront ou sur l’ensemble de vos systèmes Adobe et connectés, valide les résultats et vous renvoie le travail terminé pour approbation&#x200B;
 
@@ -29,7 +29,7 @@ Coworker respecte les contrôles d’accès au niveau de Workfront existants de 
 
 Coworker fait partie de l’écosystème Adobe et ne se limite pas à Workfront.
 
-Pour plus d’informations sur Coworker et ses fonctionnalités, consultez [Présentation du chat Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/overview).
+Pour plus d’informations sur Coworker et ses fonctionnalités, consultez [Présentation du chat Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
 
 Pour plus d&#39;informations sur l&#39;utilisation de Coworker dans Workfront, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
 

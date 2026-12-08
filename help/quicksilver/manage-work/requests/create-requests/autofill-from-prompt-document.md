@@ -26,16 +26,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 8%
 ---
 # Utiliser le remplissage de formulaire optimisé par l’IA pour remplir une requête à l’aide de prompts ou de documents
 
 >[!NOTE]
 >
->Pour utiliser cette fonctionnalité, votre entreprise doit répondre aux exigences requises pour utiliser l’assistant Workfront AI. Pour plus d’informations, consultez [Conditions préalables pour l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+>Pour utiliser cette fonctionnalité, votre entreprise doit répondre aux exigences requises pour utiliser l’assistant Workfront AI. Pour plus d’informations, voir [Conditions préalables pour l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 Le remplissage de formulaire par l’IA peut vous aider à remplir automatiquement les champs de demande en fonction d’une invite que vous saisissez. Il peut également remplir les champs en fonction des informations suivantes que vous ajoutez à l’invite :
 
@@ -82,15 +82,15 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 ## Conditions préalables
 
-Pour utiliser le remplissage de formulaire optimisé par l’IA afin de remplir une requête à l’aide d’une invite ou d’un document, **toutes** les conditions suivantes doivent s’appliquer :
+Pour utiliser le remplissage de formulaire optimisé par l’IA pour remplir une demande à l’aide d’une invite ou d’un document, **toutes** les conditions suivantes doivent s’appliquer :
 
-* Votre organisation doit disposer d’un package de workflow ou Workfront Select, Prime ou Ultimate
+* Votre organisation doit disposer d’un package Select, Prime ou Ultimate Workfront ou Workflow
 * Adobe doit disposer d’un contrat Adobe Gen AI signé.
 
-  Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) dans l’article Présentation de l’assistant AI.
+  Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * L’assistant AI doit être activé dans les paramètres système de votre entreprise. Cette opération est gérée par votre administrateur Workfront.
 
-  Pour plus d’informations sur l’activation de l’assistant AI dans les paramètres système, voir [Activer ou désactiver l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+  Pour plus d&#39;informations sur l&#39;activation de l&#39;assistant AI dans les paramètres système, consultez [Activer ou désactiver l&#39;assistant AI](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
 
 ## Remarques concernant l’utilisation du remplissage de formulaire optimisé par l’IA
 
@@ -111,7 +111,7 @@ Tenez compte des points suivants lors de l’utilisation du remplissage de formu
 >
 >Le remplissage de formulaire optimisé par l’IA est activé au niveau de l’organisation et ne peut pas être activé ou désactivé pour des utilisateurs ou des niveaux d’accès spécifiques.
 
-Pour plus d’informations, voir [&#x200B; Configuration des préférences système &#x200B;](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+Pour plus d&#39;informations, voir [Configurer les préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 <!--
 
@@ -139,13 +139,13 @@ Pour utiliser des suggestions basées sur une invite de texte collée :
 
 1. Commencez à créer une demande.
 
-   Pour obtenir des instructions, voir [Création et envoi de requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
+   Pour obtenir des instructions, voir [Créer et envoyer des requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Pour appliquer l’invite de texte à l’ensemble du formulaire, cliquez sur l’icône AI ![icône AI](assets/request-prompt-icon.png) sous le nom du formulaire.
+1. Pour appliquer l’invite de texte à l’ensemble du formulaire, cliquez sur l’icône d’IA ![Icône d’IA](assets/request-prompt-icon.png) sous le nom du formulaire.
 
    Ou
 
-   Pour appliquer l’invite de texte à une seule section, cliquez sur l’icône AI ![icône AI](assets/request-prompt-icon.png) à côté du nom de la section.
+   Pour appliquer l’invite de texte à une seule section, cliquez sur l’icône d’IA ![icône d’IA](assets/request-prompt-icon.png) à côté du nom de la section.
 
 1. Collez le texte dans la zone d’invite.
 1. Cliquez sur **Remplir le formulaire**.
@@ -153,11 +153,11 @@ Pour utiliser des suggestions basées sur une invite de texte collée :
    Workfront génère des suggestions pour le formulaire.
 1. Pour chaque suggestion de champ, sélectionnez **Accepter** ou **Rejeter** pour ce champ.
 
-   ![Accepter ou refuser la suggestion](assets/accept-reject-suggestion.png)
+   ![Accepter ou rejeter la suggestion](assets/accept-reject-suggestion.png)
 
    Ou
 
-   Sélectionnez **Accepter tout** ou **Rejeter tout** en haut de la page pour accepter ou rejeter toutes les suggestions.
+   Select **Accepter tout** ou **Rejeter tout** en haut de la page pour accepter ou rejeter toutes les suggestions.
 
    >[!NOTE]
    >
@@ -284,8 +284,8 @@ Les types de champs Workfront affectent la possibilité de remplir automatiqueme
 
 <table>
 <tr>
-<td><b>Le remplissage de formulaire </b><br> pris en charge par l’IA peut remplir</td>
-<td><b>Non pris en charge</b> <br>le remplissage de formulaire optimisé par l’IA ne se remplit pas</td>
+<td><b>Le remplissage de formulaire </b><br> pris en charge et optimisé par l’IA peut remplir</td>
+<td><b>Non pris en charge</b> <br>Le remplissage de formulaire optimisé par l’IA ne se remplit pas</td>
 </tr>
 <tr>
 <td>
@@ -295,7 +295,7 @@ Les types de champs Workfront affectent la possibilité de remplir automatiqueme
 <li>Champ de date</li>
 <li>Case à cocher</li>
 <li>Cases d’option</li>
-<li>Listes déroulantes à sélection unique et multiple</li>
+<li>Listes déroulantes Select uniques et multiples</li>
 <li>Recherche externe</li>
 <li>Recherche interne</li>
 <li>Référence</li>
@@ -323,29 +323,29 @@ Vous pouvez charger un document à appliquer à l’ensemble du formulaire ou à
 
 1. Commencez à créer une demande.
 
-   Pour obtenir des instructions, voir [Création et envoi de requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
+   Pour obtenir des instructions, voir [Créer et envoyer des requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Pour appliquer le document à l’ensemble du formulaire, cliquez sur l’icône AI ![icône AI](assets/request-prompt-icon.png) sous le nom du formulaire.
-
-   Ou
-
-   Pour appliquer le document à une seule section, cliquez sur l’icône AI ![icône AI](assets/request-prompt-icon.png) en regard du nom de la section.
-
-1. Cliquez sur **Télécharger des fichiers**, puis sélectionnez le fichier dans le gestionnaire de fichiers.
+1. Pour appliquer le document à l’ensemble du formulaire, cliquez sur l’icône d’IA ![Icône d’IA](assets/request-prompt-icon.png) sous le nom du formulaire.
 
    Ou
 
-   Faites glisser le document de votre gestionnaire de fichiers vers la zone **Télécharger des fichiers pour remplir automatiquement les formulaires de demande**.
+   Pour appliquer le document à une seule section, cliquez sur l’icône d’IA ![icône d’IA](assets/request-prompt-icon.png) à côté du nom de la section.
+
+1. Cliquez sur **Charger des fichiers**, puis sélectionnez le fichier dans le gestionnaire de fichiers.
+
+   Ou
+
+   Faites glisser le document de votre gestionnaire de fichiers vers la zone **Charger des fichiers pour remplir automatiquement les formulaires de demande**.
 1. Cliquez sur **Remplir le formulaire** ou **Remplir la section**.
 
    Workfront génère des suggestions pour le formulaire.
 1. Pour chaque suggestion de champ, sélectionnez **Accepter** ou **Rejeter** pour ce champ.
 
-   ![Accepter ou refuser la suggestion](assets/accept-reject-suggestion.png)
+   ![Accepter ou rejeter la suggestion](assets/accept-reject-suggestion.png)
 
    Ou
 
-   Sélectionnez **Accepter tout** ou **Rejeter tout** en haut de la page pour accepter ou rejeter toutes les suggestions.
+   Select **Accepter tout** ou **Rejeter tout** en haut de la page pour accepter ou rejeter toutes les suggestions.
 
    >[!NOTE]
    >
@@ -362,26 +362,26 @@ Vous pouvez ajouter un lien vers un projet, une tâche ou un événement existan
 
 1. Commencez à créer une demande.
 
-   Pour obtenir des instructions, voir [Création et envoi de requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
+   Pour obtenir des instructions, voir [Créer et envoyer des requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
 1. Pour appliquer les informations d’un objet lié à l’ensemble du formulaire, cliquez sur l’icône **AI** ![AI](assets/request-prompt-icon.png) sous le nom du formulaire.
 
    Ou
 
-   Pour appliquer les informations de l’objet lié à une seule section, cliquez sur l’icône **AI** ![AI](assets/request-prompt-icon.png) en regard du nom de la section.
+   Pour appliquer les informations de l’objet lié à une seule section, cliquez sur l’**icône d’IA** ![icône d’IA](assets/request-prompt-icon.png) à côté du nom de la section.
 
 1. Commencez à ajouter votre invite, puis collez le lien que vous avez copié à partir du projet, de la tâche ou de l’événement dans la fenêtre de l’invite.
 1. (Conditionnel) Cliquez sur **Appliquer au formulaire** ou **Appliquer à la section**.
 1. Cliquez sur **Remplir le formulaire** ou **Remplir la section**.
 
    Workfront génère des suggestions pour le formulaire.
-1. Pour chaque suggestion de champ, cliquez sur les icônes **Accepter la suggestion** ou **Rejeter la suggestion** correspondant à ce champ.
+1. Pour chaque suggestion de champ, cliquez sur les icônes **Accepter la suggestion** ou **Rejeter la suggestion** pour ce champ.
 
-   ![Accepter ou refuser la suggestion](assets/accept-reject-suggestion.png)
+   ![Accepter ou rejeter la suggestion](assets/accept-reject-suggestion.png)
 
    Ou
 
-   Sélectionnez **Accepter tout** ou **Rejeter tout** en haut de la page pour accepter ou rejeter toutes les suggestions.
+   Select **Accepter tout** ou **Rejeter tout** en haut de la page pour accepter ou rejeter toutes les suggestions.
 
    >[!NOTE]
    >
@@ -393,7 +393,7 @@ Vous pouvez ajouter un lien vers un projet, une tâche ou un événement existan
 Si vous n’obtenez pas les suggestions attendues, cela peut être dû à l’un des problèmes suivants :
 
 * Vous devez disposer d’au moins un mois de données de requête dans le système avant de pouvoir suggérer des valeurs de champ à partir de requêtes précédentes.
-* Vous n’avez peut-être pas suivi les mécanismes de sécurisation de chargement de document lors du chargement d’un document à partir duquel extraire des suggestions. Pour plus d’informations, consultez la section [Mécanismes de sécurisation de chargement de document](#document-upload-guardrails) dans cet article.
+* Vous n’avez peut-être pas suivi les mécanismes de sécurisation de chargement de document lors du chargement d’un document à partir duquel extraire des suggestions. Pour plus d’informations, voir [Mécanismes de sécurisation du chargement de documents](#document-upload-guardrails) dans cet article.
 * Le remplissage de formulaire AI peut remplir une valeur de champ de recherche externe. Cependant, si le champ de recherche externe dépend d’un champ de formule, l’IA ne peut pas récupérer précisément les options du champ et ne remplira pas cette valeur de champ.
 
 
