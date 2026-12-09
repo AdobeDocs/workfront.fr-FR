@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
-ht-degree: 82%
-
+source-wordcount: '1054'
+ht-degree: 71%
 ---
-
 # Déplacer les problèmes
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Tenez compte des points suivants lors du déplacement de problèmes qui contienn
 * **Lorsqu’un problème est associé à une file d’attente des demandes :** lorsque vous déplacez un problème vers un autre objet et qu’il est associé à une file d’attente des demandes, le problème déplacé n’est plus associé à la file d’attente d’origine de laquelle provenait le premier problème.
 * **Lorsqu’un document est joint au problème :** lorsque vous déplacez un problème vers un autre objet et qu’un document lui est joint, le document, ses versions et ses épreuves sont également déplacés vers le nouveau problème. Les approbations associées au document ne sont pas déplacées.
 * **Lorsqu’un problème est lié à un document ou à un dossier :** lorsque vous déplacez un problème dont les documents ou dossiers sont liés à un service tiers tel que Google Drive, les liens vers les documents sont déplacés avec le problème.
-* **Lorsque vous déplacez des problèmes entre des projets avec différents types de stockage** : vous ne pouvez pas copier un problème d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe. Le contraire est également vrai. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
+* **Lorsque vous déplacez des problèmes entre des projets avec différents types de stockage** : vous pouvez déplacer un problème d’un ancien projet de stockage Workfront vers un projet de stockage dans le cloud Adobe. Vous ne pouvez pas déplacer un problème d’un projet de stockage dans le cloud Adobe vers un projet de stockage Workfront hérité. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
 
-  Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
+
+* **Lorsque vous déplacez un problème d’un ancien projet de stockage Workfront vers un projet de stockage dans le cloud Adobe** :
+
+  * Les commentaires, les champs personnalisés et les affectations se déplacent avec le problème.
+  * Les documents, dossiers de fichiers, épreuves et workflows d’approbation restent dans le projet d’origine.
+  * Les approbations de travail et les liens d&#39;objet de résolution sont supprimés.
+  * Les pièces jointes du document dans les commentaires sont supprimées.
+
+  Workfront renomme automatiquement le problème si son nom ne suit pas les règles de dénomination d’Adobe Cloud Storage.
+
+  Pour plus d’informations, voir [Règles de nommage d’objet](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 ## Déplacer les problèmes dans une liste
 
@@ -153,7 +162,7 @@ Vous pouvez déplacer un ou plusieurs problèmes à partir d’une liste de prob
 
    ![Copier et déplacer vers les liens](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
-1. Continuez à déplacer les problèmes comme décrit dans la section [Déplacer un seul problème](#move-a-single-issue) en commençant par l’étape 2.
+1. Continuez à déplacer les problèmes comme décrit dans la section [Déplacer un seul problème](#move-a-single-issue) en commençant par l&#39;étape 2.
 
 ## Déplacer un seul problème {#move-a-single-issue}
 
@@ -161,7 +170,7 @@ Vous pouvez déplacer un problème lorsqu’il est affiché.
 
 ### Déplacer un seul problème
 
-1. Accédez à un événement à déplacer, cliquez sur le menu **Plus** ![Plus](assets/more-icon.png) à droite du nom de l’événement, puis cliquez sur **Déplacer vers**.
+1. Accédez à un événement à déplacer, cliquez sur le menu **Plus** ![Plus](assets/more-icon.png) à droite du nom de l&#39;événement, puis cliquez sur **Déplacer vers**.
 
    ![Déplacer au niveau de l&#39;événement](assets/nwe-move-at-issue-level-highlighted-350x579.png)
 
@@ -178,7 +187,7 @@ Vous pouvez déplacer un problème lorsqu’il est affiché.
 1. (Le cas échéant) Cliquez sur **Demander l’accès** si vous n’avez pas accès au déplacement des problèmes vers le projet.
 1. (Le cas échéant) Continuez à déplacer le problème sur le projet de destination sélectionné sans demander l’accès si vous disposez de l’accès à l’une de ses tâches.
 
-   ![Déplacer l&#39;événement et demander l&#39;accès](assets/move-issue-request-access-from-project-nwe-350x118.png)
+   ![Déplacer le problème et demander l&#39;accès](assets/move-issue-request-access-from-project-nwe-350x118.png)
 
    >[!TIP]
    >
@@ -215,8 +224,9 @@ Vous pouvez déplacer un problème lorsqu’il est affiché.
    Si vous choisissez de ne pas déplacer les documents avec le problème, ceux-ci seront supprimés et placés dans la corbeille pendant 30 jours. Un administrateur ou une administratrice peut les restaurer et ils réapparaîtront sur le problème déplacé.
 
    Si le problème est supprimé après son déplacement, les documents restaurés sont placés dans la zone Documents de la page de l’utilisateur ou de l’utilisatrice de l’administrateur ou l’administratrice qui les restaure.
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>Lorsque vous déplacez un problème d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible. Les documents restent dans le projet d’origine.</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">Autorisations</td> 
       <td>Supprime les entités avec lesquelles le problème est partagé. </td> 

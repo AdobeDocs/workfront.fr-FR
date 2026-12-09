@@ -6,10 +6,10 @@ description: Découvrez les principales différences sur les objets d’espace d
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Nouveautés du stockage dans le cloud Adobe
 
@@ -40,7 +40,7 @@ Le plus grand changement au quotidien avec l’espace de stockage dans le cloud 
 | [Mappage des autorisations d&#39;objet](#object-permissions-mapping) | Les autorisations Gérer et Contribuer sont toutes deux mappées à Modifier et partager dans Frame.io. Affichez les mappages en commentaire uniquement. | Vous gérez les autorisations dans Workfront. Les utilisateurs des fonctions Gérer et Contribuer bénéficient de la fonctionnalité de partage externe de Frame.io. |
 | [Visionneuse de révision et d’approbation](#review-and-approval-viewer) | La visionneuse Frame.io remplace la visionneuse de relecture Workfront. | Il est inclus pour tous les utilisateurs de Workfront, y compris les utilisateurs externes affectés à une révision ou à une approbation. Il prend en charge les balises, les commentaires horodatés, l’historique des versions, les appareils mobiles, les formats de plus de 40 et les fichiers d’une capacité maximale de 500 Go. |
 | [Règles de nommage d&#39;objet](#object-naming-rules) | Des règles de nommage strictes s’appliquent : noms uniques dans un portfolio ou un projet, aucun caractère spécial, aucun point ou espace de fin et une limite de 255 caractères. | Workfront renomme automatiquement les caractères non valides dans les noms de portfolio et de projet. Il affiche une erreur pour les programmes, les tâches, les événements et les demandes. Contrôlez les modèles qui génèrent de nouveaux noms et une nouvelle structure de projet. |
-| [Portabilité des objets](#object-portability) | Dans la plupart des scénarios, vous ne pouvez déplacer, copier et convertir des objets qu’entre des modèles de stockage similaires. | Vous pouvez convertir un objet hérité en espace de stockage Adobe dans trois cas spécifiques. Les documents et les dossiers de documents ne sont pas déplacés du stockage hérité pendant la conversion. |
+| [Portabilité des objets](#object-portability) | Vous pouvez déplacer ou copier des objets entre des projets qui utilisent le même modèle de stockage. Vous pouvez également déplacer ou copier certains objets de l’ancien stockage Workfront vers l’espace de stockage dans le cloud Adobe. | Lorsque vous déplacez ou copiez un objet de l’ancien stockage Workfront vers l’espace de stockage Adobe dans le cloud, les documents, les dossiers de fichiers, les épreuves et les workflows d’approbation restent dans le projet ou le modèle d’origine. Vous pouvez convertir un objet hérité en espace de stockage Adobe dans trois cas spécifiques. |
 | [Fonctionnalités non disponibles](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, la visionneuse de documents Workfront, les documents favoris et les documents de demande ne font pas partie de l’expérience. | Les objets hérités conservent ces fonctionnalités. Workfront Proof ne recevra pas de nouvel investissement et sera mis hors service dans une version ultérieure. |
 | [Quota de stockage](#storage-quota) | Le stockage est mis en pool pour les projets Workfront hérités et les projets de stockage dans le cloud Adobe, à 60 Go par utilisateur sous licence sans limite stricte. | Les administrateurs système peuvent afficher l&#39;utilisation du stockage sur la page Informations sur le client de la configuration. |
 | [Plafond annuel de la révision vidéo](#annual-video-review-cap) | Au niveau de l’entreprise, les demandes de BAT vidéo sont limitées à 10 % des licences d’utilisation payantes de Workfront (Standard et Light). | Une fois la limite atteinte, vous ne pouvez plus créer de nouvelles critiques vidéo avant la prochaine période annuelle. Vous recevez des notifications in-app à 80 % et 100 %. La limite ne s&#39;applique pas aux clients Frame.io Enterprise. |
@@ -113,13 +113,45 @@ Les règles suivantes s’appliquent aux projets de stockage dans le cloud Adobe
 
 Si vous saisissez des caractères non valides dans le nom d’un portfolio ou d’un projet, Workfront renomme automatiquement le nom. Si vous saisissez des caractères non valides dans le nom d’un programme, d’une tâche, d’un événement ou d’une demande, Workfront affiche une erreur.
 
+Lorsque vous déplacez ou copiez une tâche, un problème ou une tâche de modèle de l’ancien stockage Workfront vers l’espace de stockage Adobe, Workfront renomme automatiquement l’objet et ses sous-tâches si leur nom ne suit pas ces règles. Par exemple, Workfront remplace chaque caractère interdit par un trait d’union (-).
+
 >[!TIP]
 >
 >Si vous créez des projets de stockage dans le cloud Adobe à partir de modèles, passez en revue vos modèles existants afin que les noms de projet et la structure qu’ils génèrent respectent les règles ci-dessus.
 
 ## Portabilité des objets
 
-Dans la plupart des scénarios, vous ne pouvez déplacer, copier et convertir des objets Workfront qu’entre des modèles de stockage similaires. Par exemple, vous pouvez déplacer une tâche d’un projet d’espace de stockage dans le cloud Adobe vers un autre projet d’espace de stockage dans le cloud Adobe. Dans trois cas spécifiques, vous pouvez convertir un objet de stockage Workfront hérité en espace de stockage dans le cloud Adobe.
+Le tableau ci-dessous indique où déplacer ou copier des objets Workfront en fonction de leur modèle de stockage :
+
+| De | À | Tâches, sous-tâches, événements et tâches de modèle | Projets et programmes |
+|---|---|---|---|
+| Stockage Workfront hérité | Stockage Workfront hérité | Oui | Oui |
+| Espace de stockage Adobe | Espace de stockage Adobe | Oui | Oui |
+| Stockage Workfront hérité | Espace de stockage Adobe | Oui | Non |
+| Espace de stockage Adobe | Stockage Workfront hérité | Non | Non |
+
+### Déplacement et copie des objets de stockage Workfront hérités vers l’espace de stockage Adobe
+
+Lorsque vous déplacez une tâche, un problème ou une tâche de modèle de l’ancien stockage Workfront vers l’espace de stockage dans le cloud Adobe :
+
+* Les sous-tâches et autres objets enfants, tels que les commentaires, les champs personnalisés et les affectations, se déplacent avec l’objet.
+* Les documents, dossiers de fichiers, épreuves et workflows d’approbation restent dans le projet ou modèle d’origine.
+* Les approbations de travail, les liens de résolution d’objet et les pièces jointes de document dans les commentaires sont supprimés.
+
+Lorsque vous copiez une tâche, un problème ou une tâche de modèle depuis l’ancien stockage Workfront vers l’espace de stockage dans le cloud Adobe :
+
+* Les sous-tâches sont incluses dans la copie.
+* Les documents, dossiers de fichiers, épreuves, approbations de travail et pièces jointes de documents dans les commentaires ne sont pas copiés.
+
+### Conversion d’objets de stockage Workfront hérités en espace de stockage Adobe
+
+Dans trois cas spécifiques, vous pouvez convertir un objet de stockage Workfront hérité en espace de stockage Adobe :
+
+* Convertissez une tâche de stockage Workfront héritée en projet de stockage dans le cloud Adobe.
+* Convertissez un ancien portfolio de stockage Workfront en portfolio de stockage dans le cloud Adobe.
+* Créez un projet de stockage dans le cloud Adobe à partir d’un modèle de stockage Workfront hérité.
+
+Pour plus d’informations, voir [Conversion d’objets hérités en espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Pour plus d’informations, voir [Conversion d’objets hérités en espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Fonctionnalités non disponibles sur les objets d’espace de stockage dans le cloud Adobe
 

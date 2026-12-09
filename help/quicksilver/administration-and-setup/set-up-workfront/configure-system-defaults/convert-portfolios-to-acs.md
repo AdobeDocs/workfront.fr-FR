@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 11%
 ---
 # Conversion de portefeuilles hérités en espace de stockage Adobe
 
 En tant qu’administrateur Workfront, vous pouvez convertir des portfolios de stockage Workfront existants en stockage dans le cloud Adobe à partir de la zone Préférences de stockage dans les Préférences système. Une fois un portfolio converti, il se comporte comme n’importe quel autre portfolio de stockage dans le cloud Adobe.
 
-Pour plus d’informations sur le comportement des portfolios convertis et sur la manière dont leurs objets enfants sont affectés, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) dans [Déplacer vers Workfront sur l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Pour plus d’informations sur le comportement des portfolios convertis et sur la manière dont leurs objets enfants sont affectés, consultez [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi est-ce différent sur l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Conditions d’accès
 
@@ -72,11 +72,11 @@ Pour convertir un ou plusieurs portfolios de stockage Workfront hérités en sto
 
 {{step-1-to-setup}}
 
-1. Sélectionnez **Système** dans le volet de navigation de gauche, puis sélectionnez **Préférences**.
+1. Select **Système** dans le volet de navigation de gauche, puis sélectionnez **Préférences**.
 
 1. Faites défiler l’écran jusqu’à la section **Préférences de stockage**.
 
-1. Dans le champ **Sélectionner les portfolios à convertir en espace de stockage Adobe**, sélectionnez un ou plusieurs portfolios de stockage Workfront hérités.
+1. Dans le champ **Portfolios Select à convertir en espace de stockage Adobe**, sélectionnez un ou plusieurs portfolios de stockage Workfront hérités.
 
 1. Cliquer sur **Enregistrer**.
 

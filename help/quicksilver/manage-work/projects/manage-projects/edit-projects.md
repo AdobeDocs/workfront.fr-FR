@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
+source-wordcount: '8298'
 ht-degree: 86%
 ---
 # Modifier les projets
@@ -180,7 +180,7 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
    Pour modifier les informations de la section **Détails**, procédez comme suit :
 
    1. (Facultatif) Cliquez sur l’icône **Tout réduire** ![Tout réduire](assets/collapse-icon.png) dans le coin supérieur droit pour réduire toutes les zones.
-   1. (Facultatif et conditionnel) Lorsqu’une zone est réduite, cliquez sur la **flèche pointant vers la droite** ![flèche pointant vers la droite](assets/right-pointing-arrow.png) en regard de chaque zone pour développer la zone à modifier. Vous pouvez également cliquer sur la **flèche pointant vers la droite** dans le coin supérieur droit pour développer toutes les zones.
+   1. (Facultatif et conditionnel) Lorsqu’une zone est réduite, cliquez sur la **flèche pointant vers la droite** ![flèche pointant vers la droite](assets/right-pointing-arrow.png) à côté de chaque zone pour développer la zone à modifier. Ou cliquez sur la **flèche pointant vers la droite** dans le coin supérieur droit pour développer toutes les zones.
 
       Pour plus d’informations sur la modification des informations dans l’onglet Détails du projet, voir les articles suivants :
 
@@ -196,7 +196,7 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
 
       Le fichier PDF est téléchargé sur votre ordinateur.
 
-      ![Zone de sélection Exporter les détails du problème avec le bouton d’exportation](assets/export-issue-details-selection-box-with-export-button-350x418.png)
+      ![Zone de sélection Exporter les détails du problème avec le bouton d&#39;exportation](assets/export-issue-details-selection-box-with-export-button-350x418.png)
 
       Pour plus d’informations, voir [Exporter les formulaires personnalisés et les détails des objets](../../../workfront-basics/work-with-custom-forms/export-custom-forms-details.md).
 
@@ -205,7 +205,7 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
 
    Ou
 
-   Dans une liste de projets, sélectionnez un ou plusieurs projets, puis cliquez sur l’icône **Modifier** ![Icône Modifier](assets/edit-icon.png) en haut de la liste.
+   Dans une liste de projets, sélectionnez un ou plusieurs projets, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png) en haut de la liste.
 
    Pour plus d’informations sur la modification de projets en bloc, voir la section [Modifier des projets en bloc](#edit-projects-in-bulk) dans cet article.
 
@@ -254,7 +254,7 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Vue d’ensemble** dans le panneau de gauche.
 
-   ![Zone Aperçu dans la zone d’édition du projet](assets/nwe-overview-in-edit-project-box-350x172.png)
+   ![Zone d&#39;aperçu dans la zone d&#39;édition du projet](assets/nwe-overview-in-edit-project-box-350x172.png)
 
 1. Mettez à jour les informations suivantes sur le projet :
 
@@ -312,10 +312,10 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
       <p><b>NOTES</b></p>
       <ul>
       <li>Vous devez disposer des autorisations de niveau Gérer pour le portfolio afin de pouvoir l’ajouter ou le supprimer du projet.</li>
-      <li>Lorsque votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe hérité, vous ne pouvez pas copier de tâches entre des projets qui utilisent différents types de stockage. </li>
+      <li>Lorsque votre entreprise utilise à la fois le stockage Workfront hérité et le stockage dans le cloud Adobe, vous pouvez déplacer ou copier des tâches entre des projets qui utilisent le même modèle de stockage. Vous pouvez également déplacer ou copier des tâches d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe. Vous ne pouvez pas déplacer ni copier des tâches d’un projet d’espace de stockage Adobe dans le cloud vers un projet d’espace de stockage Workfront hérité. Pour plus d’informations, voir <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">Portabilité des objets</a> dans <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">En quoi consiste l’espace de stockage dans le cloud d’Adobe</a> ?</li>
       <li>Vous ne pouvez pas déplacer un projet de stockage hérité vers un portfolio ou un programme de stockage dans le cloud Adobe, ou un projet de stockage dans le cloud Adobe vers un portfolio ou un programme hérité.</li>
       </ul> <p>Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.</p>
-      Pour plus d’informations, voir <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Présentation de la gestion des documents pour les projets et les objets associés</a>. 
+      Pour plus d'informations, consultez <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Présentation de la gestion des documents pour les projets et les objets associés</a>. 
       </td> 
       </tr> 
       <tr> 
@@ -326,7 +326,7 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
       <li>Vous devez disposer des autorisations de niveau Gérer pour le programme afin de pouvoir l’ajouter ou le supprimer du projet.</li>
       <li>Si votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe pour les documents, vous ne pouvez pas associer un projet de stockage Workfront hérité à un programme de stockage cloud Adobe. Le contraire est également vrai. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents. Les programmes héritent du type de stockage du portefeuille auquel ils appartiennent. </li></ul>
 
-   Pour plus d’informations, voir <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Présentation de la gestion des documents pour les projets et les objets associés</a>.
+   Pour plus d&#39;informations, consultez <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Présentation de la gestion des documents pour les projets et les objets associés</a>.
 
    </td> 
       </tr> 
@@ -410,13 +410,13 @@ Pour modifier des informations sur des formulaires personnalisés lors de la mod
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Formulaires personnalisés** dans le panneau de gauche.
 
-   ![Formulaires personnalisés dans la zone Modifier le projet](assets/nwe-custom-forms-in-edit-project-box-350x170.png)
+   ![Formulaires personnalisés dans la zone de modification du projet](assets/nwe-custom-forms-in-edit-project-box-350x170.png)
 
 1. Cliquez sur la boîte de dialogue **Ajouter un formulaire personnalisé** et sélectionnez un formulaire dans la liste pour le joindre au projet. Par défaut, les 40 premiers formulaires s’affichent par ordre alphabétique. Si le formulaire ne figure pas dans la liste, commencez à saisir son nom, puis sélectionnez-le lorsqu’il apparaît dans la liste.
 
    >[!NOTE]
    >
-   >Vous devez créer les formulaires personnalisés avant de pouvoir les sélectionner dans ce champ. Seuls les formulaires personnalisés actifs sont affichés dans la liste. Pour plus d’informations sur la création de formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md). Vous pouvez ajouter jusqu’à dix formulaires personnalisés à un projet.
+   >Vous devez créer les formulaires personnalisés avant de pouvoir les sélectionner dans ce champ. Seuls les formulaires personnalisés actifs sont affichés dans la liste. Pour plus d&#39;informations sur la création de formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md). Vous pouvez ajouter jusqu’à dix formulaires personnalisés à un projet.
 
 
 1. (Le cas échéant) Si vous avez joint un formulaire personnalisé au projet, modifiez les champs du formulaire. Vous devez spécifier tous les champs requis avant de pouvoir enregistrer le projet.
@@ -444,7 +444,7 @@ Pour modifier les champs de la zone Finances, procédez comme suit :
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Finances** dans le panneau de gauche.
 
-   ![Zone Finance dans la zone d’édition du projet](assets/edit-project-finance-section.png)
+   ![Zone Finance dans la zone d&#39;édition du projet](assets/edit-project-finance-section.png)
 
 1. Mettez à jour les informations financières suivantes pour le projet :
 
@@ -454,7 +454,7 @@ Pour modifier les champs de la zone Finances, procédez comme suit :
     <tbody> 
      <tr>
       <td><strong>Utiliser les taux de change en vigueur à la date du système</strong></td>
-      <td><p>Sélectionnez cette option pour toujours utiliser les taux de change effectifs à la date au niveau du système et empêcher les remplacements de taux de change sur le projet.</p><p>Pour plus d'informations sur les taux de change, voir <a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">Configurer des taux de change</a>. </p></td> 
+      <td><p>Select cette option pour toujours utiliser les taux de change effectifs à la date au niveau du système et empêcher les remplacements de taux de change sur le projet.</p><p>Pour plus d'informations sur les taux de change, voir <a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">Configurer des taux de change</a>. </p></td> 
      </tr>
      <tr><td><strong>Date du taux de change</strong></td>
      <td><p>Lorsque vous sélectionnez l'option permettant d'utiliser les taux de change effectifs par date dans le système, vous devez également sélectionner une date. Cette date est utilisée pour définir les taux de change pour les coûts et revenus prévus.</p><p>Par exemple, si la date du taux de change est le 12 février, Workfront utilise le taux de change au niveau du système du 12 février pour les conversions de devises de coût et de produit prévues, même si le travail prévu a lieu à d'autres dates.</p><p>Pour les coûts et les revenus réels, le taux de change de la date à laquelle les heures sont consignées est utilisé.</p></td>
@@ -485,7 +485,7 @@ Pour modifier les champs de la zone Finances, procédez comme suit :
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Bénéfice prévu</strong> </td> 
-      <td> <p>Estimez le bénéfice prévu du projet. Il est utilisé dans le business case du projet et dans l’optimisateur de portfolio. Pour plus d’informations sur le bénéfice prévu d’un projet, voir <a href="../../../manage-work/projects/project-finances/project-planned-benefit.md" class="MCXref xref">Vue d’ensemble du bénéfice prévu du projet</a>. Le bénéfice prévu d’un projet est pris en compte lors du calcul de la valeur nette d’un projet. </p> <p>Pour plus d’informations, voir <a href="../../../manage-work/portfolios/portfolio-optimizer/manage-projects-in-portfolio-optimizer.md" class="MCXref xref">Gérer les projets dans Portfolio Optimizer : index d’article</a> .<br></p> </td> 
+      <td> <p>Estimez le bénéfice prévu du projet. Il est utilisé dans le business case du projet et dans l’optimisateur de portfolio. Pour plus d’informations sur le bénéfice prévu d’un projet, voir <a href="../../../manage-work/projects/project-finances/project-planned-benefit.md" class="MCXref xref">Vue d’ensemble du bénéfice prévu du projet</a>. Le bénéfice prévu d’un projet est pris en compte lors du calcul de la valeur nette d’un projet. </p> <p>Pour plus d’informations, voir <a href="../../../manage-work/portfolios/portfolio-optimizer/manage-projects-in-portfolio-optimizer.md" class="MCXref xref">Gestion de projets dans Portfolio Optimizer : index d’article</a> .<br></p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Bénéfice réel</strong> </td> 
@@ -513,7 +513,7 @@ Pour modifier les champs de la zone Finances, procédez comme suit :
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Paramètres du projet** dans le panneau de gauche.
 
-   ![Zone des paramètres du projet dans la zone d’édition du projet](assets/nwe-project-settings-in-edit-project-box-350x380.png)
+   ![Zone des paramètres du projet dans la zone d&#39;édition du projet](assets/nwe-project-settings-in-edit-project-box-350x380.png)
 
 1. Mettez à jour les informations suivantes :
 
@@ -637,7 +637,7 @@ Pour plus d’informations sur la façon dont ces paramètres affectent la créa
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Paramètres de la tâche** dans le panneau de gauche.
 
-   ![Paramètres de tâche dans la zone Modifier le projet](assets/nwe-task-settings-in-edit-project-box-350x211.png)
+   ![Paramètres de la tâche dans la zone de modification du projet](assets/nwe-task-settings-in-edit-project-box-350x211.png)
 
 1. Dans la zone **Processus d’approbation de tâche par défaut**, sélectionnez le processus d’approbation de tâche que vous souhaitez associer à toutes les nouvelles tâches lorsque vous les ajoutez au projet.
 
@@ -648,7 +648,7 @@ Pour plus d’informations sur la façon dont ces paramètres affectent la créa
    * Lorsque vous sélectionnez plusieurs projets dans le même groupe, les deux processus d’approbation des tâches à l’échelle du système et du groupe s’affichent dans ce champ.
    * Lorsque vous sélectionnez plusieurs projets dans différents groupes, seuls les processus d’approbation des tâches à l’échelle du système s’affichent dans ce champ.
 
-1. Dans la zone **Formulaires personnalisés de tâche par défaut**, sélectionnez le ou les formulaires personnalisés que vous souhaitez associer à toutes les nouvelles tâches lorsque vous les ajoutez au projet. Vous devez créer les formulaires personnalisés avant de pouvoir les sélectionner dans ce champ. Seuls les formulaires personnalisés actifs sont affichés dans la liste. Pour plus d’informations sur la création de formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md). Vous pouvez associer jusqu’à dix formulaires personnalisés à une tâche.
+1. Dans la zone **Formulaires personnalisés de tâche par défaut**, sélectionnez le ou les formulaires personnalisés que vous souhaitez associer à toutes les nouvelles tâches lorsque vous les ajoutez au projet. Vous devez créer les formulaires personnalisés avant de pouvoir les sélectionner dans ce champ. Seuls les formulaires personnalisés actifs sont affichés dans la liste. Pour plus d&#39;informations sur la création de formulaires personnalisés, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md). Vous pouvez associer jusqu’à dix formulaires personnalisés à une tâche.
 1. (Facultatif) Sélectionnez **Utiliser l’option Effort de travail pour calculer automatiquement le nombre d’heures prévues de la tâche** si vous souhaitez activer la gestion de l’effort de tâche à l’aide de l’effort de travail au lieu du nombre d’heures prévues.
 
    ![Effort de travail dans la zone de modification du projet](assets/nwe-work-effort-on-projects-350x182.png)
@@ -676,7 +676,7 @@ Pour plus d’informations sur la façon dont ces paramètres affectent la créa
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Paramètres de l’événement** dans le panneau de gauche.
 
-   ![Paramètres des événements dans la zone Modifier le projet](assets/nwe-issue-settings-in-edit-project-box-350x306.png)
+   ![Paramètres des événements dans la zone de modification du projet](assets/nwe-issue-settings-in-edit-project-box-350x306.png)
 
 1. (Facultatif) Désélectionnez l’option **Autoriser les utilisateurs et utilisatrices à ajouter des problèmes en ligne**. Elle est sélectionnée par défaut.
 
@@ -717,7 +717,7 @@ Vous pouvez définir les autorisations que les utilisateurs reçoivent pour le p
 1. Commencez à modifier votre projet comme décrit ci-dessus.
 1. Cliquez sur **Accéder** dans le panneau de gauche.
 
-   ![Zone d’accès dans la zone de modification du projet](assets/nwe-access-in-edit-project-box-350x262.png)
+   ![Zone d&#39;accès dans la zone de modification du projet](assets/nwe-access-in-edit-project-box-350x262.png)
 
 1. Spécifiez les informations d’**accès** suivantes pour le projet :
 
@@ -751,7 +751,7 @@ Vous pouvez définir les autorisations que les utilisateurs reçoivent pour le p
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Lorsque quelqu’un reçoit l’accès à ce projet : indiquez l’accès par défaut pour...</strong></td> 
-      <td><p>Sélectionnez les options d’accès dont vous souhaitez que les utilisateurs et utilisatrices disposent, si le projet est partagé avec eux. Sélectionnez les options spécifiques à leur accès s’ils sont désignés comme <strong>Observateurs/Observatrices</strong>, <strong>Contributeurs/Contributrices</strong> ou <strong>Gestionnaires</strong> lorsque vous partagez le projet avec eux. </p><p>L’accès <strong>Supprimer</strong> au niveau d’autorisation <strong>Gérer</strong> détermine si les utilisateurs peuvent supprimer le projet lui-même. Les utilisateurs ayant un accès <strong>Gérer</strong> au projet peuvent supprimer des tâches et des événements dans le projet, que cette option soit sélectionnée ou non, s’ils disposent des autorisations <strong>Gérer</strong> pour les tâches et les événements. </p></td> 
+      <td><p>Sélectionnez les options d’accès dont vous souhaitez que les utilisateurs et utilisatrices disposent, si le projet est partagé avec eux. Sélectionnez les options spécifiques à leur accès s’ils sont désignés comme <strong>Observateurs/Observatrices</strong>, <strong>Contributeurs/Contributrices</strong> ou <strong>Gestionnaires</strong> lorsque vous partagez le projet avec eux. </p><p>L'accès <strong>Supprimer</strong> dans le niveau d'autorisation <strong>Gérer</strong> détermine si les utilisateurs peuvent supprimer le projet lui-même. Les utilisateurs ayant un accès de <strong>Gérer</strong> au projet peuvent supprimer des tâches et des événements dans le projet, que cette option soit sélectionnée ou non, s'ils disposent des autorisations de <strong>Gérer</strong> sur les tâches et les événements. </p></td> 
      </tr> 
     </tbody> 
    </table>
@@ -776,7 +776,7 @@ Vous pouvez modifier un nombre limité d’informations dans l’en-tête du pro
 
 L’administration système ou du groupe peut personnaliser les champs affichés dans l’en-tête du projet.
 
-![En-tête du projet](assets/project-header-350x18.png)
+![En-tête de projet](assets/project-header-350x18.png)
 
 Les champs suivants sont inclus par défaut dans l’en-tête du projet.
 
@@ -810,13 +810,13 @@ Tenez compte des points suivants lorsque vous modifiez des projets en bloc :
 
 * Lorsque vous sélectionnez des projets qui ont des valeurs différentes pour le même champ, le champ affiche un indicateur « Plusieurs valeurs » dans la boîte « Modifier les projets ». L’indicateur « Plusieurs valeurs » s’affiche en regard des champs qui sont des cases à cocher, des cases d’option et des boutons bascules.
 
-  ![Indicateur à valeurs multiples pour les dates de la zone de modification en bloc des projets](assets/multiple-values-indicator-dates-bulk-edit-projects.png)
+  ![Indicateur à valeurs multiples pour les dates dans la zone de modification en bloc des projets](assets/multiple-values-indicator-dates-bulk-edit-projects.png)
 
 * Outre l’indicateur « Plusieurs valeurs », lorsque les options choisies sont différentes sur au moins un des projets sélectionnés, les champs qui ont des options multiples s’affichent de l’une des manières suivantes :
 
   * Les champs de type case à cocher comportent une ligne au lieu d’une case à cocher pour l’option qui est cochée pour certains projets, mais pas pour tous les projets sélectionnés.
 
-    ![Plusieurs cases à cocher d’indicateur de valeur dans la zone de modification en bloc des projets](assets/multiple-values-indicator-check-boxes-bulk-edit-projects.png)
+    ![Cases à cocher d&#39;indicateurs à plusieurs valeurs dans la zone de modification en bloc des projets](assets/multiple-values-indicator-check-boxes-bulk-edit-projects.png)
 
   * Les champs de type bouton (bascule) sont grisés. Le bouton (bascule) est positionné au centre pour l’option qui est activée dans certains projets, mais pas dans tous les projets sélectionnés.
 
@@ -824,7 +824,7 @@ Tenez compte des points suivants lorsque vous modifiez des projets en bloc :
 
   * Les champs de type case d’option dont certaines options sont sélectionnées, mais pas toutes, affichent toutes les cases d’option comme étant vides.
 
-    ![Zone Modifier le projet en bloc avec des boutons radio d’indicateur à valeurs multiples](assets/multiple-values-indicator-radio-buttons-bulk-edit-projects.png)
+    ![Zone de modification du projet en bloc des boutons radio d&#39;indicateur à valeurs multiples](assets/multiple-values-indicator-radio-buttons-bulk-edit-projects.png)
 
 * Lorsque vous mettez à jour une option dans un champ à options multiples (tel qu’un champ qui s’affiche sous la forme d’un ensemble de boutons bascules ou de cases à cocher), toutes les autres options doivent correspondre entre les projets sélectionnés.
 
@@ -846,7 +846,7 @@ Pour modifier des projets en bloc, procédez comme suit :
 1. Cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png) en haut de la liste.
 La boîte de dialogue **Modifier les projets** s’affiche.
 
-   ![Modification de projets dans la fenêtre modale en bloc](assets/edit-projects-in-bulk-modal-unshimmed.png)
+   ![Modifier les projets dans la boîte de dialogue modale en bloc](assets/edit-projects-in-bulk-modal-unshimmed.png)
 
 Selon la façon dont l’administrateur ou l’administratrice Workfront ou de groupe a modifié votre modèle de mise en page, les zones du panneau de gauche de la section Modifier le projet ou les champs répertoriés dans ces zones peuvent être réorganisés ou ne pas s’afficher. Pour plus d’informations, voir [Personnaliser la vue Détails à l’aide d’un modèle de mise en page](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-details-view-layout-template.md).
 
@@ -860,7 +860,7 @@ Selon la façon dont l’administrateur ou l’administratrice Workfront ou de 
 
    Les formulaires personnalisés qui sont associés à tous les projets sélectionnés s’affichent dans la sous-section **Formulaires personnalisés communs** de la zone **Formulaires personnalisés**.
 
-   ![Les formulaires personnalisés sont communs aux projets de modification en bloc](assets/custom-forms-in-common-unshimmed.png)
+   ![Formulaires personnalisés communs dans les projets de modification en bloc](assets/custom-forms-in-common-unshimmed.png)
 
    >[!TIP]
    >
@@ -897,10 +897,10 @@ Pour plus d’informations sur la modification de la zone Paramètres de la tâc
 Pour plus d’informations sur la modification de la zone Paramètres du problème, voir la section [Paramètres du problème](#issue-settings) de cet article.
 1. Cliquez sur **Accès** pour modifier les paramètres d’accès de tous les projets sélectionnés.
 Pour plus d’informations sur la modification de la zone Accès, voir la section [Accès](#access) de cet article.
-1. Cliquez sur **Commentaire**, puis ajoutez un commentaire dans l&#39;espace prévu à cet effet. Workfront ajoute un commentaire dans la zone **Mises à jour** de chaque projet. Pour plus d&#39;informations sur la mise à jour de travail, voir [Mettre à jour le travail](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).
+1. Cliquez sur **Commentaire**, puis ajoutez un commentaire dans l&#39;espace prévu à cet effet. Workfront ajoute le commentaire dans la zone **Mises à jour** de chaque projet. Pour plus d&#39;informations sur la mise à jour de travail, voir [Mettre à jour le travail](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).
 1. (Facultatif) Pour supprimer les informations que vous avez ajoutées dans la zone Modifier les projets, pointez sur un champ modifié, puis cliquez sur l’icône **x** (ignorer) en haut à droite du champ.
 
-   ![Icône Ignorer pour le champ Modifier les projets en bloc](assets/discard-icon-for-field-edit-projects-in-bulk-unshimmed.png)
+   ![Ignorer en bloc l&#39;icône pour les projets de modification de champ](assets/discard-icon-for-field-edit-projects-in-bulk-unshimmed.png)
 
 1. (Facultatif) Cliquez sur **Annuler** en bas de la page **Modifier les projets** pour supprimer toutes les modifications apportées à tous les projets.
 1. Cliquez sur **Enregistrer**.
