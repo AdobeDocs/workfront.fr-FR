@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
-ht-degree: 93%
-
+source-wordcount: '952'
+ht-degree: 90%
 ---
-
 # Créer une vue d’ensemble des tâches
 
 Vous ne pouvez créer des tâches dans un projet qu’après avoir créé le projet.
@@ -95,9 +93,9 @@ Lorsque vous définissez les informations par défaut à associer aux tâches aj
 * Vous pouvez modifier ces paramètres par défaut lorsque vous ajoutez des tâches en utilisant la case Modifier la tâche, mais pas lorsque vous ajoutez des tâches dans la modification en ligne.
 * Vous pouvez définir le processus d’approbation et les formulaires personnalisés pour les tâches à l’aide d’un modèle.
 
-   * Lorsqu’un projet est créé à partir de ce modèle, le processus d’approbation et les formulaires personnalisés sont automatiquement appliqués au projet.
-   * Lorsqu’un modèle est joint à un projet existant, le projet conserve le processus d’approbation des tâches original et les paramètres des formulaires personnalisés s’ils sont définis. S’ils ne sont pas définis, les paramètres du modèle deviennent les paramètres du projet.
-   * Lorsqu’un modèle est joint à un projet existant, les tâches ajoutées au projet à partir du modèle conservent le processus d’approbation et les paramètres des formulaires personnalisés qu’ils avaient sur le modèle, quels que soient les paramètres des tâches sur le projet.
+  * Lorsqu’un projet est créé à partir de ce modèle, le processus d’approbation et les formulaires personnalisés sont automatiquement appliqués au projet.
+  * Lorsqu’un modèle est joint à un projet existant, le projet conserve le processus d’approbation des tâches original et les paramètres des formulaires personnalisés s’ils sont définis. S’ils ne sont pas définis, les paramètres du modèle deviennent les paramètres du projet.
+  * Lorsqu’un modèle est joint à un projet existant, les tâches ajoutées au projet à partir du modèle conservent le processus d’approbation et les paramètres des formulaires personnalisés qu’ils avaient sur le modèle, quels que soient les paramètres des tâches sur le projet.
 
   Pour plus d’informations sur l’association d’un modèle à un projet, voir [Joindre un modèle à un projet](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
 
@@ -114,6 +112,6 @@ Lorsque vous définissez les informations par défaut à associer aux tâches aj
 
   Pour plus d’informations sur le déplacement des tâches, consultez la section [Déplacer des tâches](../../../manage-work/tasks/manage-tasks/move-tasks.md).
 
-* Lorsque votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe hérité, vous ne pouvez pas déplacer ni copier des tâches entre des projets qui utilisent différents types de stockage.
+* Lorsque votre entreprise utilise à la fois l’espace de stockage Workfront hérité et l’espace de stockage Adobe dans le cloud, vous pouvez déplacer ou copier des tâches d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe. Vous ne pouvez pas déplacer ni copier des tâches d’un projet d’espace de stockage Adobe dans le cloud vers un projet d’espace de stockage Workfront hérité.
 
-  Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?

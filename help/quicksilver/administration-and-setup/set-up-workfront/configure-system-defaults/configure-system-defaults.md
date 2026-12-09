@@ -4,7 +4,7 @@ content-type: reference
 product-area: system-administration;setup
 navigation-topic: set-up-workfront
 title: 'Configurer les paramètres système par défaut : index d’article'
-description: En tant qu’administrateur [!DNL Adobe Workfront], vous pouvez configurer les paramètres par défaut du système, tels que les préférences de tous les projets créés par vos utilisateurs.
+description: En tant qu'administrateur [!DNL Adobe Workfront], vous pouvez configurer les paramètres par défaut du système, tels que les préférences pour tous les projets créés par vos utilisateurs.
 author: Lisa
 feature: System Setup and Administration
 role: Admin
@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '137'
-ht-degree: 51%
+source-wordcount: '134'
+ht-degree: 52%
 ---
 # Configurer les paramètres système par défaut : index des articles
 
@@ -54,5 +54,4 @@ Cette section contient les articles suivants :
 * [Configurer la localisation personnalisée](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-custom-localization.md)
 * [Activer le stockage dans le cloud Adobe pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
 * [Conversion de portefeuilles hérités en espace de stockage Adobe](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)
-* [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)
 * [Conversion de portefeuilles hérités en espace de stockage Adobe](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)

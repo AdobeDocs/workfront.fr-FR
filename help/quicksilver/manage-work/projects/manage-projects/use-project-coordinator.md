@@ -4,7 +4,7 @@ content-type: reference
 description: Découvrez comment utiliser le coordinateur de projet, un collaborateur IA prêt à l’emploi qui surveille le statut des projets et assure le suivi des tâches en retard.
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 8%
@@ -16,9 +16,9 @@ Le coordinateur de projet est un collaborateur IA prêt à l’emploi qui survei
 
 L’utilisation d’un coordinateur de projet ne nécessite pas la configuration d’un agent en dehors de Workfront.
 
-Pour obtenir des instructions sur la configuration d’un coordinateur de projet, consultez [Configuration d’un coordinateur de projet](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) dans l’article Configuration des collaborateurs de l’IA.
+Pour obtenir des instructions sur la configuration d’un coordinateur de projet, consultez [Configuration d’un coordinateur de projet](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) dans l’article Configuration des collaborateurs de l’IA.
 
-Pour plus d’informations sur les collaborateurs AI en général, consultez [Configurer des collaborateurs AI](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Pour plus d’informations sur les collaborateurs AI en général, consultez [Configurer des collaborateurs AI](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Conditions d’accès
 
@@ -76,7 +76,7 @@ Pour affecter un coordinateur de projet à un projet :
 
 1. Accédez au projet pour lequel vous souhaitez affecter un coordinateur de projet.
 1. Dans l&#39;en-tête du projet, cliquez sur le champ **Coordinateur de projet**.
-1. Sélectionnez le coordinateur de projet que vous souhaitez affecter.
+1. Select le coordinateur de projet que vous souhaitez affecter.
 
    La fenêtre affiche une description du coordinateur de projet sélectionné, ainsi que les actions qu&#39;il effectue.
 1. Cliquez sur **Appliquer**.
@@ -100,4 +100,4 @@ Pour mentionner le coordinateur de projet :
 
 ## Configuration du coordinateur de projet
 
-Pour obtenir des instructions sur la configuration du coordinateur de projet, consultez [Configuration du coordinateur de projet](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) dans l’article Configuration des collaborateurs de l’IA.
+Pour obtenir des instructions sur la configuration du coordinateur de projet, consultez [Configuration du coordinateur de projet](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) dans l’article Configuration des collaborateurs de l’IA.

@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
-ht-degree: 86%
+source-wordcount: '1937'
+ht-degree: 79%
 ---
 # Copier et dupliquer des tâches
 
@@ -127,9 +127,19 @@ Tenez compte des points suivants lors de la copie d’une tâche :
 
 * Vous pouvez copier une ou plusieurs tâches à la fois lorsque vous modifiez des tâches dans une liste.
 
-* Lorsque votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe hérité, vous ne pouvez pas copier de tâches entre des projets qui utilisent différents types de stockage.
+* Lorsque votre entreprise utilise à la fois le stockage Workfront hérité et le stockage dans le cloud Adobe, vous pouvez copier des tâches entre des projets qui utilisent le même modèle de stockage. Vous pouvez également copier des tâches d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe. Vous ne pouvez pas copier des tâches d’un projet d’espace de stockage dans le cloud Adobe vers un projet de stockage Workfront hérité.
 
-  Pour plus d&#39;informations, consultez [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
+
+* Lorsque vous copiez une tâche d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe :
+
+  * Les sous-tâches sont incluses dans la copie.
+  * Les documents, dossiers de fichiers, épreuves et approbations de travail ne sont pas copiés.
+  * Les commentaires et les pièces jointes de document des commentaires ne sont pas copiés.
+
+  Workfront renomme automatiquement la tâche copiée et ses sous-tâches si leur nom ne suit pas les règles de dénomination d’Adobe cloud storage.
+
+  Pour plus d’informations, voir [Règles de nommage d’objet](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 ## Copier des tâches dans une liste {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Outre la copie de tâches dans une liste de tâches, vous pouvez également copi
      </tr> 
      <tr> 
       <td role="rowheader">Processus d’approbation</td> 
-      <td>Tous les processus de validation sont supprimés de la tâche.</td> 
+      <td><p>Tous les processus de validation sont supprimés de la tâche.</p>
+      <p>Lorsque vous copiez une tâche d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progression</td> 
@@ -239,7 +250,8 @@ Outre la copie de tâches dans une liste de tâches, vous pouvez également copi
      </tr> 
      <tr> 
       <td role="rowheader">Documents</td> 
-      <td> <p>Les documents joints à la tâche ne sont pas transférés vers la tâche copiée. Il s’agit notamment des versions, des épreuves et des documents associés.</p> <p>Les approbations de documents suivent un processus distinct. Les approbations de document ne peuvent jamais être copiées lorsqu’une tâche est copiée.</p> </td> 
+      <td> <p>Les documents joints à la tâche ne sont pas transférés vers la tâche copiée. Il s’agit notamment des versions, des épreuves et des documents associés.</p> <p>Les approbations de documents suivent un processus distinct. Les approbations de document ne peuvent jamais être copiées lorsqu’une tâche est copiée.</p>
+      <p>Lorsque vous copiez une tâche d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notifications de rappel</td> 

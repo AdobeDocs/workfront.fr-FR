@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 3%
@@ -27,7 +27,7 @@ ht-degree: 3%
 
 Les agents de travail sont des collaborateurs de l’IA qui peuvent être affectés directement à des tâches, des événements et des demandes Workfront. Comme les autres collaborateurs de l’IA, les agents de travail sont configurés dans la zone Configuration et affectés à des tâches comme un utilisateur.
 
-Vous pouvez utiliser un agent de travail natif Adobe prêt à l’emploi, tel que le collaborateur CX Enterprise Coworker ou un collaborateur IA préconfiguré comme le coordinateur d’entrée (pour plus d’informations, voir [Configurer des collaborateurs AI préconfigurés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)), ou un agent de travail connecté à une plateforme externe. Les fonctionnalités disponibles et les exigences de configuration dépendent de l’origine de l’agent.
+Vous pouvez utiliser un agent de travail natif Adobe prêt à l’emploi, tel que le collaborateur CX Enterprise Coworker ou un collaborateur IA préconfiguré comme le coordinateur d’entrée (pour plus d’informations, voir [Configurer des collaborateurs AI préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), ou un agent de travail connecté à une plateforme externe. Les fonctionnalités disponibles et les exigences de configuration dépendent de l’origine de l’agent.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -37,7 +37,7 @@ Vous pouvez utiliser un agent de travail natif Adobe prêt à l’emploi, tel qu
 >
 >Pour plus d’informations sur l’obsolescence, consultez [Migration et obsolescence de la bibliothèque d’agents](https://support.writer.com/articles/8335689949-migrating-no-code-agents) dans la documentation du rédacteur.
 
-Pour plus d’informations et d’instructions sur la création d’un agent de travail dans Workfront, consultez [Configurer un agent de travail](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) dans l’article Configuration des collaborateurs de l’IA.
+Pour plus d’informations et d’instructions sur la création d’un agent de travail dans Workfront, consultez [Configurer un agent de travail](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) dans l’article Configuration des collaborateurs de l’IA.
 
 ## Conditions d’accès
 
@@ -88,7 +88,7 @@ Voici quelques exemples de workflows :
 >* Il n’est pas nécessaire d’ajouter le serveur Workfront MCP à l’agent utilisé comme agent de travail et il n’est pas nécessaire de le connecter pour que cet agent fonctionne.
 >* Les agents de travail prennent actuellement en charge les agents créés dans Copilot Studio, Claude, OpenAI et IBM.
 >* Lors de la configuration d&#39;un agent dans Copilot Studio, vous devez définir la sécurité sur **Aucune authentification**.
->* Pour plus d’informations et d’instructions sur la création d’un agent de travail dans Workfront, consultez [Configurer un agent de travail](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) dans l’article Configuration des collaborateurs de l’IA.
+>* Pour plus d’informations et d’instructions sur la création d’un agent de travail dans Workfront, consultez [Configurer un agent de travail](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) dans l’article Configuration des collaborateurs de l’IA.
 
 ## Informations lues par un agent de travail
 

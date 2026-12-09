@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '928'
 ht-degree: 9%
@@ -53,7 +53,7 @@ Les commandes de l’utilisateur et l’exécution par l’IA de ces commandes f
 
 >[!IMPORTANT]
 >
->Dans certaines organisations, l’assistant AI a été remplacé par CX Enterprise Coworker. Pour plus d’informations, voir [Présentation d’Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md).
+>Dans certaines organisations, l’assistant AI a été remplacé par CX Enterprise Coworker. Pour plus d’informations, consultez [Présentation d’Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md).
 
 ## Conditions d’accès
 
@@ -106,7 +106,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -115,11 +115,11 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 
 * L’assistant AI doit être activé pour votre organisation avant d’être disponible pour les utilisateurs de votre entreprise.
 
-  Pour plus d’informations, voir [&#x200B; Présentation de l’assistant AI &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+  Pour plus d’informations, consultez la [présentation de l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
-* Une fois que Workfront a activé l’agent pour votre organisation, il est disponible pour l’administrateur Workfront principal. Pour plus d’informations, voir [&#x200B; Configuration des préférences système &#x200B;](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+* Une fois que Workfront a activé l’agent pour votre organisation, il est disponible pour l’administrateur Workfront principal. Pour plus d&#39;informations, voir [Configurer les préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-* L’administrateur Workfront doit activer l’assistant AI pour tous les autres utilisateurs. Pour plus d’informations, voir [Activer ou désactiver l’assistant IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+* L’administrateur Workfront doit activer l’assistant AI pour tous les autres utilisateurs. Pour plus d’informations, voir [Activer ou désactiver l’assistant IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 * L’assistant d’IA fonctionne dans le contexte de chaque page. Les requêtes que vous envoyez pour l’assistant AI doivent faire référence à la fonctionnalité disponible dans la page que vous avez ouverte.
 
@@ -158,7 +158,7 @@ Vous pouvez utiliser l’assistant d’IA pour effectuer les actions suivantes �
 
 >[!NOTE]
 >
->Si votre entreprise a reçu l’accès à CX Enterprise Coworker, localiser Coworker est similaire à localiser l’assistant AI. Pour plus d’informations, voir [Présentation d’Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md).
+>Si votre entreprise a reçu l’accès à CX Enterprise Coworker, localiser Coworker est similaire à localiser l’assistant AI. Pour plus d’informations, consultez [Présentation d’Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md).
 
 
 L’assistant d’IA se trouve dans les zones suivantes de Workfront Planning :
@@ -168,23 +168,23 @@ L’assistant d’IA se trouve dans les zones suivantes de Workfront Planning :
 
 ### Accéder à l’assistant d’IA dans la zone Planification
 
-1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planning**.
+1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planification**.
 
    La zone Planification s’ouvre.
 
 1. Cliquez sur une carte **espace de travail**.
 
-1. (Facultatif) Cliquez sur une carte **type d’enregistrement**.
+1. (Facultatif) Cliquez sur une carte de type **enregistrement**.
 
 1. (Facultatif) Cliquez sur un **enregistrement** pour ouvrir la page **Détails** de l’enregistrement.
 
-1. Cliquez sur l’icône **Assistant IA** dans le coin supérieur droit de l’écran dans la barre de navigation globale ou dans le coin supérieur droit de l’aperçu ou de la page de l’enregistrement.
+1. Cliquez sur l’**icône de l’assistant AI** dans le coin supérieur droit de l’écran dans la barre de navigation globale ou dans le coin supérieur droit de l’aperçu ou de la page de l’enregistrement.
 
-   ![Icône de l’assistant AI](assets/ai-assistant-icon-highlighted.png)
+   Icône de l’assistant AI ![1](assets/ai-assistant-icon-highlighted.png)
 
 1. Dans l’espace prévu à cet effet, commencez à saisir les commandes de l’assistant d’IA, puis cliquez sur Entrée lorsque vous avez terminé.
 
-   ![Panneau Assistant IA avec zone de commande vide](assets/ai-assistant-panel-with-empty-command-box.png)
+   ![Panneau d’assistant AI avec zone de commande vide](assets/ai-assistant-panel-with-empty-command-box.png)
 
    Par exemple, vous pouvez saisir l’une des valeurs suivantes :
 

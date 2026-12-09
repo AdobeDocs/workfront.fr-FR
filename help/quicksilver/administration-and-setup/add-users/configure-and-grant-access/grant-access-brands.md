@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 9%
 ---
 # Octroi de l’accès aux autorisations de marque
@@ -64,7 +64,7 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 * Votre organisation doit disposer de GenStudio Foundation.
   * AI Reviewer dans Workfront fournit les fonctionnalités disponibles dans GenStudio Foundation pour les workflows de révision et d’approbation de ressources. Vous n’avez pas besoin d’accéder directement à GenStudio Foundation pour terminer votre travail. Votre accès aux fonctionnalités de GenStudio Foundation par le biais de l’IA Reviewer est soumis aux conditions de votre contrat Workfront.
 * Adobe doit disposer d’un contrat Adobe Gen AI signé dans ce fichier.
-Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Configuration des autorisations de marque dans Admin Console
 
@@ -154,4 +154,4 @@ Pour accorder l’accès aux marques dans les niveaux d’accès Workfront :
    ![paramètre d’autorisation d’accès aux marques](assets/access-for-brands.png)
 1. Cliquez sur **Enregistrer**.
 
-Une fois que vous avez configuré les marques, vous pouvez créer un réviseur de l’IA pour réviser les ressources en fonction des directives de la marque dans le workflow de révision et d’approbation. Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Une fois que vous avez configuré les marques, vous pouvez créer un réviseur de l’IA pour réviser les ressources en fonction des directives de la marque dans le workflow de révision et d’approbation. Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).

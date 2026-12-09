@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 95af5acdd910c0cbafd019dfe9f5397331d7370b
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1673'
 ht-degree: 74%
@@ -85,7 +85,7 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 {{step-1-to-setup}}
 
 1. Cliquez sur **Niveaux d’accès** dans le panneau de gauche.
-1. Sélectionnez le niveau d’accès à copier et à personnaliser, puis cliquez sur l’icône **Copier** ![Copier](assets/copy-icon.png).
+1. Select le niveau d’accès que vous souhaitez copier et personnaliser, puis cliquez sur l’icône **Copier** ![Copier](assets/copy-icon.png).
 
    Ou
 
@@ -238,9 +238,9 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
    <tr>
       <td role="rowheader">Désactiver le panneau CX Coworker dans Workfront</td> 
       <td>
-      <p>Sélectionnez ce paramètre pour permettre aux utilisateurs d’accéder au panneau Collègue.</p> 
+      <p>Select ce paramètre pour permettre aux utilisateurs d’accéder au panneau Collègue.</p> 
       <p>Cette option est sélectionnée par défaut.</p>
-      <p>Pour plus d'informations, voir <a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Utiliser CX Enterprise Coworker dans Workfront</a>.</p>
+      <p>Pour plus d'informations, voir <a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Utiliser CX Enterprise Coworker dans Workfront</a>.</p>
       <p><b>NOTE :</b></p>
       <p>Tous les clients n’ont pas accès à Coworker.</p>
       </td> 
@@ -253,7 +253,7 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
         <tr>
       <td role="rowheader">Désactiver l’espace de conceptualisation</td> 
       <td>
-      <p>Sélectionnez ce paramètre pour permettre aux utilisateurs d’accéder à l’espace d’idéation.</p> 
+      <p>Select ce paramètre pour permettre aux utilisateurs d’accéder à l’espace d’idéation.</p> 
       <p>Cette option est sélectionnée par défaut.</p>
       <p>Pour plus d'informations, voir <a href="/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md" class="MCXref xref">Prise en main de l'espace d'idéation pour Adobe Workfront Planning </a>.</p>
       <p><b>NOTE :</b></p>

@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: 'Concepts de base d’Adobe Workfront : index des articles'
-description: Consultez ces zones pour mieux comprendre les principes de base d’Adobe Workfront et apprendre à effectuer des fonctions de base, comme utiliser la zone Accueil ou Priorités, gérer votre profil de compte, utiliser l’Assistant IA ou comprendre les exigences en matière de navigateur et les langues prises en charge. Reportez-vous au glossaire Workfront pour apprendre la terminologie courante du programme.
+description: Consultez ces zones pour mieux comprendre les principes de base d’Adobe Workfront et apprendre à effectuer des fonctions de base, comme utiliser la zone Accueil ou Priorités , gérer votre profil de compte ou connaître les exigences en matière de navigateur et les langues prises en charge. Reportez-vous au glossaire Workfront pour apprendre la terminologie courante du programme.
 short-description: Maîtrisez les principes de base d’Adobe Workfront et apprenez à exécuter les fonctions de base.
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 96%
+source-wordcount: '197'
+ht-degree: 58%
 ---
 # Concepts de base d’Adobe Workfront : index des articles
 
 <!--Audited: 01/2025-->
 
-Consultez ces zones pour mieux comprendre les principes de base d’Adobe Workfront et apprendre à effectuer des fonctions de base, comme utiliser la zone Accueil ou Priorités, gérer votre profil de compte, utiliser l’Assistant IA ou comprendre les exigences en matière de navigateur et les langues prises en charge. Reportez-vous au glossaire Workfront pour apprendre la terminologie courante du programme.
+Consultez ces zones pour mieux comprendre les principes de base d’Adobe Workfront et apprendre à effectuer des fonctions de base, comme utiliser la zone Accueil ou Priorités , gérer votre profil de compte ou connaître les exigences en matière de navigateur et les langues prises en charge. Reportez-vous au glossaire Workfront pour apprendre la terminologie courante du programme.
 
 Cette section contient les sous-sections suivantes :
 
@@ -56,7 +56,4 @@ Cette section contient les sous-sections suivantes :
 * [Accorder et demande des autorisations à des objets](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [Gérer votre compte et votre profil](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [Applications mobiles](../workfront-basics/mobile-apps/mobile-apps.md)
-* [Assistant IA dans Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Serveur MCP Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Conseils, astuces et dépannage pour les concepts de base d’Adobe Workfront](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

@@ -35,7 +35,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8789c5c75e104be60de42e76a8951e9380b112ef
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '796'
 ht-degree: 66%
@@ -120,7 +120,7 @@ Les sections suivantes contiennent des articles qui décrivent en détail les fo
 
 * [Vue d’ensemble de l’assistant IA d’Adobe Workfront Planning](/help/quicksilver/planning/general/planning-ai-assistant-overview.md) : avec l’assistant IA Workfront pour Planning, vous pouvez rechercher des enregistrements ou créer, mettre à jour et supprimer des enregistrements à l’aide de commandes et laisser l’assistant faire le travail à votre place.
 
-* [Utiliser le serveur MCP Workfront pour les objets Planning](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md) : le serveur MCP Adobe Workfront vous permet de rechercher, de créer, de mettre à jour et de gérer des éléments Workfront en demandant à une plateforme IA agentic en langage naturel. La plateforme décide des actions Workfront à appeler et gère la conversation avec Workfront pour vous.
+* [Utiliser le serveur MCP Workfront pour les objets Planning](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md) : le serveur MCP Adobe Workfront vous permet de rechercher, de créer, de mettre à jour et de gérer des éléments Workfront en demandant à une plateforme IA agentic en langage naturel. La plateforme décide des actions Workfront à appeler et gère la conversation avec Workfront pour vous.
 
 * [Configurer les automatisations de la planification Adobe Workfront &#x200B;](/help/quicksilver/planning/records/configure-automations-to-create-records.md) : vous pouvez configurer des automatisations dans la planification Adobe Workfront qui, lorsqu’elles sont activées, créent des objets dans Workfront ou des enregistrements dans la planification Workfront lorsqu’ils sont déclenchés à partir d’un enregistrement de la planification.
 

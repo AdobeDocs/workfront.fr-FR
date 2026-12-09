@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 46%
+source-wordcount: '1589'
+ht-degree: 41%
 ---
 # Déplacer les tâches
 
@@ -143,9 +143,20 @@ Tenez compte des points suivants lors du déplacement d’une tâche :
 
   * Jalons
 
-* Lorsque votre entreprise utilise à la fois l’espace de stockage cloud Workfront et Adobe hérité, vous ne pouvez pas déplacer les tâches entre les projets qui utilisent différents types de stockage.
+* Lorsque votre entreprise utilise à la fois le stockage Workfront hérité et le stockage dans le cloud Adobe, vous pouvez déplacer des tâches entre des projets qui utilisent le même modèle de stockage. Vous pouvez également déplacer des tâches d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe. Vous ne pouvez pas déplacer des tâches d’un projet de stockage dans le cloud Adobe vers un projet de stockage Workfront hérité.
 
-  Pour plus d&#39;informations, consultez [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
+
+* Lorsque vous déplacez une tâche d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe :
+
+  * Les sous-tâches et les événements sont déplacés avec la tâche.
+  * Les documents, dossiers de fichiers, épreuves et workflows d’approbation restent dans le projet d’origine.
+  * Les approbations de travail et les liens d&#39;objet de résolution sont supprimés.
+  * Les pièces jointes du document dans les commentaires sont supprimées.
+
+  Workfront renomme automatiquement la tâche et ses sous-tâches si leur nom ne suit pas les règles de dénomination d’Adobe Cloud Storage.
+
+  Pour plus d’informations, voir [Règles de nommage d’objet](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 ## Déplacer des tâches dans une liste
 
@@ -246,7 +257,8 @@ Outre le déplacement de tâches à partir d’une liste de tâches, vous pouvez
      </tr> 
      <tr> 
       <td role="rowheader">Processus d’approbation</td> 
-      <td>Tous les processus de validation sont supprimés de la tâche.</td> 
+      <td><p>Tous les processus de validation sont supprimés de la tâche.</p>
+      <p>Lorsque vous déplacez une tâche d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progression</td> 
@@ -266,6 +278,8 @@ Outre le déplacement de tâches à partir d’une liste de tâches, vous pouvez
       <p>Remarque : si vous choisissez de ne pas déplacer les documents avec la tâche, les documents seront supprimés et placés dans la corbeille pendant 30 jours. Un administrateur ou une administratrice peut les restaurer vers la tâche déplacée. </p>
 
    <p>Si la tâche est supprimée après son déplacement, les documents restaurés sont placés dans la zone Documents de la page d’utilisation de l’administrateur ou de l’administratrice qui procède à la restauration.</p>
+
+   <p>Lorsque vous déplacez une tâche d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible. Les documents restent dans le projet d’origine.</p>
 
    </td> 
      </tr> 

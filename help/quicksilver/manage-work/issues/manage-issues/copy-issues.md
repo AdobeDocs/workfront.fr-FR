@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 85%
-
+source-wordcount: '1175'
+ht-degree: 77%
 ---
-
 # Copier les problèmes
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Tenez compte des points suivants lorsque vous copiez des problèmes contenant de
 * **Lorsqu’un problème est associé à une file d’attente des demandes :** lorsque vous copiez un problème dans un autre objet et que le problème est associé à une file d’attente des demandes, le problème copié n’est plus associé à la file d’attente d’origine du premier problème.
 * **Lorsqu’un document est attaché au problème :** lorsque vous copiez un problème dans un autre objet et que le problème est accompagné d’un document, le document et ses versions sont également transférés dans le nouveau problème. Les épreuves ou approbations associées au document ne sont pas déplacées.
 * **Lorsqu’un problème est lié à un document ou à un dossier :** lorsque vous copiez un problème qui contient des documents ou des dossiers liés à un service tiers tel que Google Drive, les liens vers les documents sont transférés vers le problème copié.
-* **Lorsque vous copiez des problèmes entre des projets avec des types de stockage différents** : vous ne pouvez pas copier un problème d’un projet de stockage Workfront hérité vers un projet de stockage dans le cloud Adobe. Le contraire est également vrai. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
+* **Lorsque vous copiez des problèmes entre des projets avec différents types de stockage** : vous pouvez copier un problème d’un ancien projet de stockage Workfront vers un projet de stockage dans le cloud Adobe. Vous ne pouvez pas copier un problème d’un projet d’espace de stockage dans le cloud Adobe vers un projet de stockage Workfront hérité. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
 
-  Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
+
+* **Lorsque vous copiez un événement d’un ancien projet de stockage Workfront vers un projet de stockage dans le cloud Adobe** :
+
+  * Les champs personnalisés et les affectations sont copiés.
+  * Les commentaires sont copiés lorsque vous sélectionnez l’option Mises à jour . Les pièces jointes du document dans les commentaires ne sont pas copiées.
+  * Les documents, dossiers de fichiers, épreuves et approbations de travail ne sont pas copiés.
+
+  Workfront renomme automatiquement le problème copié si son nom ne suit pas les règles de dénomination d’Adobe cloud storage. Pour plus d’informations, voir [Règles de nommage d’objet](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 ## Copier des problèmes dans une liste
 
@@ -172,7 +178,7 @@ Vous pouvez copier un ou plusieurs problèmes à partir d’une liste de problè
 
 Vous pouvez copier un problème lorsque vous le consultez.
 
-1. Accédez à un événement à copier, puis cliquez sur le menu **Plus** ![Plus](assets/more-icon.png) à droite du nom de l’événement, puis sur **Copier dans**.
+1. Accédez à un événement à copier, puis cliquez sur le menu **Plus** ![Plus](assets/more-icon.png) à droite du nom de l&#39;événement, puis **Copier vers**.
 
    ![Copier au niveau de l&#39;événement](assets/nwe-copy-at-issue-level-highlighted-350x580.png)
 
@@ -189,7 +195,7 @@ Vous pouvez copier un problème lorsque vous le consultez.
 1. (Le cas échéant) Cliquez sur **Demander l’accès** si vous n’avez pas le droit de copier des problèmes dans le projet.
 1. (Le cas échéant) Continuer à copier le problème dans le projet de destination sélectionné sans demander d’accès si vous avez le droit d’ajouter des problèmes à l’une des tâches du projet de destination.
 
-   ![Copier l’événement et demander l’accès](assets/copy-issue-request-access-from-project-nwe-350x125.png)
+   ![Copier le problème et demander l&#39;accès](assets/copy-issue-request-access-from-project-nwe-350x125.png)
 
    >[!TIP]
    >
@@ -215,7 +221,8 @@ Vous pouvez copier un problème lorsque vous le consultez.
      </tr> 
      <tr> 
       <td role="rowheader">Documents</td> 
-      <td><span style="line-height: 1.5;">Supprime tous les éléments de l’onglet documents, y compris les versions des documents, les documents liés et les dossiers.</span> <br>Par défaut, les épreuves et approbations de document ne peuvent pas être copiées dans un autre événement.</td> 
+      <td><span style="line-height: 1.5;">Supprime tous les éléments de l'onglet documents, y compris les versions de documents, les documents liés et les dossiers.</span> <br>Par défaut, les épreuves et approbations de document ne peuvent pas être copiées vers un autre événement.
+      <p>Lorsque vous copiez un problème d’un ancien projet de stockage Workfront vers un projet de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Autorisations</td> 

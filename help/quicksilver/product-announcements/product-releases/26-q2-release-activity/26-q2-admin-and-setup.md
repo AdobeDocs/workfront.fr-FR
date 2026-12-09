@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '665'
 ht-degree: 8%
@@ -50,7 +50,7 @@ Pour vous permettre de bénéficier plus facilement de l’IA dans votre travail
 
 Actuellement, la révision de contenu est le seul collaborateur d’IA disponible. D’autres fonctionnalités AI Collaborator seront disponibles à l’avenir.
 
-Pour plus d’informations, voir [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Noms de fuseau horaire mis à jour
 
@@ -81,7 +81,7 @@ Cette mise à jour comprend les éléments suivants :
 * La section Trimestres personnalisés est ajoutée au panneau de gauche Configuration . La fonctionnalité reste la même. 
 * La section Trimestres personnalisés a été supprimée de la section Préférences du projet d’un groupe. Les administrateurs et administratrices de groupe n’ont plus de visibilité sur la configuration des trimestres personnalisés. 
 
-Pour plus d’informations, voir [Activer les trimestres et les semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+Pour plus d&#39;informations, voir [Activer les trimestres et semaines personnalisés](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
 
 ## Réduire la section de formulaire personnalisé par défaut
 
@@ -93,7 +93,7 @@ Pour plus d’informations, voir [Activer les trimestres et les semaines personn
 
 Par défaut, toutes les sections d’un formulaire personnalisé sont développées lorsque le formulaire lui-même est développé. Une nouvelle option du concepteur de formulaire personnalisé vous permet de marquer une section à réduire par défaut lorsqu’un utilisateur ouvre le formulaire. Cette option est appliquée au niveau de la section, et non des champs.
 
-Pour plus d’informations, voir [Organisation et prévisualisation d’un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/organize-a-form.md).
+Pour plus d&#39;informations, consultez [Organisation et prévisualisation d&#39;un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/organize-a-form.md).
 
 ## Champ Rich Text remplaçant le texte par le type de champ Formatage
 
@@ -109,7 +109,7 @@ Le nouveau type de champ **Texte enrichi** dans les formulaires personnalisés e
 
 Le type de champ Texte enrichi remplace le texte par un type de champ de mise en forme. Vous pouvez rapidement convertir du texte existant avec des champs de mise en forme en texte enrichi en cliquant sur le bouton dans les options de champ à droite. Lors de la conversion, les données historiques restent sur le champ et sont utilisées de la même manière dans les rapports.
 
-Pour plus d’informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+Pour plus d&#39;informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ## Nouvelles adresses IP pour les notifications par e-mail Workfront
 

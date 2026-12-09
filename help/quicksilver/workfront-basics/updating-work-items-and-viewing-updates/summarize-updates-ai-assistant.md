@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '389'
 ht-degree: 14%
@@ -38,7 +38,7 @@ Vous pouvez utiliser le bouton Résumer le contenu pour générer un résumé ou
 >
 >La fonctionnalité de résumé de l’assistant AI est différente du panneau Résumé .
 >
->Pour plus d’informations sur le panneau Résumé dans Workfront, voir [Aperçu du résumé](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
+>Pour plus d’informations sur le panneau Résumé dans Workfront, consultez [Aperçu du résumé](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
 
 ## Conditions d’accès
 
@@ -98,16 +98,16 @@ Old:
 
 * Votre administrateur Workfront doit activer l’assistant d’IA pour votre entreprise.
 
-  Pour plus d’informations, consultez [Conditions préalables pour l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) dans la présentation de l’assistant AI.
+  Pour plus d’informations, voir [Conditions préalables pour l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) dans la présentation de l’assistant AI.
 * Votre administrateur Workfront doit activer l’assistant AI pour votre niveau d’accès.
 
-  Pour plus d’informations, voir [Activer ou désactiver l’assistant IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+  Pour plus d’informations, voir [Activer ou désactiver l’assistant IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Résumer à l’aide du bouton Résumer les commentaires
 
 1. Accédez à l’objet dont vous souhaitez synthétiser les mises à jour.
 1. Cliquez sur **Mises à jour** dans le panneau de gauche.
-1. Cliquez sur le bouton **Résumer les commentaires** en haut de la zone **Mises à jour**.
+1. Cliquez sur le bouton **Résumé des commentaires** en haut de la zone **Mises à jour**.
 
    L’assistant AI s’ouvre et vous invite à résumer les 7 derniers jours de commentaires sur le flux de mise à jour.
 
@@ -123,7 +123,7 @@ Old:
 Pour afficher le résumé d’un objet :
 
 1. Accédez à l’objet pour lequel vous souhaitez afficher un résumé.
-1. Cliquez sur l’icône **Assistant AI** ![icône de l’assistant AI](assets/ai-assistant-icon.png) près du coin supérieur droit de l’écran.
+1. Cliquez sur l’icône **Assistant AI** ![Icône Assistant AI](assets/ai-assistant-icon.png) près du coin supérieur droit de l’écran.
 1. Dans le panneau de l’assistant AI, saisissez une invite telle que :
 
    * Résumer en trois phrases

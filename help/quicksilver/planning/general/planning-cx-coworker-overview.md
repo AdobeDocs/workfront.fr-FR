@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 7%
@@ -43,13 +43,13 @@ Coworker préserve tout ce que fait AI Assistant aujourd’hui tout en ajoutant 
 
 Il fonctionne dans le cadre des contrôles d’accès au niveau des produits de votre entreprise. Les utilisateurs ne peuvent donc effectuer que les actions qu’ils sont déjà autorisés à effectuer dans Workfront, avec un accès en lecture seule par défaut et un accès en écriture contrôlé par les administrateurs Workfront.
 
-Coworker utilise les fonctionnalités du serveur Workfront MCP pour effectuer des actions en votre nom. Pour plus d’informations, voir [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Coworker utilise les fonctionnalités du serveur Workfront MCP pour effectuer des actions en votre nom. Pour plus d’informations, voir [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 >[!IMPORTANT]
 >
 >Les collaborateurs ne sont actuellement pas disponibles pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs disposant de données sensibles. AI Assistant est disponible pour ces organisations.
 >
->Pour plus d’informations, voir [&#x200B; Présentation de l’assistant AI &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Pour plus d’informations, consultez [Aperçu de l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Conditions d’accès
@@ -102,7 +102,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -110,11 +110,11 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 
 * Un collègue doit être activé pour votre organisation avant d’être disponible pour les utilisateurs de votre entreprise.
 
-  Pour plus d’informations, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+  Pour plus d’informations, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-* Une fois que Workfront a activé l’agent pour votre instance Workfront, il est disponible pour l’administrateur Workfront principal qui peut l’activer pour votre organisation. Pour plus d’informations, voir [&#x200B; Configuration des préférences système &#x200B;](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+* Une fois que Workfront a activé l’agent pour votre instance Workfront, il est disponible pour l’administrateur Workfront principal qui peut l’activer pour votre organisation. Pour plus d&#39;informations, voir [Configurer les préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-* L’administrateur Workfront doit également activer Coworker pour vous, dans votre niveau d’accès. Pour plus d’informations, voir [Créer et modifier des niveaux d’accès](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+* L’administrateur Workfront doit également activer Coworker pour vous, dans votre niveau d’accès. Pour plus d&#39;informations, voir [Créer et modifier des niveaux d&#39;accès](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 * Un collègue travaille avec des informations et des objets qui se trouvent dans Workfront ou Workfront Planning et auxquels vous avez accès. Dans le rail de droite Planification, le panneau Collègue fonctionne dans le contexte de l’espace de travail, du type d’enregistrement ou de la page d’enregistrement que vous avez ouvert.
 
@@ -131,7 +131,7 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 
 ## Fonctionnalité actuellement disponible pour un collègue dans Workfront Planning
 
-Actuellement, Coworker est disponible dans la zone Planification de Workfront et utilise un ensemble de compétences pour accéder aux informations et les manipuler pour les objets Planification. Pour plus d’informations, voir [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Actuellement, Coworker est disponible dans la zone Planification de Workfront et utilise un ensemble de compétences pour accéder aux informations et les manipuler pour les objets Planification. Pour plus d&#39;informations, voir [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Vous pouvez utiliser un collègue pour effectuer les actions suivantes :
 
@@ -157,19 +157,19 @@ Vous pouvez localiser Coworker dans les zones suivantes de Workfront Planning :
 
 ## Accéder à un collègue dans la zone Planning
 
-1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planning**.
+1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planification**.
 
    La zone Planification s’ouvre.
 
-   Recherchez l’icône **Collègue** ![icône de collègue](assets/coworker-icon.png) dans le coin supérieur droit de la page ou passez aux étapes ci-dessous.
+   Recherchez l’icône **Collègue** ![Icône Collègue](assets/coworker-icon.png) dans le coin supérieur droit de la page ou passez aux étapes ci-dessous.
 
 1. Effectuez l’une des opérations suivantes :
 
 * Cliquez sur une carte **espace de travail**.
-* Cliquez sur une carte **type d’enregistrement**.
+* Cliquez sur une carte de type **enregistrement**.
 * Cliquez sur un **enregistrement** pour ouvrir la page **Détails** de l’enregistrement, puis cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir dans un nouvel onglet](assets/open-workspace-on-new-tab-icon.png) .
 
-1. Cliquez sur l’icône **Icône Collègue** ![Icône Collègue](assets/coworker-icon.png) dans le coin supérieur droit de l’écran.
+1. Cliquez sur l’icône **Collègue** ![Icône Collègue](assets/coworker-icon.png) dans le coin supérieur droit de l’écran.
 
 1. Dans l’espace prévu à cet effet, commencez à saisir des commandes pour Coworker, puis cliquez sur Entrée lorsque vous avez terminé.
 
@@ -193,6 +193,6 @@ Vous pouvez localiser Coworker dans les zones suivantes de Workfront Planning :
    Après avoir reçu une réponse réussie, suivez les liens fournis ou notez les modifications sur la gauche.
 
 
-1. (Facultatif) Cliquez sur l’icône **Développer le plein écran** ![Icône Développer le plein écran](assets/expand-full-screen-icon.png) pour ouvrir la boîte de dialogue Collègue dans un onglet de navigateur complet.
+1. (Facultatif) Cliquez sur l’icône **Développer le plein écran** ![Icône Développer le plein écran](assets/expand-full-screen-icon.png) pour ouvrir la zone de conversation Collègues dans un onglet de navigateur complet.
 
 

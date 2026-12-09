@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 27%
@@ -32,7 +32,7 @@ Avec l’assistant d’IA Workfront, Catch me up résume les mises à jour, les 
 
 >[!NOTE]
 >
->Cette fonctionnalité est uniquement disponible pour les clients disposant d’une expérience Adobe unifiée à l’aide de l’assistant AI. Pour plus d’informations sur l’assistant AI, voir [Présentation de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Cette fonctionnalité est uniquement disponible pour les clients disposant d’une expérience Adobe unifiée à l’aide de l’assistant AI. Pour plus d’informations sur l’assistant AI, consultez la [présentation de l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 ## Conditions d’accès
 
@@ -62,12 +62,12 @@ Pour plus d’informations sur ce tableau, consultez [Conditions d’accès requ
 
 {{step1-to-priorities}}
 
-1. En haut de la page, cliquez sur le bouton **Retrouvez-moi**.
+1. En haut de la page, cliquez sur le bouton **Me rattraper**.
 
-   ![bouton rattraper](assets/catch-me-up-button.png)
+   ![bouton de rattrapage](assets/catch-me-up-button.png)
 
-1. Sélectionnez la période souhaitée :
-   * **Résumé des dernières 24 heures**
+1. Select du délai souhaité :
+   * **Résumer les dernières 24 heures**
    * **Résumer les 3 derniers jours**
    * **Résumer les 7 derniers jours**
 

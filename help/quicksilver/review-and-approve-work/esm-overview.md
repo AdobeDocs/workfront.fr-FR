@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 1%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Présentation de l’espace de stockage dans le cloud Adobe
 
@@ -111,7 +111,24 @@ Les objets Workfront incluent les portfolios, les programmes, les projets, les m
 
 ### Déplacer, copier et convertir des objets
 
-Dans la plupart des scénarios, vous pouvez déplacer, copier et convertir des objets Workfront entre des modèles de stockage similaires. Par exemple, vous pouvez déplacer une tâche d’un projet d’espace de stockage dans le cloud Adobe vers un autre projet d’espace de stockage dans le cloud Adobe.
+Vous pouvez déplacer, copier et convertir des objets entre l’espace de stockage cloud d’Adobe et l’espace de stockage Workfront hérité, avec certaines limitations.
+
+### Déplacer et copier des objets
+
+Le tableau ci-dessous indique où déplacer ou copier des objets Workfront en fonction de leur modèle de stockage :
+
+| De | À | Tâches, sous-tâches, événements et tâches de modèle | Projets et programmes |
+|---|---|---|---|
+| Stockage Workfront hérité | Stockage Workfront hérité | Oui | Oui |
+| Espace de stockage Adobe | Espace de stockage Adobe | Oui | Oui |
+| Stockage Workfront hérité | Espace de stockage Adobe | Oui | Non |
+| Espace de stockage Adobe | Stockage Workfront hérité | Non | Non |
+
+>[!NOTE]
+>
+>Lorsque vous déplacez ou copiez un objet de stockage Workfront hérité vers l’espace de stockage Adobe, ses documents, dossiers de fichiers, épreuves et workflows d’approbation restent dans le projet ou modèle d’origine. Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
+
+### Convertir les objets
 
 Dans trois cas spécifiques, vous pouvez convertir un objet de stockage Workfront hérité en espace de stockage Adobe :
 
@@ -121,7 +138,8 @@ Dans trois cas spécifiques, vous pouvez convertir un objet de stockage Workfron
 
 Les documents et les dossiers de documents ne passent pas de l’ancien stockage Workfront à l’espace de stockage Adobe dans le cloud pendant aucune de ces conversions.
 
-Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) dans [Déplacer vers Workfront sur l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Pour plus d’informations, voir [Conversion d’objets hérités en espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+
 
 ## Activer le stockage dans le cloud d’Adobe
 

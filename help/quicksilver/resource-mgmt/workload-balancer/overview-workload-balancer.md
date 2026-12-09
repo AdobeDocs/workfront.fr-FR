@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 92%
@@ -139,7 +139,7 @@ Pour plus d’informations sur la création et l’utilisation de filtres dans l
 
 * Vous pouvez affecter du travail à un agent de travail de la même manière que vous affectez du travail à un utilisateur. L&#39;agent de travail doit exister dans Workfront avant de pouvoir être affecté à des tâches.
 
-  Pour plus d’informations sur la création d’agents de travail, voir [Configurer un agent de travail](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) dans l’article [Configurer des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+  Pour plus d’informations sur la création d’agents de travail, consultez [Configurer un agent de travail](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) dans l’article [Configurer des collaborateurs de l’IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ### Bonnes pratiques relatives à la configuration des tâches et des problèmes {#best-practices-for-setting-up-tasks-and-issues}
 

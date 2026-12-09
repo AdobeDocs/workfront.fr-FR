@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1758'
 ht-degree: 8%
@@ -35,7 +35,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->Pour utiliser cette fonctionnalité, votre entreprise doit répondre aux exigences requises pour utiliser l’assistant Workfront AI. Pour plus d’informations, voir [Conditions préalables pour l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+>Pour utiliser cette fonctionnalité, votre entreprise doit répondre aux exigences requises pour utiliser l’assistant Workfront AI. Pour plus d’informations, voir [Conditions préalables pour l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 Le remplissage de formulaire par l’IA peut vous aider à remplir automatiquement les champs de demande en fonction d’une invite que vous saisissez. Il peut également remplir les champs en fonction des informations suivantes que vous ajoutez à l’invite :
 
@@ -87,10 +87,10 @@ Pour utiliser le remplissage de formulaire optimisé par l’IA pour remplir une
 * Votre organisation doit disposer d’un package Select, Prime ou Ultimate Workfront ou Workflow
 * Adobe doit disposer d’un contrat Adobe Gen AI signé.
 
-  Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+  Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * L’assistant AI doit être activé dans les paramètres système de votre entreprise. Cette opération est gérée par votre administrateur Workfront.
 
-  Pour plus d&#39;informations sur l&#39;activation de l&#39;assistant AI dans les paramètres système, consultez [Activer ou désactiver l&#39;assistant AI](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+  Pour plus d&#39;informations sur l&#39;activation de l&#39;assistant AI dans les paramètres système, consultez [Activer ou désactiver l&#39;assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Remarques concernant l’utilisation du remplissage de formulaire optimisé par l’IA
 

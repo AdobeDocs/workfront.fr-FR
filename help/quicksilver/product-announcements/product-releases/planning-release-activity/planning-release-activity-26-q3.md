@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3286'
 ht-degree: 6%
@@ -39,7 +39,7 @@ There are no features released during the Third Quarter Release for 2026. When f
 
 Cet article décrit les nouvelles fonctionnalités de Workfront Planning de la version du troisième trimestre 2026.
 
-Pour obtenir la liste de toutes les fonctionnalités publiées pour Adobe Workfront Planning, voir [Activité de version d’Adobe Workfront Planning : index des articles](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+Pour obtenir la liste de toutes les fonctionnalités publiées pour Adobe Workfront Planning, consultez [Activité de version d’Adobe Workfront Planning : index d’article](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
 
 ## Nouveaux champs de type de licence pour les niveaux d&#39;accès
@@ -54,7 +54,7 @@ Les modifications de champ suivantes ont été apportées dans la zone Niveau d&
 
 * Le champ Type de licence de la zone Niveau d&#39;accès a été renommé Type de licence de workflow. Ce réétiquetage ne modifie pas les fonctionnalités.
 
-  Pour plus d’informations, voir [Créer et modifier des niveaux d’accès personnalisés](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+  Pour plus d&#39;informations, voir [Créer et modifier des niveaux d&#39;accès personnalisés](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 * Pour les clients qui ont également acheté un package Workfront Planning, nous avons ajouté un nouveau champ Type de licence Planning afin d&#39;illustrer la licence d&#39;un utilisateur pour Workfront Planning.
 Les clients qui ont acheté un nombre égal de licences Workflow et Planning disposent des types de licence suivants :
@@ -95,7 +95,7 @@ La mise à jour comprend les fonctionnalités suivantes :
 * Le nouveau traitement accorde, révoque ou conserve l’accès en fonction des droits
 * Couverture complète du cycle de vie pour le provisionnement, la création de compte et les modifications de droits en cours.
 
-L’article [Dictionnaire de données de Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md) sera mis à jour après la date de publication.
+L’article [Dictionnaire de données Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md) sera mis à jour après la date de publication.
 
 
 ## Définition des autorisations par défaut pour les enregistrements
@@ -114,7 +114,7 @@ Cette règle s’applique automatiquement aux nouveaux enregistrements, quelle q
 
 Une fois un enregistrement créé, ses autorisations peuvent toujours être mises à jour indépendamment sans affecter la règle par défaut pour les enregistrements futurs.
 
-Pour plus d’informations, voir [Définition des autorisations par défaut pour les enregistrements](/help/quicksilver/planning/access/set-default-record-permissions.md).
+Pour plus d&#39;informations, voir [Définir des autorisations par défaut pour les enregistrements](/help/quicksilver/planning/access/set-default-record-permissions.md).
 
 ## Disposition de regroupement en couloir pour la vue Chronologie
 
@@ -146,7 +146,7 @@ La zone de recherche globale de Planning mémorise désormais vos recherches les
 
 Les résultats récents respectent les autorisations actuelles et la liste des éléments les plus récents est visuellement distincte des résultats de recherche en direct. Comme auparavant, vous pouvez accéder à la recherche à partir de la page de destination Planning ou de n’importe quelle page à l’aide d’une combinaison de clavier.
 
-Pour plus d&#39;informations, voir Présentation de [&#128279;](/help/quicksilver/planning/architecture/workspaces-overview.md).
+Pour plus d’informations, voir [Présentation de Workspace](/help/quicksilver/planning/architecture/workspaces-overview.md).
 
 
 ## Prise en charge des champs de planification monétaire dans les tableaux de bord de la zone de travail
@@ -161,7 +161,7 @@ Vous pouvez désormais inclure des champs de planification monétaire dans des r
 
 Avant cette amélioration, les champs de devise n’étaient pas pris en charge dans les tableaux de bord de la zone de travail.
 
-Pour plus d’informations, voir [Utilisation des champs de devise dans les tableaux de bord Zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-canvas-dashboards/switch-currencies.md).
+Pour plus d&#39;informations, consultez [Utiliser des champs de devise dans les tableaux de bord de la zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-canvas-dashboards/switch-currencies.md).
 
 ## Amélioration de l’interface des commandes de couleur des lignes
 
@@ -235,7 +235,7 @@ Pour vous permettre d’ajouter des marques à vos campagnes en commençant par 
 
 Lorsqu&#39;un type d&#39;enregistrement Planning est associé au type d&#39;enregistrement Marques GenStudio, vous pouvez ajouter le champ Marques connectées à un formulaire de demande Planning associé au type d&#39;enregistrement Planning.
 
-Pour plus d’informations, voir [Prise en main de l’intégration d’Adobe Workfront Planning et d’Adobe GenStudio for Performance Marketing](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md).
+Pour plus d&#39;informations, consultez [Prise en main de l&#39;intégration d&#39;Adobe Workfront Planning et d&#39;Adobe GenStudio for Performance Marketing](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md).
 
 
 ## Nouvel onglet Exemples d’espaces de travail ajouté à la page de destination Planification
@@ -251,7 +251,7 @@ Nous avons ajouté l’onglet Exemples d’espaces de travail à la zone de dest
 
 Nous vous recommandons d’afficher les exemples d’espaces de travail et d’utiliser le lot de modèles multi-espaces de travail pour créer, modifier et partager les espaces de travail résultant de l’utilisation de ce modèle.  Le lot du modèle contient les mêmes espaces de travail que l’onglet Exemples d’espaces de travail .
 
-Pour plus d’informations, voir [&#x200B; Présentation des espaces de travail &#x200B;](/help/quicksilver/planning/architecture/workspaces-overview.md).
+Pour plus d’informations, voir [Présentation des espaces de travail](/help/quicksilver/planning/architecture/workspaces-overview.md).
 
 >[!NOTE]
 >
@@ -314,7 +314,7 @@ You can give users the following permissions levels:
 >* Les autorisations au niveau des enregistrements d’un utilisateur ne peuvent pas dépasser ses autorisations de type enregistrement. Par exemple, un utilisateur disposant d’un accès en lecture seule à un type d’enregistrement ne peut pas se voir accorder un accès en gestion à des enregistrements individuels de ce type.
 >* Vous ne pouvez pas supprimer les autorisations d’un utilisateur d’un enregistrement pour le moment. Tout utilisateur disposant au moins d’un accès en lecture seule au type d’enregistrement peut afficher tous les enregistrements de ce type.
 
-Pour plus d’informations, voir [Partager des enregistrements](/help/quicksilver/planning/access/share-records.md).
+Pour plus d&#39;informations, voir [Partager des enregistrements](/help/quicksilver/planning/access/share-records.md).
 
 ## Ajout d’un type d’enregistrement global rationalisé
 
@@ -330,7 +330,7 @@ Lorsque vous choisissez d&#39;ajouter un enregistrement à partir de types d&#39
 
 Vous pouvez sélectionner et ajouter un ou plusieurs types d’enregistrements globaux en même temps directement à partir de cet écran.
 
-Pour plus d’informations, voir [Ajouter des types d’enregistrements existants depuis un autre espace de travail](/help/quicksilver/planning/architecture/add-existing-record-types-from-another-workspace.md).
+Pour plus d&#39;informations, voir [Ajouter des types d&#39;enregistrements existants depuis un autre espace de travail](/help/quicksilver/planning/architecture/add-existing-record-types-from-another-workspace.md).
 
 ## Planning Designer est désormais disponible dans Beta pour tous les clients Workfront Planning
 
@@ -339,7 +339,7 @@ Pour plus d’informations, voir [Ajouter des types d’enregistrements existant
 >Aperçu : 28 mai 2026
 >Version rapide de production : 11 juin 2026
 >Production pour tous : 16 juillet 2026
->[!BADGE Dans Beta &#x200B;]{type=Neutral}
+>[!BADGE Dans Beta]{type=Neutral}
 
 Vous pouvez désormais utiliser Adobe Planning Designer optimisé par l’IA pour configurer facilement vos espaces de travail et vos structures de données. Planning Designer prend en charge de nombreux éléments, de la création et la configuration des espaces de travail à la définition de champs et de formules, la gestion des enregistrements, la révision de l&#39;historique des modifications et la création de vues personnalisées.
 
@@ -347,7 +347,7 @@ Utilisé directement ou par l’intermédiaire de l’assistant d’IA, Planning
 
 Un administrateur Workfront peut gérer la disponibilité de Planning Designer à partir de la zone Préférences système de la Configuration.
 
-Pour plus d’informations, voir [Prise en main d’Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+Pour plus d&#39;informations, consultez [Prise en main d&#39;Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 
 
 ## Synchronisation des métadonnées de Planning vers AEM Assets
@@ -366,7 +366,7 @@ Les informations ajoutées à un type d’enregistrement GenStudio dans Workfron
 
 Grâce à cette version, les métadonnées clés sont cohérentes sur les deux plateformes et reflètent les mises à jour en temps quasi réel, ce qui réduit la réconciliation manuelle.
 
-Pour plus d’informations, voir [Gérer l’espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
+Pour plus d&#39;informations, consultez [Gestion de l&#39;espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
 
 ## Synchronisation des métadonnées entre Planning et les fragments de contenu AEM
 
@@ -382,7 +382,7 @@ Les informations de campagne GenStudio s’affichent désormais dans l’onglet 
 
 Grâce à cette version, les métadonnées clés sont cohérentes sur les deux plateformes et reflètent les mises à jour en temps quasi réel, ce qui réduit la réconciliation manuelle.
 
-Pour plus d’informations, voir [Gérer l’espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
+Pour plus d&#39;informations, consultez [Gestion de l&#39;espace de travail GenStudio dans Adobe Workfront Planning](/help/quicksilver/planning/planning-and-genstudio-integration/manage-gen-studio-workspace-in-planning.md).
 
 ## Fonctionnalités de planification disponibles dans le serveur MCP Workfront
 
@@ -394,7 +394,7 @@ Pour plus d’informations, voir [Gérer l’espace de travail GenStudio dans Ad
 
 Les fonctionnalités de planification de Workfront sont désormais accessibles à partir du serveur MCP Workfront, de sorte que les équipes puissent référencer le contexte de planification et exécuter la configuration et les approbations avec les nouveaux outils de connecteur MCP.
 
-Pour plus d’informations, voir [Outils de serveur Adobe Workfront MCP](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Pour plus d’informations, voir [Outils de serveur Adobe Workfront MCP](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Mises à jour de la vue Liste
 
@@ -422,7 +422,7 @@ L’interface des champs de référence, tels que la saisie semi-automatique et 
 
 En outre, lorsque disponible, l’expérience de glisser-déposer de colonnes a été améliorée visuellement.
 
-Pour plus d’informations, voir [Gérer la vue Liste dans Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+Pour plus d&#39;informations, voir [Gérer la vue Liste dans Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
 
 ## Les champs de référence Workfront sont activés comme champs de recherche pour les connexions Planning
 
@@ -462,7 +462,7 @@ Pour plus d’informations, consultez [Gérer la vue chronologique](/help/quicks
 
 Nous vous rappelons que les champs d’enregistrement que vous modifiez ou supprimez peuvent avoir une incidence sur les formulaires de demande qui contiennent ces champs. Vous aurez désormais la possibilité de passer en revue les formulaires concernés et de vous assurer que les modifications que vous souhaitez apporter aux champs n’auront aucune incidence sur les informations existantes.
 
-Pour plus d’informations, voir [Modifier les paramètres de champ](/help/quicksilver/planning/fields/edit-fields.md).
+Pour plus d&#39;informations, voir [Modifier les paramètres de champ](/help/quicksilver/planning/fields/edit-fields.md).
 
 ## Modifier les demandes Planning envoyées
 
@@ -530,9 +530,9 @@ Pour une meilleure flexibilité de visualisation de vos informations dans la pag
 
 Outre l&#39;ajout de deux vues de page de détails déjà créées, qui contiennent tous les champs d&#39;enregistrement ou uniquement les champs visibles en mode Tableau, vous pouvez désormais créer des vues personnalisées pour les pages de détails d&#39;un enregistrement. Les vues que vous créez sont visibles par tous ceux qui peuvent accéder à l&#39;enregistrement.
 
-Cette mise à jour supprime le paramètre **Afficher tous les champs** et le remplace par des vues détaillées personnalisées.
+Cette mise à jour supprime le paramètre **Afficher tous les champs** et le remplace par des vues de détails personnalisées.
 
-Pour plus d’informations, voir [&#x200B; Gérer la page d’enregistrement &#x200B;](/help/quicksilver/planning/records/manage-the-record-page.md).
+Pour plus d&#39;informations, voir [Gérer la page d&#39;enregistrement](/help/quicksilver/planning/records/manage-the-record-page.md).
 
 ## Ajouter des regroupements à une page d’enregistrement connecté Projets
 
@@ -544,5 +544,5 @@ Pour plus d’informations, voir [&#x200B; Gérer la page d’enregistrement &#x
 
 Vous pouvez désormais regrouper vos informations dans la page Enregistrements connectés à des projets d’un enregistrement dans Workfront Planning. Cette fonctionnalité n&#39;existait pas dans ce domaine avant cette amélioration.
 
-Pour plus d’informations, voir [&#x200B; Gérer la vue Liste &#x200B;](/help/quicksilver/planning/views/manage-the-list-view.md).
+Pour plus d&#39;informations, consultez [Gérer la vue Liste](/help/quicksilver/planning/views/manage-the-list-view.md).
 

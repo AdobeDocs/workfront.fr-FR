@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 2229
-ht-degree: 88%
-
+source-wordcount: '2554'
+ht-degree: 77%
 ---
-
 # Copier et déplacer les tâches du modèle
 
 <!--Audited: 05/2026-->
@@ -110,33 +108,48 @@ Tenez compte des points suivants lorsque vous copiez des tâches de modèle :
 
 * Les informations suivantes ne sont pas transférées à la tâche copiée :
 
-   * Jalons
+  * Jalons
 
 * Vous pouvez choisir de copier certains éléments associés à la tâche de modèle dans la tâche copiée au cours du processus de copie. Cependant, par défaut, les objets suivants ne sont pas transférés vers la tâche copiée :
 
-   * Commentaires des utilisateurs et des utilisatrices
+  * Commentaires des utilisateurs et des utilisatrices
 
 * Les formulaires personnalisés sont copiés avec la tâche de modèle lorsque vous copiez une tâche de modèle. Les informations contenues dans les champs personnalisés ne sont transférées dans la nouvelle tâche de modèle que si vous choisissez de copier les données personnalisées.
 
 * Les éléments suivants sont transférés par défaut dans la tâche de modèle copiée :
 
-   * Sous-tâches
+  * Sous-tâches
 
 Tenez compte des éléments suivants lorsque vous déplacez des tâches de modèle :
 
 * Les informations suivantes sont transférées par défaut dans la tâche déplacée :
 
-   * Formulaires personnalisés et informations sur les champs personnalisés
-   * Sous-tâches
-   * Commentaires des utilisateurs et des utilisatrices
+  * Formulaires personnalisés et informations sur les champs personnalisés
+  * Sous-tâches
+  * Commentaires des utilisateurs et des utilisatrices
 
 * Les informations suivantes ne sont pas transférées dans la tâche déplacée :
 
-   * Jalons.
+  * Jalons.
 
-* Vous ne pouvez pas copier ni déplacer une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe. Le contraire est également vrai. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
+* Vous pouvez copier ou déplacer une tâche de modèle entre des modèles qui utilisent le même modèle de stockage. Vous pouvez également copier ou déplacer une tâche de modèle d’un ancien modèle de stockage Workfront vers un modèle de stockage dans le cloud Adobe. Vous ne pouvez pas copier ou déplacer une tâche de modèle d’un modèle de stockage dans le cloud Adobe vers un modèle de stockage Workfront hérité. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
 
-  Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
+
+* Lorsque vous copiez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe :
+
+  * Les sous-tâches sont incluses dans la copie.
+  * Les documents, dossiers de fichiers, épreuves et approbations de travail ne sont pas copiés.
+  * Les pièces jointes du document dans les commentaires ne sont pas copiées.
+
+* Lorsque vous déplacez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe :
+
+  * Les sous-tâches se déplacent avec la tâche de modèle.
+  * Les documents, dossiers de fichiers, épreuves et workflows d’approbation restent sur le modèle d’origine.
+  * Les approbations de travail et les liens d&#39;objet de résolution sont supprimés.
+  * Les pièces jointes du document dans les commentaires sont supprimées.
+
+* Lorsque vous copiez ou déplacez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe, Workfront renomme automatiquement la tâche de modèle et ses sous-tâches si leur nom ne suit pas les règles de dénomination de l’espace de stockage dans le cloud Adobe. Pour plus d’informations, voir [Règles de nommage d’objet](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 ## Copier les tâches de modèle
 
@@ -147,9 +160,9 @@ Vous pouvez copier une seule tâche de modèle ou plusieurs tâches de modèle e
 1. Utilisez l’une des méthodes suivantes :
    * Cliquez sur le nom d’une tâche de modèle pour l’ouvrir.
    * Sélectionnez une ou plusieurs tâches de modèle dans la liste.
-1. (Conditionnel) Cliquez sur le menu **Plus** ![Icône Plus](assets/more-icon.png) en haut de la liste des tâches de modèle ou à droite du nom de la tâche de modèle si vous avez ouvert la tâche, puis cliquez sur **Copier vers** ou **Copier**, selon l’emplacement depuis lequel vous accédez à l’option Copier.
-La boîte de dialogue Copier la tâche de modèle s&#39;ouvre.
-   ![Zone Copier la tâche de modèle](assets/copy-template-task-box-unshimmed.png)
+1. (Conditionnel) Cliquez sur le menu **Plus** ![Icône Plus](assets/more-icon.png) en haut de la liste des tâches de modèle ou à droite du nom de la tâche de modèle si vous avez ouvert la tâche, puis cliquez sur **Copier vers** ou **Copier**, selon l’endroit où vous accédez à l’option Copier.
+La zone Copier la tâche de modèle s’affiche.
+   ![Copier la zone de tâche de modèle](assets/copy-template-task-box-unshimmed.png)
 1. (Facultatif) Renommez la tâche de modèle dans le champ **Nom de la tâche de modèle**.
 
    >[!TIP]
@@ -166,9 +179,9 @@ La boîte de dialogue Copier la tâche de modèle s&#39;ouvre.
 
    >[!TIP]
    >
-   >Vous devez choisir un modèle avec un type de stockage de document similaire. Vous ne pouvez pas copier des tâches de modèles dans un modèle avec un type de stockage différent de celui du modèle d&#39;origine. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
+   >Vous pouvez copier des tâches de modèles dans un modèle avec le même modèle de stockage ou depuis un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe. Vous ne pouvez pas copier des tâches de modèle d’un modèle de stockage dans le cloud Adobe vers un modèle de stockage Workfront hérité. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
    >
-   >Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 
 1. (Facultatif) Cliquez sur **Demander l’accès** pour demander l’accès au modèle de destination, si vous n’avez pas accès au modèle sélectionné.
@@ -212,7 +225,8 @@ La boîte de dialogue Copier la tâche de modèle s&#39;ouvre.
      </tr> 
      <tr> 
       <td role="rowheader">Processus d’approbation</td> 
-      <td>Tous les processus d’approbation sont supprimés de la tâche de modèle.</td> 
+      <td><p>Tous les processus d’approbation sont supprimés de la tâche de modèle.</p>
+      <p>Lorsque vous copiez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p></td> 
      </tr>
 
    <tr> 
@@ -232,7 +246,8 @@ La boîte de dialogue Copier la tâche de modèle s&#39;ouvre.
       <td role="rowheader">Documents</td> 
       <td> <p>Les documents joints à la tâche de modèle ne sont pas transférés à la tâche de modèle copiée. Il s’agit notamment des versions, des épreuves et des documents associés.</p> <p><b>NOTE</b></p>
 
-   <p>Les approbations de documents suivent un processus distinct. Les approbations de documents ne peuvent jamais être copiées lorsqu’une tâche de modèle est copiée.</p> </td> 
+   <p>Les approbations de documents suivent un processus distinct. Les approbations de documents ne peuvent jamais être copiées lorsqu’une tâche de modèle est copiée.</p>
+      <p>Lorsque vous copiez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notifications de rappel</td> 
@@ -278,8 +293,8 @@ Vous pouvez déplacer une tâche de modèle vers une autre tâche du même modè
    * Cliquez sur le nom d’une tâche de modèle pour l’ouvrir.
    * Sélectionnez une ou plusieurs tâches de modèle dans la liste.
 1. (Conditionnel) Cliquez sur le menu **Plus** ![Icône Plus](assets/more-icon.png) en haut de la liste des tâches de modèle ou à droite du nom de la tâche de modèle si vous avez ouvert la tâche, puis cliquez sur **Déplacer vers** ou **Déplacer**, selon l’endroit où vous accédez à l’option Déplacer.
-La boîte de dialogue Déplacer la tâche de modèle s&#39;ouvre.
-   ![Déplacer la zone de tâche de modèle](assets/move-template-task-box-unshimmed.png)
+La zone Déplacer la tâche de modèle s’ouvre.
+   ![Déplacer la zone de tâches de modèle](assets/move-template-task-box-unshimmed.png)
 
 1. (Facultatif) Renommez la tâche de modèle dans le champ **Nom de la tâche de modèle**.
 
@@ -293,9 +308,9 @@ La boîte de dialogue Déplacer la tâche de modèle s&#39;ouvre.
    >
    >* Vous pouvez également commencer à taper le numéro de référence ou saisir l’ID du modèle. Cela peut vous aider à distinguer des modèles portant des noms identiques.
    >
-   >* Vous devez choisir un modèle avec un type de stockage de document similaire. Vous ne pouvez pas copier des tâches de modèles dans un modèle avec un type de stockage différent de celui du modèle d&#39;origine. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
+   >* Vous pouvez déplacer les tâches de modèles vers un modèle avec le même modèle de stockage ou d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe. Vous ne pouvez pas déplacer les tâches de modèles d’un modèle de stockage dans le cloud Adobe vers un modèle de stockage Workfront hérité. Votre instance Workfront peut ne pas avoir les deux types de stockage de documents.
    >
-   >Pour plus d’informations, voir [Présentation de la gestion des documents pour les projets et les objets associés](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Pour plus d’informations, voir [Portabilité des objets](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) dans [En quoi consiste l’espace de stockage dans le cloud d’Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md) ?
 
 1. (Le cas échéant) Cliquez sur **demander un accès** pour demander l’accès au modèle, si vous n’avez pas accès au modèle de destination.
 1. (Le cas échéant) Continuez à déplacer la tâche de modèle vers le modèle de destination sélectionné sans demander d’accès si vous avez accès à l’ajout de tâches de modèle pour l’une des tâches de modèle sur le modèle de destination.
@@ -341,7 +356,8 @@ La boîte de dialogue Déplacer la tâche de modèle s&#39;ouvre.
      </tr> 
      <tr> 
       <td role="rowheader">Processus d’approbation</td> 
-      <td>Tous les processus d’approbation sont supprimés de la tâche de modèle.</td> 
+      <td><p>Tous les processus d’approbation sont supprimés de la tâche de modèle.</p>
+      <p>Lorsque vous déplacez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible.</p></td> 
      </tr>
 
    <tr> 
@@ -367,6 +383,8 @@ La boîte de dialogue Déplacer la tâche de modèle s&#39;ouvre.
       <li>Si vous choisissez de ne pas déplacer les documents avec la tâche de modèle, les documents sont supprimés et placés dans la corbeille pendant 30 jours. Un administrateur ou une administratrice peut les restaurer sur la tâche de modèle déplacée.
 
    Si la tâche de modèle est supprimée après avoir été déplacée, les documents restaurés seront placés dans la zone Documents de la page utilisateur de l’administrateur ou administratrice qui les a restaurés. </li> </ul>
+
+   <p>Lorsque vous déplacez une tâche de modèle d’un modèle de stockage Workfront hérité vers un modèle de stockage dans le cloud Adobe, cette option est désélectionnée et indisponible. Les documents restent sur le modèle d’origine.</p>
 
    </td> 
      </tr> 

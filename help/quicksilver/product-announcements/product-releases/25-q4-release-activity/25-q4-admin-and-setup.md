@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 17%
@@ -47,7 +47,7 @@ Pour vous assurer de conserver l’accès aux données dont vous avez besoin, no
 
 Auparavant, le seul avertissement de suppression de données était le texte à proximité de l’option de suppression.
 
-Pour plus d’informations sur la suppression d’un formulaire personnalisé, voir [Supprimer un formulaire personnalisé d’un objet](/help/quicksilver/workfront-basics/work-with-custom-forms/manage-custom-forms-attached-to-objects.md#remove-a-custom-form-from-an-object) dans l’article Gestion des formulaires personnalisés joints à des objets.
+Pour plus d’informations sur la suppression d’un formulaire personnalisé, voir [Supprimer un formulaire personnalisé d’un objet](/help/quicksilver/workfront-basics/work-with-custom-forms/manage-custom-forms-attached-to-objects.md#remove-a-custom-form-from-an-object) dans l’article Gérer les formulaires personnalisés joints à des objets.
 
 ## Mises à jour du profil utilisateur de Workfront
 
@@ -75,7 +75,7 @@ Pour plus d’informations, voir [Modifier le profil d’un utilisateur ou d’u
 
 La vue Administrateur des forums contient une liste de chaque forum de votre compte que les administrateurs système peuvent utiliser pour obtenir un instantané rapide des détails globaux des forums, y compris la date de leur dernière mise à jour, le nombre de cartes dont chacun dispose, etc.
 
-Pour plus d’informations, voir [Gérer la vue d’administration des tableaux](/help/quicksilver/agile/get-started-with-boards/manage-boards-admin-view.md).
+Pour plus d’informations, consultez la section [Gérer la vue d’administration des tableaux](/help/quicksilver/agile/get-started-with-boards/manage-boards-admin-view.md).
 
 ## Activer les fonctionnalités d’AI Beta pour votre organisation
 
@@ -89,9 +89,9 @@ Pour que vous puissiez plus facilement voir et influencer les fonctionnalités d
 
 Auparavant, les administrateurs et administratrices système ne pouvaient pas activer les fonctionnalités de Beta.
 
-Pour plus d&#39;informations sur la définition des préférences système, voir [Configurer les préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+Pour plus d&#39;informations sur la définition des préférences système, consultez [Configurer les préférences système](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-Pour connaître les conditions préalables à l’activation des fonctionnalités d’IA, voir [Conditions préalables pour l’assistant IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+Pour connaître les conditions préalables à l’activation des fonctionnalités d’IA, voir [Conditions préalables à l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 
 
@@ -107,4 +107,4 @@ Un nouveau type de champ, Recherche externe à sélection multiple, est désorma
 
 Lorsque le formulaire est ajouté à un objet , les valeurs renvoyées par l’API apparaissent dans un champ déroulant et l’utilisateur peut sélectionner plusieurs valeurs.
 
-Pour plus d’informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+Pour plus d&#39;informations, voir [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
