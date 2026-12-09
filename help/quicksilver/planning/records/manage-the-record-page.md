@@ -30,12 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b81918ef8da7c7a4eeb9797b65a5af964db93911
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
 source-wordcount: '1791'
 ht-degree: 6%
 ---
+
 # Gérer la mise en page de la page d’enregistrement
+
 
 <!--
 <span class="preview">The information highlighted on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
@@ -51,7 +53,7 @@ La prévisualisation d’enregistrement est une vue plus petite de la page d’e
 
 Lorsque vous modifiez la disposition d&#39;un aperçu d&#39;enregistrement et d&#39;une page, les modifications affectent les zones d&#39;aperçu et les pages de détails de tous les enregistrements du même type.
 
-Cet article décrit comment modifier la disposition et l&#39;aspect d&#39;une zone d&#39;aperçu d&#39;enregistrement ou d&#39;une page d&#39;enregistrement. Pour plus d’informations sur la modification des enregistrements, voir [Modifier les enregistrements](/help/quicksilver/planning/records/edit-records.md).
+Cet article décrit comment modifier la disposition et l&#39;aspect d&#39;une zone d&#39;aperçu d&#39;enregistrement ou d&#39;une page d&#39;enregistrement. Pour plus d&#39;informations sur la modification des enregistrements, voir [Modifier les enregistrements](/help/quicksilver/planning/records/edit-records.md).
 
 Vous devez créer des types d&#39;enregistrements et des enregistrements avant de pouvoir commencer à modifier les pages d&#39;enregistrement.
 
@@ -107,7 +109,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -208,7 +210,7 @@ Tenez compte des points suivants lors de l’ajout de sections à une page d’e
 * Vous ne pouvez ajouter des sections que lorsque vous affichez tous les champs d&#39;un enregistrement. Vous ne pouvez pas ajouter de sections lorsque vous masquez les champs masqués dans une vue de tableau.
 * Le nombre de sections que vous pouvez avoir sur une page n’est pas limité.
 * Une section ne peut pas être vide. Vous devez avoir au moins un champ dans une section.
-* Vous pouvez faire glisser des champs d’une section à une autre. Pour plus d’informations, consultez la section [Gérer les champs dans la page d’aperçu d’enregistrement ou de détails](#manage-fields-in-the-records-details-tab) dans cet article.
+* Vous pouvez faire glisser des champs d’une section à une autre. Pour plus d’informations, consultez la section [Gérer les champs dans la page d’aperçu d’enregistrement ou de détails](#manage-fields-in-the-records-details-tab) de cet article.
 * Lorsque vous supprimez tous les champs d’une section, celle-ci est automatiquement supprimée et ne peut pas être récupérée.
 
 Pour ajouter une section à une prévisualisation d’enregistrement ou à une page :
@@ -227,13 +229,13 @@ Pour ajouter une section à une prévisualisation d’enregistrement ou à une p
 
    Ou
 
-   Dans la vue Tableau, cliquez sur l’icône **Ouvrir les détails** ![Icône Ouvrir les détails dans le champ du nom du tableau](assets/open-details-icon-in-table-name-field.png) dans la première colonne.
+   Dans la vue du tableau, cliquez sur l’icône **Ouvrir les détails** ![Ouvrir l’icône des détails dans le champ du nom du tableau](assets/open-details-icon-in-table-name-field.png) dans la première colonne.
 
    L’aperçu de l’enregistrement s’ouvre dans la vue.
 
-   ![Zone Détails](assets/details-box.png)
+   ![Zone de détails](assets/details-box.png)
 
-1. (Facultatif) Cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir les détails dans une nouvelle icône d’onglet](assets/open-details-in-a-new-tab-icon.png) dans le coin supérieur droit de l’aperçu de l’enregistrement pour ouvrir la page de l’enregistrement dans un nouvel onglet.
+1. (Facultatif) Cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir les détails dans une icône de nouvel onglet](assets/open-details-in-a-new-tab-icon.png) dans le coin supérieur droit de l’aperçu de l’enregistrement pour ouvrir la page de l’enregistrement dans un nouvel onglet.
 
    La page de l’enregistrement s’ouvre. L’onglet Détails s’ouvre par défaut.
 
@@ -245,7 +247,7 @@ Pour ajouter une section à une prévisualisation d’enregistrement ou à une p
 
 1. (Facultatif) Passez la souris sur le nom d’une section et cliquez sur le menu **Plus** ![Plus](assets/more-menu.png).
 
-   ![Autres options de menu pour la section sur la page d’enregistrement](assets/more-menu-options-for-section-on-record-page.png)
+   ![Autres options de menu pour la section sur la page d&#39;enregistrement](assets/more-menu-options-for-section-on-record-page.png)
 1. (Facultatif) Effectuez l’une des opérations suivantes pour modifier la section :
 
    * Cliquez sur **Renommer** pour renommer la section
@@ -258,7 +260,7 @@ Pour ajouter une section à une prévisualisation d’enregistrement ou à une p
 
      Ou
 
-     Cliquez sur **Déplacer vers le bas** pour déplacer la section d’une position vers le bas.
+     Cliquez sur **Déplacer vers le bas** pour déplacer la section d&#39;une position vers le bas.
      Tous les champs de la section se déplacent avec la section.
 
    * Cliquez sur **Supprimer** pour supprimer la section. La section est supprimée et ne peut pas être récupérée. Tous les utilisateurs accédant aux enregistrements de ce type ne verront plus la section supprimée.
@@ -266,34 +268,39 @@ Pour ajouter une section à une prévisualisation d’enregistrement ou à une p
 1. Cliquez sur la flèche pointant vers le bas à gauche d&#39;un nom de section pour le réduire ou sur la flèche pointant vers la droite pour le développer.
 Toutes les sections sont développées par défaut.
 
-1. (Facultatif) Cliquez sur l’icône **saisir** ![saisir](assets/grab-icon.png) à gauche d’un nom de section, puis faites-la glisser et déposez-la à l’endroit souhaité.
+1. (Facultatif) Cliquez sur l’icône **saisir** ![Icône saisir](assets/grab-icon.png) à gauche d’un nom de section, puis faites-la glisser et déposez-la à l’endroit souhaité.
 
    La nouvelle position de la section est mise à jour dans l’aperçu et la page de tous les enregistrements du même type pour tous les utilisateurs qui consultent les enregistrements.
 
    Toutes les modifications apportées aux sections et à l’ordre des champs sont enregistrées automatiquement.
 
-1. (Facultatif) Cliquez sur le menu **Exporter** ![icône Exporter dans la page des détails de l’enregistrement](assets/export-icon-in-record-details-page.png) pour exporter l’onglet Détails vers un fichier Word ou PDF. Pour plus d’informations, voir [Exporter les détails d’un enregistrement](/help/quicksilver/planning/records/export-the-record-page.md).
+1. (Facultatif) Cliquez sur l’icône **Exporter** du menu ![Exporter dans la page des détails de l’enregistrement](assets/export-icon-in-record-details-page.png) pour exporter l’onglet Détails vers un fichier Word ou PDF. Pour plus d&#39;informations, voir [Exporter les détails d&#39;un enregistrement](/help/quicksilver/planning/records/export-the-record-page.md).
 
    >[!TIP]
    >
    >L’exportation n’est pas disponible pour les pages de détails personnalisés où les champs sont masqués.
 
 
-1. (Facultatif) Cliquez sur l’onglet **Connexions** en regard de l’onglet **Détails**. Vous devrez peut-être cliquer sur **Plus** avant de cliquer sur l’onglet **Connexions**.
+1. (Facultatif) Cliquez sur l’onglet **Connexions** en regard de l’onglet **Détails**. Vous devrez peut-être cliquer sur **Plus** avant de cliquer sur l&#39;onglet **Connexions**.
 
    Tous les enregistrements ou objets connectés à l’enregistrement sélectionné s’affichent sous les noms du type d’enregistrement ou de l’application à laquelle ils appartiennent.
 
    ![Onglet Connexions enregistré dans Workfront Planning](assets/connections-tab-on-record-in-workfront-planning.png)
 
-1. (Facultatif) Sélectionnez le paramètre **Afficher tous les enregistrements** dans le coin supérieur droit de l’onglet Connexions. Tous les types d’enregistrements connectés s’affichent, y compris ceux qui n’ont pas encore d’enregistrements connectés. Par défaut, le bouton (bascule) est désélectionné et les types d’enregistrements sans enregistrements connectés sont masqués.
+1. (Facultatif) Select le paramètre **Afficher tous les enregistrements** dans le coin supérieur droit de l’onglet Connexions. Tous les types d’enregistrements connectés s’affichent, y compris ceux qui n’ont pas encore d’enregistrements connectés. Par défaut, le bouton (bascule) est désélectionné et les types d’enregistrements sans enregistrements connectés sont masqués.
 
-1. (Facultatif) Cliquez sur **Connexion** pour ajouter d’autres enregistrements aux types d’enregistrements connectés. Pour plus d’informations, consultez [Connecter les enregistrements](/help/quicksilver/planning/records/connect-records.md).
+1. (Facultatif) Cliquez sur **Connexion** pour ajouter d&#39;autres enregistrements aux types d&#39;enregistrements connectés. Pour plus d’informations, consultez [Connecter les enregistrements](/help/quicksilver/planning/records/connect-records.md).
 
 1. (Facultatif) Pointez sur une carte d’enregistrement, puis cliquez sur l’icône Déconnecter l’enregistrement **-**, puis sur **Déconnecter**. <!--this is copied to the Manage the Planning page in Workfront article; update in both articles-->
 Voici ce qui se produit :
    * L’enregistrement n’est plus connecté à l’objet Workfront.
    * L’objet Workfront est également supprimé du champ connecté de l’enregistrement dans Workfront Planning.
    * Les valeurs des champs de recherche Workfront liés à l&#39;enregistrement Planning sont également supprimées.
+
+<!--
+1. <span class="preview">(Optional and conditional) If your workspace manager created a record type hierarchy for your workspace and if you have records connected to the current record, click the **hierarchy** icon ![Record hierarchy map icon](assets/record-hierarchy-map-icon.png) to open the record hierarchy map. </span>
+   <span class="preview">For more information, see the [Manage the record hierarchy map](#manage-the-record-hierarchy-map) section in this article. </span>
+-->
 
 ## Gérer les champs dans l&#39;onglet Détails de l&#39;enregistrement
 
@@ -311,11 +318,11 @@ Voici ce qui se produit :
 
    Ou
 
-   Dans la vue du tableau, cliquez sur l’icône **Ouvrir les détails** ![Icône Ouvrir les détails dans le champ du nom du tableau](assets/open-details-icon-in-table-name-field.png) dans la première colonne.
+   Dans la vue du tableau, cliquez sur l’icône **Ouvrir les détails** ![Ouvrir les détails dans le champ du nom du tableau](assets/open-details-icon-in-table-name-field.png) dans la première colonne.
 
    L’aperçu de l’enregistrement s’ouvre dans la vue.
 
-   ![Zone Détails](assets/details-box.png)
+   ![Zone de détails](assets/details-box.png)
 
    <!--
    1. (Optional and conditional) If you are using the Production environment, depending on which fields you want to display in the Details page, do one of the following:
@@ -337,38 +344,38 @@ Voici ce qui se produit :
 1. Pour afficher tous les champs, développez le menu déroulant des pages vues, puis sélectionnez **Tous les champs**.
 1. (Facultatif) Cliquez sur **Nouveaux détails** pour ajouter une nouvelle page et la personnaliser, puis procédez comme suit :
 
-   1. Dans la zone **Créer une vue**, ajoutez un nom pour la nouvelle vue de page de détails, puis cliquez sur **Créer**.
-   1. Pointez sur les champs de l’affichage et cliquez sur l’icône **Masquer le champ** ![Masquer l’icône de champ](assets/hide-field-in-details-page-icon.png) à gauche des champs pour masquer le champ.
+   1. Dans la zone **Créer une vue**, ajoutez un nom pour la nouvelle page de détails vue, puis cliquez sur **Créer**.
+   1. Pointez sur les champs de l’affichage et cliquez sur l’icône **Masquer le champ** ![Masquer l’icône de champ](assets/hide-field-in-details-page-icon.png) à gauche des champs, pour masquer le champ.
 
       >[!TIP]
       >
       >* Les pages personnalisées sont visibles par toutes les personnes qui accèdent à l’enregistrement.
       >* La dernière page vue que vous choisissez sera celle qui s&#39;ouvre par défaut lorsque vous ouvrez un autre enregistrement du même type.
 
-   1. (Facultatif) Cliquez sur l’icône **Champs** ![Icône Champs](assets/fields-icon.png) en haut de la page de détails, puis masquez ou affichez les champs de la page Détails.
+   1. (Facultatif) Cliquez sur l’icône **Champs** ![Icône Champs](assets/fields-icon.png) en haut de la page de détails, puis masquez ou affichez les champs sur la page Détails.
 
       >[!TIP]
       >
       >L’icône **Champs** n’est pas disponible lorsque vous affichez la page de détails dans la vue **Tableau sélectionné** ou la vue **Tous les champs**.
 
-   1. (Facultatif) Pour modifier le nom d’une page de détails personnalisée, passez le curseur sur le nom de la vue et cliquez sur l’icône **Plus** ![Icône Plus](assets/more-menu.png) , puis cliquez sur **Modifier**.
-   1. (Facultatif) Pour supprimer une page de détails personnalisée, passez la souris sur son nom et cliquez sur l’icône **Plus** ![Icône Plus](assets/more-menu.png), puis cliquez sur **Supprimer** et **Supprimer** pour confirmer. Les pages vues détaillées supprimées ne peuvent pas être récupérées.
+   1. (Facultatif) Pour modifier le nom d’une page de détails personnalisée, passez la souris sur le nom de la vue et cliquez sur l’icône **Plus** ![Icône Plus](assets/more-menu.png) , puis cliquez sur **Modifier**.
+   1. (Facultatif) Pour supprimer une page de détails personnalisée, passez la souris sur le nom de la vue et cliquez sur l’icône **Plus** ![Icône Plus](assets/more-menu.png), puis cliquez sur **Supprimer**, puis sur **Supprimer** pour confirmer. Les pages vues détaillées supprimées ne peuvent pas être récupérées.
 
 1. (Facultatif) Si vous souhaitez accéder à un enregistrement connecté, cliquez sur le nom de cet enregistrement dans le chemin de navigation en haut de la page des détails.
 
-   Si le nom d’un enregistrement ne s’affiche pas dans le chemin de navigation, cliquez sur **Plus**. Le chemin de navigation s’affiche sur plusieurs lignes. Cliquez sur **Moins** pour raccourcir le chemin de navigation et l’afficher sur une ligne.
+   Si le nom d&#39;un enregistrement ne s&#39;affiche pas dans le chemin de navigation, cliquez sur **Plus**. Le chemin de navigation s’affiche sur plusieurs lignes. Cliquez sur **Moins** pour raccourcir le chemin de navigation et l’afficher sur une ligne.
 
    >[!TIP]
    >
    >Vous devez disposer de types d’enregistrements, d’enregistrements et de hiérarchies connectés dans votre espace de travail pour pouvoir afficher les chemins de navigation dans la page des détails de l’enregistrement.
 
-1. (Facultatif) Cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir la zone des détails dans une icône d’un nouvel onglet](assets/open-details-in-a-new-tab-icon.png) <!--check the icon; they are changing it--> dans le coin supérieur droit de l’aperçu de l’enregistrement pour ouvrir la page de l’enregistrement dans un nouvel onglet.
+1. (Facultatif) Cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir la zone des détails dans une icône de nouvel onglet](assets/open-details-in-a-new-tab-icon.png) <!--check the icon; they are changing it--> dans le coin supérieur droit de l’aperçu de l’enregistrement pour ouvrir la page de l’enregistrement dans un nouvel onglet.
 
-   La page d’enregistrement **Détails** s’ouvre dans un nouvel onglet.
+   La page d&#39;enregistrement **Détails** s&#39;ouvre dans un nouvel onglet.
 
    ![Page de détails](assets/details-page.png)
 
-1. Dans l’onglet Enregistrement **Détails**, cliquez sur l’icône **saisir** ![Icône saisir](assets/grab-icon.png) à gauche d’un nom de champ, puis faites-le glisser et déposez-le à l’endroit souhaité.
+1. Dans l’onglet **Détails** de l’enregistrement, cliquez sur l’icône **saisir** ![saisir l’icône](assets/grab-icon.png) à gauche d’un nom de champ, puis faites-la glisser et déposez-la à l’endroit souhaité.
 
    >[!TIP]
    >
@@ -384,7 +391,82 @@ Voici ce qui se produit :
 
 Vous pouvez afficher des informations provenant d&#39;enregistrements ou d&#39;objets connectés en ajoutant un onglet pour une page Enregistrements connectés à la zone des détails d&#39;un enregistrement. Les enregistrements connectés dans une vue Tableau ou Liste sont alors ajoutés à l’onglet.
 
-Pour plus d’informations, voir [Ajouter une page Enregistrements connectés à un enregistrement](/help/quicksilver/planning/records/add-a-connected-records-page-to-a-record.md).
+Pour plus d&#39;informations, voir [Ajouter une page Enregistrements connectés à un enregistrement](/help/quicksilver/planning/records/add-a-connected-records-page-to-a-record.md).
+
+
+<!--
+
+<div class="preview">
+
+## Manage the record hierarchy map 
+
+Your workspace manager might create record type hierarchies for your workspaces. 
+
+For information, see [Create workspace hierarchies ](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
+
+You can see the same hierarchies between the actual records of those types when they are connected. 
+
+Consider the following when working with connected records: 
+
+* You can view the record hierarchy in the breadcrumb of a record at the top of a record Details page. 
+* You can view connected records in the Connections page of a record. 
+* You can view more information about the connected records, remove them or access their Details page when you display the record hierarchy map on the Connections page. 
+
+To view connected records in the record hierarchy map: 
+
+1. Open a record in the workspace.
+1. Go to the **Connections** page.
+1. Switch between the display options at the top of the page:
+   * **Cards:** Shows connected records as cards.
+   * **Map:** Shows connected records as a hierarchy map, with the record you opened in the context of the hierarchy.
+
+1. In the hierarchy man, review the connected records. The top-level record displays in the left of the map. All other records connect to the top-level record or to other records, and the dependencies are connected. 
+1. (Optional) Click the **+** icon on a record card to expand the record and see its full details.
+1. (Optional) Select a record to open its Details preview page.
+1. To change the display of the hierarchy map, do one of the following: 
+
+   * Click **View** to configure fields that you want to display on each card. You can select from all the visible records' fields. The name of the record and the record type display by default. 
+   * Click **Expand all**, then **Expand all records** to confirm, to view all connected records in the hierarchy.
+   * Click **Collapse all** to view the top-level record and its immediate connections. This is the default view. 
+   * Click the **Full screen** icon ![Full screen icon](assets/full-screen-icon.png) to open the hierarchy map in full screen. 
+   * Click the **Rotate icon** ![Rotate icon](assets/rotate-icon.png) to rotate the hierarchy and display the top-level record at the top of the hierarchy. All other connections display underneath it. 
+   * Click the **Fit to screen icon** ![Fit to screen icon](assets/fit-to-screen-icon.png) to fit the hierarchy map to the screen, or click the magnifying glass to minimize or maximize the display of the hierarchy map. 
+
+1. (Optional) Click **Export**.
+
+      >[!TIP]
+      >
+      >Before you export, expand the cards that you want to show in full detail. Details that appear only on hover are not included in the export.
+
+1. (Optional) Save or share the exported file.
+
+-->
+
+</div>
+
+<!--
+
+I am not seeing these - should they be added to the top??
+
+## Preview connections from the Details page
+
+Use the hover preview to check connections without leaving the record you're working on.
+
+1. Open a record in the workspace.
+2. On the **Details** page, find a connection field.
+3. Hover over a connected record to see a preview of its connections.
+4. (Optional) Select the connected record to open it.
+
+If a connection field is controlled by a dependent connection, the preview shows which values are currently limiting the available choices.
+
+## Related information
+
+* Connection fields
+* Set up workspace permissions
+* Connections page
+
+-->
+
 
 <!--
 this content has been moved to the page linked above

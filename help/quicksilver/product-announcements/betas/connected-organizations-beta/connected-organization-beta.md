@@ -6,7 +6,16 @@ author: Alina
 feature: Product Announcements
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 8f8f4e7962bfde525470842caecd49f03b758b29
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: c10f2e93-7a58-4212-aa24-684c265ebe76
+    internal-label: Requests
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '2241'
 ht-degree: 1%
@@ -158,7 +167,7 @@ Configurez les éléments suivants dans l’instance requérante (le client) :
 1. Cliquez sur **Créer une connexion**.
 
    La nouvelle connexion s’affiche dans la liste des connexions avec le statut **En attente**.
-1. Sélectionnez la nouvelle connexion pour afficher ses détails.
+1. Select la nouvelle connexion pour en afficher les détails.
 
    >[!TIP]
    >
@@ -244,8 +253,8 @@ Le **Type** de la requête est marqué comme **Externe : &lt; nom de l&#39;insta
 1. Vérifiez les informations de la demande et les réponses du formulaire.
 1. Cliquez sur le menu **Plus** à droite du nom de la requête, puis sur **Créer un objet**.
 1. Dans la boîte de dialogue **Créer un objet**, mettez à jour les champs suivants :
-   * **Action** : sélectionnez une action dans le menu. Par exemple, **Créez un seul projet**
-   * **Modèle de projet** : sélectionnez un modèle disponible.
+   * **Action** : Select une action du menu. Par exemple, **Créez un seul projet**
+   * **Modèle de projet** : Select est un modèle disponible.
    * **Propriétaire du projet** : ajoutez un propriétaire de projet.
    * **Module** : choisissez un produit où l&#39;objet s&#39;affichera. Si vous choisissez **Workflow**, un projet est créé dans l’instance de Workfront du fournisseur.
    * **Formulaires personnalisés** : si nécessaire, joignez des formulaires personnalisés.

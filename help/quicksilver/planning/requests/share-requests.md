@@ -9,17 +9,14 @@ product_v2:
   - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
     internal-label: Workfront
 feature_v2:
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
-subfeature_v2:
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '533'
 ht-degree: 6%
@@ -77,7 +74,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -91,7 +88,7 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 
 * Les demandeurs se voient automatiquement attribuer un accès en gestion aux demandes qu’ils envoient, sauf si un administrateur a configuré une autre valeur par défaut.
 
-  Pour plus d’informations, voir [Créer un formulaire de demande](/help/quicksilver/planning/requests/create-request-form.md).
+  Pour plus d&#39;informations, voir [Créer un formulaire de demande](/help/quicksilver/planning/requests/create-request-form.md).
 
 * Les administrateurs et administratrices de Workfront peuvent accéder à toutes les demandes et les gérer.
 * Les utilisateurs disposant d’un accès de niveau Gérer à un type d’enregistrement héritent d’un accès de niveau Gérer au formulaire de saisie de ce type d’enregistrement et à chaque demande soumise via celui-ci.
@@ -111,11 +108,11 @@ Assurez-vous d’utiliser la nouvelle expérience de requête.
 1. Recherchez une demande Planning et cliquez dessus pour l&#39;ouvrir.
 1. Cliquez sur **Partager**.
 
-   La boîte de dialogue **Partager** s’ouvre pour la requête sélectionnée.
+   La boîte **Partager** s’ouvre pour la requête sélectionnée.
 
-   ![Zone de partage des demandes](assets/requests-sharing-box.png)
+   ![Zone de partage des requêtes](assets/requests-sharing-box.png)
 
-1. Dans le champ **Accorder l’accès à cette demande**, commencez à saisir le nom d’un utilisateur, d’une équipe, d’un rôle, d’un groupe ou d’une entreprise et cliquez dessus lorsqu’il s’affiche dans la liste.
+1. Dans le champ **Accorder l’accès à cette requête**, commencez à saisir le nom d’un utilisateur, d’une équipe, d’un rôle, d’un groupe ou d’une entreprise et cliquez dessus lorsqu’il s’affiche dans la liste.
 
    Seules les entités actives s&#39;affichent dans la liste.
 1. Dans le menu déroulant situé à droite du nom de chaque entité, sélectionnez l’un des niveaux d’autorisation suivants :
@@ -123,7 +120,7 @@ Assurez-vous d’utiliser la nouvelle expérience de requête.
    * Gérer
    * Contribuer
    * Afficher
-1. (Facultatif) Pour chaque niveau d’autorisation, cliquez sur l’icône d’autorisation granulaire et sélectionnez ou désélectionnez les autorisations granulaires, telles que **Modifier**, **Commenter**, **Partager** ou **Supprimer**.
+1. (Facultatif) Pour chaque niveau d’autorisation, cliquez sur l’icône d’autorisation granulaire et sélectionnez ou désélectionnez toute autorisation granulaire, comme **Modifier**, **Commenter**, **Partager** ou **Supprimer**.
 
    ![Autorisations granulaires sur les requêtes](assets/granular-permissions-on-requests.png)
 1. (Facultatif) Développez la ligne Autorisations héritées pour voir qui obtient les autorisations de l’espace de travail et le type d’enregistrement.

@@ -5,7 +5,20 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+autotag-review: '2026-12-09T17:05:24.237Z'
+TQID: 'https://experienceleague.adobe.com/JIJ8wKReXCs81KDTSOSZfxl-9ZR-VH1GWYq4rrG-Pf8'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: d968a1bc-9a90-4926-a531-bcf272c32aad
+    internal-label: Administration
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '1495'
 ht-degree: 10%
@@ -253,7 +266,7 @@ Outre les trimestres et les semaines personnalisés, vous pouvez ajouter des év
      >[!TIP]
      >
      >Le calendrier d’événements personnalisés est disponible par défaut, mais un administrateur peut le renommer.
-   * Dans le menu déroulant **&#x200B;**, sélectionnez un autre calendrier ou cliquez sur **Nouveau calendrier des événements** pour en créer un. Ajoutez un **Nom**, puis cliquez sur **Créer**.
+   * Dans le menu déroulant ****, sélectionnez un autre calendrier ou cliquez sur **Nouveau calendrier des événements** pour en créer un. Ajoutez un **Nom**, puis cliquez sur **Créer**.
    * Cliquez sur **Charger un fichier** pour ajouter un fichier CSV, Excel ou iCalendar (.ics) contenant vos événements.
    * Double-cliquez sur un jour du calendrier pour ouvrir la zone **Nouvel événement** et ajouter un événement personnalisé, choisissez un **Nom**, un **Calendrier des événements**, une **Couleur**, une **Date de début** et une **Date de fin** pour l’enregistrer.
 

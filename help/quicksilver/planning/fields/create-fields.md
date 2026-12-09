@@ -6,7 +6,7 @@ role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
 exl-id: 7e2bb0ee-5f25-4307-9fec-876590c0ae1a
-last-update: 2026-04-01T18:23:03.000Z
+last-update: '2026-04-01T18:23:03.000Z'
 git-commit-file: c04fc32836179ccbd80a7de3978493caf8ba8670
 TQID: 'https://experienceleague.adobe.com/S5Cb-wdfeCKuogJgIlfVZ-J3rUn0ca0NG1-SSD2SPJA'
 product_v2:
@@ -17,13 +17,9 @@ feature_v2:
     internal-label: Administration
   - id: f48b5020-b9cd-4d99-bc6e-42c35e90c1f8
     internal-label: Integrations
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
 subfeature_v2:
   - id: e147ce9d-7675-49bd-8a32-44f27d865560
     internal-label: Get started
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -32,13 +28,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '6327'
+source-wordcount: '6329'
 ht-degree: 33%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=fr ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -72,7 +68,7 @@ Dans Workfront Planning, vous pouvez créer des champs des manières suivantes :
 * [En important des types d’enregistrements à l’aide d’un fichier Excel ou CSV](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [En important des copies de champs Workfront existants](#create-fields-by-importing-them-from-workfront)
 
-Pour plus d’informations sur les champs de planification Workfront, consultez [Aperçu des champs](/help/quicksilver/planning/fields/fields-overview.md).
+Pour plus d’informations sur les champs Workfront Planning, consultez la [présentation des champs Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Conditions d’accès
 
@@ -480,7 +476,7 @@ Les champs à sélection unique capturent des informations supplémentaires dans
    > ![Afficher le bouton bascule des valeurs](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facultatif) Utilisez les valeurs de choix dans vos appels API et autres intégrations.
-1. Mettez à jour l’accès au champ **&#x200B;**&#x200B;pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
+1. Mettez à jour l’accès au champ **** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 ### Date {#date}
 
@@ -500,7 +496,7 @@ Vous pouvez utiliser un champ de date pour capturer des informations supplément
      * **Court** : 6/9/26
      * **Medium** : 9 Juin 2026
      * **Long** 9 Juin 2026
-     * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+     * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
    * Sélectionnez l’une des options suivantes :
 
@@ -692,7 +688,7 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
    >
    >* Vous pouvez référencer un champ contenant jusqu’à 4 champs (et objets) différents du type d’enregistrement actuel. Par exemple, si vous créez un champ de formule pour un type d’enregistrement Activité (1) et que l’Activité est connectée au type d’enregistrement Campagne (2) qui est connecté à un projet Workfront (3), vous pouvez référencer le champ Budget du projet (4) dans la formule que vous créez pour le type d’enregistrement Activité.
    >
-   >![Exemple de formule de budget de projet quatre champs supprimés &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemple de formule de budget de projet quatre champs supprimés ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facultatif) Cliquez sur **Agrandir** pour ouvrir la zone Formule dans une zone plus grande.
@@ -722,7 +718,7 @@ Pour plus d’informations, voir [Vue d’ensemble des champs de formule](/help/
      >
      >Si le résultat de la formule ne correspond pas au format sélectionné, le champ affiche un message d’erreur à l’endroit où il s’affiche.
 
-1. &#x200B;
+1. 
    * Mettez à jour le champ **Accès au champ** pour indiquer les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
@@ -811,7 +807,7 @@ Vous pouvez utiliser le type de champ Date de création pour ajouter la date à 
      * **Long** : 16 mai 2023
      * **Européen** : 16/05/2023
      * **ISO** : 2023-05-16
-   * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+   * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
      Sélectionnez l’une des options suivantes :
 
@@ -860,7 +856,7 @@ Vous pouvez utiliser le type de champ Date de dernière modification pour ajoute
      * **Long** : 16 mai 2023
      * **Européen** : 16/05/2023
      * **ISO** : 2023-05-16
-   * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+   * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
      Sélectionnez l’une des options suivantes :
 

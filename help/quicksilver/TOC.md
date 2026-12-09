@@ -3,9 +3,9 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14809'
 ht-degree: 90%
 ---
 # Guide Workfront {#using}
@@ -2270,7 +2270,7 @@ ht-degree: 90%
     * [Liste des modèles d’espace de travail](planning/architecture/workspace-templates.md)
   * Champs de la planification Adobe Workfront {#adobe-workfront-planning-fields}
     * [Champs : index des articles](planning/fields/fields-information.md)
-    * [Vue d’ensemble des champs](planning/fields/fields-overview.md)
+    * [Présentation des champs Workfront Planning](planning/fields/fields-overview.md)
     * [Créer des champs](planning/fields/create-fields.md)
     * [Modifier des paramètres des champs](planning/fields/edit-fields.md)
     * [Supprimer des champs](planning/fields/delete-fields.md)
@@ -2697,7 +2697,7 @@ ht-degree: 90%
     * [Configurer et utiliser les applications OAuth 2 personnalisées de votre organisation à l’aide du flux JWT](wf-api/api/oauth-app-jwt-flow.md)
     * [Configurer et utiliser les applications OAuth 2 personnalisées de votre organisation à l’aide du flux PKCE](wf-api/api/oauth-app-pkce-flow.md)
     * [Obsolescence d’API-Internal](wf-api/api/deprecation-api-internal.md)
-    * [Nouveautés de la version 22 de l’API](/help/quicksilver/wf-api/api/new-api-version-22.md)
+    * [Nouveautés de la version 22](/help/quicksilver/wf-api/api/new-api-version-22.md) de l’API
     * [Nouveautés de l’API version 21](/help/quicksilver/wf-api/api/new-api-version-21.md)
     * [Nouveautés de l’API version 20](/help/quicksilver/wf-api/api/new-api-version-20.md)
     * [Nouveautés de l’API version 19](wf-api/api/new-api-version-19.md)

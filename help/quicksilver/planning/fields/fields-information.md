@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 97%
+source-wordcount: '109'
+ht-degree: 93%
 ---
 # Champs : index des articles
 
@@ -42,7 +42,7 @@ En tant que responsable des opérations marketing, vous pouvez utiliser la plani
 
 Les articles dans les sections suivantes décrivent comment créer et configurer les champs de la planification Workfront :
 
-* [Vue d’ensemble des champs](/help/quicksilver/planning/fields/fields-overview.md)
+* [Présentation des champs Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md)
 * [Créer des champs](/help/quicksilver/planning/fields/create-fields.md)
 * [Importer des champs depuis Adobe Workfront](/help/quicksilver/planning/fields/import-fields-from-workfront.md)
 * [Modifier des paramètres des champs](/help/quicksilver/planning/fields/edit-fields.md)
