@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '4014'
 ht-degree: 2%
@@ -91,7 +91,7 @@ Le type d’enregistrement Activation comprend désormais un champ de connexion 
 
 Vous pouvez désormais créer et gérer des calendriers Workfront Planning, des jours fériés et des événements personnalisés à l’aide des outils de calendrier Planning du serveur MCP Workfront. Ces outils fonctionnent à partir de n’importe quel client d’IA compatible avec MCP, y compris Claude, Copilot et d’autres faisceaux d’IA.
 
-Pour plus d’informations, voir [Outils de serveur Adobe Workfront MCP](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Pour plus d’informations, voir [Outils de serveur Adobe Workfront MCP](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Configuration d’événements et de jours fériés personnalisés
 
@@ -465,7 +465,7 @@ Chaque type d’enregistrement secondaire affiche uniquement ses propres enregis
 
 Avant cette amélioration, si la connectivité entre espaces de travail était désactivée pour les types d’enregistrements globaux connectés, les espaces de travail secondaires ne pouvaient pas lier leurs propres enregistrements les uns aux autres. Si elle était activée, les utilisateurs pouvaient afficher et lier des enregistrements de l’espace de travail global et de tous les autres espaces de travail secondaires.
 
-Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 ## Afficher le nombre total d’enregistrements dans les vues Tableau, Chronologie et Liste
 

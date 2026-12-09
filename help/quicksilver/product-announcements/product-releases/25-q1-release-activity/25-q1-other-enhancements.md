@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 25%
@@ -53,7 +53,7 @@ Nous avons modifié la façon dont les ressources déplacées et supprimées son
 
 Lorsqu’un formulaire personnalisé avec plusieurs sections est joint à un objet, vous pouvez désormais réduire et développer toutes les sections, à l’exception de la section par défaut située en haut du formulaire. L’administrateur peut également voir cette fonctionnalité lors de la prévisualisation du formulaire dans le concepteur de formulaire.
 
-Pour plus d’informations sur l’ajout d’une section à un formulaire personnalisé, voir [Organiser et prévisualiser un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/organize-a-form.md).
+Pour plus d&#39;informations sur l&#39;ajout d&#39;une section à un formulaire personnalisé, consultez [Organiser et prévisualiser un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/organize-a-form.md).
 
 ## L’assistant AI peut désormais travailler sur des projets, des tâches et des événements
 
@@ -64,6 +64,6 @@ Pour plus d’informations sur l’ajout d’une section à un formulaire person
 Pour faciliter la gestion de vos éléments de travail dans Workfront, nous avons mis à jour l’assistant AI pour qu’il fonctionne avec les projets, les tâches et les événements. Désormais, l’assistant AI peut localiser les projets, les tâches et les événements en fonction des critères que vous spécifiez, tels que « Rechercher mes tâches qui sont dues cette semaine ».
 Auparavant, l’assistant AI ne pouvait pas travailler directement sur des projets, des tâches et des événements.
 
-Votre administrateur Workfront peut activer ou désactiver l’assistant AI pour votre entreprise. L’assistant AI est disponible pour les instances avec les plans Select, Prime et Ultimate.
+Votre administrateur Workfront peut activer ou désactiver l’assistant AI pour votre entreprise. L’assistant AI est disponible pour les instances avec des plans Select, Prime et Ultimate.
 
-Pour plus d’informations, voir [Utilisation de l’assistant IA pour travailler sur des projets, des tâches et des problèmes](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Pour plus d’informations, voir [Utilisation de l’assistant IA pour travailler sur des projets, des tâches et des problèmes](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).

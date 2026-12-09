@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27060a08f07aea5fb0d5ac18b8f903ad407510e6
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1464'
 ht-degree: 60%
@@ -168,7 +168,7 @@ La section Mises à jour affiche des informations dans les onglets suivants :
   >
   >Vous devez signer le contrat de l’assistant AI ou activer les préférences du collègue et du MCP dans la zone Configuration pour utiliser l’onglet **Résumé des commentaires**. Votre entreprise peut avoir l’assistant AI ou le CX Enterprise Coworker pour Workfront.
   >
-  >Pour plus d’informations, consultez [Assistant AI dans Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) et [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+  >Pour plus d’informations, consultez [Assistant AI dans Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) et [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 
 ### Similitudes et différences entre les zones Mises à jour de différents objets

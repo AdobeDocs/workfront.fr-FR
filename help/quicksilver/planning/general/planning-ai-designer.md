@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1631'
 ht-degree: 7%
@@ -55,7 +55,7 @@ ht-degree: 7%
 >
 >Pour obtenir la liste des conditions requises pour accéder à Workfront Planning, consultez [Vue d’ensemble de l’accès à Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 > 
->Pour obtenir des informations générales sur Workfront Planning, voir [Prise en main d’Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
+>Pour obtenir des informations générales sur Workfront Planning, consultez [Prise en main d’Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
 Vous pouvez utiliser Adobe Planning Designer optimisé par l’IA pour configurer facilement vos espaces de travail et vos structures de données. Planning Designer prend en charge de nombreux éléments, de la création et la configuration des espaces de travail à la définition de champs et de formules, la gestion des enregistrements, la révision de l&#39;historique des modifications et la création de vues personnalisées.
 
@@ -115,7 +115,7 @@ Pour plus d’informations sur l’assistant AI et son collègue dans Planning, 
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -124,9 +124,9 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 En tant qu’administrateur système, vous pouvez activer le Beta Planning Designer pour votre organisation. Une fois ce paramètre activé, chaque personne de votre instance Workfront peut afficher les fonctionnalités de Designer Planning dans sa zone Planning.
 
 1. Connectez-vous en tant qu’administrateur Workfront.
-1. Cliquez sur l&#39;icône **Menu principal** ![Icône du menu principal](assets/main-menu-shell.png), puis sur **Configuration**.
-1. Accédez à **Système** > **Préférences** > **Préférences AI**.
-1. Activez **Activer l’IA**.
+1. Cliquez sur l&#39;icône **Menu principal** ![Menu principal](assets/main-menu-shell.png), puis cliquez sur **Configurer**.
+1. Accédez à **Système** > **Préférences** > **Préférences IA**.
+1. Activer **Activer l’IA**.
 
    >[!NOTE]
    >
@@ -135,13 +135,13 @@ En tant qu’administrateur système, vous pouvez activer le Beta Planning Desig
 1. Activez le paramètre **S’inscrire aux versions bêta de l’IA** s’il n’est pas activé.
 1. Activez le paramètre **Planning Designer** s&#39;il n&#39;est pas activé.
 
-   ![Configuration de Planning Designer dans les Préférences système](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
+   ![Paramètre Planning Designer dans les Préférences système](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
 
    >[!TIP]
    >
-   >Les options **Opt-in à AI Betas** et **Planning Designer** sont activées par défaut, mais vous devez accepter le contrat Beta pour pouvoir utiliser Planning Designer.
+   >Les options **Opt-in aux versions Beta de l’IA** et **Planning Designer** sont activées par défaut, mais vous devez accepter le contrat Beta pour pouvoir utiliser Planning Designer.
 
-1. (Conditionnel et obligatoire) Si vous n’avez pas accepté le contrat Beta, cliquez sur **Vérifier le contrat Beta** et lisez le contrat, puis cliquez sur **Accepter**.
+1. (Conditionnel et obligatoire) Si vous n&#39;avez pas accepté le contrat Beta, cliquez sur **Vérifier le contrat Beta** et lire le contrat, puis cliquez sur **Accepter**.
 
 1. Cliquer sur **Enregistrer**.
 
@@ -183,15 +183,15 @@ After we receive the email, our Engineering team will turn on the Planning Desig
 
 Vous pouvez envoyer des commentaires sur Planning Designer au cours du programme bêta.
 
-1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planning**.
+1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planification**.
 
    La zone **Planification** s’ouvre.
 
 1. Cliquez sur **Créer avec l’IA**. <!--update this tag name when they change it-->
 
-   La fenêtre **Planning Designer** s&#39;ouvre.
+   La fenêtre **Planning Designer** s’ouvre.
 
-1. Cliquez sur **Soumettre des commentaires ici** au bas de la page.
+1. Cliquez **Soumettre des commentaires ici** au bas de la page.
 1. Ajoutez vos commentaires dans l&#39;espace prévu à cet effet, puis cliquez sur **Envoyer**.
 Vos commentaires sont envoyés aux équipes d’ingénierie et de produit.
 
@@ -208,13 +208,13 @@ Sargis and Ashot  said these are not required:
 
     * Workfront must make the AI features available for your organization.
 
-        For details, see [Prerequisites to AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+        For details, see [Prerequisites to AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
     * After Workfront makes the AI features available for your organization, the main Workfront administrator can access it. 
 
         For information, see [Configure basic information for your system](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-basic-info.md). 
     * The Workfront administrator must accept the Gen AI agreement, and then turn on AI and the Planning Designer for your organization. 
 
-        For more information, see [Enable or disable AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md). 
+        For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md). 
 
 -->
 
@@ -271,8 +271,8 @@ Vous pouvez utiliser Planning Designer, l&#39;assistant AI ou un collègue pour 
   >Bien que nous prenions en charge les types de fichiers .XLSX, ils ne peuvent pas être utilisés pour l&#39;importation d&#39;enregistrements à grande échelle via Planning Designer.
   >Si vous devez importer un nombre important d&#39;enregistrements à ce stade, nous vous recommandons de le faire en utilisant les fonctions manuelles disponibles dans Planning.
   >
-  >Pour plus d’informations, voir [Créer des enregistrements en important des informations à partir d’un fichier CSV ou Excel](/help/quicksilver/planning/records/import-file-to-create-records.md).
-  >Pour les limitations de type de fichier, reportez-vous à la section « Obtenir des suggestions basées sur un document que vous téléchargez » de l’[Utilisation du remplissage de formulaire optimisé par l’IA pour remplir une demande à l’aide d’invites ou de documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+  >Pour plus d&#39;informations, voir [Créer des enregistrements en important des informations à partir d&#39;un fichier CSV ou Excel](/help/quicksilver/planning/records/import-file-to-create-records.md).
+  >Pour connaître les limitations de type de fichier, reportez-vous à la section « Obtenir des suggestions en fonction d’un document que vous téléchargez » de l’article [Utiliser le remplissage de formulaire optimisé par l’IA pour remplir une demande à l’aide d’invites ou de documents](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 
 
   <!--* Generate thumbnail and over image for a record (not available yet, maybe Q2) -->
@@ -286,15 +286,15 @@ Sauf indication contraire, vous pouvez créer ou mettre à jour des objets dans 
 >Nous vous recommandons de rechercher un espace de travail existant avant de commencer à en créer un. Planning Designer peut afficher un message d&#39;erreur si un espace de travail existe déjà.
 
 
-1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planning**.
+1. Connectez-vous à Workfront, puis cliquez sur l’icône **Menu principal** ![Menu principal Lignes](assets/lines-main-menu.png) dans le coin supérieur gauche, puis cliquez sur **Planification**.
 
    La zone **Planification** s’ouvre. <!--update screen shot when they change the name of the button-->
 
-   ![bouton Créer avec l’IA sur la page Espaces de travail](assets/design-with-ai-button-on-workspaces-page.png)
+   ![Bouton Créer avec l’IA sur la page Espaces de travail](assets/design-with-ai-button-on-workspaces-page.png)
 
 1. Cliquez sur **Créer avec l’IA** ou sur **Créer un espace de travail**, puis utilisez la fenêtre d’invite en haut pour indiquer le type d’espace de travail que vous souhaitez créer. <!--update this when they change it to Generate with AI-->
 
-   La fenêtre **Planning Designer** s&#39;ouvre. <!--remove the Beta tag here when this removes from Beta-->
+   La fenêtre **Planning Designer** s’ouvre. <!--remove the Beta tag here when this removes from Beta-->
 
    ![Fenêtre Planning Designer](assets/planning-designer-window.png)
 
@@ -335,12 +335,12 @@ Sauf indication contraire, vous pouvez créer ou mettre à jour des objets dans 
    >Certains objets sont créés immédiatement, sans avoir besoin d’être confirmés.
 
 1. (Facultatif) Saisissez des invites supplémentaires pour modifier davantage vos objets.
-1. (Facultatif) Cliquez sur l’icône **Afficher ou masquer l’écran de prévisualisation** ![Masquer ou afficher l’icône de l’écran de prévisualisation](assets/hide-show-preview-screen-in-planning-designer.png) pour ouvrir ou fermer l’écran de prévisualisation à droite.
+1. (Facultatif) Cliquez sur l’icône **Afficher ou masquer l’écran d’aperçu** ![Masquer ou afficher l’icône de l’écran d’aperçu](assets/hide-show-preview-screen-in-planning-designer.png) pour ouvrir ou fermer l’écran d’aperçu à droite.
 1. Cliquez sur l’icône **Ouvrir l’espace de travail dans un nouvel onglet** ![Ouvrir l’espace de travail dans un nouvel onglet](assets/open-workspace-on-new-tab-icon.png) pour ouvrir l’espace de travail que vous mettez à jour dans un nouvel onglet.
 1. Cliquez sur l’icône **Fermer** **X** pour fermer Planning Designer et ouvrir la zone Espaces de travail.
 1. (Facultatif) Pour modifier un espace de travail, effectuez l’une des opérations suivantes :
 
    * Ouvrez l’espace de travail et apportez-y des modifications manuellement. Pour plus d’informations, voir [Modifier les espaces de travail](/help/quicksilver/planning/architecture/edit-workspaces.md).
-   * Ouvrez l’espace de travail et cliquez sur **Modifier avec l’IA**. Vous ouvrez ainsi Planning Designer. Répétez les étapes ci-dessus pour utiliser l’IA et apporter d’autres modifications à l’espace de travail.
+   * Ouvrez l’espace de travail et cliquez sur **Modifier avec IA**. Vous ouvrez ainsi Planning Designer. Répétez les étapes ci-dessus pour utiliser l’IA et apporter d’autres modifications à l’espace de travail.
 
 

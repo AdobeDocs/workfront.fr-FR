@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '913'
 ht-degree: 6%
@@ -45,7 +45,7 @@ Nous avons mis à jour l’expérience lors de l’exécution d’une demande da
 * Les chemins d’accès aux demandes et les formulaires de demande sont répertoriés dans des sections distinctes, dans la zone Récent et dans la liste plus large ci-dessous.
 * Lorsque vous recherchez une file d’attente de demandes, la liste filtre pour afficher uniquement les formulaires et les chemins d’accès qui incluent le terme de recherche. Le terme de recherche est mis en surbrillance dans chaque formulaire de requête ou chemin affiché.
 
-Pour plus d’informations sur l’exécution d’une requête, voir [Création et envoi de requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
+Pour plus d’informations sur l’exécution d’une requête, voir [Créer et envoyer des requêtes](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
 ## Le champ Heures réelles existant a été remplacé par les anciens et un nouveau champ Heures réelles a été créé
 
@@ -53,9 +53,9 @@ Pour plus d’informations sur l’exécution d’une requête, voir [Création 
 >
 > Prévisualisation et production : 24 juin 2025 
 
-Nous avons ajouté un nouveau champ Heures réelles qui stocke les heures enregistrées pour les projets, tâches et événements dans des heures, avec une précision décimale. Le champ est stocké dans la base de données Workfront sous la forme `actualWorkRequiredDouble`.
+Nous avons ajouté un nouveau champ Heures réelles qui stocke les heures enregistrées pour les projets, tâches et événements dans des heures, avec une précision décimale. Le champ est stocké dans la base de données Workfront sous le nom de `actualWorkRequiredDouble`.
 
-Le champ existant des heures effectives a été renommé en heures effectives héritées. Le champ stocke le temps enregistré pour les projets, les tâches et les événements en minutes et est stocké dans la base de données Workfront en tant que `actualWorkRequired`.
+Le champ existant des heures effectives a été renommé en heures effectives héritées. Le champ stocke le temps enregistré pour les projets, tâches et événements en minutes et est stocké dans la base de données Workfront sous le nom de `actualWorkRequired`.
 
 Les champs Heures réelles et Héritage d&#39;heures réelles sont visibles dans les vues et les rapports Projet, Tâche et Événements.
 
@@ -71,7 +71,7 @@ Le champ Heures réelles visible dans la section Détails du projet, des tâches
 ><br>Vous devrez peut-être mettre à jour vos rapports pour refléter le nouveau champ et ses valeurs.
 ><br>Workfront utilise les heures réelles héritées pour calculer les coûts réels de main-d&#39;œuvre.
 
-Pour plus d&#39;informations, voir [Afficher les heures réelles](/help/quicksilver/manage-work/tasks/task-information/actual-hours.md).
+Pour plus d&#39;informations, voir [Afficher les heures effectives](/help/quicksilver/manage-work/tasks/task-information/actual-hours.md).
 
 
 ## Modification de la manière dont les heures réelles sont stockées dans la base de données pour les appels API
@@ -82,7 +82,7 @@ Pour plus d&#39;informations, voir [Afficher les heures réelles](/help/quicksil
 >* Mise à jour rapide de la production : avec la prochaine version de l’API, prévue pour plus tard en 2025
 >* Production pour tous les clients : avec la prochaine version de l’API, prévue pour plus tard en 2025
 >
->Pour plus d’informations sur les versions des API, voir [Contrôle de version des API et planning de prise en charge](/help/quicksilver/wf-api/api/api-version-support-schedule.md).
+>Pour plus d’informations sur les versions des API, voir [Calendrier de création de versions et de prise en charge des API](/help/quicksilver/wf-api/api/api-version-support-schedule.md).
 
 Cette mise à jour apporte une modification à la façon dont les heures réelles des projets, tâches et événements sont stockées dans la base de données. À compter de cette mise à jour, les heures effectives utiliseront un champ de valeur de `actualWorkRequiredDouble` (avec une valeur en heures).
 
@@ -110,7 +110,7 @@ La fonctionnalité suivante est désormais disponible :
 
 Aucune autre modification n’a été apportée à la mise à jour du pourcentage d’achèvement des tâches et des événements dans d’autres zones de Workfront.
 
-Pour plus d&#39;informations, voir [Afficher et mettre à jour le pourcentage d&#39;achèvement des tâches](/help/quicksilver/manage-work/projects/updating-work-in-a-project/view-update-percent-complete-for-tasks.md).
+Pour plus d&#39;informations, consultez [Afficher et mettre à jour le pourcentage d&#39;achèvement pour les tâches](/help/quicksilver/manage-work/projects/updating-work-in-a-project/view-update-percent-complete-for-tasks.md).
 
 ## Plus de transparence lors de l’utilisation de l’assistant AI sur des projets, tâches et événements
 
@@ -124,6 +124,6 @@ Pour clarifier la manière dont l’assistant AI localise les réponses aux ques
 
 Auparavant, ces informations n’étaient pas disponibles dans la réponse de l’assistant d’IA.
 
-Pour plus d’informations sur l’utilisation de l’assistant AI afin d’obtenir des informations sur les éléments de Workfront, voir [&#x200B; Utiliser l’assistant AI pour travailler sur des projets, des tâches et des événements](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Pour plus d’informations sur l’utilisation de l’assistant AI pour obtenir des informations sur les éléments de Workfront, consultez [Utiliser l’assistant AI pour travailler avec des projets, des tâches et des événements](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 

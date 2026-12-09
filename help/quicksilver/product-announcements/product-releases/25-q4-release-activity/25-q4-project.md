@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 24%
@@ -43,7 +43,7 @@ La nouvelle fonctionnalité d’intégrité du projet utilise la puissance de l�
 
 L’assistant AI peut générer une évaluation de l’intégrité d’un projet, d’un programme et de plusieurs projets.
 
-Pour plus d’informations, voir [Présentation de l’intégrité du projet](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+Pour plus d&#39;informations, consultez [Présentation de l&#39;intégrité du projet](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 Cette fonctionnalité est actuellement en version bêta.
 

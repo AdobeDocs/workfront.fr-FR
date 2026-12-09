@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '954'
+source-wordcount: '955'
 ht-degree: 4%
 ---
 # Prise en main du réviseur de l’IA dédiée à Workfront
@@ -53,7 +53,7 @@ Tout utilisateur peut ajouter le réviseur d’IA à une demande de révision et
 * Votre organisation doit disposer de GenStudio Foundation.
   * AI Reviewer dans Workfront fournit les fonctionnalités disponibles dans GenStudio Foundation pour les workflows de révision et d’approbation de ressources. Vous n’avez pas besoin d’accéder directement à GenStudio Foundation pour terminer votre travail. Votre accès aux fonctionnalités de GenStudio Foundation par le biais de l’IA Reviewer est soumis aux conditions de votre contrat Workfront.
 * Adobe doit disposer d’un contrat Adobe Gen AI signé dans ce fichier.
-Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Pour plus d’informations sur la signature du contrat, consultez [Signature du contrat Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * AI Reviewer n’est pas disponible dans les environnements Sandbox.
 
 
@@ -96,7 +96,7 @@ Une fois qu’au moins une marque est configurée, les administrateurs de Workfr
 
 Les réviseurs d’IA peuvent ensuite être affectés à des modèles d’approbation et à des demandes de révision et d’approbation individuelles.
 
-Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Pour plus d’informations, consultez [Configuration des collaborateurs d’IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Ce qu’évalue AI Reviewer {#what-ai-reviewer-evaluates}
 

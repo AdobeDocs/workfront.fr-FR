@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3769'
 ht-degree: 14%
@@ -113,7 +113,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -187,7 +187,7 @@ Old:
 
   * Les enregistrements ajoutés à l’espace de travail d’origine d’un type d’enregistrement global sont visibles à partir de l’espace de travail d’origine.
   * Les enregistrements ajoutés à un espace de travail secondaire d&#39;un type d&#39;enregistrement global ne sont visibles qu&#39;à partir de l&#39;espace de travail dans lequel ils ont été créés et de l&#39;espace de travail d&#39;origine du type d&#39;enregistrement global.
-    Pour plus d’informations, voir [&#x200B; Présentation du type d’enregistrement de l’espace de travail croisé &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+    Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 * En fonction de leurs autorisations sur l’espace de travail et des types d’enregistrements, les utilisateurs peuvent créer des enregistrements des manières suivantes :
 
@@ -217,20 +217,20 @@ Old:
 
 1. (Conditionnel) Dans n’importe quel mode, cliquez sur l’un des éléments suivants dans le coin supérieur droit de l’écran, en fonction des autorisations de l’espace de travail et du type d’enregistrement :
 
-   * Cliquez sur **Nouvel enregistrement** si vous disposez des autorisations de niveau Contribute ou supérieur sur l’espace de travail et le type d’enregistrement
+   * Cliquez sur **Nouvel enregistrement**, si vous disposez d&#39;autorisations de niveau Contribute ou supérieur sur l&#39;espace de travail et le type d&#39;enregistrement
 
      Ou
 
-   * Cliquez sur **Demander un enregistrement** si vous disposez des autorisations en lecture seule sur l&#39;espace de travail et le type d&#39;enregistrement.
+   * Cliquez sur **Demander un enregistrement**, si vous disposez des autorisations d&#39;affichage sur l&#39;espace de travail et le type d&#39;enregistrement.
 
 1. (Conditionnel) Si vous avez cliqué sur **Nouvel enregistrement**, procédez comme suit :
 
-   1. Cliquez sur l’une des méthodes suivantes pour créer un enregistrement, puis sur **Continuer** :
+   1. Cliquez sur l&#39;une des méthodes suivantes pour créer un enregistrement, puis cliquez sur **Continuer** :
 
       * **Ajouter manuellement**. La zone d&#39;aperçu de l&#39;enregistrement s&#39;ouvre.\
-        Ajoutez des informations sur l’enregistrement, comme décrit dans la section [Créer des enregistrements en les ajoutant sur la ligne à partir de la vue de tableau de type d’enregistrement](#create-records-by-adding-them-inline-from-the-record-type-table-view) de cet article, en commençant par l’étape 6. <!--insure this stays accurate-->
-      * **Charger depuis un fichier**
-        Ajoutez des enregistrements, comme décrit dans l’article [Créer des enregistrements en important des informations à partir d’un fichier CSV ou Excel](/help/quicksilver/planning/records/import-file-to-create-records.md), à partir de l’étape 6. <!--ensure this stays accurate-->
+        Ajoutez des informations sur l’enregistrement, comme décrit dans la section [Créer des enregistrements en les ajoutant en ligne à partir de la vue de tableau de type d’enregistrement](#create-records-by-adding-them-inline-from-the-record-type-table-view) de cet article, en commençant par l’étape 6. <!--insure this stays accurate-->
+      * **Charger à partir d&#39;un fichier**
+        Ajoutez des enregistrements, comme décrit dans l’article [Créez des enregistrements en important des informations à partir d’un fichier CSV ou Excel](/help/quicksilver/planning/records/import-file-to-create-records.md), à partir de l’étape 6. <!--ensure this stays accurate-->
       * **Soumettre une demande**
         Le formulaire de demande du type d’enregistrement s’ouvre.
 
@@ -240,9 +240,9 @@ Old:
         >
         >Certains types d’enregistrements peuvent avoir plusieurs formulaires. Cliquez dessus pour l’ouvrir.
 
-        Ajoutez l’enregistrement, comme décrit dans l’article [&#x200B; Envoyer des demandes Adobe Workfront Planning pour créer des enregistrements &#x200B;](/help/quicksilver/planning/requests/submit-requests.md), en commençant par l’étape 6. <!--ensure this stays accurate-->
+        Ajoutez l’enregistrement comme décrit dans l’article [Envoyer des demandes Adobe Workfront Planning pour créer des enregistrements](/help/quicksilver/planning/requests/submit-requests.md), en commençant par l’étape 6. <!--ensure this stays accurate-->
 
-      ![Trois manières de créer le choix d’enregistrements modal &#x200B;](assets/three-ways-to-create-records-choice-modal.png)
+      ![Trois manières de créer le choix d&#39;enregistrements modal](assets/three-ways-to-create-records-choice-modal.png)
 
 1. (Conditionnel) Si vous avez cliqué sur **Demander un enregistrement**, procédez comme suit :
 
@@ -299,7 +299,7 @@ Pour plus d’informations sur la modification des informations relatives aux en
 
 1. (Conditionnel) En mode Tableau, effectuez l’une des opérations suivantes :
 
-   * Cliquez sur **Nouvel enregistrement** dans la dernière ligne du tableau, ou après le dernier enregistrement d&#39;un regroupement
+   * Cliquez sur **Nouvel enregistrement** dans la dernière ligne du tableau ou après le dernier enregistrement d&#39;un regroupement
 
      >[!TIP]
      >
@@ -308,9 +308,9 @@ Pour plus d’informations sur la modification des informations relatives aux en
    * Cliquez sur **Maj + Entrée** sur votre clavier à partir de n’importe quelle colonne ou ligne du tableau. Cela ajoute une ligne vide sous l’enregistrement à partir duquel vous commencez.
    * Pointez sur le champ principal d’un enregistrement, cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du champ, puis cliquez sur **Insérer un enregistrement au-dessus** ou **Insérer un enregistrement au-dessous**.
 
-   ![Ajouter une nouvelle campagne dans la ligne du tableau](assets/adding-a-new-campaign-in-table-row.png)
+   ![Ajout d’une nouvelle campagne dans la ligne du tableau](assets/adding-a-new-campaign-in-table-row.png)
 
-   Workfront charge automatiquement une miniature pour chaque nouvel enregistrement. Vous pouvez modifier ces images ultérieurement. Pour plus d’informations, voir [Ajouter une image de couverture à un enregistrement](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md).
+   Workfront charge automatiquement une miniature pour chaque nouvel enregistrement. Vous pouvez modifier ces images ultérieurement. Pour plus d&#39;informations, voir [Ajouter une image de couverture à un enregistrement](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md).
 
    Un nouvel enregistrement est ajouté dans le tableau.
 
@@ -318,7 +318,7 @@ Pour plus d’informations sur la modification des informations relatives aux en
 
    Ou
 
-   Cliquez sur l’icône **Ouvrir les détails** ![Icône Ouvrir les détails dans le champ nom de la table](assets/open-details-icon-in-table-name-field.png) à gauche du nom de l’enregistrement.
+   Cliquez sur l’icône **Ouvrir les détails** ![Icône Ouvrir les détails dans le champ du nom de la table](assets/open-details-icon-in-table-name-field.png) à gauche du nom de l’enregistrement.
 
    La zone d’aperçu s’ouvre dans le tableau.
 
@@ -326,15 +326,15 @@ Pour plus d’informations sur la modification des informations relatives aux en
 
    >[!NOTE]
    >
-   >  * Il n’y a pas de champs obligatoires pour les enregistrements. Toutefois, nous vous recommandons d&#39;ajouter des informations pour le champ principal d&#39;un enregistrement, car il est utile d&#39;identifier les enregistrements lors de la liaison d&#39;enregistrements entre eux. Pour plus d’informations sur les champs principaux, consultez [Gérer la vue du tableau](/help/quicksilver/planning/views/manage-the-table-view.md) et la présentation des champs de Principal [&#128279;](/help/quicksilver/planning/fields/primary-field-overview.md).
+   >  * Il n’y a pas de champs obligatoires pour les enregistrements. Toutefois, nous vous recommandons d&#39;ajouter des informations pour le champ principal d&#39;un enregistrement, car il est utile d&#39;identifier les enregistrements lors de la liaison d&#39;enregistrements entre eux. Pour plus d’informations sur les champs principaux, consultez [Gérer la vue du tableau](/help/quicksilver/planning/views/manage-the-table-view.md) et [Présentation des champs de Principal](/help/quicksilver/planning/fields/primary-field-overview.md).
    >
    >  * Les champs qui renvoient à d’autres types d’enregistrements ou à des champs calculés sont en lecture seule.
 
-1. (Conditionnel) Lors de l’ajout d’enregistrements dans le tableau, avant d’ouvrir la zone d’aperçu de l’enregistrement, continuez à ajouter des informations sur chaque ligne, puis cliquez sur **Entrée** sur le clavier pour enregistrer vos modifications.
+1. (Conditionnel) Lors de l&#39;ajout d&#39;enregistrements dans le tableau, avant d&#39;ouvrir la zone d&#39;aperçu de l&#39;enregistrement, continuez à ajouter des informations sur chaque ligne, puis cliquez sur **Entrée** sur votre clavier pour enregistrer vos modifications.
 
    Ou
 
-   Cliquez sur le nom du nouvel enregistrement ou sur l’icône **Ouvrir les détails** ![Icône Ouvrir les détails dans le champ nom de la table](assets/open-details-icon-in-table-name-field.png) à gauche du nom de l’enregistrement pour ouvrir la zone d’aperçu et modifier les informations de l’enregistrement dans la zone des détails.
+   Cliquez sur le nom du nouvel enregistrement ou sur l’icône **Ouvrir les détails** ![Icône Ouvrir les détails dans le champ Nom de la table](assets/open-details-icon-in-table-name-field.png) à gauche du nom de l’enregistrement pour ouvrir la zone d’aperçu et modifier les informations de l’enregistrement dans la zone de détails.
 
    >[!TIP]
    >
@@ -349,14 +349,14 @@ Pour plus d’informations sur la modification des informations relatives aux en
 1. (Facultatif) En mode Tableau, utilisez les raccourcis clavier suivants pour annuler ou rétablir l’ajout de nouveaux enregistrements ou de leurs informations lors de leur ajout en mode Tableau :
 
    * Ctrl + Z (⌘ + Z pour Mac) pour annuler une modification
-   * Ctrl+Maj+Z (⌘+Maj+Z pour Mac) pour rétablir une modification
+   * Ctrl + Maj + Z (⌘ + Maj + Z pour Mac) pour rétablir une modification
 
 
 ## Créer des enregistrements en les ajoutant dans la vue chronologique du type d&#39;enregistrement
 
 Vous pouvez créer des enregistrements dans la vue chronologique d’une page de type d’enregistrement, en double-cliquant dans la chronologie.
 
-Pour plus d’informations sur la création d’une vue chronologique, voir [Gérer la vue chronologique](/help/quicksilver/planning/views/manage-the-timeline-view.md).
+Pour plus d&#39;informations sur la création d&#39;une vue chronologique, consultez [Gérer la vue chronologique](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
 {{step1-to-planning}}
 
@@ -375,9 +375,9 @@ Pour plus d’informations sur la création d’une vue chronologique, voir [Gé
    >Vous ne pouvez créer une vue chronologique que s’il existe au moins deux champs de date associés au type d’enregistrement.
 1. Double-cliquez n’importe où dans le journal.
 
-   La boîte de dialogue **Nouvel enregistrement** s’ouvre. <!--might need a new screen shot for Production - might add a title etc-->
+   La boîte **Nouvel enregistrement** s’ouvre. <!--might need a new screen shot for Production - might add a title etc-->
 
-   ![Nouvelle zone d’enregistrement dans la chronologie avec une barre d’enregistrement sans nom](assets/new-record-small-box-on-timeline.png)
+   ![Nouvelle zone d&#39;enregistrement sur la chronologie avec une barre d&#39;enregistrement sans nom](assets/new-record-small-box-on-timeline.png)
 
    >[!NOTE]
    >
@@ -398,16 +398,16 @@ Pour plus d’informations sur la création d’une vue chronologique, voir [Gé
      Par défaut, les valeurs de date sont présélectionnées en fonction de la manière dont vous affichez la vue chronologique. Les scénarios suivants sont possibles :
 
      * Par **Année** : les dates de début et de fin des enregistrements s’étendent sur un mois.
-     * Par **trimestre** : les dates de début et de fin d’enregistrement s’étendent sur une semaine.
+     * Par **Trimestre** : les dates de début et de fin des enregistrements s’étendent sur une semaine.
      * Par **mois** : les dates de début et de fin des enregistrements s’étendent sur trois jours.
 
 1. (Facultatif) Cliquez sur l’une des icônes suivantes :
 
-   * **Développer** ![Icône Développer](assets/expand-icon.png) pour ouvrir les détails de l’enregistrement dans la fenêtre d’aperçu.
+   * **Développer** ![L&#39;icône Développer](assets/expand-icon.png) pour ouvrir les détails de l&#39;enregistrement dans la fenêtre d&#39;aperçu.
    * **Icône Supprimer** ![Supprimer](assets/delete-icon.png) pour supprimer l’enregistrement.
-   * **Fermer** ![icône Fermer](assets/close-icon.png) pour fermer la nouvelle zone d’enregistrement.
+   * **Fermer** ![Icône Fermer](assets/close-icon.png) pour fermer la nouvelle zone d’enregistrement.
 
-   L’enregistrement est immédiatement ajouté à la chronologie, ainsi qu’aux vues Tableau et Calendrier, sauf si vous avez cliqué sur l’icône **Supprimer**.
+   L&#39;enregistrement est ajouté immédiatement à la chronologie ainsi qu&#39;aux vues Tableau et Calendrier, sauf si vous avez cliqué sur l&#39;icône **Supprimer**.
 
 1. (Facultatif) Passez la souris sur l’une des marges de la barre d’enregistrement dans le journal, puis faites glisser les extrémités de la barre vers une autre date. Cela modifie automatiquement les dates de début et de fin de l’enregistrement.
 
@@ -427,7 +427,7 @@ Pour plus d’informations sur la création d’une vue chronologique, voir [Gé
 
 Vous pouvez créer des enregistrements dans la vue Calendrier d’une page de type d’enregistrement, en double-cliquant n’importe où sur le calendrier.
 
-Pour plus d’informations sur la création d’une vue Calendrier, voir [Gérer la vue Calendrier](/help/quicksilver/planning/views/manage-the-calendar-view.md).
+Pour plus d&#39;informations sur la création d&#39;une vue Calendrier, consultez [Gérer la vue Calendrier](/help/quicksilver/planning/views/manage-the-calendar-view.md).
 
 {{step1-to-planning}}
 
@@ -446,9 +446,9 @@ Pour plus d’informations sur la création d’une vue Calendrier, voir [Gérer
    >Vous ne pouvez créer une vue Calendrier que s’il existe au moins deux champs de date associés au type d’enregistrement.
 1. Double-cliquez n&#39;importe où sur le calendrier.
 
-   La boîte de dialogue **Nouvel enregistrement** s’ouvre. <!--(********might need a new screen shot for Production - might add a title etc*********ALSO CHECK IF THE SAME ONE NEEDS REPLACING FOR TIMELINE?????)-->
+   La boîte **Nouvel enregistrement** s’ouvre. <!--(********might need a new screen shot for Production - might add a title etc*********ALSO CHECK IF THE SAME ONE NEEDS REPLACING FOR TIMELINE?????)-->
 
-   ![Nouvelle zone d’enregistrement du calendrier avec une barre d’enregistrement sans nom](assets/new-record-small-box-on-calendar.png)
+   ![Nouvelle zone d&#39;enregistrement sur le calendrier avec une barre d&#39;enregistrement sans nom](assets/new-record-small-box-on-calendar.png)
 
 1. Mettez à jour les informations suivantes :
 
@@ -464,17 +464,17 @@ Pour plus d’informations sur la création d’une vue Calendrier, voir [Gérer
 
      Par défaut, les valeurs de date sont présélectionnées en fonction de la manière dont vous affichez la vue Calendrier. Les scénarios suivants sont possibles :
 
-     * Par **mois** : les dates de début et de fin de l’enregistrement s’étendent sur un jour.
+     * Par **mois** : les dates de début et de fin des enregistrements s’étendent sur un jour.
      * Par **Semaine** : les dates de début et de fin des enregistrements s’étendent sur deux jours.
 
 1. (Facultatif) Cliquez sur l’une des icônes suivantes :
 
-   * **Développer** ![Icône Développer](assets/expand-icon.png) pour ouvrir les détails de l’enregistrement dans la fenêtre d’aperçu.
+   * **Développer** ![L&#39;icône Développer](assets/expand-icon.png) pour ouvrir les détails de l&#39;enregistrement dans la fenêtre d&#39;aperçu.
    * **Icône Supprimer** ![Supprimer](assets/delete-icon.png) pour supprimer l’enregistrement.
-   * **Fermer** ![icône Fermer](assets/close-icon.png) pour fermer la nouvelle zone d’enregistrement.
+   * **Fermer** ![Icône Fermer](assets/close-icon.png) pour fermer la nouvelle zone d’enregistrement.
 
-   L’enregistrement est immédiatement ajouté au calendrier, ainsi qu’aux vues Tableau et Chronologie, sauf si vous avez cliqué sur l’icône **Supprimer**.
-1. (Facultatif et conditionnel) Choisissez **Mois** dans le menu déroulant du coin supérieur, passez la souris sur l’une des marges de la barre d’enregistrement du calendrier, puis faites glisser et déposez les extrémités de la barre sur une autre date. Cela modifie automatiquement les dates de début et de fin de l’enregistrement.
+   L&#39;enregistrement est immédiatement ajouté au calendrier, ainsi qu&#39;aux vues Tableau et Chronologie, sauf si vous avez cliqué sur l&#39;icône **Supprimer**.
+1. (Facultatif et conditionnel) Choisissez **Mois** dans le menu déroulant du coin supérieur, passez la souris sur l&#39;une des marges de la barre d&#39;enregistrement dans le calendrier, puis faites glisser et déposez les extrémités de la barre vers une autre date. Cela modifie automatiquement les dates de début et de fin de l’enregistrement.
 
    Pour plus d’informations, voir [Modifier des enregistrements](/help/quicksilver/planning/records/edit-records.md).
 1. (Facultatif) Cliquez sur la barre d&#39;enregistrements du calendrier pour ouvrir la fenêtre de détails de l&#39;enregistrement et mettre à jour ses informations, la supprimer ou ajouter des commentaires.
@@ -533,7 +533,7 @@ Cette section décrit comment créer des enregistrements Workfront Planning en l
 >
 >La création de projets et de portfolios Workfront lorsque vous les connectez à des enregistrements Workfront Planning est similaire à la création d&#39;enregistrements Planning lorsque vous les connectez à partir d&#39;autres enregistrements.
 >
->Pour plus d&#39;informations sur la création d&#39;objets Workfront à partir de Workfront Planning, consultez [Création d&#39;objets Workfront à partir de Workfront Planning lorsque vous les connectez à des enregistrements](/help/quicksilver/planning/records/create-workfront-objects-from-workfront-planning.md).
+>Pour plus d&#39;informations sur la création d&#39;objets Workfront à partir de Workfront Planning, consultez la section [Créer des objets Workfront à partir de Workfront Planning en les connectant à des enregistrements](/help/quicksilver/planning/records/create-workfront-objects-from-workfront-planning.md).
 
 Vous devez disposer des éléments suivants avant de pouvoir ajouter de nouveaux enregistrements en les connectant à partir d’enregistrements existants :
 
@@ -552,9 +552,9 @@ Pour créer des enregistrements au fur et à mesure que vous les connectez à pa
 
    * Champ de connexion de la section Planification d’un projet, d’un portfolio ou d’un programme dans Workfront.
 
-     Pour plus d’informations, voir [Gérer les connexions d’enregistrement à partir d’objets Workfront](/help/quicksilver/planning/records/manage-records-in-planning-section.md).
+     Pour plus d&#39;informations, voir [Gérer les connexions d&#39;enregistrement à partir d&#39;objets Workfront](/help/quicksilver/planning/records/manage-records-in-planning-section.md).
 
-1. (Conditionnel) Si vous ne trouvez pas un enregistrement lors de la tentative de connexion, cliquez sur **+ Ajouter**
+1. (Conditionnel) Si vous ne trouvez pas d’enregistrement lors de la tentative de connexion, cliquez sur **+ Ajouter**
 
    Ou
    Commencez à saisir un nom, puis cliquez sur **+ Ajouter**. Le bouton **+ Ajouter** est suivi du nom du type d’enregistrement auquel vous vous connectez. Par exemple, « Ajouter des marques » lors de l’ajout d’une marque à une campagne existante. Le nom saisi suit également le bouton Ajouter .
@@ -579,7 +579,7 @@ Cliquez sur son nom pour ouvrir la page de détails et y ajouter des information
 
 Une fois qu’une personne a créé un formulaire de demande pour un type d’enregistrement et l’a publié dans la zone des Demandes ou a partagé un lien vers le formulaire de demande avec vous, vous pouvez soumettre une demande qui crée un enregistrement pour ce type d’enregistrement.
 
-Pour plus d’informations, voir [Création et gestion d’un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Pour plus d&#39;informations, voir [Création et gestion d&#39;un formulaire de demande dans Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 Les utilisateurs de Workfront et les utilisateurs externes à votre organisation peuvent envoyer des demandes aux types d&#39;enregistrements Planning et créer des enregistrements, s&#39;ils possèdent un lien vers le formulaire de demande.
 
@@ -597,7 +597,7 @@ Pour plus d’informations, consultez la section [Créer des types d’enregistr
 
 Vous pouvez importer des enregistrements pour les types d&#39;enregistrements existants lorsque vous importez des informations à partir d&#39;un fichier CSV ou Excel.
 
-Pour plus d’informations, voir [Créer des enregistrements en important des informations à partir d’un fichier CSV ou Excel](/help/quicksilver/planning/records/import-file-to-create-records.md).
+Pour plus d&#39;informations, voir [Créer des enregistrements en important des informations à partir d&#39;un fichier CSV ou Excel](/help/quicksilver/planning/records/import-file-to-create-records.md).
 
 ## Création d’enregistrements à l’aide de CX Enterprise Coworker
 
@@ -607,7 +607,7 @@ Vous pouvez également utiliser la fonctionnalité **Joindre un fichier** du CX 
 
 CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est disponible pour ces organisations.
 
-Pour plus d’informations, voir [Utilisation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Pour plus d&#39;informations, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 ## Création d’enregistrements à l’aide d’automatisations
 
@@ -615,7 +615,7 @@ Vous pouvez configurer des automatisations dans Workfront Planning qui, une fois
 
 Vous pouvez configurer et activer l’automatisation dans la page de l’enregistrement dans Workfront Planning. L’enregistrement connecté créé est placé dans le champ connecté du type d’enregistrement à partir duquel vous exécutez l’automatisation.
 
-Pour plus d’informations, voir [Création d’objets à l’aide des automatisations d’enregistrements Adobe Workfront Planning](/help/quicksilver/planning/records/create-wf-objects-using-planning-automations.md).
+Pour plus d&#39;informations, voir [Création d&#39;objets à l&#39;aide des automatisations d&#39;enregistrements Adobe Workfront Planning](/help/quicksilver/planning/records/create-wf-objects-using-planning-automations.md).
 
 <!--
 Move to its own article after production release in 10/2026:
@@ -630,26 +630,26 @@ Tous les enregistrements sont automatiquement associés à une couleur lors de l
    La couleur est immédiatement appliquée au nouvel enregistrement dans les zones suivantes :
 
    * En tant que barre, à gauche du nom d’enregistrement ou du champ principal dans les vues tableau, chronologie et calendrier.
-   * Sous forme de cercle, à gauche du nom d’enregistrement dans la page **Détails** de l’enregistrement.
+   * Par un cercle, à gauche du nom d’enregistrement dans la page **Détails** de l’enregistrement.
 
-     Pour plus d’informations, voir [Gérer la mise en page des enregistrements](/help/quicksilver/planning/records/manage-the-record-page.md).
+     Pour plus d&#39;informations, voir [Gérer la mise en page de la page d&#39;enregistrement](/help/quicksilver/planning/records/manage-the-record-page.md).
 1. (Conditionnel) Pour afficher la couleur d’un enregistrement, effectuez l’une des opérations suivantes :
 
-   * Dans la vue Tableau, cliquez sur l’icône **Champs** dans la barre d’outils en haut d’une liste d’enregistrements, puis activez le paramètre **Couleur**. Une barre est ajoutée à gauche du champ principal de l&#39;enregistrement.
+   * Dans la vue Tableau, cliquez sur l’icône **Champs** de la barre d’outils en haut d’une liste d’enregistrements, puis activez le paramètre **Couleur**. Une barre est ajoutée à gauche du champ principal de l&#39;enregistrement.
 
-     ![Barre de couleurs d’enregistrement de la vue Tableau](assets/table-record-color-bar.png)
+     ![Barre de couleurs d&#39;enregistrement de la vue Tableau](assets/table-record-color-bar.png)
 
      Pour plus d’informations, consultez la section [Gérer la vue en tableau](/help/quicksilver/planning/views/manage-the-table-view.md).
-   * Dans la vue chronologique, cliquez sur **Paramètres** > **Style de barre**, puis activez le paramètre **Couleur**. Une barre est ajoutée à la marge gauche de la barre de l’enregistrement lorsque vous choisissez d’appliquer un code couleur à la barre à l’aide de **Enregistrement**.
+   * Dans la vue chronologique, cliquez sur **Paramètres** > **Style des barres**, puis activez le paramètre **Couleur**. Une barre est ajoutée à la marge gauche de la barre de l&#39;enregistrement lorsque vous choisissez de coder la barre par **Enregistrement**.
 
      ![Barre de couleurs d’enregistrement de la vue Chronologie](assets/timeline-record-color-bar.png)
 
      Pour plus d’informations, consultez [Gérer la vue chronologique](/help/quicksilver/planning/views/manage-the-timeline-view.md).
-   * Dans la vue Calendrier, cliquez sur **Paramètres** > **Style de barre**, puis activez le paramètre **Couleur**. La couleur de la barre d&#39;enregistrement correspond à celle de l&#39;enregistrement et une teinte plus foncée de la même couleur est ajoutée à la marge gauche de la barre d&#39;enregistrement lorsque vous choisissez de coder la barre en **Enregistrement**.
+   * Dans la vue Calendrier, cliquez sur **Paramètres** > **Style des barres**, puis activez le paramètre **Couleur**. La couleur de la barre d&#39;enregistrement correspond à celle de l&#39;enregistrement et une teinte plus foncée de la même couleur est ajoutée à la marge gauche de la barre d&#39;enregistrement, lorsque vous choisissez de coder la barre par **Enregistrement**.
 
-     ![Barre de couleurs d’enregistrement de l’affichage Calendrier](assets/calendar-record-color-bar.png)
+     ![Barre de couleurs d&#39;enregistrement de la vue Calendrier](assets/calendar-record-color-bar.png)
 
-     Pour plus d’informations, voir [&#x200B; Gérer la vue Calendrier &#x200B;](/help/quicksilver/planning/views/manage-the-calendar-view.md).
+     Pour plus d&#39;informations, consultez [Gérer la vue Calendrier](/help/quicksilver/planning/views/manage-the-calendar-view.md).
 
    Le paramètre Couleur est désactivé par défaut.
 

@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3412'
 ht-degree: 2%
@@ -41,7 +41,7 @@ CX Coworker peut désormais importer 10 000 enregistrements ou plus à partir de
 
 Vous pouvez utiliser la fonctionnalité existante pour joindre des fichiers dans Coworker afin de prévisualiser et importer des enregistrements à l’aide de la même sortie structurée, de sorte que les résultats restent cohérents pour les fichiers de n’importe quelle taille.
 
-Pour plus d&#39;informations, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Pour plus d&#39;informations, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -101,7 +101,7 @@ Nous avons ajouté des compétences à Coworker et au serveur Workfront MCP pour
 
 Vous pouvez désormais créer, répertorier, afficher, mettre à jour et supprimer des règles métier pour les types d’enregistrements à l’aide de Coworker ou du MCP Workfront. Les nouvelles compétences vous aident également à générer des formules de règle métier que le moteur de formule accepte, ce qui réduit le nombre de formules non valides.
 
-Pour plus d’informations, voir [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md) ou [Utiliser le serveur Adobe Workfront MCP](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Pour plus d’informations, voir [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md) ou [Utiliser le serveur Adobe Workfront MCP](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -284,7 +284,7 @@ Collègue remplace actuellement l’assistant d’IA en tant que moyen plus puis
 >
 >CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est toujours disponible pour ces organisations.
 
-Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ## Icône de l’assistant AI supprimée de la zone d’aperçu des Détails de l’enregistrement en vue du lancement de CX Enterprise Coworker
 
@@ -303,7 +303,7 @@ En vue du lancement d’Adobe CX Enterprise Coworker dans Workfront, nous avons 
 >
 >CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est toujours disponible pour ces organisations.
 
-Pour plus d’informations, voir [CX Enterprise Coworker dans Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+Pour plus d’informations, voir [CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 ## Amélioration de l’expérience lors de la duplication d’enregistrements ayant des champs connectés avec un type de connexion un-à-un ou un-à-plusieurs
 
@@ -487,7 +487,7 @@ Nous publions une nouvelle compétence, l’architecte de solution Workfront Pla
 
 Au-delà de la configuration initiale, la compétence soutient la gouvernance continue en capturant la dérive de configuration avant qu&#39;elle ne provoque des frictions, en signalant les limites avant qu&#39;elles ne deviennent des bloqueurs, en appliquant des normes cohérentes dans chaque espace de travail, indépendamment de qui le configure et en donnant des réponses précises à toute personne de l&#39;équipe sans attendre un spécialiste. Ensemble, ils couvrent tout le cycle de vie de la configuration correcte d’un espace de travail et de son maintien à mesure que l’utilisation augmente.
 
-Pour plus d&#39;informations, voir [Compétences disponibles pour l&#39;installation directe](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md).
+Pour plus d&#39;informations, voir [Compétences disponibles pour l&#39;installation directe](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md).
 
 ## Glisser-déposer des lignes en mode Tableau
 

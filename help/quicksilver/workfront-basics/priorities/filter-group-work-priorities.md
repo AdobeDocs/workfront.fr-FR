@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 14%
@@ -152,7 +152,7 @@ Utilisez le langage naturel pour filtrer rapidement le travail.
 
 >[!NOTE]
 >
->Cette fonctionnalité n’est disponible que pour les clients et clientes disposant de l’expérience Adobe unifiée à l’aide de l’assistant AI. Pour plus d’informations sur l’assistant AI, voir [Présentation de l’assistant AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Cette fonctionnalité n’est disponible que pour les clients et clientes disposant de l’expérience Adobe unifiée à l’aide de l’assistant AI. Pour plus d’informations sur l’assistant AI, consultez la [présentation de l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 {{step1-to-priorities}}
 
@@ -162,8 +162,8 @@ Utilisez le langage naturel pour filtrer rapidement le travail.
 
    Vous pouvez saisir des éléments tels que :
 
-   * *Me montrer les tâches en retard*
-   * *Afficher mes principales priorités*
+   * *Afficher les tâches en retard*
+   * *Afficher mes priorités principales*
    * *Afficher le travail dû aujourd&#39;hui*
 
 ## Regrouper votre travail
@@ -171,7 +171,7 @@ Utilisez le langage naturel pour filtrer rapidement le travail.
 {{step1-to-priorities}}
 
 1. Cliquez sur **Regroupement** en haut à gauche de la liste de travail.
-1. Sélectionnez un regroupement pour organiser votre liste de tâches.
+1. Select un regroupement pour organiser votre liste de travail.
 
 ![Groupes](assets/groupings-060226.png)
 
@@ -182,7 +182,7 @@ Utilisez le langage naturel pour filtrer rapidement le travail.
 | Projet | Cette option regroupe les éléments par projet. |
 | Date d’échéance | Cette option regroupe les éléments en fonction de leur échéance. Les dates d&#39;échéance sont déterminées par la date d&#39;achèvement prévue. |
 | Mon focus | Cette option regroupe les éléments en fonction du niveau de focus que vous affectez. |
-| Statut | Cette opération regroupe les éléments selon les statuts suivants : Nouveau, En cours, Terminé. <br><b>Remarque </b> : vous ne pouvez pas utiliser de statuts personnalisés dans Priorités pour le moment. |
+| Statut | Cette opération regroupe les éléments selon les statuts suivants : Nouveau, En cours, Terminé. <br><b>Remarque</b> : vous ne pouvez pas utiliser de statuts personnalisés dans les priorités pour le moment. |
 
 +++
 
@@ -198,9 +198,9 @@ Vous pouvez faire glisser et déposer des éléments de travail individuels entr
 
 ### Tri par groupement
 
-Pour trier votre travail au sein d’un regroupement, ouvrez **Regroupement** et choisissez si vous souhaitez effectuer un tri par ordre croissant ou décroissant.
+Pour trier votre travail dans un regroupement, ouvrez **Regroupement** et choisissez si vous souhaitez trier par ordre croissant ou décroissant.
 
-![Tri par groupement](assets/sort-in-groups.png)
+![Tri par regroupements](assets/sort-in-groups.png)
 
 ### Colonnes de tri
 
