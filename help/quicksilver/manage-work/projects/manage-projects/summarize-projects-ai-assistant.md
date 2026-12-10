@@ -21,14 +21,25 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '357'
-ht-degree: 13%
+source-wordcount: '484'
+ht-degree: 9%
 ---
 # Résumer les projets avec l’assistant AI
 
 L’assistant Workfront AI peut résumer des projets, ce qui vous permet de comprendre rapidement les informations sur le projet, telles que son objectif et son statut. Il fournit également des exemples de tâches terminées et toujours en attente, ainsi que des détails et des notes supplémentaires.
+
+>[!IMPORTANT]
+>
+>À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail.
+>Les collaborateurs ne sont actuellement pas disponibles pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs disposant de données sensibles.
+>
+>AI Assistant est disponible pour ces organisations si elles ont accepté l’accord AI avant le lancement du CX Enterprise Coworker.
+>
+>AI Assistant ne sera plus disponible après le 15 avril 2027.
+>Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 Vous pouvez utiliser le bouton Résumé du projet pour générer un résumé ou saisir une invite dans l’assistant AI.
 
@@ -68,13 +79,14 @@ Pour plus d’informations sur le contenu de ce tableau, voir [Conditions d’ac
 
 ## Conditions préalables
 
+Les paramètres ci-dessous doivent avoir été activés avant le lancement de CX Coworker en septembre 2026. Les paramètres ci-dessous ne sont plus disponibles. Si vous souhaitez les activer pour votre organisation, contactez votre représentant de compte Workfront :
+
 * Votre administrateur Workfront doit avoir activé l’assistant AI pour votre organisation.
 
   Pour plus d’informations, voir [Conditions préalables pour l’assistant AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) dans la présentation de l’assistant AI.
 * Votre administrateur Workfront doit avoir activé AI Assistant pour votre niveau d’accès.
 
   Pour plus d’informations, voir [Activer ou désactiver l’assistant IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
-
 
 
 ## Résumer à l’aide du bouton Résumé du projet

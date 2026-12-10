@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 82ebe4df89bd9db39629b36c31c0ae2a4e133838
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '2348'
+source-wordcount: '2354'
 ht-degree: 4%
 ---
 # Commencer avec la version d’essai gratuite d’Adobe Workfront Planning
@@ -265,7 +265,7 @@ Vous pouvez consulter des exemples d’espaces de travail Planning et leurs obje
 
    * **Classifications et taxonomies globales** : contient des exemples de types d’objets Planning qui constituent la base d’un système d’enregistrement marketing.
 
-     Tous les types d’enregistrements de cet espace de travail peuvent constituer des blocs de construction de votre structure Workfront Planning. Tous les types d’enregistrements sont globaux et peuvent être ajoutés ou connectés à partir de tous les autres espaces de travail. Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+     Tous les types d’enregistrements de cet espace de travail peuvent constituer des blocs de construction de votre structure Workfront Planning. Tous les types d’enregistrements sont globaux et peuvent être ajoutés ou connectés à partir de tous les autres espaces de travail. Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
      Pour nos recommandations sur l’utilisation de l’espace de travail des taxonomies mondiales, consultez [Transformer votre première victoire en élan durable : un guide pour une mise à l’échelle gérée](/help/quicksilver/planning/best-practices.md/playbook-how-to-scale.md).
    * Exemples d’espaces de travail supplémentaires : les espaces de travail suivants servent d’exemples de ce dont une entreprise type (Fréscopa) pourrait avoir besoin en tant qu’espaces de travail spécifiques, types d’enregistrements, champs et vues pour organiser son organisation et sa structure de travail :
@@ -289,7 +289,7 @@ Vous pouvez consulter des exemples d’espaces de travail Planning et leurs obje
    >
    >Les utilisateurs de licences standard peuvent créer des espaces de travail qui s’afficheront dans la zone **Espaces de travail**.
 
-1. Cliquez sur **Créer avec l’IA** pour permettre à l’assistant d’IA de créer un espace de travail pour vous, en fonction de vos spécifications. <!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. Cliquez sur **Créer avec l’IA** pour laisser Planning Designer créer un espace de travail pour vous, en fonction de vos spécifications. Cette fonctionnalité est actuellement disponible dans Beta.
 
    Pour plus d&#39;informations, consultez [Prise en main d&#39;Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1272'
+source-wordcount: '1283'
 ht-degree: 13%
 ---
 # Vue d’ensemble de l’accès à Adobe Workfront Planning
@@ -180,7 +180,7 @@ Vous pouvez attribuer les licences Planning suivantes à un niveau d&#39;accès 
   >
   >Vous pouvez accorder à un utilisateur différents niveaux d&#39;accès entre Workflow et Planning, mais la licence Workflow ne peut pas être inférieure à la licence Planning.
   >
-  >Par exemple, vous pouvez accorder à un utilisateur une licence Workflow Standard et une licence Planning Contributor, mais vous ne pouvez pas lui accorder de licence Workflow Contributor et de licence Planning Standard.
+  >Par exemple, si l&#39;organisation a acheté des licences Planning et Workflow en quantités inégalées, vous pouvez accorder à un utilisateur une licence Workflow Standard et une licence Planning Contributor, mais vous ne pouvez pas lui accorder une licence Workflow Contributor et une licence Planning Standard.
   >
   >Le type de licence Workflow ne peut pas être vide si l&#39;utilisateur doit accéder à Workflow ou Planning.
 
