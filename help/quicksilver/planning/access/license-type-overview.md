@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 3%
@@ -47,7 +47,7 @@ ht-degree: 3%
 >
 >Pour obtenir la liste complète des articles contenant de la documentation pour Workfront Planning, consultez [Informations générales et index des articles pour Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
 >
->Pour plus d’informations sur Workfront Planning en tant que produit autonome, voir [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+>Pour plus d&#39;informations sur Workfront Planning en tant que produit autonome, consultez [Prise en main d&#39;Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 Votre type de licence Adobe Workfront Workflow fonctionne conjointement avec votre type de licence Adobe Workfront Planning et avec les autorisations Planning pour accorder les accès suivants :
 
@@ -56,7 +56,7 @@ Votre type de licence Adobe Workfront Workflow fonctionne conjointement avec vot
 
 Pour plus d’informations sur les autorisations sur les objets de la planification Workfront, consultez [Vue d’ensemble du partage d’autorisations dans la planification Adobe Workfront](/help/quicksilver/planning/access/sharing-permissions-overview.md).
 
-Pour plus d’informations sur l’accès à Workfront Planning, consultez [Présentation de l’accès à Adobe Planning](/help/quicksilver/planning/access/access-overview.md).
+Pour plus d’informations sur l’accès à Workfront Planning, consultez [Aperçu de l’accès à Adobe Planning](/help/quicksilver/planning/access/access-overview.md).
 
 ## Relation entre les types de licence Workflow et Planning
 
@@ -65,7 +65,7 @@ Les niveaux d&#39;accès des utilisateurs peuvent être associés aux types de l
 * Type de licence de workflow
 * Type de licence Planning
 
-Pour plus d’informations, voir [Créer et modifier des niveaux d’accès personnalisés](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+Pour plus d&#39;informations, voir [Créer et modifier des niveaux d&#39;accès personnalisés](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 Le type de licences Planning disponibles pour affecter des utilisateurs diffère selon le package Workfront acheté par votre entreprise.
 
@@ -78,14 +78,14 @@ Votre entreprise peut acheter Workfront Planning de plusieurs manières :
 
 * Avec un package de workflow Workfront, avec un nombre égal de licences pour Workflow et Planning. Les utilisateurs ont accès à toutes les fonctionnalités d&#39;Adobe Workfront Workflow et de Planning.
 * Avec un package de workflow Workfront, avec un nombre de licences différent pour Workflow et Planning. Les utilisateurs bénéficient d’un accès à toutes les fonctionnalités du workflow Adobe Workfront et d’un accès limité à Workfront Planning.
-* Workfront Planning en lui-même, en tant que produit autonome. Les utilisateurs et utilisatrices ne reçoivent pas l’accès aux fonctionnalités de workflow de Workfront et disposent d’un accès complet aux fonctionnalités de Workfront Planning. Pour plus d’informations, voir [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+* Workfront Planning en lui-même, en tant que produit autonome. Les utilisateurs et utilisatrices ne reçoivent pas l’accès aux fonctionnalités de workflow de Workfront et disposent d’un accès complet aux fonctionnalités de Workfront Planning. Pour plus d&#39;informations, consultez [Prise en main d&#39;Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 Le tableau ci-dessous décrit la relation entre les types de licence Workflow et Planning, ainsi que les fonctionnalités des utilisateurs en fonction de ces licences :
 
 | Package Workfront | Types de licences Planning | Types de licence de workflow | Fonctionnalités de licence |
-|---|---|---|---|
-| Planning et workflow - Nombre égal de licences | Standard, Contributeur, Aucun Accès | Standard, Léger, Contributeur | - Les types de licence Planning et Workflow sont des paramètres distincts sur les niveaux d&#39;accès<br>- Le type de licence Planning autorise les options Standard, Contributeur et vide<br>- Le type de licence Planning peut être laissé vide sur n&#39;importe quel niveau d&#39;accès - Les utilisateurs avec ce niveau d&#39;accès n&#39;ont pas accès à Planning<br>- Le type de licence Workflow ne peut pas être laissé vide<br>- La combinaison de licence Planning Standard avec la licence Contributeur Workflow n&#39;est pas autorisée<br>- Planning Standard peut être sélectionné uniquement avec les licences Workflow Light et Standard |
-| Planification et workflow - Nombre inégal de licences | Standard, pas d’accès | Standard, Léger, Contributeur | - Les types de licence Planning et Workflow sont des paramètres distincts sur les niveaux d&#39;accès<br>- Le type de licence Planning autorise uniquement les options Standard ou Aucun accès<br> - Planning Standard peut être sélectionné avec n&#39;importe quel type de licence Workflow<br> - Le type de licence Planning peut être Aucun - Les utilisateurs avec ce niveau d&#39;accès n&#39;auront pas accès aux données Planning du tout<br>- Le type de licence Workflow ne peut pas être laissé vide sur n&#39;importe quel niveau d&#39;accès<br>- Les utilisateurs avec une licence Planning Contributor peuvent afficher les objets Workflow connectés dans Planning, mais ne peuvent pas se connecter ni se déconnecter |
+| --- | --- | --- | --- |
+| Planning et workflow - Nombre égal de licences | Standard, Contributeur, Aucun Accès | Standard, Léger, Contributeur | - Les types de licence Planning et Workflow sont des paramètres distincts sur les niveaux d&#39;accès<br>- Le type de licence Planning autorise les options Standard, Contributeur et vide<br>- Le type de licence Planning peut être laissé vide sur n&#39;importe quel niveau d&#39;accès - Les utilisateurs avec ce niveau d&#39;accès n&#39;ont pas accès à Planning<br>- Le type de licence Workflow ne peut pas être laissé vide<br>- Planning Standard avec la combinaison de licence Contributeur Workflow n&#39;est pas autorisée<br>- Planning Standard peut être sélectionné uniquement avec les licences Workflow Light et Standard |
+| Planification et workflow - Nombre inégal de licences | Standard, pas d’accès | Standard, Léger, Contributeur | - Les types de licence Planning et Workflow sont des paramètres distincts sur les niveaux d&#39;accès<br>- Le type de licence Planning autorise uniquement les options Standard ou Pas d&#39;accès<br> - Planning Standard peut être sélectionné avec n&#39;importe quel type de licence Workflow<br> - Le type de licence Planning peut être Aucun - Les utilisateurs avec ce niveau d&#39;accès n&#39;auront pas accès aux données Planning du tout<br>- Le type de licence Workflow ne peut pas être laissé vide sur n&#39;importe quel niveau d&#39;accès<br>- Les utilisateurs avec la licence Planning Standard peuvent afficher les objets Workflow connectés dans Planning, mais ne peuvent pas se connecter ni se déconnecter |
 
 Pour plus d’informations sur les licences dans Workfront Planning, consultez [Présentation de l’accès à Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 
@@ -160,4 +160,4 @@ Les utilisateurs disposant de tous les autres types de licence peuvent disposer 
 >
 >Le champ Partage indique que les utilisateurs ne peuvent pas se voir accorder d’autorisations pour gérer une vue s’ils disposent d’une licence de niveau inférieur, car ces niveaux d’autorisations sont grisés.
 >
->![Autorisations grisées pour un utilisateur léger sur le partage d’affichage](assets/permissions-grayed-out-for-light-user.png)
+>![Autorisations grisées pour un utilisateur léger sur le partage d&#39;affichage](assets/permissions-grayed-out-for-light-user.png)

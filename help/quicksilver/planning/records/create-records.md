@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '3769'
+source-wordcount: '3784'
 ht-degree: 14%
 ---
 # Créer des enregistrements
@@ -605,7 +605,7 @@ Vous pouvez utiliser le CX Enterprise Coworker pour créer des enregistrements e
 
 Vous pouvez également utiliser la fonctionnalité **Joindre un fichier** du CX Enterprise Coworker Workfront pour charger un grand nombre d’enregistrements à la fois. Vous pouvez importer 10 000 enregistrements ou plus à l’aide de cette méthode.
 
-CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est disponible pour ces organisations.
+CX Enterprise Coworker n’est actuellement pas disponible pour les organisations des secteurs de la santé, de la finance ou de certains autres secteurs qui disposent de données sensibles. AI Assistant est disponible pour ces organisations, si elles ont activé ses fonctionnalités avant le lancement de CX Coworker, en septembre 2026.
 
 Pour plus d&#39;informations, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 

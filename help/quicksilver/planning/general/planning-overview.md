@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
-ht-degree: 64%
+source-wordcount: '1347'
+ht-degree: 62%
 ---
 # Commencer à utiliser la planification Adobe Workfront
 
@@ -70,7 +70,7 @@ this article is linked to the WF Planning landing page - do not change URL or mo
 >
 >Pour obtenir la liste complète des articles contenant de la documentation pour Workfront Planning, consultez [Informations générales et index des articles pour Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
 >
->Pour plus d’informations sur Workfront Planning en tant que produit autonome, voir [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+>Pour plus d&#39;informations sur Workfront Planning en tant que produit autonome, consultez [Prise en main d&#39;Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 
 ## Disponibilité de Workfront Planning
@@ -87,7 +87,7 @@ Workfront Planning est accessible lorsque votre entreprise achète l’un des pa
 
 * Workfront Planning en tant que produit autonome pour les utilisateurs de votre entreprise. Les utilisateurs n’ont ainsi accès ni aux fonctionnalités de Workfront Workflow, ni aux fonctionnalités de Planning.
 
-Pour plus d’informations sur les fonctionnalités incluses dans Planning en tant que produit autonome, voir [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+Pour plus d&#39;informations sur les fonctionnalités incluses dans Planning en tant que produit autonome, consultez [Prise en main d&#39;Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 ## Présentation de la planification Adobe Workfront
 
@@ -128,7 +128,7 @@ Bien que la planification Workfront fasse partie de Workfront, il s’accompagne
 
 Le cadre de la planification Workfront est entièrement personnalisable. Vous pouvez créer tous les types d’enregistrements, leurs attributs et tous les champs qui leur sont associés en fonction des besoins exacts de votre organisation.
 
-Pour plus d&#39;informations, voir Présentation de la terminologie de Workfront Planning[&#128279;](/help/quicksilver/planning/general/planning-terminology.md).
+Pour plus d&#39;informations, consultez [Présentation de la terminologie de Workfront Planning](/help/quicksilver/planning/general/planning-terminology.md).
 
 <!--the content from this section was moved to the article linked above-->
 
@@ -183,11 +183,11 @@ Pour localiser la planification Workfront :
 
 ## Ressources supplémentaires pour Workfront Planning
 
-* [Index des informations générales et des articles pour Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md) : index de tous les articles contenant de la documentation sur Workfront Planning, regroupés par domaine d’intérêt.
-* [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md) : informations générales sur Workfront Planning lors de l’achat en tant que produit autonome.
+* [Index des informations générales et des articles pour Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md) : index de tous les articles contenant de la documentation sur Workfront Planning, regroupés par zone d’intérêt.
+* [Prise en main d’Adobe Workfront Planning en tant que produit autonome](/help/quicksilver/planning/planning-sta/planning-sta-overview.md) : informations générales sur Workfront Planning, lors de l’achat en tant que produit autonome.
 * [Vue d’ensemble de l’assistant IA de la planification Adobe Workfront](/help/quicksilver/planning/general/planning-ai-assistant-overview.md) : avec l’assistant IA de Workfront pour la planification, vous pouvez rechercher des enregistrements ou créer, mettre à jour et supprimer des enregistrements à l’aide de commandes et laisser l’assistant faire le travail à votre place.
 
-* [Présentation d’Adobe Workfront Planning CX Enterprise Coworker &#x200B;](/help/quicksilver/planning/general/planning-cx-coworker-overview.md) : interface de conversation dans laquelle vous décrivez un objectif en langage clair, puis planifiez, exécutez et validez le travail sur Workfront Planning et d’autres systèmes Adobe connectés avant de le ramener pour approbation. CX Enterprise Coworker préserve tout ce que fait AI Assistant aujourd’hui tout en ajoutant des fonctionnalités de bout en bout plus puissantes dans une nouvelle expérience en plein écran et dans le rail de droite de Workfront.
+* [Présentation d’Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md) : interface de conversation dans laquelle vous décrivez un objectif en langage clair, puis planifiez, exécutez et validez le travail sur votre Workfront Planning et d’autres systèmes Adobe connectés avant de le ramener pour approbation. CX Enterprise Coworker préserve tout ce que fait AI Assistant aujourd’hui tout en ajoutant des fonctionnalités de bout en bout plus puissantes dans une nouvelle expérience en plein écran et dans le rail de droite de Workfront.
 
 * [Modules de planification Adobe Workfront pour Workfront Fusion](https://experienceleague.adobe.com/fr/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-planning-modules) : grâce aux modules de planification Adobe Workfront, vous pouvez déclencher un scénario lorsque des événements se produisent dans la planification Workfront. Vous pouvez également créer, lire, mettre à jour et supprimer des enregistrements, ou effectuer un appel API personnalisé vers votre compte de planification Adobe Workfront. Vous devez acheter une licence supplémentaire pour pouvoir accéder à Workfront Fusion.
 
@@ -195,7 +195,8 @@ Pour localiser la planification Workfront :
 
 * [Commencer à utiliser l’intégration de la planification Adobe Workfront et d’Adobe GenStudio for Performance Marketing](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md) : vous pouvez gérer les enregistrements de GenStudio for Performance Marketing dans l’espace de travail GenStudio de la planification Workfront. Vous devez acheter une licence GenStudio for Performance Marketing.
 
-* [Présentation des tableaux de bord de la zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) : vous pouvez afficher des informations de planification Workfront dans un rapport dans Workfront à l’aide du tableau de bord de la zone de travail Workfront. Vous devez acheter une licence Workfront Workflow pour accéder au tableau de bord de la zone de travail.
+* [Présentation des tableaux de bord de la zone de travail](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta) : vous pouvez afficher des informations de planification Workfront dans un rapport dans Workfront à l’aide du tableau de bord de la zone de travail Workfront. Vous devez acheter une licence Workfront Workflow pour accéder au tableau de bord de la zone de travail.
+* [Espace d’idéation pour Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta) : fonctionnalité d’idéation stratégique optimisée par l’IA d’Adobe, directement intégrée à Workfront Planning. Il fournit aux équipes marketing un point de départ structuré et fondé sur des données pour la stratégie de campagne, en remplaçant la recherche manuelle et les conjectures par des résumés générés par l’IA, ancrés dans l’historique réel des performances d’une organisation.
 
 
 <!--

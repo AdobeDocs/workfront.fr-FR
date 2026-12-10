@@ -1,6 +1,6 @@
 ---
 title: Prise en main d’Adobe Workfront Planning Designer
-description: Vous pouvez utiliser Adobe Planning Designer optimisé par l’IA pour configurer facilement vos espaces de travail et vos structures de données. Planning Designer prend en charge de nombreux éléments, de la création et la configuration des espaces de travail à la définition de champs et de formules, la gestion des enregistrements, la révision de l'historique des modifications et la création de vues personnalisées. Utilisé directement ou par l’intermédiaire de l’assistant AI ou de CX Enterprise Coworker, Planning Designer offre un environnement flexible et puissant permettant de créer et de gérer des informations structurées et connectées.
+description: Vous pouvez utiliser Adobe Planning Designer optimisé par l’IA pour configurer facilement vos espaces de travail et vos structures de données. Planning Designer prend en charge la création et la configuration des espaces de travail, la définition des champs et des formules, la gestion des enregistrements, la révision de l'historique des modifications et la création de vues personnalisées. Utilisé directement ou par l’intermédiaire de l’assistant AI ou de CX Enterprise Coworker, Planning Designer offre un environnement flexible et puissant permettant de créer et de gérer des informations structurées et connectées.
 recommendations: noDisplay, noCatalog
 author: Alina, Becky
 feature: Workfront Planning
@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1631'
+source-wordcount: '1690'
 ht-degree: 7%
 ---
 # Prise en main d’Adobe Workfront Planning Designer
@@ -45,19 +45,19 @@ ht-degree: 7%
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 -->
 
-
-
 >[!IMPORTANT]
 >
->Planning Designer est actuellement disponible pour tous les clients disposant d’un statut Beta.
+>Planning Designer est actuellement disponible pour tous les clients dans Beta.
 >
->Les informations de cet article se rapportent à Adobe Workfront Planning, une nouvelle fonctionnalité d’Adobe Workfront.
+>Les informations de cet article se rapportent à la planification Adobe Workfront, une nouvelle fonctionnalité d’Adobe Workfront.
 >
 >Pour obtenir la liste des conditions requises pour accéder à Workfront Planning, consultez [Vue d’ensemble de l’accès à Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 > 
 >Pour obtenir des informations générales sur Workfront Planning, consultez [Prise en main d’Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
-Vous pouvez utiliser Adobe Planning Designer optimisé par l’IA pour configurer facilement vos espaces de travail et vos structures de données. Planning Designer prend en charge de nombreux éléments, de la création et la configuration des espaces de travail à la définition de champs et de formules, la gestion des enregistrements, la révision de l&#39;historique des modifications et la création de vues personnalisées.
+Vous pouvez utiliser Adobe Planning Designer optimisé par l’IA pour configurer facilement vos espaces de travail et vos structures de données.
+
+Avec Planning Designer, vous pouvez créer et configurer des espaces de travail, définir des champs et des formules, gérer des enregistrements, consulter l&#39;historique des modifications et créer des vues personnalisées.
 
 Qu’elle soit utilisée directement ou que vous souhaitiez accéder à ses fonctionnalités par le biais de l’assistant d’IA ou de CX Enterprise Coworker, la Designer Planning de Workfront Planning offre un environnement flexible et puissant permettant de créer et de gérer des informations structurées et connectées.
 
@@ -71,6 +71,14 @@ Pour plus d’informations sur l’assistant AI et son collègue dans Planning, 
 
 * [Vue d’ensemble de l’assistant IA de la planification Adobe Workfront](/help/quicksilver/planning/general/planning-ai-assistant-overview.md)
 * [Présentation d’Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
+
+>[!IMPORTANT]
+>
+>À partir de septembre 2026, AI Assistant passera à CX Enterprise Coworker, une interface de conversation permettant d’effectuer le travail.
+>
+>AI Assistant ne sera plus disponible après le 15 avril 2027.
+>Pour plus d&#39;informations sur Coworker, voir [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 ## Conditions d’accès
 
@@ -111,7 +119,17 @@ Pour plus d’informations sur l’assistant AI et son collègue dans Planning, 
    <td>   <p>Gérer des autorisations relatives à un espace de travail</a> </p>  
    <p>L’administration système a accès à tous les espaces de travail, y compris ceux qu’elle n’a pas créés.</p>  
    </td> 
-  </tr>  
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>Exigences supplémentaires</p></td> 
+   <td>   <p>Accord Beta signé pour Planning Designer </p>
+
+<!--
+take this line out when this is removed from beta
+-->
+</td> 
+  </tr> 
 </tbody> 
 </table>
 
@@ -125,21 +143,18 @@ En tant qu’administrateur système, vous pouvez activer le Beta Planning Desig
 
 1. Connectez-vous en tant qu’administrateur Workfront.
 1. Cliquez sur l&#39;icône **Menu principal** ![Menu principal](assets/main-menu-shell.png), puis cliquez sur **Configurer**.
-1. Accédez à **Système** > **Préférences** > **Préférences IA**.
-1. Activer **Activer l’IA**.
+1. (Facultatif) Accédez à **Système** > **Préférences** > **Préférences IA**.
+1. (Facultatif) Activez **Activer l’IA**.
+1. (Obligatoire) Activez le paramètre **S’inscrire aux versions bêta de l’IA**, s’il n’est pas activé.
+1. (Obligatoire) Activez le paramètre **Planning Designer** s&#39;il n&#39;est pas activé.
 
    >[!NOTE]
    >
    >Il n’est pas nécessaire d’accepter le contrat AI pour utiliser Planning Designer en version bêta.
-
-1. Activez le paramètre **S’inscrire aux versions bêta de l’IA** s’il n’est pas activé.
-1. Activez le paramètre **Planning Designer** s&#39;il n&#39;est pas activé.
-
-   ![Paramètre Planning Designer dans les Préférences système](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
-
-   >[!TIP]
    >
    >Les options **Opt-in aux versions Beta de l’IA** et **Planning Designer** sont activées par défaut, mais vous devez accepter le contrat Beta pour pouvoir utiliser Planning Designer.
+
+   ![Paramètre Planning Designer dans les Préférences système](assets/ai-preferences-with-planning-designer-accepted-agreement.png).
 
 1. (Conditionnel et obligatoire) Si vous n&#39;avez pas accepté le contrat Beta, cliquez sur **Vérifier le contrat Beta** et lire le contrat, puis cliquez sur **Accepter**.
 
