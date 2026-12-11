@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 9%
@@ -238,9 +238,9 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurer le collaborateur IA préconfiguré du coordinateur d’entrée</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurer le collaborateur IA préconfiguré du réviseur de demandes</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>Les administrateurs peuvent désormais configurer le Coordinateur d’entrée, un collaborateur d’IA préconfiguré, en tant qu’agent de travail qui vérifie les problèmes à la recherche d’informations manquantes, peu claires ou incohérentes.</p>
+                <p>Les administrateurs peuvent désormais configurer le réviseur de demandes, un collaborateur d’IA préconfiguré, en tant qu’agent de travail qui vérifie les problèmes liés à des informations manquantes, peu claires ou incohérentes.</p>
             </td>
             <td><p>12 Novembre 2026</p></td>
             <td><p>12 Novembre 2026</p></td>

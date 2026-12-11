@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Configuration des collaborateurs d’IA préconfigurés
-description: En tant qu’administrateur Adobe Workfront, vous pouvez configurer des collaborateurs d’IA préconfigurés à partir d’Adobe, tels que le coordinateur d’entrée, en tant qu’agents de travail que les utilisateurs peuvent affecter à des tâches et à des événements.
+description: En tant qu’administrateur Adobe Workfront, vous pouvez configurer des collaborateurs AI préconfigurés à partir d’Adobe, tels que le réviseur de demandes, en tant qu’agents de travail que les utilisateurs peuvent affecter à des tâches et à des événements.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '746'
 ht-degree: 5%
 ---
 # Configuration des collaborateurs d’IA préconfigurés
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">Les informations surlignées sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
@@ -74,7 +70,7 @@ Pour les étapes complètes, consultez [Configuration d’un agent de travail da
 
 <div class="preview">
 
-Vous activez un collaborateur IA préconfiguré à partir de la page **Ajouter un collaborateur**. Sous **Collaborateurs natifs Adobe**, cliquez sur le collaborateur que vous souhaitez configurer, tel que **Coordinateur d’admission** ou **CX Coworker**. Certains collaborateurs préconfigurés sont répertoriés sous **Prêt à l&#39;emploi**, où vous les activez avec un bouton bascule.
+Vous activez un collaborateur IA préconfiguré à partir de la page **Ajouter un collaborateur**. Sous **Collaborateurs natifs Adobe**, cliquez sur le collaborateur que vous souhaitez configurer, par exemple **Réviseur de requête** ou **CX Coworker**. Certains collaborateurs préconfigurés sont répertoriés sous **Prêt à l&#39;emploi**, où vous les activez avec un bouton bascule.
 
 Pour connaître les étapes des zones Détails et Triggers, consultez [Configuration d&#39;un collaborateur dans l&#39;environnement de prévisualisation](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -90,13 +86,15 @@ Un agent CX Enterprise Coworker optimisé par Adobe Agent Orchestrator.
 
 Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-### Coordinateur d’admission {#intake-coordinator}
+### Réviseur de demande {#request-reviewer}
 
-Le coordinateur d’admission vérifie les détails, les formulaires personnalisés et les pièces jointes des demandes pour rechercher des informations manquantes, peu claires ou incohérentes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
+Le réviseur de requêtes recherche les informations manquantes, peu claires ou incohérentes dans les détails, les formulaires personnalisés et les pièces jointes des requêtes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
+
+Pour plus d&#39;informations, voir [Demander un réviseur](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
 >[!NOTE]
 >
->Vous pouvez affecter le coordinateur d&#39;entrée à une règle de transmission lors de la création de la règle, mais vous ne pouvez pas l&#39;affecter ultérieurement.
+>Vous pouvez affecter le réviseur de demande à une règle de transmission lors de la création de la règle, mais vous ne pouvez pas l&#39;affecter ultérieurement.
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -119,11 +117,15 @@ L’outil de synthèse de contexte résume une campagne et publie la synthèse c
 
 Exigences : un projet Workfront et un projet Workfront Planning doivent être connectés à un enregistrement Planning. L’outil de synthèse contextuelle doit être déclenché pour fonctionner.
 
+Pour plus d&#39;informations, voir [Résumé contextuel](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Spécialiste de production {#production-specialist}
 
-Le spécialiste de la production produit des images de toutes les tailles dont vous avez besoin, afin que les concepteurs n’aient pas à les redimensionner manuellement. Il crée des versions redimensionnées selon les tailles répertoriées par la tâche et des tâches avant de les charger.
+Le spécialiste de la production produit des images de toutes les tailles dont vous avez besoin, afin que les concepteurs n’aient pas à les redimensionner manuellement. Il crée des versions redimensionnées selon les tailles répertoriées par la tâche.
 
 Exigence : les utilisateurs doivent affecter le spécialiste de la production à une tâche ou à un événement.
+
+Pour plus d&#39;informations, voir [Spécialiste de la production](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Comparateur de versions {#version-comparer}
 
@@ -131,11 +133,15 @@ Le comparateur de versions compare deux versions d’un document afin que les é
 
 Exigence : le document doit avoir plusieurs versions.
 
+Pour plus d&#39;informations, voir [Comparateur de versions](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Responsable des métadonnées {#metadata-manager}
 
 Le gestionnaire de métadonnées aide les équipes marketing à rechercher, baliser et étiqueter des documents pendant que le travail est en cours, plutôt que plus tard dans le processus. Il suggère des métadonnées d’image pouvant faire l’objet d’une recherche et demande avant de les appliquer.
 
 Exigence : le gestionnaire de métadonnées est disponible lorsque vous téléchargez un document. Les utilisateurs doivent le déclencher à partir de la barre d’outils.
+
+Pour plus d&#39;informations, voir [Gestionnaire de métadonnées](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 

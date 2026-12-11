@@ -3,9 +3,9 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '14823'
+source-wordcount: '14833'
 ht-degree: 90%
 ---
 # Guide Workfront {#using}
@@ -1111,6 +1111,11 @@ ht-degree: 90%
     * [Collaborateurs IA](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
     * [Configuration des collaborateurs d’IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
     * [Configuration des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+    * [Réviseur de demande](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+    * [Outil de résumé de contexte](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+    * [Spécialiste de production](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+    * [Comparateur de versions](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [Responsable des métadonnées](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * Agile {#agile}
   * [Agile](agile/agile.md)
   * [Vue d’ensemble des panoramas](agile/boards-overview.md)
