@@ -6,9 +6,9 @@ description: Découvrez comment le Gestionnaire de métadonnées, un collaborate
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '447'
 ht-degree: 7%
 ---
 # Responsable des métadonnées
@@ -50,6 +50,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 * Un administrateur Workfront doit activer le gestionnaire de métadonnées pour pouvoir l’utiliser.
 * Votre entreprise doit utiliser la nouvelle expérience Documents. Pour plus d’informations, voir [Présentation de l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Adobe CX Coworker doit être activé pour votre organisation. Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Vous devez disposer de crédits CX Enterprise Coworker suffisants pour effectuer les opérations utilisées par le gestionnaire de métadonnées.
 
 ## Configuration du gestionnaire de métadonnées

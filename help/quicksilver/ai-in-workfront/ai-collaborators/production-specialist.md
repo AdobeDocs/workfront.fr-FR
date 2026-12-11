@@ -6,9 +6,9 @@ description: Découvrez comment le spécialiste en production, un collaborateur 
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '461'
 ht-degree: 8%
 ---
 # Spécialiste de production
@@ -48,8 +48,14 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 ## Conditions préalables
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * Le spécialiste de la production doit être activé par un administrateur Workfront avant de pouvoir être utilisé.
 * Votre entreprise doit utiliser la nouvelle expérience Documents. Pour plus d’informations, voir [Présentation de l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Votre organisation doit disposer d’un droit Adobe Firefly et de crédits Adobe Firefly.
+* Adobe CX Coworker doit être activé pour votre organisation. Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Vous devez disposer de crédits CX Enterprise Coworker suffisants pour effectuer les opérations utilisées par le spécialiste de la production.
 
 ## Configuration du spécialiste de la production
