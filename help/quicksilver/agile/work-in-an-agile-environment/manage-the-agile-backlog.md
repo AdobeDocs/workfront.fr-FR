@@ -39,8 +39,8 @@ ht-degree: 69%
 
 Les tâches suivantes peuvent être affectées à une équipe Agile et ajoutées à la liste d&#39;attente de cette équipe en tant qu&#39;histoires, selon la méthodologie Agile utilisée par l&#39;équipe :
 
-* **[!UICONTROL Équipes Scrum Agile] :** les tâches et les événements peuvent être affectés à l’équipe Agile et ajoutés à la liste d’attente.
-* **[!UICONTROL Équipes Agile Kanban] :** les tâches peuvent être affectées à l’équipe Agile et ajoutées à la liste d’attente. Les utilisateurs peuvent afficher la liste d’attente directement à partir du storyboard agile, comme décrit dans [[!UICONTROL Ajouter la liste d’attente] au tableau kanban](../../agile/use-kanban-in-an-agile-team/view-the-backlog-on-the-kanban-board.md). L’équipe utilise cette liste d’attente pour établir des priorités et gérer sa file d’attente de travail.
+* **[!UICONTROL Équipes Scrum Agile] :** il est possible d’affecter des tâches et des événements à l’équipe Agile et de les ajouter à la liste d’attente.
+* **[!UICONTROL Équipes Agile Kanban] :** tâches peuvent être affectées à l’équipe Agile et ajoutées à la liste d’attente. Les utilisateurs peuvent afficher la liste d’attente directement à partir du storyboard agile, comme décrit dans [[!UICONTROL Ajouter la liste d’attente] au tableau kanban](../../agile/use-kanban-in-an-agile-team/view-the-backlog-on-the-kanban-board.md). L’équipe utilise cette liste d’attente pour établir des priorités et gérer sa file d’attente de travail.
 
 Les tâches ou les problèmes peuvent être affectés à l’équipe (et ensuite ajoutés à la liste d’attente de l’équipe) à partir de n’importe quel emplacement d’[!DNL Adobe Workfront]. Du travail peut, par exemple, être affecté à une seule équipe dans le cadre de plusieurs projets.
 
@@ -113,7 +113,7 @@ Puisque les histoires de la liste d’attente varient en taille, les utilisateur
 Pour ventiler une histoire :
 
 1. Allez dans la liste d’attente qui contient l’histoire que vous voulez ventiler.
-1. Sélectionnez l’histoire à répartir, puis cliquez sur **[!UICONTROL Répartir l’histoire]**.
+1. Select l&#39;histoire que vous souhaitez ventiler, puis cliquez sur **[!UICONTROL Répartir l&#39;histoire]**.
 La boîte de dialogue [!UICONTROL Répartition de l’histoire] s’affiche.
    ![Boîte de dialogue pour la répartition d’histoires](assets/backlog-breakdown-dialog.png)
 
@@ -215,8 +215,8 @@ La tâche ou le problème est maintenant disponible dans la liste d’attente de
 ### Déplacer des histoires de la liste d’attente vers une itération ou un panorama
 
 1. Accédez à la liste d’attente de l’équipe Agile.
-1. Sélectionnez les histoires à déplacer vers une itération ou un tableau kanban, puis cliquez sur **[!UICONTROL Plus]** > **[!UICONTROL Déplacer vers]**.
-Si vous déplacez l’histoire vers un tableau [!UICONTROL Kanban], le tableau [!UICONTROL Déplacer l’histoire vers le tableau Kanban] s’affiche.
+1. Select les articles que vous souhaitez déplacer vers une itération ou un tableau kanban, puis cliquez sur **[!UICONTROL Plus]** > **[!UICONTROL Déplacer vers]**.
+Si vous déplacez l’histoire vers un panorama [!UICONTROL Kanban], le panorama [!UICONTROL Déplacer l’histoire vers le Kanban] s’affiche.
 Si vous déplacez l’histoire vers une itération, la boîte de dialogue [!UICONTROL Déplacer l’histoire vers une itération] est affichée.
    ![Boîte de dialogue Déplacer l’histoire](assets/agile-backlog-addtoiteration.png)
 
@@ -232,7 +232,7 @@ Si vous déplacez l’histoire vers une itération, la boîte de dialogue [!UICO
 
 Si vous décidez que votre équipe n’est pas encore prête à travailler sur une histoire, vous pouvez déplacer l’histoire dans la liste d’attente.
 
-Pour plus d’informations, voir [Déplacer une histoire agile](../../agile/work-in-an-agile-environment/move-an-agile-story.md).
+Pour plus d&#39;informations, voir [Déplacer une histoire agile](../../agile/work-in-an-agile-environment/move-an-agile-story.md).
 
 ### Exporter les histoires de la liste d’attente {#export-stories-from-the-backlog}
 

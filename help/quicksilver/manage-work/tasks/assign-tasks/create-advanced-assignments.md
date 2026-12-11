@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 1e6380b0422efdd98449ab1e74cadb4f330917f1
 workflow-type: tm+mt
-source-wordcount: 3361
-ht-degree: 32%
-
+source-wordcount: '3507'
+ht-degree: 31%
 ---
-
 # Créer des affectations avancées
 
 <!-- Audited: 11/2025-->
@@ -115,7 +113,7 @@ Cet article décrit comment accéder à des affectations avancées dans l’en-t
 En outre, vous pouvez effectuer des affectations avancées dans les zones suivantes de Workfront :
 
 * Dans les listes et les rapports lorsque le champ Affectations s’affiche dans la vue.
-* Dans la section Affectations lors de la modification d’une tâche. Pour plus d&#39;informations, voir [Modifier les tâches](../../../manage-work/tasks/manage-tasks/edit-tasks.md). <!--When we remove the old/ new experience: take this bullet out completely; in the new Edit Task experience, this is no longer possible-->
+* Dans la section Affectations lors de la modification d’une tâche. Pour plus d’informations, voir [Modifier les tâches](../../../manage-work/tasks/manage-tasks/edit-tasks.md). <!--When we remove the old/ new experience: take this bullet out completely; in the new Edit Task experience, this is no longer possible-->
 * Dans l’en-tête de la tâche ou du problème, dans la zone Affectations.
 * Dans l’équilibreur de charge de travail. Pour plus d’informations, voir [Attribuer manuellement du travail à l’aide de l’équilibreur de charge de travail](../../../resource-mgmt/workload-balancer/assign-work-in-workload-balancer-manually.md).
 
@@ -123,20 +121,20 @@ La création d&#39;affectations avancées varie en fonction du package Workfront
 
 ## Créer des affectations avancées pour les packages Workflow Ultimate
 
-Cette disposition des affectations avancées s&#39;applique uniquement aux tâches. Pour connaître les problèmes éventuels, reportez-vous à la section [Créer des affectations avancées pour tous les autres packages](#create-advanced-assignments-for-all-other-packages) de cet article.
+Cette disposition des affectations avancées s&#39;applique uniquement aux tâches. Pour connaître les problèmes éventuels, consultez la section [Créer des affectations avancées pour tous les autres packages](#create-advanced-assignments-for-all-other-packages) de cet article.
 
 >[!NOTE]
 >
 >L’ancienne expérience Affectations avancées est la valeur par défaut. Vous devez activer manuellement la nouvelle expérience à l&#39;aide du bouton en haut à droite de la fenêtre Affectations avancées.
->Pour plus d’informations sur l’ancienne expérience, consultez la section [Créer des affectations avancées pour tous les autres packages](#create-advanced-assignments-for-all-other-packages) dans cet article.
+>Pour plus d’informations sur l’ancienne expérience, consultez la section [Créer des affectations avancées pour tous les autres packages](#create-advanced-assignments-for-all-other-packages) de cet article.
 
 1. Accédez au projet auquel vous souhaitez affecter une tâche.
 1. Cliquez sur **Tâches** ou **Événements** dans le panneau de gauche, puis cliquez sur le nom d’une tâche dans la liste.
 
    >[!TIP]
    >
-   >Vous pouvez effectuer des affectations avancées directement dans la liste des tâches. Cliquez dans le champ **Affectations** sur la même ligne que la tâche, puis cliquez sur **Avancé** au bas de la liste, ou sur l&#39;icône **Personnes** dans le coin supérieur droit de la zone Affectations, pour ouvrir la fenêtre Affectations avancées. Passez à l’étape 5 pour continuer à créer des affectations avancées.
-   >![Cliquez sur Avancé ou sur l’icône Personnes](assets/access-aa-from-lists.png)
+   >Vous pouvez effectuer des affectations avancées directement dans la liste des tâches. Cliquez dans le champ **Affectations** sur la même ligne que la tâche, puis cliquez sur **Avancé** en bas de la liste, ou sur l&#39;icône **Personnes** dans le coin supérieur droit de la zone Affectations, pour ouvrir la fenêtre Affectations avancées. Passez à l’étape 5 pour continuer à créer des affectations avancées.
+   >![Cliquez sur Avancé ou sur l&#39;icône Personnes](assets/access-aa-from-lists.png)
 
 1. Cliquez sur **Affecter à** dans le champ **Affectations** dans l’en-tête de la tâche.
 
@@ -154,17 +152,17 @@ Cette disposition des affectations avancées s&#39;applique uniquement aux tâch
 
 1. Passez en revue les informations de durée de la tâche selon les besoins. Ces champs sont tous en lecture seule à partir des affectations avancées et vous pouvez les mettre à jour dans la tâche.
 
-   Pour plus d&#39;informations sur la durée de la tâche, les types de durée, les unités de temps et les heures prévues, voir [Présentation de la durée de la tâche et du type de durée](/help/quicksilver/manage-work/tasks/taskdurtn/task-duration-and-duration-type.md).
+   Pour plus d&#39;informations sur la durée de la tâche, les types de durée, les unités de temps et les heures prévues, consultez [Aperçu de la durée de la tâche et du type de durée](/help/quicksilver/manage-work/tasks/taskdurtn/task-duration-and-duration-type.md).
 
    >[!NOTE]
    >
-   >Si une colonne de données que vous souhaitez afficher ne s’affiche pas, vous pouvez l’ajouter. Voir [Ajouter et supprimer des colonnes dans la liste des affectations avancées](#add-and-remove-columns-on-the-advanced-assignments-list) ci-dessous.
+   >Si une colonne de données que vous souhaitez afficher ne s’affiche pas, vous pouvez l’ajouter. Voir [Ajouter et supprimer des colonnes dans la liste des affectations avancées](#add-and-remove-columns-on-the-advanced-assignments-list), ci-dessous.
 
-1. (Facultatif) Sélectionnez **Heures**, **équivalent temps complet** ou **Pourcentage** pour afficher les allocations.
+1. (Facultatif) Select **Heures**, **ETP** ou **Pourcentage** pour l’affichage des allocations.
 
    Vous pouvez voir le nombre d’heures prévues affectées à un utilisateur, sous la forme d’un pourcentage de sa capacité, ou en équivalent temps complet (équivalent temps plein, échelle 0-1). Le paramètre par défaut est Heures.
 
-   Pour plus d’informations sur l’équivalent temps complet, voir [Configurer les préférences de gestion des ressources](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
+   Pour plus d&#39;informations sur l&#39;équivalent temps complet, consultez [Configurer les préférences de gestion des ressources](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
 1. Cliquez sur **Nouvelle ligne** pour ajouter une affectation à la tâche.
 
@@ -174,11 +172,11 @@ Cette disposition des affectations avancées s&#39;applique uniquement aux tâch
    >
    >Si le nom contient un caractère spécial, vous devez l’inclure dans le champ de recherche.
 
-   Lorsque vous ajoutez un utilisateur qui possède une fonction principale, le **Rôle de personne désignée** est renseigné.
+   Lorsque vous ajoutez un utilisateur qui dispose d’une fonction principale, le rôle **Assignation** est renseigné.
 
    Si des attributs sont affectés à l’utilisateur ou à l’utilisatrice dans son profil, ils sont renseignés lors de l’affectation de la tâche.
 
-1. Pour ajouter une fonction lorsque vous ne connaissez pas l’utilisateur qui travaillera sur la tâche, cliquez dans la colonne **Rôle du destinataire**. Commencez à saisir le nom de la fonction, puis cliquez sur le nom lorsqu’il apparaît dans la liste déroulante.
+1. Pour ajouter une fonction lorsque vous ne connaissez pas l’utilisateur qui travaillera sur la tâche, cliquez dans la colonne **Rôle du cessionnaire**. Commencez à saisir le nom de la fonction, puis cliquez sur le nom lorsqu’il apparaît dans la liste déroulante.
 
    >[!NOTE]
    >
@@ -192,7 +190,7 @@ Cette disposition des affectations avancées s&#39;applique uniquement aux tâch
    * Correspondance partielle : fonction et certains attributs
    * Correspondance de fonction uniquement
 
-   Pour plus d’informations sur la recherche avancée, voir [Utiliser la recherche avancée](#use-the-advanced-search) dans cet article.
+   Pour plus d&#39;informations sur la recherche avancée, consultez [Utiliser la recherche avancée](#use-the-advanced-search) dans cet article.
 
 1. (Facultatif) Continuez à ajouter des personnes désignées dans de nouvelles lignes pour ajouter plusieurs ressources à la tâche.
 
@@ -201,7 +199,7 @@ Cette disposition des affectations avancées s&#39;applique uniquement aux tâch
    >* Vous pouvez affecter plusieurs utilisateurs et utilisatrices, fonctions ou équipes. Vous pouvez affecter uniquement les utilisateurs et utilisatrices, fonctions et équipes actifs. Un maximum de 200 personnes désignées par tâche est autorisé.
    >
    >
-   >* Lors de l’ajout d’une affectation d’utilisateur ou d’utilisatrice, notez l’avatar, le rôle principal de l’utilisateur ou de l’utilisatrice ou son adresse e-mail, pour faire la distinction entre les utilisateurs et utilisatrices portant le même nom.
+   >* Lors de l’ajout d’une affectation d’utilisateur ou d’utilisatrice, notez l’avatar, le rôle principal de la personne ou son adresse e-mail pour faire la distinction entre les personnes portant des noms identiques.
    >Les utilisateurs et utilisatrices doivent être associés à au moins une fonction pour l’afficher à mesure que vous les ajoutez.
    >Pour que les utilisateurs et utilisatrices puissent afficher les e-mails de leurs utilisateurs et utilisatrices, le paramètre Afficher les coordonnées doit être activé dans votre niveau d’accès. Pour plus d’informations, voir [Accorder l’accès aux utilisateurs et aux utilisatrices](../../../administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
    >
@@ -219,7 +217,7 @@ Cette disposition des affectations avancées s&#39;applique uniquement aux tâch
 
    >[!IMPORTANT]
    >
-   >Selon la manière dont votre équipe d’administration Workfront ou votre administrateur ou administratrice de groupes configure les préférences de votre projet, Workfront peut utiliser le planning de la personne propriétaire de la tâche pour calculer la chronologie de la tâche lorsque plusieurs utilisateurs et utilisatrices sont affectés à la tâche. Pour plus d’informations sur les personnes désignées à plusieurs tâches, consultez la section [Considérations relatives aux affectations multiples à des fonctions, des équipes et des utilisateurs](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users) de l’article [Affecter des tâches](../../../manage-work/tasks/assign-tasks/assign-tasks.md).
+   >Selon la manière dont votre équipe d’administration Workfront ou votre administrateur ou administratrice de groupes configure les préférences de votre projet, Workfront peut utiliser le planning de la personne propriétaire de la tâche pour calculer la chronologie de la tâche lorsque plusieurs utilisateurs et utilisatrices sont affectés à la tâche. Pour plus d’informations sur les personnes assignées à plusieurs tâches, consultez la section [Considérations relatives aux affectations multiples à des fonctions, des équipes et des utilisateurs](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users) de l’article [Attribuer des tâches](../../../manage-work/tasks/assign-tasks/assign-tasks.md).
 
 1. Pour chaque utilisateur ou utilisatrice de la colonne **Personne cessionnaire**, indiquez les informations suivantes :
 
@@ -233,25 +231,25 @@ Cette disposition des affectations avancées s&#39;applique uniquement aux tâch
 
      Pour plus d&#39;informations, voir [Configurer une fonction pour la facturation](/help/quicksilver/manage-work/projects/project-finances/set-up-job-role-for-billing.md).
 
-   * **Affectation** : lorsque le type de durée d’une tâche est Simple, spécifiez le nombre d’heures auxquelles chaque utilisateur ou fonction doit être affecté à la tâche. La somme de toutes les heures affectées pour chaque utilisateur est égale au nombre dans le champ **Heures prévues** en haut de la fenêtre Affectations avancées. Dans tous les autres cas, indiquez le pourcentage de temps (ou d’affectation) que la personne désignée doit consacrer à la résolution de la tâche.
+   * **Affectation** : lorsque le type de durée d&#39;une tâche est Simple, spécifiez le nombre d&#39;heures auxquelles chaque utilisateur ou fonction doit être affecté à la tâche. La somme de toutes les heures affectées pour chaque utilisateur est égale au nombre dans le champ **Heures planifiées** en haut de la fenêtre Affectations avancées. Dans tous les autres cas, indiquez le pourcentage de temps (ou d’affectation) que la personne désignée doit consacrer à la résolution de la tâche.
 
      >[!TIP]
      >
      >Après avoir modifié manuellement les allocations d’affectation sur les tâches, le nombre d’heures prévues des tâches peut se mettre à jour. Notez que vous ne pouvez pas modifier manuellement les allocations des équipes affectées à des tâches. Pour plus d’informations, voir la section [Mettre à jour le nombre d’heures prévues de la tâche lors de la gestion des allocations pour les utilisateurs et utilisatrice](/help/quicksilver/manage-work/tasks/task-information/planned-hours.md#update-task-planned-hours-when-managing-user-allocations) dans l’article [Vue d’ensemble du nombre d’heures prévues](/help/quicksilver/manage-work/tasks/task-information/planned-hours.md).
 
-   * **Attributs** : tous les attributs disponibles pour l’utilisateur sont affichés dans les champs d’attribut. L’administrateur configure les attributs qui sont ajoutés au profil utilisateur ou associés à une fonction dans une carte tarifaire. Pour plus d’informations, voir [Définir des attributs de taux](/help/quicksilver/administration-and-setup/manage-enterprise-operations/define-rate-attributes.md) et [Modifier le profil d’un utilisateur](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+   * **Attributs** : tous les attributs disponibles pour l’utilisateur sont affichés dans les champs d’attribut. L’administrateur configure les attributs qui sont ajoutés au profil utilisateur ou associés à une fonction dans une carte tarifaire. Pour plus d&#39;informations, voir [Définir des attributs de taux](/help/quicksilver/administration-and-setup/manage-enterprise-operations/define-rate-attributes.md) et [Modifier le profil d&#39;un utilisateur](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
 
      Les attributs sont actuellement en lecture seule sur les affectations d’utilisateurs. Ils sont modifiables pour les fonctions.
 
-   * **Devise du taux** : La devise des taux de facturation et de coût est celle par défaut du projet, mais vous pouvez modifier la devise de cette affectation.
+   * **Devise du taux** : la devise des taux de facturation et de coût est celle par défaut du projet, mais vous pouvez modifier la devise de cette affectation.
 
-   * (Facultatif) **Taux de facturation** : le taux de facturation peut provenir d’autres zones du système, telles que les cartes tarifaires. Pour plus d&#39;informations, voir [Généralités sur la hiérarchie des revenus et des coûts](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Vous pouvez remplacer manuellement le taux de facturation pour cette affectation spécifique dans ce champ, et il remplacera tous les autres taux pour l&#39;utilisateur dans les calculs de revenus.
-   * (Facultatif) **Taux de coûts** : le taux de coûts peut provenir d’autres zones du système. Pour plus d&#39;informations, voir [Généralités sur la hiérarchie des revenus et des coûts](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Vous pouvez remplacer manuellement le taux de coût pour cette affectation spécifique dans ce champ, et il remplacera tous les autres taux pour l&#39;utilisateur dans les calculs de coût.
-   * **Est facturable** : sélectionnez cette option pour inclure l&#39;affectation dans les calculs financiers. Désélectionnez cette option pour exclure l&#39;affectation des calculs financiers.
+   * (Facultatif) **Taux de facturation** : le taux de facturation peut provenir d’autres zones du système, telles que les cartes tarifaires. Pour plus d&#39;informations, voir [Aperçu de la hiérarchie des revenus et des coûts](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Vous pouvez remplacer manuellement le taux de facturation pour cette affectation spécifique dans ce champ, et il remplacera tous les autres taux pour l&#39;utilisateur dans les calculs de revenus.
+   * (Facultatif) **Taux de coût** : le taux de coût peut provenir d’autres zones du système. Pour plus d&#39;informations, voir [Aperçu de la hiérarchie des revenus et des coûts](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Vous pouvez remplacer manuellement le taux de coût pour cette affectation spécifique dans ce champ, et il remplacera tous les autres taux pour l&#39;utilisateur dans les calculs de coût.
+   * **Est facturable** : Select cette option pour inclure l&#39;affectation dans les calculs financiers. Désélectionnez cette option pour exclure l&#39;affectation des calculs financiers.
 
      Ce champ est activé par défaut pour toutes les affectations lorsque la tâche a un type de revenu.
 
-1. (Facultatif) Pour afficher les données d&#39;affectation par date pour un utilisateur ou un rôle, sélectionnez la ligne du tableau et cliquez sur **Afficher par dates** dans la barre d&#39;actions située au bas de la fenêtre Affectations avancées. Pour plus d’informations, voir [Afficher les données d’affectation par dates](#view-assignment-data-by-dates) dans cet article.
+1. (Facultatif) Pour afficher les données d&#39;affectation par date pour un utilisateur ou un rôle, sélectionnez la ligne du tableau et cliquez sur **Afficher par dates** dans la barre d&#39;actions située au bas de la fenêtre Affectations avancées. Pour plus d&#39;informations, consultez la section [Afficher les données d&#39;affectation par date](#view-assignment-data-by-dates) dans cet article.
 1. (Facultatif) Pour supprimer une ou plusieurs affectations de la liste, activez la case à cocher de chaque ligne, puis cliquez sur **Supprimer** dans la barre d&#39;actions située au bas de la fenêtre Affectations avancées.
 1. Cliquez sur **Enregistrer** ou **Enregistrer et fermer** lorsque vous avez terminé de modifier les affectations avancées.
 
@@ -263,7 +261,7 @@ Des champs doivent exister avant de pouvoir les ajouter à la liste.
 
    ![Gestionnaire de colonnes Affectations avancées](assets/aa-column-manager.png)
 
-1. Sélectionnez l’onglet **Propriétés** ou l’onglet **KPI** pour choisir le type de champ à ajouter.
+1. Select l’onglet **Propriétés** ou l’onglet **KPI** pour choisir le type de champ à ajouter.
 
    Les propriétés telles que l’emplacement ou le centre de coûts fournissent des informations contextuelles. Indicateurs de performance clés temporels tels que les valeurs de répartition du chiffre d’affaires ou des coûts sur plusieurs périodes.
 
@@ -271,7 +269,7 @@ Des champs doivent exister avant de pouvoir les ajouter à la liste.
 1. Cliquez sur **-** à droite d’un champ dans la section **Sélectionné** pour le supprimer de la liste.
 1. Cliquer sur **Enregistrer**.
 
-   Pour plus d’informations sur le gestionnaire de colonnes, voir [Utilisation de listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+   Pour plus d&#39;informations sur le gestionnaire de colonnes, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 ### Appliquer une vue à la liste des affectations avancées
 
@@ -279,13 +277,13 @@ Une vue est un ensemble personnalisé de dispositions de colonnes que vous pouve
 
 1. Cliquez sur la liste déroulante **Vues** et sélectionnez la vue à appliquer à la liste.
 
-   **Vues système** sont des vues ajoutées par l&#39;administrateur système et ne peuvent pas être modifiées. **Mes vues** sont des vues que vous avez créées ou qui ont été partagées avec vous.
+   **Les vues système** sont des vues ajoutées par l&#39;administrateur système et ne peuvent pas être modifiées. **Mes vues** sont des vues que vous avez créées ou qui ont été partagées avec vous.
 
-1. Cliquez sur **Nouvelle vue** dans le menu déroulant **Vues** pour créer une vue.
+1. Cliquez sur **Nouvel affichage** dans la liste déroulante **Affichages** pour créer un affichage.
 
    Lorsque vous ajoutez, supprimez ou réorganisez les colonnes, les modifications sont automatiquement enregistrées dans la vue. La prochaine fois que vous appliquerez cette vue, les colonnes resteront telles que vous les avez définies.
 
-   Pour plus d&#39;informations sur les vues, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+   Pour plus d&#39;informations sur les vues, consultez [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 ### Utiliser la recherche avancée
 
@@ -294,31 +292,31 @@ La recherche avancée vous permet de localiser l’utilisateur ou la fonction ap
 1. Pour ouvrir la fenêtre de recherche avancée, effectuez l’une des opérations suivantes :
 
    * Cliquez sur **Recherche avancée** en haut à droite de la fenêtre Affectations avancées.
-   * Sélectionnez une ligne d&#39;affectation et cliquez sur **Recherche avancée** dans la barre d&#39;actions située en bas de la fenêtre Affectations avancées. La recherche avancée s’ouvre, et des filtres sont automatiquement appliqués pour cette affectation spécifique.
+   * Select une ligne d&#39;affectation et cliquez sur **Recherche avancée** dans la barre d&#39;actions située au bas de la fenêtre Affectations avancées. La recherche avancée s’ouvre, et des filtres sont automatiquement appliqués pour cette affectation spécifique.
 
-1. Sélectionnez l’onglet Utilisateurs ou Fonctions dans la fenêtre de recherche avancée.
+1. Select de l’onglet Utilisateurs ou Fonctions dans la fenêtre de recherche avancée.
 1. Appliquez des filtres selon vos besoins :
 
    1. Cliquez sur **Filtrer** au-dessus de la liste.
    1. Dans la zone Filtre, cliquez sur **Ajouter une condition**.
    1. Sélectionnez un champ en fonction duquel effectuer le filtrage.
-   1. Sélectionnez un modificateur de filtre, tel que « A l’un des », « N’a aucun des », « Est avant » ou « Est après ». Les options des modificateurs sont différentes selon le type de champ en fonction duquel vous effectuez le filtrage.
+   1. Select un modificateur de filtre, tel que « A l’un des », « N’a aucun des », « Est avant » ou « Est après ». Les options des modificateurs sont différentes selon le type de champ en fonction duquel vous effectuez le filtrage.
    1. Sélectionnez la ou les valeurs du champ. Selon le type de champ en fonction duquel vous effectuez le filtrage, vous pouvez être invité à sélectionner l’élément dans une liste, à le rechercher ou à utiliser un calendrier pour sélectionner une période.
 
-   Le filtre est automatiquement appliqué à la liste. Pour plus d’informations sur les filtres, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+   Le filtre est automatiquement appliqué à la liste. Pour plus d&#39;informations sur les filtres, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 1. Rechercher une fonction ou un utilisateur.
 
    Lors de la recherche d’un utilisateur correspondant à une affectation de fonction, seules les correspondances complètes (fonction et tous les attributs) s’affichent.
 
-1. Cliquez sur **+** pour ajouter des colonnes au tableau. Pour plus d&#39;informations, voir [Ajouter et supprimer des colonnes dans la liste Affectations avancées](#add-and-remove-columns-on-the-advanced-assignments-list).
-1. Sélectionnez un ou plusieurs utilisateurs ou fonctions, puis cliquez sur **Ajouter des utilisateurs** ou **Ajouter des rôles** dans la barre d’actions située au bas de la fenêtre.
+1. Cliquez sur **+** pour ajouter des colonnes au tableau. Pour plus d&#39;informations, voir [Ajouter et supprimer des colonnes dans la liste des affectations avancées](#add-and-remove-columns-on-the-advanced-assignments-list).
+1. Select un ou plusieurs utilisateurs ou fonctions, puis cliquez sur **Ajouter des utilisateurs** ou **Ajouter des rôles** dans la barre d’actions située au bas de la fenêtre.
 
    Les affectations sont ajoutées dans la fenêtre Affectations avancées.
 
 ### Afficher les données d’affectation par dates
 
-La fenêtre **Afficher par dates** pour les affectations avancées affiche l&#39;historique complet de l&#39;affectation en fonction de la date de validité pour un utilisateur ou un rôle spécifique. Les modifications passées et futures s’affichent.
+La fenêtre **Afficher par dates** pour les affectations avancées affiche l&#39;historique complet de l&#39;affectation en fonction de la date pour un utilisateur ou un rôle spécifique. Les modifications passées et futures s’affichent.
 
 Voici quelques exemples d&#39;éléments valides qui peuvent affecter l&#39;historique des affectations :
 
@@ -334,9 +332,9 @@ Notez qu’il ne s’agit pas d’une liste complète et que le champ modifié n
 
 Vous pouvez uniquement afficher les données d’affectation par dates pour un seul utilisateur ou rôle.
 
-1. Sélectionnez la ligne du tableau pour un utilisateur ou un rôle, puis cliquez sur **Afficher par dates** dans la barre d&#39;actions située en bas de la fenêtre Affectations avancées.
+1. Select la ligne du tableau pour un utilisateur ou un rôle, puis cliquez sur **Afficher par dates** dans la barre d&#39;actions située au bas de la fenêtre Affectations avancées.
 
-   La fenêtre **Afficher par dates** s’affiche. Les données sont en lecture seule.
+   La fenêtre **Afficher par dates** s&#39;affiche. Les données sont en lecture seule.
 
    Chaque ligne du tableau représente une modification de l’affectation ayant une date d’entrée en vigueur. Si aucune modification de date effective n&#39;a eu lieu, le tableau comporte une ligne indiquant les données actives. Les champs en surbrillance indiquent ce qui a changé et les dates de début et de fin de chaque mise à jour sont répertoriées. Par exemple, si le taux de facturation a changé de 202 le 20 août à 205 le 21 août, le taux est mis en surbrillance. Le texte entre parenthèses indique l’endroit où la modification a été apportée au taux, par exemple un projet.
 
@@ -353,8 +351,8 @@ Cette disposition des affectations avancées s&#39;applique à la fois aux tâch
 
    >[!TIP]
    >
-   >Vous pouvez effectuer des affectations avancées directement dans la liste des tâches ou des événements. Cliquez dans le champ **Affectations** sur la même ligne que la tâche ou l&#39;événement, puis cliquez sur **Avancé** au bas de la liste ou sur l&#39;icône **Personnes** dans le coin supérieur droit de la zone Affectations, pour ouvrir la fenêtre Affectations avancées. Passez à l’étape 5 pour continuer à créer des affectations avancées.
-   >![Cliquez sur Avancé ou sur l’icône Personnes](assets/access-aa-from-lists.png)
+   >Vous pouvez effectuer des affectations avancées directement dans la liste des tâches ou des événements. Cliquez dans le champ **Affectations** sur la même ligne que la tâche ou l&#39;événement, puis cliquez sur **Avancé** en bas de la liste ou sur l&#39;icône **Personnes** dans le coin supérieur droit de la zone Affectations, pour ouvrir la fenêtre Affectations avancées. Passez à l’étape 5 pour continuer à créer des affectations avancées.
+   >![Cliquez sur Avancé ou sur l&#39;icône Personnes](assets/access-aa-from-lists.png)
 
 1. Cliquez sur **Affecter à** dans le champ **Affectations** dans l’en-tête de la tâche ou du problème.
 
@@ -366,13 +364,13 @@ Cette disposition des affectations avancées s&#39;applique à la fois aux tâch
 
    ![Cliquez sur Avancé](assets/assignments-from-task-header-0825.png)
 
-1. Dans le champ **Rechercher des personnes, des rôles et des équipes**, commencez à saisir le nom d’un utilisateur, d’un rôle ou d’une équipe, puis cliquez sur le nom lorsqu’il apparaît dans la liste déroulante.
+1. Dans le champ **Rechercher des personnes, des rôles et des équipes**, commencez à saisir le nom d&#39;un utilisateur, d&#39;un rôle ou d&#39;une équipe, puis cliquez sur le nom lorsqu&#39;il apparaît dans la liste déroulante.
 
    >[!NOTE]
    >
    >Si le nom de l’utilisateur ou utilisatrice contient un caractère spécial, vous devez l’inclure dans le champ de recherche.
 
-1. (Facultatif) Continuez à ajouter des personnes désignées dans la zone **Rechercher des personnes, des rôles et des équipes** pour ajouter plusieurs ressources à la tâche ou à l’événement.
+1. (Facultatif) Continuez à ajouter des délégataires dans la zone **Rechercher des personnes, des rôles et des équipes** pour ajouter plusieurs ressources à la tâche ou à l’événement.
 
    >[!TIP]
    >
@@ -395,9 +393,9 @@ Cette disposition des affectations avancées s&#39;applique à la fois aux tâch
 
      >[!IMPORTANT]
      >
-     >Selon la manière dont votre équipe d’administration Workfront ou votre administrateur ou administratrice de groupes configure les préférences de votre projet, Workfront peut utiliser le planning de la personne propriétaire de la tâche pour calculer la chronologie de la tâche lorsque plusieurs utilisateurs et utilisatrices sont affectés à la tâche. Pour plus d’informations sur les personnes désignées à plusieurs tâches, consultez la section [Considérations relatives aux affectations multiples à des fonctions, des équipes et des utilisateurs](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users) de l’article [Affecter des tâches](../../../manage-work/tasks/assign-tasks/assign-tasks.md).
+     >Selon la manière dont votre équipe d’administration Workfront ou votre administrateur ou administratrice de groupes configure les préférences de votre projet, Workfront peut utiliser le planning de la personne propriétaire de la tâche pour calculer la chronologie de la tâche lorsque plusieurs utilisateurs et utilisatrices sont affectés à la tâche. Pour plus d’informations sur les personnes assignées à plusieurs tâches, consultez la section [Considérations relatives aux affectations multiples à des fonctions, des équipes et des utilisateurs](/help/quicksilver/manage-work/tasks/assign-tasks/assign-tasks.md#considerations-for-multiple-assignments-to-job-roles-teams-and-users) de l’article [Attribuer des tâches](../../../manage-work/tasks/assign-tasks/assign-tasks.md).
 
-   * **Allocations** : lorsque le type de durée d’une tâche est Simple, indiquez le nombre d’heures auxquelles chaque utilisateur ou utilisatrice ou fonction doit être affecté à la tâche. La somme de toutes les heures affectées de chaque utilisateur ou utilisatrice est égale au nombre indiqué dans le champ **Nombre d’heures prévues** au bas de la colonne Allocations. Dans tous les autres cas, indiquez le pourcentage de temps (ou d’affectation) que la personne désignée doit consacrer à la résolution de la tâche ou du problème.
+   * **Affectations** : lorsque le type de durée d’une tâche est Simple, spécifiez le nombre d’heures auxquelles chaque utilisateur ou fonction doit être affecté à la tâche. La somme de toutes les heures affectées de chaque utilisateur ou utilisatrice est égale au nombre indiqué dans le champ **Nombre d’heures prévues** au bas de la colonne Allocations. Dans tous les autres cas, indiquez le pourcentage de temps (ou d’affectation) que la personne désignée doit consacrer à la résolution de la tâche ou du problème.
 
      >[!TIP]
      >   

@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1755
+source-wordcount: '1755'
 ht-degree: 97%
-
 ---
-
 # Déterminer la structure de répartition du travail dans un projet
 
 La définition d’une structure de répartition du travail (WBS) pour un projet est un ensemble d’activités qui, en fin de compte, décrivent le plan du projet. La structure WBS divise le résultat du projet en éléments de travail gérables, qui peuvent être utilisés pour définir des jalons et organiser des affectations de travail.

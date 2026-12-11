@@ -2,7 +2,7 @@
 product-previous: workfront-goals
 navigation-topic: goal-review-and-sections
 title: Consultez les graphiques pour comprendre les tendances de progression des objectifs dans les objectifs Adobe Workfront
-description: Vous pouvez afficher l’intégrité globale de vos objectifs et la tendance de leur progression dans le temps dans la section Graphiques des Objectifs Adobe Workfront. Les graphiques de cette section ne ventilent pas la progression de chaque objectif, mais vous donnent à la place un aperçu holistique du statut de la progression de tous les objectifs ainsi que la tendance de leur progression dans le temps au cours d’une période donnée.
+description: Vous pouvez afficher l’intégrité globale de vos objectifs et la tendance de leur progression dans le temps dans la section Graphiques des Objectifs Adobe Workfront. Les graphiques de cette section ne décomposent pas la progression de chaque objectif, mais vous donnent à la place un aperçu holistique du statut de la progression de tous les objectifs ainsi que la tendance de leur progression dans le temps au cours d’une période donnée.
 author: Alina
 feature: Workfront Goals
 exl-id: 8d5f3617-c7bf-44ce-99b0-d4ebda106f25
@@ -28,16 +28,14 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 913
+source-wordcount: '913'
 ht-degree: 85%
-
 ---
-
 # Examiner les graphiques pour comprendre les tendances de la progression des objectifs dans Objectifs Adobe Workfront
 
 <!--Audited for P&P only: 4/2025-->
 
-Vous pouvez afficher l’intégrité globale de vos objectifs et la tendance de leur progression dans le temps dans la section Graphiques des Objectifs Adobe Workfront. Les graphiques de cette section ne ventilent pas la progression de chaque objectif, mais vous donnent à la place un aperçu holistique du statut de la progression de tous les objectifs ainsi que la tendance de leur progression dans le temps au cours d’une période donnée.
+Vous pouvez afficher l’intégrité globale de vos objectifs et la tendance de leur progression dans le temps dans la section Graphiques des Objectifs Adobe Workfront. Les graphiques de cette section ne décomposent pas la progression de chaque objectif, mais vous donnent à la place un aperçu holistique du statut de la progression de tous les objectifs ainsi que la tendance de leur progression dans le temps au cours d’une période donnée.
 
 >[!IMPORTANT]
 >
@@ -205,7 +203,7 @@ La zone Objectifs Workfront s’ouvre alors.
 
 1. Consultez les informations du tableau ci-dessous lorsque vous passez en revue le graphique de l’intégrité de l’objectif.
 
-   ![Graphique de jauge](assets/gauge-graph-wf-align-350x230.png)
+   ![Jauger le graphique](assets/gauge-graph-wf-align-350x230.png)
 
    | Nombre total d’objectifs | Le nombre au bas du graphique indique le nombre de tous les objectifs de la période sélectionnée, dans tous les statuts que vous avez sélectionnés. |
    |---|---|

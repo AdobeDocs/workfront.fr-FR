@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 33%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * Dans l’environnement de production , les nouveaux champs ajoutés sont visibles depuis toutes les vues du tableau.
 
   <span class="preview">Dans l&#39;environnement Aperçu, les nouveaux champs ajoutés sont ajoutés en tant que champs masqués dans toutes les vues de tableau qui les contiennent. Les nouveaux champs sont visibles dans la vue que vous utilisez pour les ajouter. </span>
+* Pour obtenir une liste complète des points à prendre en compte concernant les champs d’enregistrement, consultez [Présentation des champs Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Créer des champs en connectant des types d’enregistrement
 
@@ -310,6 +311,10 @@ Pour plus d’informations, voir [Importer des champs depuis Workfront](/help/qu
     -->
 
    >[!IMPORTANT]
+   >
+   >* Les noms de champ doivent être uniques par type d’enregistrement.
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* Une fois enregistré, vous ne pouvez pas modifier le type de champ.
    >
@@ -502,7 +507,7 @@ Vous pouvez utiliser un champ de date pour capturer des informations supplément
 
      * **24h** : par exemple : 18:00
      * **12h** : par exemple : 18h00
-     * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : sélectionnez cette option si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
+     * **Afficher le même fuseau horaire à tous les utilisateurs**, puis sélectionner un **fuseau horaire** : Select ceci si vous souhaitez afficher le même horodatage pour toutes les personnes qui consultent le champ, quel que soit le fuseau horaire de leur utilisateur. Le fuseau horaire sélectionné est ajouté à l&#39;en-tête de colonne de ce champ.
    * **Accès au champ** : indiquez les autorisations que vous souhaitez que d’autres utilisateurs aient sur ce champ.
 
 1. Cliquez sur **Créer**.
@@ -807,7 +812,7 @@ Vous pouvez utiliser le type de champ Date de création pour ajouter la date à 
      * **Long** : 16 mai 2023
      * **Européen** : 16/05/2023
      * **ISO** : 2023-05-16
-   * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+   * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
      Sélectionnez l’une des options suivantes :
 
@@ -856,7 +861,7 @@ Vous pouvez utiliser le type de champ Date de dernière modification pour ajoute
      * **Long** : 16 mai 2023
      * **Européen** : 16/05/2023
      * **ISO** : 2023-05-16
-   * **Inclure l’heure** : Select cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
+   * **Inclure l’heure** : sélectionnez cette option si vous souhaitez inclure un horodatage. Cette option est désélectionnée par défaut. Vous ne pouvez pas inclure d’heure après l’enregistrement du champ.
 
      Sélectionnez l’une des options suivantes :
 

@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1676
+source-wordcount: '1676'
 ht-degree: 75%
-
 ---
-
 # Vue d’ensemble de la planification d’un projet
 
 <!--Audited: 12/2025-->
@@ -175,11 +173,11 @@ Lors de la définition de tâches, tenez compte des points suivants :
 * Attribuez chaque tâche à un utilisateur ou une utilisatrice ou à une équipe chargé de l’exécuter.
 * Vérifiez la disponibilité des utilisateurs et utilisatrices auxquels vous attribuez les tâches. Assurez-vous qu’ils ou elles sont libres de travailler et ne sont pas surchargés afin qu’ils ou elles puissent effectuer les tâches qui leur sont attribuées. Si les utilisateurs et utilisatrices sont surchargés ou s’ils ou elles ont de congés dans leurs plannings, tenez compte des points suivants :
 
-   * Réduisez le nombre d’heures prévues de chaque tâche.
-   * Ajoutez d’autres personnes à une tâche pour vous assurer qu’elle peut être accomplie pendant le temps qui lui est atrribué.
-   * Réaffectez les tâches aux utilisateurs et utilisatrices qui sont disponibles sans aucune autre contrainte.\
-     Pour plus d’informations sur la planification des ressources de votre projet, voir l’article [Planification des ressources : index des articles](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
-     Pour plus d’informations sur la planification de vos ressources pour accomplir le travail sur un projet, voir [Vue d’ensemble de l’équilibreur de charge de travail](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
+  * Réduisez le nombre d’heures prévues de chaque tâche.
+  * Ajoutez d’autres personnes à une tâche pour vous assurer qu’elle peut être accomplie pendant le temps qui lui est atrribué.
+  * Réaffectez les tâches aux utilisateurs et utilisatrices qui sont disponibles sans aucune autre contrainte.\
+    Pour plus d’informations sur la planification des ressources de votre projet, voir l’article [Planification des ressources : index des articles](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
+    Pour plus d’informations sur la planification de vos ressources pour accomplir le travail sur un projet, voir [Vue d’ensemble de l’équilibreur de charge de travail](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
 
 ## Gérer les informations supplémentaires nécessaires à la planification du projet {#manage-additional-information-needed-for-planning-the-project}
 
@@ -196,16 +194,16 @@ Envisagez de poser les questions suivantes :
 
   Si oui, créez des formulaires personnalisés pour les projets ou les tâches dans lesquels vous pouvez stocker ces informations.
 
-  Pour plus d’informations sur la création de formulaires personnalisés, consultez l’article [Création d’un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+  Pour plus d&#39;informations sur la création de formulaires personnalisés, consultez l&#39;article [Créer un formulaire personnalisé](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 * Avez-vous besoin de documenter les processus et travaillez-vous avec des ressources qui font partie du travail quotidien ou qui déterminent la résolution du projet ? Si oui, créez un système de stockage des documents.
 
-  Pour plus d’informations, voir [Documents : index des articles](/help/quicksilver/documents/documents-overview.md).
+  Pour plus d&#39;informations, voir [Documents : index d&#39;article](/help/quicksilver/documents/documents-overview.md).
 
 * Des points de contrôle d’approbation doivent-ils être accordés avant de pouvoir poursuivre le travail ? Si oui, créez des processus d&#39;approbation pour les projets ou les tâches que vous pouvez utiliser pendant la création de votre projet et faites l&#39;inventaire des documents ou épreuves qui doivent être approuvés avant que le travail puisse continuer.
 
   Pour plus d’informations sur les approbations, consultez les articles suivants :
 
-   * [Créer un processus d’approbation pour les éléments de travail](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
-   * [Vérifier et approuver du travail](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-   * [Fonctionnalité disponible pour les approbations de documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [Créer un processus d’approbation pour les éléments de travail](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+  * [Vérifier et approuver du travail](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
+  * [Fonctionnalité disponible pour les approbations de documents](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)

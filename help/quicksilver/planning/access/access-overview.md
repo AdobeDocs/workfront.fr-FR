@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 13%
 ---
 # Vue d’ensemble de l’accès à Adobe Workfront Planning
@@ -176,13 +176,13 @@ Vous pouvez attribuer les licences Planning suivantes à un niveau d&#39;accès 
 
   >[!IMPORTANT]
   >
-  >Les licences Planning et les licences Workflow fonctionnent ensemble pour permettre aux utilisateurs d&#39;accéder à Workfront.
+  >* Les licences Planning et les licences Workflow fonctionnent ensemble pour permettre aux utilisateurs d&#39;accéder à Workfront.
   >
-  >Vous pouvez accorder à un utilisateur différents niveaux d&#39;accès entre Workflow et Planning, mais la licence Workflow ne peut pas être inférieure à la licence Planning.
+  >* Vous pouvez accorder à un utilisateur différents niveaux d&#39;accès entre Workflow et Planning, mais la licence Workflow ne peut pas être inférieure à la licence Planning, si votre société a acheté des quantités correspondantes de licences Workflow et Planning.
   >
-  >Par exemple, si l&#39;organisation a acheté des licences Planning et Workflow en quantités inégalées, vous pouvez accorder à un utilisateur une licence Workflow Standard et une licence Planning Contributor, mais vous ne pouvez pas lui accorder une licence Workflow Contributor et une licence Planning Standard.
+  >* Par exemple, si l&#39;organisation a acheté des quantités correspondantes de licences Planning et Workflow, vous pouvez accorder à un utilisateur une licence Workflow Standard et une licence Planning Contributor, mais vous ne pouvez pas lui accorder une licence Workflow Contributor et une licence Planning Standard.
   >
-  >Le type de licence Workflow ne peut pas être vide si l&#39;utilisateur doit accéder à Workflow ou Planning.
+  >* Le type de licence Workflow ne peut pas être vide si l&#39;utilisateur doit accéder à Workflow ou Planning.
 
 Pour plus d&#39;informations, consultez Présentation des types de licences [avec Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 6%
 ---
 
@@ -342,7 +342,7 @@ Voici ce qui se produit :
 
 
 1. Pour afficher tous les champs, développez le menu déroulant des pages vues, puis sélectionnez **Tous les champs**.
-1. (Facultatif) Cliquez sur **Nouveaux détails** pour ajouter une nouvelle page et la personnaliser, puis procédez comme suit :
+1. (Facultatif) Cliquez sur **Nouveaux détails** pour ajouter une nouvelle page de détails et la personnaliser, puis procédez comme suit :
 
    1. Dans la zone **Créer une vue**, ajoutez un nom pour la nouvelle page de détails vue, puis cliquez sur **Créer**.
    1. Pointez sur les champs de l’affichage et cliquez sur l’icône **Masquer le champ** ![Masquer l’icône de champ](assets/hide-field-in-details-page-icon.png) à gauche des champs, pour masquer le champ.
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

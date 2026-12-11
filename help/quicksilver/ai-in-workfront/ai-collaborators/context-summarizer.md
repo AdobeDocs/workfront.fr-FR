@@ -6,10 +6,10 @@ description: Découvrez comment Context Summarizer, un collaborateur d’IA pré
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
-ht-degree: 12%
+source-wordcount: '388'
+ht-degree: 11%
 ---
 # Outil de résumé de contexte
 
@@ -52,6 +52,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
   Pour obtenir des instructions, voir [Connexion des enregistrements](/help/quicksilver/planning/records/connect-records.md)
 * Un objet Workfront doit être connecté à un enregistrement Workfront Planning pour que l&#39;outil de synthèse contextuelle puisse mettre à jour cet objet avec les modifications apportées à l&#39;enregistrement.
+* Adobe CX Coworker doit être activé pour votre organisation. Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Vous devez disposer de crédits CX Enterprise Coworker suffisants pour effectuer les opérations utilisées par le récapitulatif contextuel.
 
 ## Activation du récapitulatif du contexte
