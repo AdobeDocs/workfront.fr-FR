@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # Présentation de la hiérarchie et du chemin de navigation
@@ -42,7 +42,7 @@ En tant que gestionnaire d&#39;espace de travail, vous pouvez définir des hiér
 
 Les hiérarchies sont des connexions entre les types d’enregistrements ou entre les types d’enregistrements et un projet Workfront.
 
-Pour plus d’informations sur la création de hiérarchies, voir [Création de hiérarchies d’espace de travail](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
+Pour plus d&#39;informations sur la création de hiérarchies, voir [Créer des hiérarchies d&#39;espace de travail](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
 
 L’utilisation de hiérarchies dans vos espaces de travail présente les avantages suivants :
 
@@ -55,6 +55,7 @@ L’utilisation de hiérarchies dans vos espaces de travail présente les avanta
 
 * Vous pouvez créer jusqu’à 5 hiérarchies pour un espace de travail.
 * Vous pouvez avoir jusqu&#39;à 4 types d&#39;enregistrements et d&#39;objets connectés dans une seule hiérarchie.
+* Les connexions entre les types d&#39;enregistrements sont transférées en complément des connexions entre les enregistrements de ces types. Vous pouvez afficher les connexions aux enregistrements dans leurs chemins de navigation <!--<span class="preview">or the hierarchy map tab</span>-->.
 * Vous ne pouvez connecter que les types d&#39;objets suivants dans une hiérarchie d&#39;espace de travail :
   * Types d’enregistrements appartenant à l’espace de travail dans lequel vous créez les hiérarchies.
   * Projets Workfront. Les projets Workfront ne peuvent pas être ajoutés en tant que parents d’autres types d’enregistrements. Il s&#39;agit toujours du dernier type d&#39;objet d&#39;une hiérarchie.
@@ -68,7 +69,7 @@ L’utilisation de hiérarchies dans vos espaces de travail présente les avanta
 
 * Si une connexion entre les types d&#39;enregistrements sélectionnés existe déjà, le système réutilise la connexion existante.
 * S’il n’existe aucune connexion, Workfront en crée une dans le cadre de la configuration de la hiérarchie.
-* Le paramètre **Créer le champ correspondant sur le type d’enregistrement lié** doit être activé pour le champ connecté pour les enregistrements et les types d’objet que vous souhaitez inclure dans une hiérarchie.
+* Le paramètre **Créer le champ correspondant sur le type d&#39;enregistrement lié** doit être activé pour le champ connecté pour les enregistrements et les types d&#39;objet que vous souhaitez inclure dans une hiérarchie.
 * Vous ne pouvez pas supprimer un type d&#39;enregistrement s&#39;il fait partie d&#39;une hiérarchie.
 * Vous ne pouvez pas supprimer un champ de connexion si le type d’enregistrement référencé dans le champ fait partie d’une hiérarchie. Vous devez d&#39;abord supprimer le type d&#39;enregistrement de la hiérarchie ou supprimer la hiérarchie avant de pouvoir supprimer le type d&#39;enregistrement.
 * Vous pouvez supprimer un champ de recherche d’un type d’enregistrement connecté. Les informations du champ ne peuvent pas être récupérées.
@@ -105,7 +106,16 @@ Lorsque vous créez des hiérarchies entre les types d&#39;enregistrements, elle
 
 Par exemple, si vous créez une hiérarchie et connectez les campagnes aux Tactiques, puis aux Activités, lorsque vous accédez à un enregistrement de l’un des types connectés dans la hiérarchie, vous pouvez voir où l’enregistrement est placé dans la hiérarchie. Si l’enregistrement s’affiche dans plusieurs espaces de travail, vous pouvez afficher les chemins d’accès dans chaque espace de travail en commençant par le nom de l’espace de travail dans le chemin de navigation.
 
-![Chemin de navigation](assets/breadcrumbs-on-activities-planning-only.png)
+![Chemin De Navigation](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 Tenez compte des points suivants :
 
@@ -116,5 +126,5 @@ Tenez compte des points suivants :
 
   Par exemple, lorsque vous étudiez un projet lié aux campagnes et tactiques Planning, ainsi qu’aux portfolios et programmes Workfront, vous pouvez basculer entre les deux types d’objets Planning et Workfront à partir du chemin de navigation.
 
-  Pour plus d’informations, voir [Création de hiérarchies d’espaces de travail](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
+  Pour plus d&#39;informations, voir [Création de hiérarchies d&#39;espace de travail](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
 * Lorsque vous modifiez un enregistrement, les modifications sont visibles à partir de tous les espaces de travail et de toutes les hiérarchies dont l&#39;enregistrement fait partie.

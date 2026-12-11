@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
-ht-degree: 71%
+source-wordcount: '542'
+ht-degree: 59%
 ---
 # Présentation des champs Workfront Planning
 
@@ -53,9 +53,30 @@ Vous pouvez ajouter de nouveaux champs dans la planification Adobe Workfront qui
   * [Modifier des paramètres des champs](/help/quicksilver/planning/fields/edit-fields.md)
   * [Supprimer des champs](/help/quicksilver/planning/fields/delete-fields.md)
 
+* Les noms de champ sont uniques pour un type d’enregistrement.
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * Les champs associés à un type d’enregistrement peuvent être associés à tous les enregistrements de ce type. <!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * Les champs associés à un type d’enregistrement ne peuvent pas être ajoutés à un autre type d’enregistrement. <!-- this will change when they open the Field library tab when creating a field-->
+
+* Les champs ajoutés à un type d’enregistrement global sont automatiquement ajoutés à un espace de travail secondaire où ce type d’enregistrement a été précédemment importé.
+
+<div class="preview">
+
+* Les champs ajoutés à l’espace de travail secondaire d’un type d’enregistrement n’existent que dans l’espace de travail secondaire. Ils ne sont pas ajoutés à l’espace de travail principal du type d’enregistrement global.
+
+</div>
 
 * Vous pouvez créer des champs manuellement ou automatiquement des manières suivantes :
 
@@ -101,7 +122,7 @@ Vous pouvez ajouter de nouveaux champs dans la planification Adobe Workfront qui
 
 * Les champs de la planification Workfront ne sont pas accessibles à partir de Workfront.
 
-* Les champs Workfront sont accessibles à partir de la planification Workfront uniquement lorsque vous connectez des types d’enregistrement à des types d’objets Workfront et ajoutez des champs liés ou de recherche à partir d’objets Workfront. Pour plus d’informations, voir [Connecter des types d’enregistrement](/help/quicksilver/planning/architecture/connect-record-types.md).
+* Les champs des objets Workfront sont accessibles à partir de Workfront Planning uniquement lorsque vous connectez des types d&#39;enregistrements à des types d&#39;objets Workfront et ajoutez des champs liés ou de recherche à partir d&#39;objets Workfront. Pour plus d’informations, voir [Connecter des types d’enregistrement](/help/quicksilver/planning/architecture/connect-record-types.md).
 
 * Vous pouvez afficher et mettre à jour les paramètres des champs que vous ou tout autre utilisateur avez créés, si vous disposez des autorisations de niveau Gérer sur l’espace de travail et du type d’enregistrement auxquels le champ appartient.
 

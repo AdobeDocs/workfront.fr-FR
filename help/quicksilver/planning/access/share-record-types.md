@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 6%
 ---
 
@@ -47,8 +47,8 @@ Vous pouvez partager un type d’enregistrement avec d’autres utilisateurs pou
 >Les utilisateurs ayant accès à un espace de travail obtiennent automatiquement au moins des autorisations d’affichage pour tous les types d’enregistrements de l’espace de travail.
 >Le partage de vues ne donne pas aux utilisateurs les autorisations pour les types d’enregistrements. Seuls les espaces de travail de partage peuvent accorder aux utilisateurs des autorisations pour les types d’enregistrements.
 >
->* Pour obtenir des informations générales sur le partage d’objets dans Workfront Planning, consultez également la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
->* Pour plus d’informations, consultez la section [Considérations lors du partage de types d’enregistrements](#considerations-when-sharing-record-types) de cet article.
+>* Pour obtenir des informations générales sur le partage d&#39;objets dans Workfront Planning, consultez également la section [Présentation des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
+>* Pour plus d’informations, consultez les [Considérations relatives au partage de types d’enregistrements](#considerations-when-sharing-record-types) dans cet article.
 
 ## Conditions d’accès
 
@@ -97,7 +97,7 @@ Ou
 </table>
 
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -187,7 +187,20 @@ Old:
 
     Par exemple, si une personne dispose de l&#39;autorisation Contribution à l&#39;espace de travail, vous pouvez modifier son autorisation pour un type d&#39;enregistrement spécifique et le définir sur Affichage. Cependant, s’ils disposent de l’autorisation d’affichage pour l’espace de travail, vous ne pouvez pas leur accorder l’autorisation de contribution pour un type d’enregistrement.
 
-* Il n’est pas possible de supprimer l’accès à un type d’enregistrement pour les personnes dans l’espace de travail. Tout le monde dispose au moins de l’autorisation d’affichage pour tous les types d’enregistrements s’il dispose au moins des autorisations d’affichage pour l’espace de travail.
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* <!--In the Production environment,--> Il n’est pas possible de supprimer l’accès à un type d’enregistrement pour les personnes dans l’espace de travail. Tout le monde dispose au moins de l’autorisation d’affichage pour tous les types d’enregistrements s’il dispose au moins des autorisations d’affichage pour l’espace de travail.
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * Vous pouvez partager un type d’enregistrement en interne avec les entités suivantes :
 
@@ -197,7 +210,7 @@ Old:
 
 * Vous pouvez partager un type d’enregistrement global à la fois à partir de son espace de travail d’origine et d’autres espaces de travail secondaires où il a été ajouté.
 
-  Pour plus d’informations, voir [Présentation du type d’enregistrement de l’espace de travail](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 
 ## Partage des autorisations sur un type d’enregistrement
@@ -210,14 +223,18 @@ Vous pouvez ajuster les autorisations aux types d’enregistrements individuels 
 
 1. Utilisez l’une des méthodes suivantes :
 
-   * Dans la carte Type d’enregistrement , cliquez sur le menu **Plus** > **Partager**.
-   * Cliquez sur une carte de type d’enregistrement pour ouvrir la page du type d’enregistrement, puis cliquez sur **Partager** > **Partager le type d’enregistrement** dans n’importe quelle vue de type d’enregistrement.
+   * Dans la carte de type d’enregistrement, cliquez sur le menu **Plus** > **Partager**.
+   * Cliquez sur une carte de type d’enregistrement pour ouvrir la page du type d’enregistrement, puis cliquez sur **Partager** > **Partager le type d’enregistrement** depuis n’importe quelle vue de type d’enregistrement.
 
-   La boîte **Partager** s’ouvre.
+   La boîte **Partager** s&#39;ouvre.
 
-   ![Autorisations pour les types d’enregistrements avec des autorisations héritées sur &#x200B;](assets/permissions-for-record-types-with-inherited-permissions-on.png)
+   ![Autorisations pour les types d&#39;enregistrements avec des autorisations héritées sur](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. (Facultatif) Dans la zone **Qui a accès**, l’option **Tout le monde dans l’espace de travail peut afficher** est sélectionnée par défaut.  Tous les utilisateurs disposant d’autorisations d’affichage ou supérieures pour l’espace de travail peuvent afficher le type d’enregistrement.
+   <!--new screen shot above-->
+
+   L&#39;option **Tout le monde peut afficher dans l&#39;espace de travail** est sélectionnée par défaut.  Tous les utilisateurs disposant d’autorisations d’affichage ou supérieures pour l’espace de travail peuvent afficher le type d’enregistrement.
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. (Facultatif) Cliquez sur le nombre d’utilisateurs sous l’option **Autorisations héritées** pour afficher les utilisateurs, les équipes, les groupes, les sociétés ou les fonctions qui héritent des autorisations de l’espace de travail.
 
@@ -225,9 +242,9 @@ Vous pouvez ajuster les autorisations aux types d’enregistrements individuels 
    >
    >Vous ne pouvez pas supprimer des entités individuelles de la liste des autorisations héritées.
 
-1. (Facultatif et conditionnel) Si vous souhaitez partager le type d’enregistrement avec des entités spécifiques et leur donner un accès au type d’enregistrement différent de celui qu’elles ont déjà pour l’espace de travail, procédez comme suit :
+1. (Facultatif et conditionnel) <!--reword this when "Only invited people..." is added--> Si vous souhaitez partager le type d’enregistrement avec des entités spécifiques et leur donner un accès au type d’enregistrement différent de celui qu’ils ont déjà pour l’espace de travail, procédez comme suit :
 
-   1. Sélectionnez **Désactiver** dans le menu déroulant **Autorisations héritées**.
+   1. Select **Désactiver** à partir du menu déroulant **Autorisations héritées**.
 
       >[!TIP]
       >
@@ -236,22 +253,24 @@ Vous pouvez ajuster les autorisations aux types d’enregistrements individuels 
    1. Dans le champ **Accorder l’accès à ce type d’enregistrement**, ajoutez les utilisateurs, équipes, groupes, sociétés ou fonctions auxquels vous souhaitez accorder un niveau d’autorisation différent de celui qu’ils ont pour l’espace de travail.
    1. (Facultatif) Lorsque vous effectuez un partage avec un groupe, une équipe, un rôle ou une entreprise, passez la souris sur le nom de l’entité et cliquez sur la flèche pointant vers la droite pour développer une liste d’utilisateurs qui reçoivent les autorisations.
 
-      ![Partager le type d’enregistrement avec le groupe](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+      ![Partager le type d&#39;enregistrement avec le groupe](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+
+      <!--new screen shot above-->
 
    1. Choisissez un niveau d’autorisation.
 
    >[!IMPORTANT]
    >
-   >* Outre les équipes, les groupes, les entreprises et les fonctions, vous ne pouvez partager qu’avec des utilisateurs qui ont été ajoutés au Adobe Admin Console. Vous ne pouvez pas ajouter des utilisateurs Workfront uniquement. Pour plus d’informations, voir [Gestion des utilisateurs dans Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
+   >* Outre les équipes, les groupes, les entreprises et les fonctions, vous ne pouvez partager qu’avec des utilisateurs qui ont été ajoutés au Adobe Admin Console. Vous ne pouvez pas ajouter des utilisateurs Workfront uniquement. Pour plus d&#39;informations, voir [Gérer les utilisateurs dans le Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
    >* Vous ne pouvez jamais accorder aux utilisateurs des autorisations plus importantes sur un type d’enregistrement que sur un espace de travail.
    >* Vous ne pouvez pas accorder aux utilisateurs une autorisation inférieure à Gérer pour un type d’enregistrement s’ils disposent des autorisations Gérer pour l’espace de travail.
    >* Vous pouvez accorder aux utilisateurs une autorisation moindre sur le type d’enregistrement s’ils disposent des autorisations de type Contributeur sur l’espace de travail.
    > Pour plus d’informations, consultez la section [Vue d’ensemble des autorisations de partage dans Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
    >* Lorsque vous partagez un type d’enregistrement avec un utilisateur, sa fonction principale et son adresse e-mail s’affichent également dans le champ. Le paramètre Afficher les informations de contact doit être activé pour que l’objet Utilisateurs de votre niveau d’accès puisse voir l’e-mail de l’utilisateur.
 
-1. Pour permettre aux utilisateurs qui ne disposent pas des autorisations d’accès à l’espace de travail d’afficher un type d’enregistrement, dans le champ **Accorder l’accès à cette vue**, commencez à saisir le nom d’un utilisateur, d’un groupe, d’une équipe, d’une entreprise ou d’une fonction, puis cliquez dessus lorsqu’il s’affiche dans la liste.
+1. Pour permettre aux utilisateurs qui ne disposent pas des autorisations d&#39;accès à l&#39;espace de travail d&#39;afficher un type d&#39;enregistrement, dans le champ **Accorder l&#39;accès à cette vue**, commencez à saisir le nom d&#39;un utilisateur, d&#39;un groupe, d&#39;une équipe, d&#39;une entreprise ou d&#39;une fonction, puis cliquez dessus lorsqu&#39;il s&#39;affiche dans la liste.
 
-   L&#39;entité sélectionnée est ajoutée au type d&#39;enregistrement et à l&#39;espace de travail avec les autorisations **Vue**.
+   L&#39;entité sélectionnée est ajoutée au type d&#39;enregistrement et à l&#39;espace de travail avec les autorisations **Afficher**.
 
    Les administrateurs système reçoivent toujours des autorisations de niveau Gérer pour les types d’enregistrements partagés avec eux. Cela indique également qu’un utilisateur est administrateur système.
 
@@ -274,13 +293,13 @@ Vous pouvez supprimer les autorisations des utilisateurs d’un type d’enregis
 
 1. Ouvrez l’espace de travail dont vous souhaitez arrêter le partage des types d’enregistrements, puis cliquez sur une carte de type d’enregistrement. Cela ouvre la page du type d’enregistrement.
 
-1. Dans l’onglet d’un affichage, cliquez sur **Partager** dans le coin supérieur droit du type d’enregistrement.
-1. Cliquez sur **Partager le type d’enregistrement**.
+1. Dans l&#39;onglet de n&#39;importe quel affichage, cliquez sur **Partager** dans le coin supérieur droit du type d&#39;enregistrement.
+1. Cliquez sur **Partager le type d&#39;enregistrement**.
 
-   La boîte **Partager** s’ouvre.
+   La boîte **Partager** s&#39;ouvre.
 1. Recherchez l’utilisateur, le groupe, l’équipe, la société ou la fonction dont vous souhaitez supprimer les autorisations, développez le menu déroulant des autorisations à droite de leur nom, puis cliquez sur **Supprimer**. <!--check the screen shot below - the UI text for View might not be accurate-->
 
-   ![Option de suppression dans le menu déroulant Partage de type d’enregistrement](assets/remove-option-on-record-type-sharing-drop-down.png)
+   ![Supprimer l’option dans la liste déroulante de partage de type d’enregistrement](assets/remove-option-on-record-type-sharing-drop-down.png)
 
 1. Cliquer sur **Enregistrer**.
 

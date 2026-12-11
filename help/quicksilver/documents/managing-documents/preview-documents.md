@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 37%
+source-wordcount: '453'
+ht-degree: 31%
 ---
 # Prévisualiser les documents
 
@@ -71,7 +71,7 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 
 ## Prévisualiser un document dans la zone des documents hérités
 
-Si votre organisation utilise un stockage Workfront hérité, la zone des documents hérités s’affiche lorsque vous accédez aux documents dans Workfront. Pour plus d’informations sur le stockage Workfront hérité, voir [Différences entre le stockage Workfront hérité et le stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+Si votre organisation utilise un stockage Workfront hérité, la zone des documents hérités s’affiche lorsque vous accédez aux documents dans Workfront. Pour plus d’informations sur le stockage Workfront hérité, consultez [Différences entre le stockage Workfront hérité et le stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
 Pour prévisualiser un document :
 
@@ -81,6 +81,8 @@ Pour prévisualiser un document :
    * Si vous n’avez pas préparé le document pour la révision, il s’affiche dans un nouvel onglet du navigateur.
    * Si vous avez préparé le document pour la révision, la visionneuse de relecture s’ouvre pour l’afficher.
 
+   Vous pouvez prévisualiser les fichiers .pdf qui n’ont pas été préparés pour la révision dans un nouvel onglet du navigateur. Les paramètres PDF de votre navigateur peuvent télécharger le fichier à la place.
+
    Les formats de fichiers suivants ne peuvent pas s’afficher dans la fenêtre d’aperçu :
 
    * .mp4
@@ -89,13 +91,15 @@ Pour prévisualiser un document :
    * .png
    * .tiff
    * .plain
-   * pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## Prévisualisez un document dans la zone des nouveaux documents
 
 Si votre entreprise utilise l’espace de stockage Adobe dans le cloud, la nouvelle zone Documents s’affiche lorsque vous accédez aux documents dans Workfront. Pour plus d’informations sur l’espace de stockage dans le cloud Adobe, consultez [Présentation de l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
-Certains formats de fichier ne peuvent pas être prévisualisés.
+&lt;!—!—Certains formats de fichiers ne peuvent pas être prévisualisés. — cette demande de Hub demandait la suppression de ce point : 29778450 — a demandé que ce point soit remplacé par la déclaration ci-dessous—>
+
+Certains formats de fichier ne peuvent pas être affichés dans la fenêtre d&#39;aperçu de la zone Nouveaux documents. Ces restrictions sont distinctes de l’ouverture d’un document dans un onglet du navigateur à l’aide de la Prévisualisation.
 
 +++Développez pour afficher les formats de fichiers non pris en charge pour la prévisualisation des documents.
 

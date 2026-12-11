@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
-ht-degree: 18%
+source-wordcount: '1587'
+ht-degree: 16%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
 
@@ -78,28 +78,15 @@ Vous pouvez partager manuellement les objets suivants dans Workfront Planning :
 
   Pour plus d&#39;informations, voir [Partager des enregistrements](/help/quicksilver/planning/access/share-records.md).
 
-<!--
-* Fields
+* Champs
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * Vous pouvez partager des champs au sein de votre organisation, avec des utilisateurs, des groupes, des équipes, des sociétés et des fonctions.
+  * L’accès à un champ est obtenu en combinant les paramètres suivants :
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **Autorisations héritées** : par défaut, un champ hérite du même accès qu’une personne sur le type d’enregistrement. Vous pouvez désactiver les autorisations héritées et donner aux utilisateurs un accès au champ inférieur à celui dont ils disposent pour le type d’enregistrement.
+    * La sélection **Toute personne ayant accès au type d&#39;enregistrement peut afficher** ou **Seules les personnes invitées peuvent accéder**. Vous pouvez autoriser toutes les personnes disposant d’autorisations sur l’espace de travail à afficher le champ ou n’accorder des autorisations qu’à des entités individuelles.
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  Pour plus d&#39;informations, voir [Partager les champs](/help/quicksilver/planning/access/share-fields.md).
 
 * Vues
 
@@ -204,9 +191,10 @@ Cependant, vous ne pouvez pas effectuer les opérations suivantes :
 
 * Accordez des autorisations plus élevées pour le type d’enregistrement que les utilisateurs n’ont sur l’espace de travail.
 * Donnez aux gestionnaires d’espace de travail des autorisations inférieures sur un type d’enregistrement.
-* Supprimez les autorisations d’affichage du type d’enregistrement ou de l’espace de travail en supprimant des utilisateurs des autorisations de type d’enregistrement.
+* Supprimez les autorisations d’affichage du type d’enregistrement ou de l’espace de travail en supprimant des utilisateurs des autorisations de type d’enregistrement.\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-Les scénarios suivants sont possibles :
+Les scénarios suivants existent : <!--will this table change with manual permissions to "only invited users"??-->
 
 | Autorisations d’espace de travail | Autorisations héritées automatiques pour un type d’enregistrement | Autorisations de type d’enregistrement possibles lorsque les autorisations héritées sont désactivées (accordées manuellement) |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ Les scénarios suivants sont possibles :
 
 >[!NOTE]
 >
->Lorsque vous supprimez des autorisations d’un type d’enregistrement, les utilisateurs conservent toujours les autorisations d’affichage de l’espace de travail et de tous les types d’enregistrements, sauf si vous supprimez leurs autorisations de l’espace de travail.
+>*Lorsque vous supprimez des autorisations d’un type d’enregistrement, les utilisateurs conservent toujours les autorisations d’affichage de l’espace de travail et de tous les types d’enregistrements, sauf si vous supprimez leurs autorisations de l’espace de travail.
 
 ### Autorisations aux enregistrements
 

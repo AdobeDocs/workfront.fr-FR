@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 5%
@@ -51,9 +51,17 @@ Les hiérarchies organisent les types d&#39;enregistrements et d&#39;objets en r
 
 S’il n’existe pas encore de connexion entre deux types d’enregistrements, elle peut être créée lorsque vous configurez la hiérarchie. Une fois définie, la hiérarchie établit un chemin d’accès structuré entre les types d’enregistrements associés dans l’espace de travail.
 
-Les hiérarchies génèrent des chemins de navigation pour leurs enregistrements respectifs qui s’affichent dans leurs en-têtes. Ainsi, les utilisateurs savent où ils se trouvent dans la hiérarchie à n’importe quelle étape de leur workflow.
+Les hiérarchies génèrent des chemins de navigation <!--<span class="preview"> and hierarchy maps </span>--> pour leurs enregistrements respectifs qui s’affichent dans leurs en-têtes. Ainsi, les utilisateurs savent où ils se trouvent dans la hiérarchie à n’importe quelle étape de leur workflow.
 
-Pour obtenir des informations générales sur les hiérarchies et les chemins de navigation, voir [&#x200B; Présentation des hiérarchies et des chemins de navigation &#x200B;](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md).
+Pour obtenir des informations générales sur les hiérarchies et les chemins de navigation, consultez [Présentation des hiérarchies et des chemins de navigation](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md).
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## Conditions d’accès
 
@@ -99,7 +107,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -111,18 +119,18 @@ Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exig
 1. Cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) à droite du nom de l’espace de travail, puis cliquez sur **Paramètres**.
 La section **Hiérarchies** s’ouvre par défaut.
 1. Cliquez sur **Nouvelle hiérarchie** dans le coin supérieur droit de la page **Hiérarchies**.
-1. Cliquez sur **Ajouter un objet** et sélectionnez un type d’objet dans le menu déroulant. Il s&#39;agira du premier type d&#39;objet de votre hiérarchie. <!--logged bug to correct to "Add object type"-->
+1. Cliquez sur **Ajouter un objet** et sélectionnez un type d&#39;objet dans le menu déroulant. Il s&#39;agira du premier type d&#39;objet de votre hiérarchie. <!--logged bug to correct to "Add object type"-->
 
    Le premier type d&#39;objet ne peut être qu&#39;un type d&#39;enregistrement Planning.
 
    Les projets Workfront ne peuvent pas être sélectionnés en tant que parents d&#39;autres types d&#39;objets dans une hiérarchie.
 
-1. Cliquez sur **Ajouter un objet** pour ajouter un second type d&#39;objet correspondant au premier enfant de votre hiérarchie, puis sélectionnez un autre type d&#39;objet dans le menu déroulant.
+1. Cliquez sur **Ajouter un objet** pour ajouter un second type d&#39;objet qui est le premier enfant de votre hiérarchie, puis sélectionnez un autre type d&#39;objet dans le menu déroulant.
 Chaque type d&#39;objet supplémentaire devient l&#39;enfant des types d&#39;objet précédents.
 
    ![Nouvelle zone de hiérarchie sans champ sélectionné](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
 
-1. Cliquez sur **Sélectionner le champ connecté** pour indiquer quel champ connecte les deux objets.
+1. Cliquez sur **Champ connecté Select** pour indiquer quel champ connecte les deux objets.
 1. (Conditionnel) S’il existe plusieurs champs de connexion, sélectionnez-en un dans la liste,
 
    Ou
@@ -133,19 +141,19 @@ Chaque type d&#39;objet supplémentaire devient l&#39;enfant des types d&#39;obj
 
    Si vous créez une connexion à des projets Workfront, aucun champ n’est créé pour le projet.
 
-1. (Conditionnel) Si aucun champ connecté n’est disponible, cliquez sur **Créer une connexion** et ajoutez une nouvelle connexion, puis cliquez sur **Enregistrer**.
+1. (Conditionnel) Si aucun champ connecté n’est disponible, cliquez sur **Créer une connexion** et ajouter une nouvelle connexion, puis cliquez sur **Enregistrer**.
 
 1. (Conditionnel) Si vous ajoutez une nouvelle connexion, procédez comme suit :
 
    1. Ajoutez un nom pour votre champ connecté dans la zone **Nom**.
-   1. Sélectionnez l’un des types de connexion suivants :
+   1. Select avec les types de connexion suivants :
 
       * **Plusieurs à plusieurs**
       * **Un à plusieurs**
       * **Plusieurs à un**
       * **Un à un**
 
-   1. Sélectionnez l’un des types d’apparences d’enregistrement suivants :
+   1. Select l’un des types d’apparences d’enregistrement suivants :
 
       * **Nom et image**
       * **Nom**
@@ -159,8 +167,8 @@ Chaque type d&#39;objet supplémentaire devient l&#39;enfant des types d&#39;obj
 
    1. Cliquez sur **Annuler** dans la zone **Nouvelle hiérarchie**.
    1. Cliquez sur la flèche vers l’arrière à gauche du nom de l’espace de travail, puis cliquez sur la carte du type d’enregistrement que vous souhaitez choisir comme parent.
-   1. Ouvrez la vue Tableau du type d’enregistrement que vous avez sélectionné à l’étape ci-dessus, puis accédez au champ de connexion avec le type d’objet que vous souhaitez utiliser comme enfant, passez la souris sur l’en-tête de colonne, puis cliquez sur le champ **Modifier**.
-   1. Activez le paramètre **Créer le champ correspondant sur le type d’enregistrement lié** puis cliquez sur **Enregistrer**.
+   1. Ouvrez la vue Tableau du type d&#39;enregistrement que vous avez sélectionné à l&#39;étape ci-dessus, puis accédez au champ de connexion avec le type d&#39;objet que vous souhaitez utiliser comme enfant, survolez l&#39;en-tête de colonne et cliquez sur le champ **Modifier**.
+   1. Activez le paramètre **Créer le champ correspondant sur le type d’enregistrement lié**, puis cliquez sur **Enregistrer**.
    1. Revenez à la zone **Paramètres** de l’espace de travail et cliquez de nouveau sur **Nouvelle hiérarchie**, puis suivez les étapes pour créer une hiérarchie.
 
 1. (Facultatif) Continuez à ajouter jusqu’à 4 types d’objets à vos hiérarchies en suivant les étapes ci-dessus. Vous pouvez d’abord ajouter tous vos types d’objets, puis ajouter les champs de connexion entre eux.
@@ -176,11 +184,19 @@ Chaque type d&#39;objet supplémentaire devient l&#39;enfant des types d&#39;obj
    * La hiérarchie est ajoutée à la section **Hiérarchies** de l’espace de travail.
    * Les enregistrements qui renseignent les champs de connexion affichent toutes les connexions dans leurs chemins de navigation, lorsque vous accédez à la page d&#39;un enregistrement.
 
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
+
    >[!NOTE]
    >
    >Vous pouvez connecter un enregistrement d&#39;un type d&#39;enregistrement enfant à un maximum de 10 enregistrements d&#39;un type d&#39;enregistrement parent.
    >
-   >Pour plus d’informations, voir [&#x200B; Présentation de la hiérarchie et du chemin de navigation &#x200B;](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md).
+   >Pour plus d&#39;informations, consultez [Présentation de la hiérarchie et du chemin de navigation](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md).
 
 1. (Facultatif) Passez la souris sur une hiérarchie, puis cliquez sur le menu **Plus**.
 
@@ -188,12 +204,12 @@ Chaque type d&#39;objet supplémentaire devient l&#39;enfant des types d&#39;obj
 
 1. Cliquez sur l’une des options suivantes :
 
-   * **Modifier** : permet d’ouvrir la boîte de dialogue **Modifier la hiérarchie** dans laquelle vous pouvez apporter des modifications.
-   * **Supprimer** : supprime définitivement la hiérarchie. Les hiérarchies supprimées ne peuvent pas être récupérées. Les champs de connexion ne sont pas supprimés.
+   * **Modifier** : ouvre la boîte **Modifier la hiérarchie** dans laquelle vous pouvez apporter des modifications.
+   * **Supprimer** : cette opération supprime définitivement la hiérarchie. Les hiérarchies supprimées ne peuvent pas être récupérées. Les champs de connexion ne sont pas supprimés.
 
 1. (Facultatif) Cliquez sur le nom du dernier type d’enregistrement de votre hiérarchie, puis sur le nom d’un enregistrement de la vue de ce type d’enregistrement. Cette action ouvre la page des détails de l’enregistrement. Recherchez la hiérarchie que vous avez créée dans le chemin de navigation d&#39;un enregistrement en haut de la page de l&#39;enregistrement.
 
-   Pour plus d’informations, voir [Gérer la mise en page des enregistrements](/help/quicksilver/planning/records/manage-the-record-page.md).
+   Pour plus d&#39;informations, voir [Gérer la mise en page de la page d&#39;enregistrement](/help/quicksilver/planning/records/manage-the-record-page.md).
 
 
 
