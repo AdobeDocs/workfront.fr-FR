@@ -37,7 +37,7 @@ Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consul
   </tr> 
   <tr> 
    <td>Configurations des niveaux d’accès</td> 
-   <td><p>Pour configurer le comparateur de versions, vous devez être administrateur système [!UICONTROL] ou administrateur de groupe.</p><p>Aucun niveau d’accès particulier n’est requis pour utiliser le comparateur de versions.</p></td> 
+   <td><p>Pour configurer le comparateur de versions, vous devez être administrateur système  ou administrateur de groupe.</p><p>Aucun niveau d’accès particulier n’est requis pour utiliser le comparateur de versions.</p></td> 
   </tr> 
   </tbody> 
 </table>
