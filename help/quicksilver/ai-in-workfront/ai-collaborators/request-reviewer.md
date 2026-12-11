@@ -37,7 +37,7 @@ Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consul
   </tr> 
   <tr> 
    <td>Configurations des niveaux d’accès</td> 
-   <td><p>Vous devez être administrateur système [!UICONTROL] ou administrateur de groupe pour configurer le réviseur de demandes.</p><p>Aucun niveau d’accès particulier n’est requis pour utiliser le réviseur de demandes.</p></td> 
+   <td><p>Vous devez être administrateur système  ou administrateur de groupe pour configurer le réviseur de demandes.</p><p>Aucun niveau d’accès particulier n’est requis pour utiliser le réviseur de demandes.</p></td> 
   </tr> 
   </tbody> 
 </table>
