@@ -72,11 +72,11 @@ Si vous êtes administrateur ou administratrice [!DNL Workfront Proof], vous pou
 
 1. Dans la boîte **URL SSO**, collez votre identifiant d’entité.
 Voici un exemple d’ID d’entité :
-*&lt;adfs.your-company.com>*/adfs/services/trust
+http://*&lt;adfs.your-company.com>*/adfs/services/trust
 Votre ID d’entité se trouve dans votre fichier XML de métadonnées de fédération.
    ![ProofHQ_configuration_02.png](assets/proofhq-configuration-02-350x80.png)
 
-1. Les métadonnées de fédération se trouvent dans le dossier Composant logiciel enfichable AD FS 2.0 > Service > Points d’entrée. Dans la section Métadonnées, recherchez celles qui possèdent le type de métadonnées de fédération. Pour afficher les métadonnées, collez ce point d’entrée dans votre navigateur. Vous pouvez également accéder directement à ce lien : *&lt;adfs.your-company.com>*/FederationMetadata/2007-06/FederationMetadata.xml après avoir remplacé le {adfs.your-company.com} par vos propres détails.
+1. Les métadonnées de fédération se trouvent dans le dossier Composant logiciel enfichable AD FS 2.0 > Service > Points d’entrée. Dans la section Métadonnées, recherchez celles qui possèdent le type de métadonnées de fédération. Pour afficher les métadonnées, collez ce point d’entrée dans votre navigateur. Vous pouvez également accéder directement à ce lien : https://*&lt;adfs.your-company.com>*/FederationMetadata/2007-06/FederationMetadata.xml après avoir remplacé le {adfs.your-company.com} par vos propres détails.
 1. Dans la zone **[!UICONTROL URL de connexion]**, collez votre connexion SSO.
 1. Voici un exemple de connexion SSO :
 1. http://*<adfs.your-company.com>*/adfs/ls.
@@ -85,7 +85,7 @@ Votre ID d’entité se trouve dans votre fichier XML de métadonnées de fédé
 
 1. Dans la boite **[!UICONTROL URL de déconnexion]**, saisissez le lien et enregistrez.
 Voici un exemple d’URL de déconnexion :
-*&lt;adfs.your-company.com>*/adfs/ls/?wa=wsignout1.0
+https://*&lt;adfs.your-company.com>*/adfs/ls/?wa=wsignout1.0
 
    1. Accédez à votre gestionnaire AD FS > Relations de confiance > Parties de confiance - propriétés ProofHQ.
    1. Sous Points d’entrée, cliquez sur [!UICONTROL Ajouter et saisir] avec les détails suivants :
