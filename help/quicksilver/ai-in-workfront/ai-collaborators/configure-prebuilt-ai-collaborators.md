@@ -6,9 +6,9 @@ description: En tant qu’administrateur Adobe Workfront, vous pouvez configurer
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '716'
+source-wordcount: '746'
 ht-degree: 5%
 ---
 # Configuration des collaborateurs d’IA préconfigurés
@@ -90,6 +90,8 @@ Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker d
 
 Le réviseur de requêtes recherche les informations manquantes, peu claires ou incohérentes dans les détails, les formulaires personnalisés et les pièces jointes des requêtes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
 
+Pour plus d&#39;informations, voir [Demander un réviseur](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
+
 >[!NOTE]
 >
 >Vous pouvez affecter le réviseur de demande à une règle de transmission lors de la création de la règle, mais vous ne pouvez pas l&#39;affecter ultérieurement.
@@ -115,11 +117,15 @@ L’outil de synthèse de contexte résume une campagne et publie la synthèse c
 
 Exigences : un projet Workfront et un projet Workfront Planning doivent être connectés à un enregistrement Planning. L’outil de synthèse contextuelle doit être déclenché pour fonctionner.
 
+Pour plus d&#39;informations, voir [Résumé contextuel](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Spécialiste de production {#production-specialist}
 
 Le spécialiste de la production produit des images de toutes les tailles dont vous avez besoin, afin que les concepteurs n’aient pas à les redimensionner manuellement. Il crée des versions redimensionnées selon les tailles répertoriées par la tâche.
 
 Exigence : les utilisateurs doivent affecter le spécialiste de la production à une tâche ou à un événement.
+
+Pour plus d&#39;informations, voir [Spécialiste de la production](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Comparateur de versions {#version-comparer}
 
@@ -127,11 +133,15 @@ Le comparateur de versions compare deux versions d’un document afin que les é
 
 Exigence : le document doit avoir plusieurs versions.
 
+Pour plus d&#39;informations, voir [Comparateur de versions](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Responsable des métadonnées {#metadata-manager}
 
 Le gestionnaire de métadonnées aide les équipes marketing à rechercher, baliser et étiqueter des documents pendant que le travail est en cours, plutôt que plus tard dans le processus. Il suggère des métadonnées d’image pouvant faire l’objet d’une recherche et demande avant de les appliquer.
 
 Exigence : le gestionnaire de métadonnées est disponible lorsque vous téléchargez un document. Les utilisateurs doivent le déclencher à partir de la barre d’outils.
+
+Pour plus d&#39;informations, voir [Gestionnaire de métadonnées](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 
