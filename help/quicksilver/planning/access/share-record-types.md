@@ -191,7 +191,7 @@ Old:
 * Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
 -->
 
-* <!--In the Production environment,--> Il n’est pas possible de supprimer l’accès à un type d’enregistrement pour les personnes dans l’espace de travail. Tout le monde dispose au moins de l’autorisation d’affichage pour tous les types d’enregistrements s’il dispose au moins des autorisations d’affichage pour l’espace de travail.
+* &#x200B;<!--In the Production environment,--> Il n’est pas possible de supprimer l’accès à un type d’enregistrement pour les personnes dans l’espace de travail. Tout le monde dispose au moins de l’autorisation d’affichage pour tous les types d’enregistrements s’il dispose au moins des autorisations d’affichage pour l’espace de travail.
 
 <!--
 
@@ -210,7 +210,7 @@ Old:
 
 * Vous pouvez partager un type d’enregistrement global à la fois à partir de son espace de travail d’origine et d’autres espaces de travail secondaires où il a été ajouté.
 
-  Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 
 ## Partage des autorisations sur un type d’enregistrement
