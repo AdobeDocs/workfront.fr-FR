@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -55,7 +55,7 @@ Les licences utilisées par les collaborateurs d’IA ne sont pas facturées. Si
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
 1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
-2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+2. The card names: Review agent, Project coordinator, Request Reviewer, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
 5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
 3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
 4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
@@ -66,7 +66,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 Dans l’environnement de Prévisualisation, la page **Ajouter un collaborateur** remplace la sélection d’un type de collaborateur (réviseur, agents de travail ou coordinateur de projet) suivi de **Continuer** utilisé dans l’environnement de production. La page organise les options dans les zones suivantes :
 
 * **Collaborateurs personnalisés** : connectez un agent à partir d’une autre plateforme (**connectez un agent tiers**) ou connectez un agent que vous avez créé dans le créateur d’agents Adobe (**connectez un agent personnalisé**).
-* **Collaborateurs natifs Adobe** : Select l’un des collaborateurs fournis par Adobe : **Agent de révision**, **coordinateur de projet**, **coordinateur d’admission** ou **CX Coworker**. Chaque carte montre le type de travail effectué par le collaborateur, tel que des révisions, des projets ou des tâches/événements.
+* **Collaborateurs natifs Adobe** : Select l’un des collaborateurs fournis par Adobe : **Agent de révision**, **Coordinateur de projet**, **Réviseur de requête** ou **CX Coworker**. Chaque carte montre le type de travail effectué par le collaborateur, tel que des révisions, des projets ou des tâches/événements.
 * **Prêt à l&#39;emploi** : activez un collaborateur préconfiguré, tel que le gestionnaire de métadonnées, le spécialiste de la production, le comparateur de versions ou le récapitulateur de contexte, à l&#39;aide d&#39;un bouton bascule.
 
 Pour obtenir une description des collaborateurs préconfigurés, voir [Configurer des collaborateurs AI préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
@@ -185,7 +185,7 @@ Pour obtenir une liste des bonnes pratiques à suivre lors de la création d&#39
    >Si vous êtes un administrateur de groupes, ce champ affiche uniquement les groupes pour lesquels vous êtes un administrateur. Les administrateurs et administratrices de groupe doivent sélectionner au moins un groupe.
 
 1. Dans la zone **Choisir l&#39;origine de l&#39;agent**, choisissez si vous souhaitez utiliser Adobe Native, connecter un agent créé sur une plateforme commune telle que Copilot ou utiliser un agent personnalisé.
-1. (Conditionnel) Si vous sélectionnez Adobe Native, sélectionnez le collaborateur que vous souhaitez utiliser : le collaborateur CX Enterprise Coworker ou un collaborateur IA préconfiguré, tel que le coordinateur d’entrée. Pour plus d’informations sur les collaborateurs préconfigurés, y compris des descriptions, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
+1. (Conditionnel) Si vous sélectionnez Adobe Native, sélectionnez l’outil de collaboration que vous souhaitez utiliser : l’outil de collaboration CX Enterprise Coworker ou un outil de collaboration IA préconfiguré, tel que le réviseur de requête. Pour plus d’informations sur les collaborateurs préconfigurés, y compris des descriptions, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
    >[!NOTE]
    >
@@ -224,7 +224,7 @@ Pour obtenir une liste des bonnes pratiques à suivre lors de la création d&#39
 
    * Pour connecter un agent à partir d&#39;une plateforme telle que Copilot Studio, Claude, OpenAI, IBM ou Writer, sous **Collaborateurs personnalisés**, cliquez sur **Connecter un agent tiers**.
    * Pour connecter un agent que vous avez créé dans Adobe Agent Builder, sous **Collaborateurs personnalisés**, cliquez sur **Connecter un agent personnalisé**.
-   * Pour utiliser un collaborateur fourni par Adobe, sous **Collaborateurs natifs Adobe**, cliquez sur **CX Coworker** ou **Coordinateur d’admission**.
+   * Pour utiliser un collaborateur fourni par Adobe, sous **Collaborateurs natifs Adobe**, cliquez sur **CX Coworker** ou **Demander un réviseur**.
 
 1. Dans le champ Nom du collaborateur de l’IA, saisissez un nom pour le collaborateur. Il s’agit du nom qui apparaît dans la liste des délégataires disponibles pour une tâche.
 1. Dans le champ Description du collaborateur de l’IA, saisissez une description de l’objectif du collaborateur ou des actions qu’il effectue.

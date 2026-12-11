@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 3%
@@ -27,7 +27,7 @@ ht-degree: 3%
 
 Les agents de travail sont des collaborateurs de l’IA qui peuvent être affectés directement à des tâches, des événements et des demandes Workfront. Comme les autres collaborateurs de l’IA, les agents de travail sont configurés dans la zone Configuration et affectés à des tâches comme un utilisateur.
 
-Vous pouvez utiliser un agent de travail natif Adobe prêt à l’emploi, tel que le collaborateur CX Enterprise Coworker ou un collaborateur IA préconfiguré comme le coordinateur d’entrée (pour plus d’informations, voir [Configurer des collaborateurs AI préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), ou un agent de travail connecté à une plateforme externe. Les fonctionnalités disponibles et les exigences de configuration dépendent de l’origine de l’agent.
+Vous pouvez utiliser un agent de travail natif Adobe prêt à l’emploi, tel que le collaborateur CX Enterprise Coworker ou un collaborateur IA préconfiguré comme le réviseur de demandes (pour plus d’informations, voir [Configurer des collaborateurs AI préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), ou un agent de travail connecté à une plateforme externe. Les fonctionnalités disponibles et les exigences de configuration dépendent de l’origine de l’agent.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
