@@ -39,12 +39,12 @@ ht-degree: 99%
 [!DNL Adobe Workfront] publie régulièrement des mises à jour importantes dans l’environnement de production. En tant qu’administrateur ou administratrice de [!DNL Workfront], vous avez la possibilité d’assurer à votre organisation une transition en douceur vers chaque nouvelle version du produit [!DNL Workfront].
 
 <!--
-[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3413544){target=_blank}
+[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3451250?captions=fre_fr){target=_blank}
 -->
 
 Regardez la vidéo ci-dessous pour savoir comment vous pouvez vous préparer à une version d’[!DNL Adobe Workfront].
 
->[!VIDEO](https://video.tv.adobe.com/v/3413544/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451250/?captions=fre_fr&quality=12)
 
 ## Comprendre le processus de version de [!DNL Workfront]
 
