@@ -70,7 +70,7 @@ Les priorités sont destinées à remplacer l’ancienne page d’accueil. Les n
 
 Pour plus d’informations, voir [Prise en main des priorités](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[Regardez une vidéo de démonstration de cette fonctionnalité](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[Regardez une vidéo de démonstration de cette fonctionnalité](https://video.tv.adobe.com/v/3510317?captions=fre_fr){target=_blank}
 
 ## Obsolescence de l’expérience Page d’accueil héritée avec la version 24.10
 
