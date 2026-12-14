@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 71%
-
+source-wordcount: '370'
+ht-degree: 77%
 ---
-
 # Générer manuellement des feuilles de temps
 
 Pour que les modifications que vous avez apportées aux profils de la feuille de temps soient répercutées dans les feuilles de temps actuelles, vous devez d’abord supprimer les feuilles de temps existantes, puis en générer manuellement de nouvelles. Vous pouvez générer manuellement des feuilles de temps à partir des zones « Feuilles de temps » ou « Diagnostics » dans « Configuration », comme expliqué dans cet article.
@@ -83,10 +81,7 @@ Vous pouvez générer manuellement des feuilles de temps au niveau du système o
 
    Si vous générez des feuilles de temps utilisées par un groupe spécifique, cliquez sur **Groupes**, puis cliquez sur le nom du groupe.
 
-1. Cliquez sur **Profils de feuilles de temps**.
-1. Cliquez sur l’icône **Plus** ![Plus](assets/more-icon.png), puis **Générer des feuilles de temps**.
-
-1. En haut de la liste des profils de feuille de temps, cliquez sur l&#39;icône **Plus** ![icône Plus](assets/more-icon.png) pour les profils de feuille de temps au niveau du système, ou **Plus** pour les profils de feuille de temps de groupe, puis cliquez sur **Générer des feuilles de temps**.
+1. Cliquez sur **Profils de feuilles de temps**, puis sur **Générer des feuilles de temps**.
 
    De nouvelles feuilles de temps sont créées pour un maximum de deux périodes pour les utilisateurs et les utilisatrices à qui un profil de feuille de temps est affecté.
 

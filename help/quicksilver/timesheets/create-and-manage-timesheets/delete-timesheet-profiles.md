@@ -18,10 +18,10 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '259'
-ht-degree: 25%
+source-wordcount: '244'
+ht-degree: 26%
 ---
 # Supprimer des profils de feuilles de temps
 
@@ -72,14 +72,10 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
    Si vous supprimez un profil de feuille de temps pour un groupe, cliquez sur **Groupes** > cliquez sur le nom du groupe, puis sur **Profils de feuille de temps**.
 
-1. Au niveau du système, sélectionnez au moins un profil de feuille de temps à supprimer, puis cliquez sur l’icône **Plus** ![Plus](assets/more-icon.png) > **Supprimer**.
+1. Sélectionnez au moins un profil de feuille de temps à supprimer au niveau du système, puis cliquez sur **Supprimer**.
 
-   Ou
-
-   Cliquez sur **Plus** > **Supprimer** pour le profil de feuille de temps au niveau du groupe.
-
-1. (Conditionnel) Si le profil de feuille de temps est déjà attribué aux utilisateurs, la zone **Profil de feuille de temps de remplacement** s’affiche. Procédez comme suit :
-   1. Sélectionnez un autre profil de feuille de temps dans la liste déroulante. Le profil de feuille de temps que vous supprimez sera remplacé par le profil de feuille de temps avec lequel vous le remplacez pour tous les utilisateurs affectés. Les feuilles de temps seront générées en fonction du profil nouvellement affecté dans le cycle de génération de feuilles de temps suivant.
+1. (Conditionnel) Si le profil de feuille de temps est déjà attribué aux utilisateurs, la zone **Profil de feuille de temps de remplacement** s&#39;affiche. Procédez comme suit :
+   1. Select un autre profil de feuille de temps dans la liste déroulante. Le profil de feuille de temps que vous supprimez sera remplacé par le profil de feuille de temps avec lequel vous le remplacez pour tous les utilisateurs affectés. Les feuilles de temps seront générées en fonction du profil nouvellement affecté dans le cycle de génération de feuilles de temps suivant.
    1. Cliquez sur **Supprimer** pour confirmer la suppression.
 
 1. (Conditionnel) Si le profil de feuille de temps n’est pas affecté aux utilisateurs, la zone **Supprimer la feuille de temps** s’affiche.

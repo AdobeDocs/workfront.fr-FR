@@ -29,9 +29,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '1150'
+source-wordcount: '1134'
 ht-degree: 27%
 ---
 # Gérer les types d’heures
@@ -63,7 +63,7 @@ Il existe deux catégories de types d&#39;heures :
   * Durée de la tâche
   * Heure de l’événement
 
-  L’administrateur [!DNL Workfront] détermine les types d’heures disponibles spécifiques au projet, comme décrit dans la section [&#x200B; Définir les types d’heures et la disponibilité](../../../timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+  L&#39;administrateur [!DNL Workfront] détermine les types d&#39;heures spécifiques au projet qui sont rendus disponibles, comme décrit dans la section [Définir les types d&#39;heures et la disponibilité](../../../timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
 
   >[!NOTE]
   >
@@ -71,7 +71,7 @@ Il existe deux catégories de types d&#39;heures :
 
 * **Types d&#39;heures généraux** : les heures générales ne peuvent pas être associées à un projet, une tâche ou un événement et sont directement consignées dans une feuille de temps.
 
-Pour plus d’informations sur la journalisation des heures et leur association aux types d’heures, voir [Consigner les heures](/help/quicksilver/timesheets/create-and-manage-timesheets/log-time.md).
+Pour plus d&#39;informations sur la journalisation des heures et leur association aux types d&#39;heures, voir [Consigner les heures](/help/quicksilver/timesheets/create-and-manage-timesheets/log-time.md).
 
 ## Conditions d’accès
 
@@ -107,29 +107,29 @@ Workfront est fourni avec un ensemble de types d’heures intégrés. Ces types 
 
 Voici les types d’heures fournis avec [!DNL Workfront] :
 
-* **[!UICONTROL Congés maladie]** : type d’heure général qui ne peut pas être associé aux entrées d’heures d’un projet, d’une tâche ou d’un événement. Les heures de congé maladie ne peuvent pas être comptabilisées comme du chiffre d’affaires.
-* **[!UICONTROL Congés]** : type d’heure général qui ne peut pas être associé aux entrées d’heures d’un projet, d’une tâche ou d’un événement. Les vacances ne peuvent pas être comptabilisées comme un chiffre d’affaires.
+* **[!UICONTROL Congés maladie]** : type d&#39;heures général qui ne peut pas être associé aux entrées d&#39;heures d&#39;un projet, d&#39;une tâche ou d&#39;un événement. Les heures de congé maladie ne peuvent pas être comptabilisées comme du chiffre d’affaires.
+* **[!UICONTROL Congés]** : type d&#39;heures général qui ne peut pas être associé aux entrées d&#39;heures d&#39;un projet, d&#39;une tâche ou d&#39;un événement. Les vacances ne peuvent pas être comptabilisées comme un chiffre d’affaires.
 * **[!UICONTROL Frais généraux]** : type d&#39;heures général qui ne peut pas être associé aux entrées d&#39;heures d&#39;un projet, d&#39;une tâche ou d&#39;un événement. Il peut être comptabilisé comme un chiffre d’affaires dans le processus de planification de votre projet.
-* **[!UICONTROL Durée du projet]** : type d’heure général qui ne peut être associé qu’aux entrées d’heures d’un projet.
-* **[!UICONTROL Heure de la tâche]** : type d’heure général qui ne peut être associé qu’aux entrées d’heures d’une tâche.
-* **[!UICONTROL Heure de l&#39;événement]** : type d&#39;heures général qui ne peut être associé qu&#39;aux entrées d&#39;heures d&#39;un événement.
+* **[!UICONTROL Durée du projet]** : type d&#39;heures général qui peut uniquement être associé aux entrées d&#39;heures d&#39;un projet.
+* **[!UICONTROL Heure de la tâche]** : type d&#39;heures général qui ne peut être associé qu&#39;aux entrées d&#39;heures d&#39;une tâche.
+* **[!UICONTROL Heure de l&#39;événement]** : type d&#39;heure général qui ne peut être associé qu&#39;aux entrées d&#39;heure d&#39;un événement.
 
 ## Créer des types d’heures
 
-En tant qu’administrateur [!DNL Workfront], vous pouvez créer des types d’heures pour votre organisation au niveau du système et du projet.
+En tant qu&#39;administrateur [!DNL Workfront], vous pouvez créer des types d&#39;heures pour votre organisation au niveau du système et du projet.
 
 Après avoir défini les types d’heures au niveau du système, les utilisateurs et utilisatrices peuvent définir les types d’heures disponibles pour des projets spécifiques ou pour des utilisateurs et utilisatrices spécifiques.
 
-Pour plus d’informations, voir la [Définition des types d’heures et de leur disponibilité](../../../timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)
+Pour plus d&#39;informations, consultez la [Définition des types d&#39;heures et de la disponibilité](../../../timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)
 
 Pour créer des types d’heures :
 
 {{step-1-to-setup}}
 
-1. Dans le panneau de gauche, cliquez sur **Feuille de temps et heures**, puis sur **Types d’heures**.
+1. Dans le panneau de gauche, cliquez sur **Feuille de temps et heures**, puis sur **Types d&#39;heures**.
 
 1. Dans la section **Types d&#39;heures**, cliquez sur **Nouveau type d&#39;heures**.
-1. Dans la boîte de dialogue **Nouveaux types d’heures**, spécifiez les informations suivantes :
+1. Dans la boîte de dialogue **Nouveaux types d&#39;heures**, spécifiez les informations suivantes :
 
    <table style="table-layout:auto"> 
     <col> 
@@ -145,7 +145,7 @@ Pour créer des types d’heures :
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Scope]</td> 
-      <td> <p>Indiquez si le type d'heures correspond à un type général ou à un type spécifique au projet dans le menu déroulant <strong>Portée</strong>.</p> <p>Les types d'heures généraux sont visibles uniquement dans les feuilles de temps et ne peuvent pas être associés aux projets, tâches ou événements.</p> <p><b>IMPORTANT</b></p><p> Si vous avez un type d'heures personnalisé [!UICONTROL Project Specific] et que vous le remplacez par [!UICONTROL General], toutes les heures de tâche, d'événement et de projet existantes sont définies sur leurs types par défaut système.</p> </td> 
+      <td> <p>Select du type d'heures : général ou spécifique au projet dans le menu déroulant <strong>Portée</strong>.</p> <p>Les types d'heures généraux sont visibles uniquement dans les feuilles de temps et ne peuvent pas être associés aux projets, tâches ou événements.</p> <p><b>IMPORTANT</b></p><p> Si vous avez un type d'heures personnalisé [!UICONTROL Project Specific] et que vous le remplacez par [!UICONTROL General], toutes les heures de tâche, d'événement et de projet existantes sont définies sur leurs types par défaut système.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Count as Revenue]</td> 
@@ -158,13 +158,13 @@ Pour créer des types d’heures :
     </tbody> 
    </table>
 
-1. Cliquez sur **Enregistrer**.
+1. Cliquez Sur **Enregistrer**.
 
    Le type d’heure est ajouté à votre système Workfront et activé par défaut.
 
 ## Modifier les types d&#39;heures
 
-En tant qu’administrateur [!DNL Workfront], vous pouvez modifier les types d’heures pour votre organisation au niveau du système et du projet.
+En tant qu&#39;administrateur [!DNL Workfront], vous pouvez modifier les types d&#39;heures pour votre organisation au niveau du système et du projet.
 
 >[!NOTE]
 >
@@ -173,10 +173,10 @@ En tant qu’administrateur [!DNL Workfront], vous pouvez modifier les types d�
 
 {{step-1-to-setup}}
 
-1. Dans le panneau de gauche, cliquez sur **Feuille de temps et heures**, puis sur **Types d’heures**.
+1. Dans le panneau de gauche, cliquez sur **Feuille de temps et heures**, puis sur **Types d&#39;heures**.
 
-1. Cliquez sur le nom d’un type d’heure ou sélectionnez le type d’heure, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png) en haut de la liste.
-1. Dans la boîte de dialogue **Modifier les types d’heures**, spécifiez les informations suivantes :
+1. Cliquez sur un nom de type d&#39;heures ou sélectionnez le type d&#39;heures, puis cliquez sur **Modifier**.
+1. Dans la boîte de dialogue **Modifier les types d&#39;heures**, spécifiez les informations suivantes :
 
    <table style="table-layout:auto"> 
     <col> 
@@ -192,7 +192,7 @@ En tant qu’administrateur [!DNL Workfront], vous pouvez modifier les types d�
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Scope]</td> 
-      <td> <p>Indiquez si le type d'heures correspond à un type général ou à un type spécifique au projet dans le menu déroulant <strong>Portée</strong>.</p> <p>Les types d'heures généraux sont visibles uniquement dans les feuilles de temps et ne peuvent pas être associés aux projets, tâches ou événements.</p> <p><b>IMPORTANT</b></p> <p>Si vous avez un type d'heures personnalisé [!UICONTROL Project Specific] et que vous le remplacez par [!UICONTROL General], toutes les heures de tâche, d'événement et de projet existantes sont définies sur leurs types par défaut système.</p> </td> 
+      <td> <p>Select du type d'heures : général ou spécifique au projet dans le menu déroulant <strong>Portée</strong>.</p> <p>Les types d'heures généraux sont visibles uniquement dans les feuilles de temps et ne peuvent pas être associés aux projets, tâches ou événements.</p> <p><b>IMPORTANT</b></p> <p>Si vous avez un type d'heures personnalisé [!UICONTROL Project Specific] et que vous le remplacez par [!UICONTROL General], toutes les heures de tâche, d'événement et de projet existantes sont définies sur leurs types par défaut système.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Count as Revenue]</td> 
@@ -212,7 +212,7 @@ En tant qu’administrateur [!DNL Workfront], vous pouvez modifier les types d�
 
 ## Désactiver les types d’heures
 
-Vous pouvez désactiver les types d’heures si vous ne souhaitez plus que les utilisateurs les associent. La désactivation des types d’heures les masque de n’importe quel endroit dans [!DNL Workfront] où les types d’heures sont visibles.
+Vous pouvez désactiver les types d’heures si vous ne souhaitez plus que les utilisateurs les associent. La désactivation des types d&#39;heures les masque de n&#39;importe quel emplacement de [!DNL Workfront] où les types d&#39;heures sont visibles.
 
 >[!NOTE]
 >
@@ -227,15 +227,15 @@ Pour désactiver un type d’heure :
 
 {{step-1-to-setup}}
 
-1. Dans le panneau de gauche, cliquez sur **[!UICONTROL Feuille de temps et heures]**, puis sur **[!UICONTROL Types d’heures]**.
+1. Dans le panneau de gauche, cliquez sur **[!UICONTROL Feuille de temps et heures]**, puis sur **[!UICONTROL Types d&#39;heures]**.
 
-1. Sélectionnez le type d&#39;heures à désactiver. Vous pouvez sélectionner plusieurs types d’heures.
+1. Select type d’heure à désactiver. Vous pouvez sélectionner plusieurs types d’heures.
 
-1. Cliquez sur **Plus**, puis sur **Désactiver**.
+1. Cliquez Sur **Désactiver**.
 
-   ![Activer et désactiver les liens de type heures](assets/activate-and-deactivate-hour-type-links.png)
+   ![Désactiver le type d&#39;heures](assets/activate-and-deactivate-hour-type-links.png)
 
    Le type d’heure est désactivé et les utilisateurs ne le trouvent plus lors de la journalisation des heures.
 
-1. (Facultatif) Pour réactiver un type d’heure, sélectionnez-le dans la liste **Types d’heures**, puis cliquez sur **Plus** > **Activer**.
+1. (Facultatif) Pour réactiver un type d’heure, sélectionnez-le dans la liste **Types d’heures**, puis cliquez sur **Activer**.
 
