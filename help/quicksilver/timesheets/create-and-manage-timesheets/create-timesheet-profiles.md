@@ -26,13 +26,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77620c1b76d92d401efcf3d8c0ed311b0d6b1e04
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 1597
+source-wordcount: '1593'
 ht-degree: 67%
-
 ---
-
 # Créer, modifier et attribuer des profils de feuilles de temps
 
 <!--Audited: 06/2025-->
@@ -82,7 +80,7 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 {{step-1-to-setup}}
 
-1. Pour créer ou modifier un profil de feuille de temps à utiliser dans tout le système, cliquez sur **Feuilles de temps et heures > Profils de feuille de temps**.
+1. Pour créer ou modifier un profil de feuille de temps à utiliser sur l&#39;ensemble du système, cliquez sur **Feuille de temps et heures > Profils de feuille de temps**.
 
    Ou
 
@@ -130,9 +128,9 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
      * **Aucune** : la feuille de temps n’a pas besoin d’être approuvée.
      * **Leur responsable** : il s’agit de la personne chargée de l’approbation par défaut, définie par le système. Dans ce cas, la personne désignée comme responsable approuve la feuille de temps lorsqu’elle est soumise à approbation.
-     * **Personnes spécifiques** : vous pouvez désigner des utilisateurs spécifiques, par leur nom, en tant qu’approbateurs de feuilles de temps. Vous pouvez avoir plusieurs approbateurs et approbatrices pour une feuille de temps. Dans ce cas, une fois que l’un des approbateurs ou l’une des approbatrices a approuvé la feuille de temps, celle-ci est marquée comme **Fermée** et disparaît de la liste des approbations de tous les autres approbateurs et approbatrices.
+     * **Personnes spécifiques** : vous pouvez désigner des utilisateurs spécifiques, par nom, en tant qu&#39;approbateurs de feuilles de temps. Vous pouvez avoir plusieurs approbateurs et approbatrices pour une feuille de temps. Dans ce cas, une fois que l’un des approbateurs ou l’une des approbatrices a approuvé la feuille de temps, celle-ci est marquée comme **Fermée** et disparaît de la liste des approbations de tous les autres approbateurs et approbatrices.
 
-   * **Peut modifier l’heure** : sélectionnez cette option pour permettre aux approbateurs de modifier les heures sur la feuille de temps.
+   * **Peut modifier l&#39;heure** : Select cette option pour permettre aux approbateurs de modifier les heures sur la feuille de temps.
 
      Cette option fonctionne avec le paramètre **Restreindre la modification des feuilles de temps aux personnes propriétaires et à l’équipe d’administration** dans la zone Configuration > Feuille de temps et heures > Préférences. Pour plus d’informations, voir [Configurer les préférences en matière de feuilles de temps et d’heures](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/timesheet-and-hour-preferences.md).
 
@@ -145,22 +143,22 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
      Lorsque l’option **Restreindre la modification des feuilles de temps aux personnes propriétaires et à l’équipe d’administration** est désactivée :
 
-     * Lorsque l’option **Peut modifier l’heure** est activée, les approbateurs peuvent envoyer, rouvrir ou fermer la feuille de temps et modifier l’heure.
-     * Lorsque l’option **Peut modifier l’heure** est désactivée, les approbateurs ne peuvent pas envoyer, rouvrir ou fermer la feuille de temps et ne peuvent pas modifier l’heure. Les approbateurs et approbatrices ne peuvent qu’approuver ou rejeter la feuille de temps.
+     * Lorsque l&#39;option **Peut modifier l&#39;heure** est activée, les approbateurs peuvent envoyer, rouvrir ou fermer la feuille de temps et modifier l&#39;heure.
+     * Lorsque l&#39;option **Peut modifier l&#39;heure** est désactivée, les approbateurs ne peuvent pas envoyer, rouvrir ou fermer la feuille de temps et ne peuvent pas modifier l&#39;heure. Les approbateurs et approbatrices ne peuvent qu’approuver ou rejeter la feuille de temps.
      * Les personnes responsables des personnes propriétaires de feuilles de temps peuvent soumettre, rappeler, rouvrir et modifier les feuilles de temps de leurs personnes subordonnées directes.
 
      >[!NOTE]
      >
      >Une fois que vous avez soumis une feuille de temps pour approbation, vous ne pouvez plus modifier les heures. Pour remettre une feuille de temps soumise à l’état modifiable, rappelez la feuille de temps ou demandez à l’approbateur ou à l’approbatrice de rejeter la feuille de temps. Pour plus d’informations, voir [Soumettre une feuille de temps pour approbation](/help/quicksilver/timesheets/create-and-manage-timesheets/submit-timesheet-for-approval.md) et [Approuver une feuille de temps](/help/quicksilver/timesheets/create-and-manage-timesheets/timesheet-approvals.md).
 
-   * **Heures sup.** : vous pouvez masquer la zone Heures sup. dans les feuilles de temps. Cette option est désactivée par défaut.
+   * **Masquer les heures supplémentaires** : vous pouvez choisir de masquer la zone Heures supplémentaires dans les feuilles de temps. Cette option est désactivée par défaut.
    * **Types d’heures disponibles** : ce paramètre se rapporte uniquement aux types d’heures généraux et non aux types d’heures spécifiques à un projet.
 
      Par défaut, les utilisateurs et utilisatrices voient toutes les heures générales d’une feuille de temps. Toutefois, si votre organisation souhaite que seules des heures générales spécifiques s’affichent pour un groupe particulier d’utilisateurs et utilisatrices, vous pouvez choisir les heures générales qu’ils doivent voir sur leurs feuilles de temps en les sélectionnant dans leur profil de feuille de temps dans ce champ. Si vous souhaitez désactiver toutes les heures générales, désélectionnez tous les types d’heures pour générer la feuille de temps sans section pour les heures générales.
 
    * **Notifications de rappel** : ajoutez une notification de rappel. Workfront enverra des rappels aux utilisateurs pour leur demander de remplir ou d’approuver leurs feuilles de temps. Vous devez créer des notifications de rappel avant de pouvoir les associer à un profil de feuille de temps.
 
-1. Pour associer le profil de feuille de temps à des utilisateurs, des groupes ou des équipes spécifiques (si vous êtes un administrateur Workfront), faites défiler la page vers le bas et recherchez la section **Attribuer des personnes**.
+1. Pour associer le profil de feuille de temps à des utilisateurs, des groupes ou des équipes (si vous êtes un administrateur Workfront) spécifiques, faites défiler la page vers le bas et recherchez la section **Attribuer des personnes**.
 
    Commencez à taper le nom de l’utilisateur ou de l’utilisatrice, du groupe ou de l’équipe, puis cliquez dessus lorsqu’il ou elle apparaît dans la liste déroulante.
 
@@ -176,11 +174,11 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 1. Cliquer sur **Enregistrer**.
 
-1. En haut de la liste des profils de feuilles de temps, cliquez sur l’icône **Plus** ![Icône Plus](assets/more-icon.png), puis sur **Générer des feuilles de temps**.
+1. Select un ou plusieurs profils de feuilles de temps dans la liste, puis cliquez sur **Générer des feuilles de temps**.
 
    Une confirmation s’affiche en bas de l’écran indiquant que les feuilles de temps ont bien été générées. De nouvelles feuilles de temps sont générées en fonction des nouveaux profils que vous avez créés.
 
-   Pour plus d’informations, voir [&#x200B; Générer manuellement des feuilles de temps &#x200B;](/help/quicksilver/timesheets/create-and-manage-timesheets/manually-generate-timesheets.md).
+   Pour plus d&#39;informations, voir [Générer manuellement des feuilles de temps](/help/quicksilver/timesheets/create-and-manage-timesheets/manually-generate-timesheets.md).
 
    La première fois que le profil de feuille de temps génère des feuilles de temps, deux feuilles de temps sont créées pour chaque utilisateur, pour la période qui inclut l’heure actuelle ainsi que pour la période suivante.
 

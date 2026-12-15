@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 2%
 ---
 # Utiliser les listes améliorées
@@ -99,6 +99,7 @@ Vous trouverez ci-dessous certains types de listes d’objets Workfront qui util
 | Vue Administration des forums | Panoramas > Vue Administration |
 | Documents sur l’espace de stockage dans le cloud d’Adobe | Projet, tâche, événement, portefeuille, programme, modèle, tâche de modèle > Documents |
 | Listes des plans de scénario <!--and initiatives--> | Menu principal > Scénarios |
+| Listes des profils de feuilles de temps et des types d&#39;heures | <ul><li>Configuration > Feuilles de temps et heures > Profils de feuilles de temps</li><li>Configuration > Feuilles de temps et heures > Types d&#39;heures</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
@@ -152,10 +153,10 @@ Selon la liste améliorée que vous consultez, effectuez l’une des opérations
    * Devise : vous devez saisir les informations sous la forme d&#39;un nombre précédé d&#39;un symbole de devise.
    * Date : utilisez le calendrier pour sélectionner une date.
    * Date et heure : utilisez le calendrier pour sélectionner une date et une heure.
-   * Liste déroulante à sélection unique ou multiple : Select d’une ou de plusieurs options dans un menu déroulant. Si elle est prise en charge sur une liste, vous pouvez créer de nouvelles options directement à partir de la liste déroulante lorsqu’aucun résultat n’est trouvé.
+   * Liste déroulante à sélection unique ou multiple : sélectionnez une ou plusieurs options dans un menu déroulant. Si elle est prise en charge sur une liste, vous pouvez créer de nouvelles options directement à partir de la liste déroulante lorsqu’aucun résultat n’est trouvé.
    * Saisie semi-automatique : saisissez le nom d’un objet existant (par exemple, le nom d’un groupe ou d’un projet) et choisissez le nom dans la liste de suggestions.
    * Paragraphe : vous pouvez saisir plusieurs lignes d’informations alphanumériques.
-   * Personne désignée (un ou plusieurs) : Select un ou plusieurs utilisateurs en tant que personne désignée pour l’élément de liste.
+   * Personne désignée (une ou plusieurs) : sélectionnez un ou plusieurs utilisateurs en tant que personne désignée pour l’élément de liste.
    * Sélecteur de couleurs : sélectionnez une couleur dans le sélecteur ou saisissez un code tel qu’un code hexadécimal ou RGB.
 
    Les champs déroulants Désignation, Sélection unique et Sélection multiple prennent en charge les commandes clavier suivantes :
@@ -189,7 +190,7 @@ Dans la liste :
 
 Vous pouvez utiliser la barre d’actions d’une liste améliorée pour modifier des éléments de la liste. Toutes les barres d’actions n’incluent pas les mêmes options. En outre, certaines listes peuvent ne pas vous permettre de sélectionner des éléments et la barre d’actions n’est pas disponible.
 
-1. Select la case à cocher en regard d’un élément dans une liste améliorée.
+1. Cochez la case en regard d’un élément d’une liste améliorée.
 
    La barre d’actions s’affiche en bas de l’écran.
 
@@ -250,7 +251,7 @@ Certaines colonnes vous permettent d’enregistrer un nom personnalisé pour le 
 
 1. Pointez sur la colonne, puis cliquez sur la flèche vers le bas et sélectionnez **Renommer**.
 
-   ![Select Renommer sur la colonne](assets/glist-rename-or-sort-column.png)
+   ![Sélectionner Renommer sur la colonne](assets/glist-rename-or-sort-column.png)
 
 1. Dans la boîte de dialogue **Renommer**, saisissez le nom de la colonne dans le champ **Libellé personnalisé**, puis cliquez sur **Enregistrer**.
 
@@ -550,8 +551,8 @@ Les filtres vous aident à réduire la quantité d’informations que vous affic
 
 1. Cliquez sur **Filtrer** au-dessus de la liste.
 1. Dans la zone Filtre, cliquez sur **Ajouter une condition**.
-1. Select un champ pour le filtrage.
-1. Select un modificateur de filtre, tel que « Est l’un des », « N’est aucun des », « Est avant » ou « Est après ». Les options des modificateurs sont différentes selon le type de champ en fonction duquel vous effectuez le filtrage.
+1. Sélectionnez un champ en fonction duquel effectuer le filtrage.
+1. Sélectionnez un modificateur de filtre, tel que « Est l’un des », « N’est aucun des », « Est avant » ou « Est après ». Les options des modificateurs sont différentes selon le type de champ en fonction duquel vous effectuez le filtrage.
 
    <!--
 
@@ -572,7 +573,7 @@ Les filtres vous aident à réduire la quantité d’informations que vous affic
 
    -->
 
-1. Select la ou les valeurs du champ. Selon le type de champ en fonction duquel vous effectuez le filtrage, vous pouvez être invité à sélectionner l’élément dans une liste, à le rechercher ou à utiliser un calendrier pour sélectionner une période.
+1. Sélectionnez la ou les valeurs du champ. Selon le type de champ en fonction duquel vous effectuez le filtrage, vous pouvez être invité à sélectionner l’élément dans une liste, à le rechercher ou à utiliser un calendrier pour sélectionner une période.
 
    ![Filtrer dans les listes améliorées](assets/glist-filter-with-options.png)
 
