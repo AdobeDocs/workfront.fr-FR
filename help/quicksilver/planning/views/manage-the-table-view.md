@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 35%
 ---
 # Gérer la vue de tableau
@@ -362,7 +362,7 @@ Vous pouvez ajouter jusqu’à 500 champs (ou colonnes) dans une vue tableau.
      * Dernière modification par
      * ID de l’enregistrement
    * Les champs de formule et les champs de recherche ont des agrégateurs qui correspondent à leur format de champ.
-   * <span class="preview"> Après avoir appliqué un agrégateur en bas d&#39;une colonne, l&#39;agrégateur s&#39;applique à l&#39;ensemble des valeurs de colonne (en bas du tableau) et au bas de chaque regroupement, si un regroupement est appliqué. </span>
+   * <span class="preview"> Après l&#39;application d&#39;un agrégateur en bas d&#39;une colonne, l&#39;agrégateur s&#39;applique à l&#39;ensemble des valeurs de colonne (en bas du tableau) et sur la même ligne que le regroupement, si un regroupement est appliqué. </span>
    * Les agrégateurs au niveau de la colonne <span class="preview"> ou du groupe</span> affichent les résultats lors du calcul de tous les enregistrements chargés à l’écran, et pas de tous les enregistrements disponibles.
 
 
@@ -415,7 +415,7 @@ Vous pouvez avoir jusqu’à 50 000 enregistrements (ou lignes) pour un type d�
    >![Nouvelle icône de commentaire en mode Tableau](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. (Facultatif) Sélectionnez un ou plusieurs enregistrements ou lignes, puis faites glisser et déposez l’icône **handle** ![Icône Handle](assets/handle-icon.png) à gauche de l’enregistrement pour réorganiser les lignes.
+1. (Facultatif) Select un ou plusieurs enregistrements ou lignes, puis faites glisser et déposez l’icône **handle** ![Icône Handle](assets/handle-icon.png) à gauche de l’enregistrement pour réorganiser les lignes.
 
    >[!NOTE]
    >
@@ -649,7 +649,7 @@ Tenez compte des points suivants :
 
 * Vous pouvez utiliser des regroupements à la fois dans la vue tableau et dans la vue chronologique. Les regroupements de la vue de tableau sont indépendants de ceux de la vue chronologique du même type d’enregistrement.
 * Vous pouvez appliquer 3 niveaux de regroupement dans une vue. Les enregistrements sont regroupés dans l’ordre des regroupements que vous sélectionnez.
-&lt;!—!—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** * Vous pouvez appliquer jusqu’à 4 niveaux de regroupement lors de l’utilisation de l’API. —vérification de celui-ci pour l&#39;instant &#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**—>
+&lt;!—!—*************** * Vous pouvez appliquer jusqu’à 4 niveaux de regroupement lors de l’utilisation de l’API. —vérification de celui-ci pour l&#39;instant ******************—>
 * Les regroupements sont propres à la vue que vous sélectionnez. Vous pouvez appliquer des regroupements différents à deux vues de tableau du même type d’enregistrement. Deux utilisateurs ou utilisatrices qui consultent la même vue de tableau voient le regroupement qui est actuellement appliqué.
 * Vous ne pouvez pas nommer les regroupements que vous créez pour une vue de tableau.
 * En supprimant les regroupements, vous les supprimez pour toutes les personnes qui accèdent au même type d’enregistrement que vous et qui consultent la même vue que vous.

@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 4%
 ---
 <!--add also Group and Company when they are available-->
@@ -89,7 +89,7 @@ Ou
 <tr>
    <td role="rowheader"><p>Autorisations d’objet</p></td>
    <td>
-   <p>Dans Workfront, autorisations d’affichage ou supérieures pour un projet, un portfolio ou un programme</a> </p> 
+   <p>Dans Workfront, autorisations d'affichage ou supérieures pour un projet, un portfolio ou un programme</a> </p> 
    <p>Dans Workfront Planning :</p>
    <ul><li>Afficher les autorisations d’accès à un espace de travail et le type d’enregistrement pour afficher tous les enregistrements connectés </li>
    Ou
@@ -100,7 +100,7 @@ Ou
 </tbody> 
 </table>
 
-Pour plus d’informations sur les exigences d’accès à Workfront, voir [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Pour plus d’informations sur les exigences d’accès à Workfront, consultez [Exigences d’accès dans la documentation de Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++   
 
@@ -240,16 +240,16 @@ La page de l’objet s’ouvre dans Workfront.
 1. (Facultatif) Cliquez sur **Afficher toutes les connexions** pour afficher tous les types d’enregistrements connectés, y compris ceux sans enregistrements connectés. Par défaut, les types d’enregistrements sans enregistrements connectés ne s’affichent pas.
 1. Cliquez sur une carte d’enregistrement pour afficher plus d’informations sur l’enregistrement. La zone de prévisualisation des enregistrements s’affiche.
 1. (Facultatif) Commencez à modifier les champs dans la zone d’aperçu de l’enregistrement. Vos modifications sont enregistrées automatiquement.
-1. (Facultatif) Cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir les détails dans une nouvelle icône d’onglet](assets/open-details-in-a-new-tab-icon.png) dans le coin supérieur droit de la zone d’aperçu pour ouvrir la page de détails de l’enregistrement. La page de détails de l’enregistrement s’ouvre dans Workfront Planning.
+1. (Facultatif) Cliquez sur l&#39;icône **Ouvrir dans un nouvel onglet** ![Ouvrir les détails dans une nouvelle icône d&#39;onglet](assets/open-details-in-a-new-tab-icon.png) dans le coin supérieur droit de la zone d&#39;aperçu pour ouvrir la page des détails de l&#39;enregistrement. La page de détails de l’enregistrement s’ouvre dans Workfront Planning.
 1. (Facultatif) Pointez sur une carte d’enregistrement, puis cliquez sur l’icône Déconnecter l’enregistrement **-**, puis sur **Déconnecter**.
 Les événements suivants se produisent :
    * L’enregistrement n’est plus connecté à l’objet Workfront.
    * L’objet Workfront est également supprimé du champ connecté de l’enregistrement dans Workfront Planning.
    * Les valeurs des champs de recherche Workfront liés à l&#39;enregistrement Planning sont également supprimées.
-1. Cliquez sur **Connexion** pour connecter d’autres enregistrements pour les types d’enregistrements connectés.
+1. Cliquez sur **Connexion** pour connecter d&#39;autres enregistrements pour les types d&#39;enregistrements connectés.
 
    Pour plus d’informations, consultez [Connecter les enregistrements](/help/quicksilver/planning/records/connect-records.md).
-1. (Facultatif) Si vous ne parvenez pas à trouver un enregistrement à connecter et que vous souhaitez l’ajouter, cliquez sur **+ Ajouter** pour ajouter un nouvel enregistrement. Pour plus d&#39;informations, reportez-vous à la section « Créer des enregistrements en les connectant à partir d&#39;autres enregistrements » de l&#39;article [Créer des enregistrements](/help/quicksilver/planning/records/create-records.md).
+1. (Facultatif) Si vous ne parvenez pas à trouver un enregistrement à connecter et que vous souhaitez l’ajouter, cliquez sur **+ Ajouter** pour ajouter un nouvel enregistrement. Pour plus d&#39;informations, consultez la section « Créer des enregistrements en les connectant à partir d&#39;autres enregistrements » dans l&#39;article [Créer des enregistrements](/help/quicksilver/planning/records/create-records.md).
 
    Les événements suivants se produisent :
 
@@ -271,7 +271,7 @@ Vous pouvez contrôler quels types d&#39;enregistrements Planning s&#39;affichen
   * Groupe
   * Entreprise
 
-Pour plus d’informations, voir [Créer un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+Pour plus d&#39;informations, voir [Créer un formulaire](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ### Considérations relatives au type de champ de connexion Planning
 
@@ -279,7 +279,7 @@ Tenez compte des points suivants lorsque vous affichez les enregistrements Workf
 
 * Un champ de connexion Planning s’affiche de la manière suivante sur le formulaire personnalisé d’un objet Workfront, une fois les enregistrements Planning connectés à l’objet Workfront :
 
-  * Si seul le champ principal de l&#39;enregistrement connecté est sélectionné, le champ de connexion Planning s&#39;affiche sous la forme d&#39;un champ à plusieurs valeurs, si la connexion permet de lier plusieurs enregistrements. Pour plus d’informations, voir [Présentation des types d’enregistrements Connect](/help/quicksilver/planning/architecture/connect-record-types-overview.md).
+  * Si seul le champ principal de l&#39;enregistrement connecté est sélectionné, le champ de connexion Planning s&#39;affiche sous la forme d&#39;un champ à plusieurs valeurs, si la connexion permet de lier plusieurs enregistrements. Pour plus d&#39;informations, consultez [Présentation des types d&#39;enregistrements Connect](/help/quicksilver/planning/architecture/connect-record-types-overview.md).
   * Si votre administrateur Workfront ou de groupe a ajouté des champs de recherche supplémentaires à partir de l’enregistrement connecté dans le formulaire personnalisé, le champ de connexion Planning s’affiche sous la forme d’une table. Vous pouvez sélectionner jusqu&#39;à 7 champs pour le champ de connexion Planification . La vue Tableau est en lecture seule.
 
 * Vous ne pouvez associer qu&#39;un seul type d&#39;enregistrement à un champ de connexion Planning. Le nombre de champs de connexion Planning d’un formulaire n’est pas limité.
@@ -314,7 +314,7 @@ Tenez compte des points suivants lorsque vous affichez les enregistrements Workf
 
 1. Cliquez dans le champ pour ajouter des enregistrements connectés, puis cliquez sur la flèche pointant vers le bas à l’intérieur du champ pour sélectionner des enregistrements dans la liste.
 
-   ![Champ de connexion Planning du projet avec liste d’enregistrements ouverte](assets/planning-connection-field-on-project-with-record-list-open.png)
+   ![Champ de connexion Planning sur le projet avec liste d&#39;enregistrements ouverte](assets/planning-connection-field-on-project-with-record-list-open.png)
 
    >[!TIP]
    >
@@ -324,7 +324,7 @@ Tenez compte des points suivants lorsque vous affichez les enregistrements Workf
    >
    >Cela indique que l’objet du champ et l’objet que vous avez sélectionné ne correspondent pas.
    >
-   >![Avertissement objet non pris en charge Champ de connexion Planning du formulaire](assets/warning-unsupported-object-planning-connection-field-on-form.png)
+   >![Avertissement du champ de connexion Planning d&#39;objet non pris en charge sur le formulaire](assets/warning-unsupported-object-planning-connection-field-on-form.png)
 
 1. Cliquez en dehors de la liste pour la fermer.
 
@@ -335,18 +335,18 @@ Tenez compte des points suivants lorsque vous affichez les enregistrements Workf
    * Les valeurs des champs de recherche Workfront connectés à l’enregistrement Planning sont renseignées dans Workfront Planning.
    * Si votre administrateur Workfront ou votre administrateur de groupes a ajouté des champs de recherche d’enregistrement lors de la création du formulaire personnalisé, les champs de recherche d’enregistrement sont automatiquement renseignés dans une vue Tableau. La vue Tableau du champ de connexion Planning est en lecture seule.
 
-     ![Champ de connexion Planning avec tableau sur le formulaire personnalisé des détails du projet](assets/planning-connection-field-with-table-on-project-details-custom-form.png)
+     ![Champ de connexion Planning avec table sur le formulaire personnalisé des détails du projet](assets/planning-connection-field-with-table-on-project-details-custom-form.png)
 
      >[!NOTE]
      >
      >La vue Tableau s&#39;affiche uniquement lorsque des champs de recherche ont été ajoutés au champ Connexions Planning du formulaire personnalisé.
 
 
-1. (Facultatif) Cliquez sur le nom d&#39;un enregistrement ou survolez-le avec la souris, puis cliquez sur l&#39;icône **Ouvrir l&#39;enregistrement** ![Icône Ouvrir l&#39;enregistrement dans le formulaire personnalisé de la connexion Planning](assets/open-record-icon-on-planning-connection-custom-form.png) dans le champ Connexion Planning pour l&#39;ouvrir dans Workfront Planning.
+1. (Facultatif) Cliquez sur le nom d&#39;un enregistrement ou survolez-le avec la souris, puis cliquez sur l&#39;icône **Ouvrir l&#39;enregistrement** ![Icône Ouvrir l&#39;enregistrement sur le formulaire personnalisé de la connexion Planning](assets/open-record-icon-on-planning-connection-custom-form.png) dans le champ Connexion Planning pour l&#39;ouvrir dans Workfront Planning.
 La zone d&#39;aperçu des détails des enregistrements Workfront Planning s&#39;ouvre.
-1. Passez en revue ou modifiez les informations sur l’enregistrement ou cliquez sur l’icône **Ouvrir dans un nouvel onglet** ![Ouvrir l’enregistrement dans un nouvel onglet](assets/open-details-in-a-new-tab-icon.png) pour ouvrir la page des détails de l’enregistrement.
+1. Passez en revue ou modifiez les informations sur l’enregistrement, ou cliquez sur l’icône **Ouvrir dans un nouvel onglet**![Ouvrir l’enregistrement dans un nouvel onglet](assets/open-details-in-a-new-tab-icon.png) pour ouvrir la page des détails de l’enregistrement.
 
-1. (Facultatif) Dans le formulaire personnalisé de Workfront, cliquez sur l’icône **Supprimer** ![Icône Supprimer](assets/remove-icon.png) d’un enregistrement pour le supprimer du champ de connexion Planning et le déconnecter de l’objet Workfront.
+1. (Facultatif) Dans le formulaire personnalisé de Workfront, cliquez sur l’icône **Supprimer** ![Icône Supprimer](assets/remove-icon.png) à côté du nom de l’enregistrement pour le supprimer du champ de connexion Planning et le déconnecter de l’objet Workfront.
 L&#39;objet Workfront est déconnecté de l&#39;enregistrement Planning et toutes les informations de recherche de Workfront sont supprimées de l&#39;enregistrement.
 
-1. Cliquez sur **Enregistrer les modifications** pour enregistrer le formulaire personnalisé et toutes les autres modifications que vous avez apportées à l’objet Workfront.
+1. Cliquez sur **Enregistrer les modifications** pour enregistrer le formulaire personnalisé et toute autre modification apportée à l’objet Workfront.
