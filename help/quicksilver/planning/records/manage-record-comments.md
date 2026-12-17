@@ -28,22 +28,22 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 51%
+source-wordcount: '1080'
+ht-degree: 43%
 ---
 # Gérer les commentaires d’enregistrement
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Les informations mises en surbrillance sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients. Une fois la version à prévisualiser, les mêmes fonctionnalités sont également disponibles tous les mois dans l’environnement de production pour les clients qui ont activé les versions rapides. </span>
+
+<span class="preview">Pour plus d’informations sur les versions rapides, voir [Activer ou désactiver les versions rapides pour votre organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
-Vous pouvez collaborer sur les enregistrements de la planification Adobe Workfront en ajoutant des commentaires ou des réponses dans le panneau droit d’un enregistrement. Vous pouvez également afficher d’autres modifications apportées à l’enregistrement et enregistrées par le système dans cette zone.
+Vous pouvez collaborer sur les enregistrements Adobe Workfront Planning en ajoutant des commentaires ou des réponses dans le panneau droit d’un enregistrement. Vous pouvez également afficher d’autres modifications apportées à l’enregistrement et enregistrées par le système dans cette zone.
 
 Le panneau de droite d’un enregistrement affiche les sections suivantes :
 
@@ -238,15 +238,18 @@ La page de type d’enregistrement s’ouvre et tous les enregistrements de ce t
 
    ![Nouvelle icône de commentaire en mode Tableau](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview">(Facultatif) Pour organiser les commentaires, cliquez sur l’icône **Plus** ![Icône de menu Plus](assets/more-menu.png) à droite du commentaire, puis cliquez sur l’une des options suivantes :</span>
+
+   * <span class="preview">**Épingler** : les threads épinglés s’affichent en haut de la zone des commentaires. Seul le commentaire d&#39;origine dans un thread peut être épinglé.</span>
+   * <span class="preview">**Résoudre** : les commentaires résolus sont masqués dans la zone des commentaires. Vous ne pouvez pas modifier, supprimer, aimer ou épingler des commentaires marqués comme Résolus.</span>
+   * <span class="preview">**Annuler la résolution** : cette option n&#39;est disponible que lorsque vous avez précédemment résolu un commentaire.</span>
+   * <span class="preview">**Désépingler le thread** : cette option est disponible uniquement lorsque vous avez précédemment épinglé un thread.</span>
+
+1. <span class="preview">(Facultatif et conditionnel) Si vous avez marqué les commentaires comme résolus, mais que vous considérez qu&#39;il doit y avoir davantage d&#39;interaction sur eux, cliquez sur l&#39;icône **Filtrer** dans le coin supérieur droit de la zone **Commentaires** et désélectionnez le paramètre **Masquer les commentaires résolus**.</span>
+
+   <span class="preview">Pour plus d&#39;informations, voir [Mettre à jour le travail](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+
 
 1. (Facultatif) Cliquez sur l’icône **Plus** ![Menu supplémentaire](assets/more-menu.png) dans le coin supérieur droit du commentaire, puis cliquez sur **Supprimer** pour supprimer le commentaire.
 1. (Facultatif) Cliquez sur l’icône **Masquer les commentaires** ![Icône Masquer les commentaires](assets/hide-comments-icon.png) pour fermer le panneau de droite.

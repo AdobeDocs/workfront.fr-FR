@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Spécialiste de production
-description: Découvrez comment le spécialiste en production, un collaborateur ou une collaboratrice IA préconfiguré(e), crée des versions d’images redimensionnées selon les tailles répertoriées par une tâche.
+description: Découvrez comment le spécialiste de la production, un collaborateur ou une collaboratrice de l’IA préconfiguré(e), redimensionne les images chargées selon les spécifications dans la description de la tâche.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 8%
@@ -15,7 +15,7 @@ ht-degree: 8%
 
 <div class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore généralement disponibles. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
-Le spécialiste de la production est un collaborateur IA préconfiguré qui produit des images dans toutes les tailles dont vous avez besoin, de sorte que les concepteurs n’aient pas à les redimensionner manuellement. Il crée des versions redimensionnées selon les tailles répertoriées par la tâche.
+Le spécialiste de la production est un collaborateur IA préconfiguré qui produit des images dans toutes les tailles dont vous avez besoin, de sorte que les concepteurs n’aient pas à les redimensionner manuellement. Il redimensionne les images chargées aux spécifications de la description de la tâche.
 
 Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

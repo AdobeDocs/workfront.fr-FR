@@ -6,9 +6,9 @@ description: En tant qu’administrateur Adobe Workfront, vous pouvez configurer
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 5%
 ---
 # Configuration des collaborateurs d’IA préconfigurés
@@ -70,7 +70,7 @@ Pour les étapes complètes, consultez [Configuration d’un agent de travail da
 
 <div class="preview">
 
-Vous activez un collaborateur IA préconfiguré à partir de la page **Ajouter un collaborateur**. Sous **Collaborateurs natifs Adobe**, cliquez sur le collaborateur que vous souhaitez configurer, par exemple **Réviseur de requête** ou **CX Coworker**. Certains collaborateurs préconfigurés sont répertoriés sous **Prêt à l&#39;emploi**, où vous les activez avec un bouton bascule.
+Vous activez un collaborateur IA préconfiguré à partir de la page **Ajouter un collaborateur**. Sous **Collaborateurs natifs Adobe**, cliquez sur le collaborateur que vous souhaitez configurer, par exemple **Réviseur de requête** ou **CX Enterprise Coworker**. Certains collaborateurs préconfigurés sont répertoriés sous **Prêt à l&#39;emploi**, où vous les activez avec un bouton bascule.
 
 Pour connaître les étapes des zones Détails et Triggers, consultez [Configuration d&#39;un collaborateur dans l&#39;environnement de prévisualisation](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -82,13 +82,13 @@ Une fois le collaborateur configuré, les utilisateurs peuvent l&#39;affecter à
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Un agent CX Enterprise Coworker optimisé par Adobe Agent Orchestrator.
+Utilise Adobe CX Enterprise Coworker pour répondre aux demandes de travail.
 
 Pour plus d’informations, consultez [Présentation de CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Réviseur de demande {#request-reviewer}
 
-Le réviseur de requêtes recherche les informations manquantes, peu claires ou incohérentes dans les détails, les formulaires personnalisés et les pièces jointes des requêtes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
+Le réviseur de requêtes recherche les informations manquantes ou incohérentes dans les détails, les formulaires personnalisés et les pièces jointes des requêtes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
 
 Pour plus d&#39;informations, voir [Demander un réviseur](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
@@ -113,7 +113,7 @@ Les collaborateurs d’IA suivants sont prêts à l’emploi. Sur la page **Ajou
 
 ### Outil de résumé de contexte {#context-summarizer}
 
-L’outil de synthèse de contexte résume une campagne et publie la synthèse comme mise à jour de ses projets connectés. Il permet à de brèves informations de circuler en aval afin que le contexte ne soit pas éparpillé. Il permet aux responsables de campagne et aux chefs de projet de tenir l’équipe du projet à jour sans devoir rédiger de rapports.
+L&#39;outil de synthèse de contexte récapitule les modifications apportées à un enregistrement Workfront Planning et publie la synthèse dans les projets connectés à cet enregistrement. Il permet à de brèves informations de circuler en aval afin que le contexte ne soit pas éparpillé. Il permet aux responsables d’enregistrements et aux responsables de projets de tenir l’équipe du projet à jour sans écrire de rapports.
 
 Exigences : un projet Workfront et un projet Workfront Planning doivent être connectés à un enregistrement Planning. L’outil de synthèse contextuelle doit être déclenché pour fonctionner.
 
@@ -121,7 +121,7 @@ Pour plus d&#39;informations, voir [Résumé contextuel](/help/quicksilver/ai-in
 
 ### Spécialiste de production {#production-specialist}
 
-Le spécialiste de la production produit des images de toutes les tailles dont vous avez besoin, afin que les concepteurs n’aient pas à les redimensionner manuellement. Il crée des versions redimensionnées selon les tailles répertoriées par la tâche.
+Le spécialiste de la production produit des images de toutes les tailles dont vous avez besoin, afin que les concepteurs n’aient pas à les redimensionner manuellement. Il redimensionne les images chargées aux spécifications de la description de la tâche.
 
 Exigence : les utilisateurs doivent affecter le spécialiste de la production à une tâche ou à un événement.
 
@@ -129,7 +129,7 @@ Pour plus d&#39;informations, voir [Spécialiste de la production](/help/quicksi
 
 ### Comparateur de versions {#version-comparer}
 
-Le comparateur de versions compare deux versions d’un document afin que les équipes de projet puissent déplacer le contenu plus rapidement au lieu de repérer les différences manuellement. Il résume brièvement ce qui a changé.
+Le comparateur de versions compare deux versions d’un document afin que les équipes de projet puissent déplacer le contenu plus rapidement au lieu de repérer les différences manuellement. Il compare la dernière version du document à la version précédente et ajoute un résumé des modifications.
 
 Exigence : le document doit avoir plusieurs versions.
 
@@ -137,7 +137,7 @@ Pour plus d&#39;informations, voir [Comparateur de versions](/help/quicksilver/a
 
 ### Responsable des métadonnées {#metadata-manager}
 
-Le gestionnaire de métadonnées aide les équipes marketing à rechercher, baliser et étiqueter des documents pendant que le travail est en cours, plutôt que plus tard dans le processus. Il suggère des métadonnées d’image pouvant faire l’objet d’une recherche et demande avant de les appliquer.
+Le gestionnaire de métadonnées aide les équipes marketing à rechercher, baliser et étiqueter des documents pendant que le travail est en cours, plutôt que plus tard dans le processus. Il suggère des métadonnées d’image pouvant faire l’objet de recherches, puis les applique après approbation de l’utilisateur.
 
 Exigence : le gestionnaire de métadonnées est disponible lorsque vous téléchargez un document. Les utilisateurs doivent le déclencher à partir de la barre d’outils.
 

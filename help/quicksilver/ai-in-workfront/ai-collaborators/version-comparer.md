@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Comparateur de versions
-description: Découvrez comment le comparateur de versions, un collaborateur IA préconfiguré, compare deux versions d’un document et ajoute des commentaires avec un résumé des modifications.
+description: Découvrez comment le comparateur de versions, un collaborateur IA préconfiguré, compare la dernière version d’un document à la version précédente et ajoute des commentaires avec un résumé des modifications.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 7%
+source-wordcount: '378'
+ht-degree: 8%
 ---
 # Comparateur de versions
 
 <div class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore généralement disponibles. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
-Le comparateur de versions est un collaborateur IA préconfiguré qui compare deux versions d’un document afin que les équipes de projet puissent déplacer le contenu plus rapidement au lieu de repérer les différences manuellement. Il résume brièvement ce qui a changé.
+Le comparateur de versions est un collaborateur IA préconfiguré qui compare deux versions d’un document afin que les équipes de projet puissent déplacer le contenu plus rapidement au lieu de repérer les différences manuellement. Il compare la dernière version du document à la version précédente et ajoute un résumé des modifications.
 
 Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

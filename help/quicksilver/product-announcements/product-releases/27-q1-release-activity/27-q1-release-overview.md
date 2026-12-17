@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '2796'
+source-wordcount: '2793'
 ht-degree: 9%
 ---
 
@@ -240,7 +240,7 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurer le collaborateur IA préconfiguré du réviseur de demandes</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>Les administrateurs peuvent désormais configurer le réviseur de demandes, un collaborateur d’IA préconfiguré, en tant qu’agent de travail qui vérifie les problèmes liés à des informations manquantes, peu claires ou incohérentes.</p>
+                <p>Les administrateurs peuvent désormais configurer le réviseur de demandes, un collaborateur d’IA préconfiguré, en tant qu’agent de travail qui vérifie les problèmes liés à des informations manquantes ou incohérentes.</p>
             </td>
             <td><p>12 Novembre 2026</p></td>
             <td><p>12 Novembre 2026</p></td>
@@ -260,7 +260,7 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Agents de travail : prise en charge native d’Adobe</a></p>
                 <p>[!BADGE Concurrent release]{type=Neutral}</p>
-                <p>Vous pouvez désormais créer un agent de travail qui utilise le collaborateur CX Enterprise Coworker, un agent CX Enterprise Coworker optimisé par Adobe Agent Orchestrator, sans configurer de plateforme externe ni saisir d’informations d’identification externes.</p>
+                <p>Vous pouvez désormais créer un agent de travail qui utilise le collaborateur CX Enterprise Coworker pour répondre aux demandes de travail à l’aide d’Adobe CX Enterprise Coworker, sans configurer de plateforme externe ni saisir d’informations d’identification externes.</p>
             </td>
             <td><p>12 Novembre 2026</p></td>
             <td><p>12 Novembre 2026</p></td>

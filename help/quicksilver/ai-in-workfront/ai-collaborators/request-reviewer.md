@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Réviseur de demande
-description: Découvrez comment le réviseur de demandes, un collaborateur d’IA préconfiguré, vérifie les demandes pour détecter des informations manquantes, peu claires ou incohérentes.
+description: Découvrez comment le réviseur de demandes, un collaborateur IA préconfiguré, vérifie les demandes pour détecter des informations manquantes ou incohérentes.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 5%
 ---
 # Réviseur de demande
 
 <div class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore généralement disponibles. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
-Le réviseur de demandes est un collaborateur d’IA prédéfini qui vérifie les détails, les formulaires personnalisés et les pièces jointes des demandes pour rechercher des informations manquantes, peu claires ou incohérentes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
+Le réviseur de demandes est un collaborateur d’IA préconfiguré qui vérifie les détails, les formulaires personnalisés et les pièces jointes des demandes pour détecter les informations manquantes ou incohérentes. Il publie des commentaires ou apporte des modifications avec l’approbation de l’utilisateur.
 
 Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
