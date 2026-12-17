@@ -4,9 +4,9 @@ description: Améliorations apportées à l’administrateur du premier trimestr
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1179'
 ht-degree: 3%
 ---
 
@@ -129,6 +129,19 @@ Pour plus d&#39;informations, voir [Configurer des trimestres, des dates et des 
 Les administrateurs peuvent désormais créer des constantes de formule : expressions réutilisables définies globalement pouvant être référencées dans des champs calculés. Définissez une expression une fois dans **Configuration** > **Custom Forms** > **Constantes de formule**, puis référencez-la avec la syntaxe {CONST:constantName} dans les champs calculés de plusieurs formulaires personnalisés sans dupliquer la logique de calcul. Les constantes de formule peuvent également faire référence à d&#39;autres constantes de formule.
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## Mise à jour de l&#39;interface pour les listes Profils de feuilles de temps et Types d&#39;heures
+
+>[!NOTE]
+>
+>Aperçu : 19 novembre 2026
+>Version rapide de production : 19 novembre 2026
+>Production pour tous : 19 novembre 2026
+>[!BADGE Hors planning]{type=Neutral}
+
+Nous avons mis à jour l&#39;aspect des listes Profils de feuilles de temps et Types d&#39;heures dans la section Configuration et les avons converties en listes améliorées.
+
+Pour plus d&#39;informations, voir [Utiliser des listes améliorées](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 ## Promotion de l’environnement disponible pour Workfront Planning
 
