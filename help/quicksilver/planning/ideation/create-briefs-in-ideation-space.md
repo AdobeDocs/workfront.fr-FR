@@ -18,9 +18,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '2386'
+source-wordcount: '2414'
 ht-degree: 2%
 ---
 
@@ -159,7 +159,7 @@ Or
     <td role="rowheader"><p>Adobe GenStudio for Performance Marketing user roles</p></td> 
     <td><p><ul><li>Any GenStudio user role to access Campaigns, Products, and Personas</li>
     <li>GenStudio System Manager to access Activations and Events</li></ul>
-    For information, see <a href="https://experienceleague.adobe.com/fr/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">User roles and permissions</a>. 
+    For information, see <a href="https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">User roles and permissions</a>. 
     </p>
     </td> 
     </tr> 
@@ -179,7 +179,7 @@ Vous pouvez créer des résumés pour créer ou modifier des enregistrements Pla
 
    * Accédez au **Menu principal** ![Menu principal](assets/main-menu-lines.png) > cliquez sur **Espace d’idéation**
 
-     La zone Accueil de l’espace d’idéation **1 s’ouvre.**
+     La zone principale **Espace d’idéation** s’ouvre.
 
      ![Espace d&#39;idéation dans le menu principal](assets/ideation-space-area-icon-in-main-menu.png)
 
@@ -208,10 +208,10 @@ Vous pouvez créer des résumés pour créer ou modifier des enregistrements Pla
      >* Lorsque vous le lancez à partir du menu principal de Workfront, le brief contient les champs et les informations des fichiers que vous téléchargez sur la zone de travail.
 
 1. Lisez le contrat bêta et cliquez sur **Accepter**. Vous devez signer le contrat pour utiliser l&#39;espace d&#39;idéation.
-1. (Conditionnel) Si vous avez accédé à l&#39;Espace d&#39;idéation à partir du **Menu principal** et que vous avez ouvert la zone **Accueil de l&#39;Espace d&#39;idéation**, effectuez l&#39;une des opérations suivantes pour ouvrir une zone de travail d&#39;idéation :
+1. (Conditionnel) Si vous avez accédé à l&#39;Espace d&#39;idéation à partir du **Menu principal**, effectuez l&#39;une des opérations suivantes pour ouvrir une zone de travail d&#39;idéation :
 
-   * Cliquez sur une zone de travail récemment ouverte en haut de la page pour l’ouvrir
-   * Cliquez sur **Lancer une nouvelle zone de travail** pour ouvrir une nouvelle zone de travail et commencer à créer un brief d’idéation
+   * Cliquez sur une zone de travail récemment ouverte.
+   * Cliquez sur **Créer une zone de travail** pour ouvrir une nouvelle zone de travail et commencer à créer un brief d’idéation.
 
      La zone de travail Espace d’idéation s’ouvre et la nouvelle idéation porte automatiquement le titre suivant :
 
@@ -228,10 +228,14 @@ Vous pouvez créer des résumés pour créer ou modifier des enregistrements Pla
 
 1. (Facultatif) Dans la zone **Toutes les zones de travail**, effectuez l’une des opérations suivantes :
 
+   * Cliquez sur l’icône **Filtre** ![Icône Filtre](assets/filter-icon.png) pour appliquer un filtre à la liste des zones de travail. Vous pouvez filtrer selon les critères suivants :
+
+     * Types d’enregistrements connectés à une zone de travail d’emplacement
+     * Date de dernière modification ou de création de la zone de travail.
    * Cliquez sur **Actualiser** ![Icône Actualiser](assets/refresh-icon.png) pour renouveler la liste de toutes les zones de travail disponibles.
    * Cliquez sur l’icône **carte** ![Carte](assets/card-icon.png) pour afficher les zones de travail disponibles sous forme de cartes.
    * Cliquez sur l’icône de **liste** ![icône de liste](assets/list-icon.png) pour afficher les zones de travail disponibles dans une vue de liste.
-1. (Facultatif) Dans une zone de travail ouverte, cliquez sur l’icône **Accueil** ![Icône Accueil de l’espace d’idéation](assets/ideation-space-home-icon.png) dans la zone supérieure gauche de l’écran pour revenir à la zone **Accueil de l’espace d’idéation**.
+1. (Facultatif) Dans une zone de travail ouverte, cliquez sur l’icône **Accueil** ![Icône Accueil de l’espace d’idéation](assets/ideation-space-home-icon.png) dans la zone supérieure gauche de l’écran pour revenir à la zone principale **Espace d’idéation**.
 
    >[!TIP]
    >
@@ -248,9 +252,9 @@ Vous pouvez créer des résumés pour créer ou modifier des enregistrements Pla
 
    * **Commandes** : utilisez une commande de la liste pour demander du contenu à Coworker.
    * **Joindre le fichier** : joignez un fichier à la zone d&#39;invite pour l&#39;ajouter ou ses informations à la zone de travail d&#39;idéation. Vous devez demander à votre collègue de créer des cartes basées sur le fichier pour envoyer ultérieurement les cartes au brief.
-   * **Référencer un objet** : sélectionnez un objet dans la liste pour le référencer dans votre idéation. L’objet doit exister dans Workfront.
+   * **Référencer un objet** : Select un objet de la liste pour le référencer dans votre idéation. L’objet doit exister dans Workfront.
 
-1. Cliquez sur Entrée.
+1. Appuyez sur « Entrée ».
 
 1. Répondez aux questions de votre collègue pour poursuivre l&#39;idéation, puis cliquez sur **Soumettre**
 
@@ -268,7 +272,7 @@ Vous pouvez créer des résumés pour créer ou modifier des enregistrements Pla
 
 1. (Facultatif) Cliquez sur l’icône **Conversations** ![Icône Conversations](assets/chats-icon-coworker.png) dans le coin supérieur droit du panneau Collègue, puis cliquez sur **Nouvelle conversation** pour ouvrir une nouvelle invite ou cliquez sur l’une des conversations précédentes de la liste pour revenir à une ancienne.
 
-   Pour plus d’informations sur les conversations, voir [Gérer vos conversations](https://experienceleague.adobe.com/fr/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) dans la documentation d’Adobe CX Enterprise Coworker.
+   Pour plus d’informations sur les conversations, voir [Gérer vos conversations](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) dans la documentation d’Adobe CX Enterprise Coworker.
 
 1. Cliquez sur l’icône **Rechercher** ![Icône de recherche](assets/search-icon.png) pour rechercher des éléments dans la zone de travail d’idéation, puis cliquez sur lorsqu’elle s’affiche dans la liste pour y accéder.
 
@@ -322,7 +326,7 @@ Vous pouvez créer des résumés pour créer ou modifier des enregistrements Pla
 1. (Facultatif) Cliquez sur le menu **Plus** ![Plus](assets/more-menu.png) sur la carte d’enregistrement connectée et cliquez sur **Afficher dans Workfront**.
 
    La page de détails de l’enregistrement s’ouvre dans un autre onglet du navigateur dans Workfront Planning.
-1. (Facultatif) Sélectionnez le cadre d’idéation ou une carte, cliquez sur l’icône **Supprimer**, puis sur **Supprimer** pour confirmer. La carte est supprimée de la zone de travail de l’Espace d’idéation .
+1. (Facultatif) Select le cadre d’idéation ou une carte, cliquez sur l’icône **Supprimer**, puis sur **Supprimer** pour confirmer. La carte est supprimée de la zone de travail de l’Espace d’idéation .
 
    Lorsque vous supprimez des cartes correspondant à un document stocké ou à un enregistrement, les éléments sont supprimés de la zone de travail, mais ils restent dans leurs applications respectives.
 
