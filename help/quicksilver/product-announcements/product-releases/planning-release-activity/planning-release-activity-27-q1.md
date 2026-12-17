@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '4014'
+source-wordcount: '4108'
 ht-degree: 2%
 ---
 # Activité de la version du premier trimestre 2027 pour Adobe Workfront Planning
@@ -28,6 +28,18 @@ ht-degree: 2%
 Cet article décrit les fonctionnalités publiées pour Workfront Planning dans la version du premier trimestre 2027.
 
 Pour obtenir la liste de toutes les fonctionnalités publiées pour Adobe Workfront Planning, consultez [Activité de version d’Adobe Workfront Planning : index d’article](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Épingler et résoudre les threads de commentaires d’enregistrement
+
+>[!NOTE]
+>
+>Aperçu : 16 décembre 2026
+>Version rapide de production : 20 janvier 2027
+>Production pour tous : 21 janvier 2027
+
+Vous pouvez désormais épingler et résoudre les threads de commentaires dans Planning. Épinglez un thread pour le conserver en haut de la zone des Mises à jour ou résolvez-le à partir du menu Plus du message supérieur pour le masquer du flux de commentaires pour toutes les visionneuses. Les threads résolus sont en lecture seule jusqu’à ce que vous les annuliez. Vous pouvez également utiliser un filtre dans l’onglet Mises à jour pour les afficher.
+
+Pour plus d&#39;informations, voir [Gérer les commentaires d&#39;enregistrement](/help/quicksilver/planning/records/manage-record-comments.md).
 
 ## Modifier le titre et la description du formulaire de demande dans le créateur de formulaires
 
@@ -465,7 +477,7 @@ Chaque type d’enregistrement secondaire affiche uniquement ses propres enregis
 
 Avant cette amélioration, si la connectivité entre espaces de travail était désactivée pour les types d’enregistrements globaux connectés, les espaces de travail secondaires ne pouvaient pas lier leurs propres enregistrements les uns aux autres. Si elle était activée, les utilisateurs pouvaient afficher et lier des enregistrements de l’espace de travail global et de tous les autres espaces de travail secondaires.
 
-Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail &#x200B;](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+Pour plus d&#39;informations, consultez [Présentation du type d&#39;enregistrement de l&#39;espace de travail ](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 ## Afficher le nombre total d’enregistrements dans les vues Tableau, Chronologie et Liste
 
