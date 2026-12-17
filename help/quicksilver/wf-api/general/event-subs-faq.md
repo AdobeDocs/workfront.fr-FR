@@ -91,7 +91,7 @@ Veuillez contacter le support Workfront. Pour savoir comment contacter le suppor
 
 ## Quels types d’authentification différents puis-je utiliser avec les abonnements aux événements Workfront ?
 
-Vous pouvez utiliser n’importe quelle authentification utilisant un jeton porteur. Le champ **authToken** d’un abonnement est une chaîne qui représente un jeton porteur OAuth2 utilisé pour s’authentifier avec l’URL spécifiée dans le champ **url**. En théorie, cette valeur de jeton peut comporter moins de 255 caractères tant que le point d’entrée de destination sait comment gérer son encodage, qui est **utf-8**.
+Vous pouvez utiliser n’importe quelle authentification utilisant un jeton porteur. Le champ **authToken** d’un abonnement est une chaîne qui représente un jeton porteur OAuth2 utilisé pour s’authentifier avec l’URL spécifiée dans le champ **url**. En théorie, cette valeur de jeton peut comporter moins de 255 caractères tant que le point d’entrée de destination sait gérer son encodage, qui est **utf-8**.
 
 ## Combien de temps doit s’écouler avant que je ne reçoive ma payload d’événement des abonnements aux événements Workfront ?
 
@@ -105,7 +105,7 @@ Une fois qu’un point d’entrée renvoie une réponse HTTP réussie (2xx), Wor
 
 Des doublons peuvent toujours se produire. Par exemple, lorsque les tentatives de diffusion se chevauchent, un point d’entrée traite un événement mais sa réponse n’atteint pas Workfront, ou l’enregistrement de diffusion expire ou n’est pas disponible.
 
-Concevez votre point d’entrée pour traiter les diffusions répétées en toute sécurité (idempotent). Utilisez l’en-tête de requête `X-Event-ID` ainsi que la `subscriptionId` de la payload pour identifier les diffusions répétées pour un abonnement.
+Concevez votre point d’entrée pour traiter les diffusions répétées en toute sécurité (idempotent). Utilisez l’en-tête de requête `X-Event-ID` avec le `subscriptionId` de la payload pour identifier les diffusions répétées pour un abonnement.
 
 ## Ressources supplémentaires
 
