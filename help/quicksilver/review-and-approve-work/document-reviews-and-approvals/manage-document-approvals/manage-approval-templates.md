@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4ba3c56fa21597952e3b9a13afa373e51b659772
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '506'
 ht-degree: 24%
 ---
 # Gestion des modèles d’approbation
@@ -70,7 +70,7 @@ Pour plus de détails sur les informations contenues dans ce tableau, consultez 
 Pour modifier un modèle :
 
 1. Dans le panneau de gauche, cliquez sur **Révision et approbation** > **Modèles d’approbation**.
-1. Cochez la case en regard du modèle que vous souhaitez modifier. Une barre s’affiche au bas de la page.
+1. Select la case à cocher en regard du modèle à modifier. Une barre s’affiche au bas de la page.
 1. Dans la barre, cliquez sur **Modifier**.
 1. Mettez à jour le modèle si nécessaire.
 1. Cliquer sur **Enregistrer**.
@@ -79,12 +79,12 @@ Vous pouvez modifier les modèles que vous avez créés. Les administrateurs et 
 
 ## Partager un modèle
 
-Par défaut, un modèle n’est visible que par vous, son créateur ou sa créatrice. Vous pouvez le partager avec des utilisateurs spécifiques ou avec tous les membres de votre organisation afin qu’ils puissent l’afficher et l’utiliser lors de la demande d’approbation.
+Par défaut, un modèle n’est visible que par vous, son créateur ou sa créatrice. Vous pouvez le partager avec des utilisateurs spécifiques ou avec tous les membres de votre organisation afin qu’ils puissent l’afficher, le modifier et l’utiliser lorsqu’ils demandent une approbation.
 
 Pour partager un modèle :
 
 1. Dans le panneau de gauche, cliquez sur **Révision et approbation** > **Modèles d’approbation**.
-1. Cochez la case en regard du modèle que vous souhaitez partager. Une barre s’affiche au bas de la page.
+1. Select la case à cocher en regard du modèle que vous souhaitez partager. Une barre s’affiche au bas de la page.
 1. Dans la barre, cliquez sur **Partager**. La boîte de dialogue **Partager le modèle d’approbation** s’ouvre.
 1. Cliquez sur le menu déroulant Partage , puis sélectionnez l’une des options suivantes :
 
@@ -95,14 +95,14 @@ Pour partager un modèle :
    </tr>
    <tr>
    <td><strong>Accessible par les personnes invitées uniquement</strong></td>
-   <td>Seuls vous et les utilisateurs que vous ajoutez pouvez afficher et utiliser le modèle. Il s’agit de la valeur par défaut pour les nouveaux modèles.</td>
+   <td>Seuls vous et les utilisateurs que vous ajoutez pouvez afficher, modifier et utiliser le modèle. Il s’agit de la valeur par défaut pour les nouveaux modèles.</td>
    </tr>
    </table>
 
 1. Si vous avez sélectionné **Seules les personnes invitées peuvent accéder**, sous **Accorder l&#39;accès au modèle d&#39;approbation à**, utilisez le champ **Rechercher des personnes** pour ajouter les utilisateurs auxquels vous souhaitez accorder l&#39;accès.
 1. Cliquez sur **Partager**.
 
-La colonne **Partagé avec** de la liste Modèles d’approbation indique qui a accès à chaque modèle. Vous êtes toujours répertorié comme le créateur du modèle et ne pouvez pas être supprimé.
+La colonne **Partagé avec** de la liste Modèles d&#39;approbation indique qui a accès à chaque modèle. Vous êtes toujours répertorié comme le créateur du modèle et ne pouvez pas être supprimé.
 
 ## Supprimer un modèle
 
@@ -111,7 +111,7 @@ Vous pouvez supprimer un modèle que vous avez créé. Les administrateurs syst�
 Pour supprimer un ou plusieurs modèles :
 
 1. Dans le panneau de gauche, cliquez sur **Révision et approbation** > **Modèles d’approbation**.
-1. Cochez la case en regard d’un ou de plusieurs modèles.
+1. Select la case à cocher en regard d’un ou de plusieurs modèles.
 1. Dans la barre située au bas de la page, cliquez sur **Supprimer**, puis confirmez la suppression.
 
 >[!WARNING]
