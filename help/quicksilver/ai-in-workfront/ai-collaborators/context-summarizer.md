@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Outil de résumé de contexte
-description: Découvrez comment Context Summarizer, un collaborateur d’IA préconfiguré, résume un enregistrement Workfront Planning et publie le résumé sous forme de mise à jour de ses objets Workfront connectés.
+description: Découvrez comment Context Summarizer, un collaborateur IA préconfiguré, résume les modifications apportées à un enregistrement Workfront Planning et publie le résumé dans les projets connectés de cet enregistrement.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 11%
 ---
 # Outil de résumé de contexte
 
 <div class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore généralement disponibles. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
-Context Summarizer est un collaborateur IA préconfiguré qui résume un enregistrement Workfront Planning et publie le résumé en tant que mise à jour de ses objets Workfront connectés. Chaque fois que vous récapitulez l&#39;enregistrement Planning, l&#39;objet connecté reçoit une mise à jour concernant les modifications. Les informations succinctes circulent ainsi en aval, de sorte que le contexte ne se perde pas entre Workfront Planning et Workfront.
+Context Summarizer est un collaborateur IA préconfiguré qui synthétise les modifications apportées à un enregistrement Workfront Planning et publie le résumé dans les projets connectés à cet enregistrement. Chaque fois que vous récapitulez l&#39;enregistrement Planning, l&#39;objet connecté reçoit une mise à jour concernant les modifications. Les informations succinctes circulent ainsi en aval, de sorte que le contexte ne se perde pas entre Workfront Planning et Workfront.
 
 Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

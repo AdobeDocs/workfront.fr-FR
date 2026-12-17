@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Responsable des métadonnées
-description: Découvrez comment le Gestionnaire de métadonnées, un collaborateur d’IA préconfiguré, suggère des métadonnées consultables pour les images et les tâches avant de les appliquer.
+description: Découvrez comment le gestionnaire de métadonnées, un collaborateur IA préconfiguré, suggère des métadonnées d’image pouvant faire l’objet de recherches, puis les applique après approbation de l’utilisateur.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 7%
 ---
 # Responsable des métadonnées
 
 <div class="preview">Les informations de cette page font référence à des fonctionnalités qui ne sont pas encore généralement disponibles. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
-Le gestionnaire de métadonnées est un collaborateur IA préconfiguré qui aide les équipes marketing à rechercher, baliser et étiqueter des documents pendant que le travail est en cours, et non plus à un stade ultérieur du processus. Il suggère des métadonnées d’image pouvant faire l’objet d’une recherche et demande avant de les appliquer.
+Le gestionnaire de métadonnées est un collaborateur IA préconfiguré qui aide les équipes marketing à rechercher, baliser et étiqueter des documents pendant que le travail est en cours, et non plus à un stade ultérieur du processus. Il suggère des métadonnées d’image pouvant faire l’objet de recherches, puis les applique après approbation de l’utilisateur.
 
 Pour plus d’informations sur les collaborateurs d’IA préconfigurés, consultez [Configurer des collaborateurs d’IA préconfigurés](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
