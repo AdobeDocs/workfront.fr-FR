@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 973e66b9cc729b72980b3dacef52fc0ee38dc898
 workflow-type: tm+mt
-source-wordcount: '3955'
+source-wordcount: '3968'
 ht-degree: 2%
 ---
 # Utilisation d’Adobe Cloud Drive
@@ -310,27 +310,34 @@ Vous pouvez utiliser l’historique des versions dans Adobe Cloud Drive pour par
 ### Afficher l’historique des versions
 
 1. Accédez au dossier Adobe Cloud Drive dans le Finder ou l’Explorateur de fichiers.
-1. Sélectionnez un fichier pris en charge.
+1. Select un fichier pris en charge.
 1. Cliquez avec le bouton droit sur le fichier et sélectionnez **Historique des versions**.
-1. Sélectionnez une version pour afficher les détails et la miniature disponibles.
+1. Select une version pour afficher les détails et la miniature disponibles.
 
-   Si le fichier ne comporte aucune version précédente, **Aucune version antérieure** ne s&#39;affiche. Les miniatures peuvent ne pas être disponibles pour chaque fichier ou version.
+>[!TIP]
+>
+>Cliquez sur le bouton Actualiser ![Icône du bouton Actualiser](assets/refresh-icon.png) en haut du panneau Historique des versions pour afficher les dernières mises à jour.
+
 
 ### Modifier les informations de version
 
 1. Ouvrez Historique des versions pour le fichier.
-1. Sélectionnez la version à mettre à jour.
+1. Select version à mettre à jour.
 1. Ouvrez le menu des options de la version et sélectionnez **Modifier les informations de la version**.
 1. Saisissez un **nom de version** ou une **description**.
 1. Sélectionnez **Enregistrer**.
 
-   Les informations mises à jour sont enregistrées et s’affichent lorsque vous rouvrez l’historique des versions.
+>[!TIP]
+>
+>Cliquez sur l’icône de signet ![icône de signet](assets/bookmark-icon.png) pour marquer une version. Le nom de fichier est utilisé comme nom de version, qui peut être modifié ultérieurement à l&#39;aide de **Modifier les informations de version**.
+
+
 
 ### Rétablir une version antérieure
 
 1. Ouvrez Historique des versions pour le fichier.
-1. Sélectionnez la version à restaurer.
-1. Sélectionnez **Revenir à cette version**, le cas échéant.
+1. Select version à restaurer.
+1. Select **Revenir à cette version**, si disponible.
 1. Attendez la fin de la synchronisation.
 1. Rouvrez le fichier pour vérifier que le contenu de la version sélectionnée est à jour.
 
@@ -342,8 +349,8 @@ Vous pouvez utiliser Gérer le stockage local dans Adobe Cloud Drive pour survei
 
 ### Affichage de l’utilisation du stockage local
 
-1. Sélectionnez l’icône Adobe Cloud Drive et ouvrez son menu d’options.
-1. Sélectionnez **Gérer Le Stockage Local**.
+1. Select sur l’icône Adobe Cloud Drive et ouvre son menu d’options.
+1. Select **Gérer Le Stockage Local**.
 1. Passez en revue l&#39;utilisation actuelle du stockage et la liste des fichiers marqués comme **Toujours sur cet appareil**.
 1. Triez la liste de fichiers par **Nom** ou **Taille** pour trouver des fichiers spécifiques.
 

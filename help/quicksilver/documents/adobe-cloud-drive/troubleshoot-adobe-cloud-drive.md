@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Résolution des problèmes liés à Adobe Cloud Drive
@@ -85,6 +85,22 @@ Pour plus d&#39;informations sur l&#39;utilisation d&#39;Adobe Cloud Drive, voir
 
 * **Mac:** Maintenez le Cmd enfoncé et faites glisser les icônes de barre de menus existantes pour les réorganiser ou les supprimer, créant ainsi de l’espace pour l’icône Adobe Cloud Drive.
 * **Windows :** Cliquez sur la flèche vers le haut (**Afficher les icônes masquées**) de la barre des tâches pour rechercher l’icône Adobe Cloud Drive, puis faites-la glisser vers la zone visible.
+
+### Adobe Cloud Drive n’est pas visible sous Emplacements dans le Finder (Mac uniquement).
+
+**Causes possibles :**
+
+* **Supprimer de la barre latérale** a été sélectionné pour Adobe Cloud Drive.
+* **L’espace de stockage** n’est pas coché dans les paramètres de la barre latérale du Finder.
+
+**Solutions :**
+
+1. Ouvrez une fenêtre de **Finder**, puis sélectionnez **Finder > Paramètres...** (ou **Préférences...** sur les anciennes versions de macOS) dans la barre de menus.
+1. Select de l’onglet **Barre latérale**.
+1. Sous **Emplacements**, cochez la case en regard de **Espace de stockage**.
+1. Si l&#39;option **Espace de stockage** est déjà cochée, décochez-la, patientez quelques secondes, puis cochez-la à nouveau pour actualiser la barre latérale.
+1. Ouvrez une nouvelle fenêtre du Finder et vérifiez si **Adobe Cloud Drive** apparaît sous **Emplacements**.
+
 
 ### Les projets ne s’affichent pas ou certains projets sont manquants
 
@@ -205,7 +221,7 @@ Pour plus d&#39;informations sur l&#39;utilisation d&#39;Adobe Cloud Drive, voir
 
 Pour toute question sur les licences, les problèmes d’accès aux projets ou la configuration spécifique à une organisation, contactez votre administrateur Workfront.
 
-Pour partager des journaux avec la prise en charge d’Adobe, suivez les étapes de la section [Exécution de l’outil de collecte de journaux d’Adobe](https://helpx.adobe.com/fr/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html).
+Pour partager des journaux avec la prise en charge d’Adobe, suivez les étapes de la section [Exécution de l’outil de collecte de journaux d’Adobe](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html).
 
 ## Bonnes pratiques
 
