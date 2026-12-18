@@ -12,7 +12,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
 source-wordcount: '377'
 ht-degree: 3%
@@ -27,6 +27,21 @@ ht-degree: 3%
 Cet article décrit les fonctionnalités publiées pour Espace d&#39;idéation pour Workfront Planning pendant la période de **Beta Espace d&#39;idéation**. L’espace Open Beta for Ideation est prévu pour s’exécuter entre le 12 novembre 2026 et le 1er février 2027.
 
 Pour les versions d’Adobe Workfront Planning, voir [Activité de version d’Adobe Workfront Planning : index d’article](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+<!--
+
+## Brief on canvas 
+
+>[!NOTE]
+>
+>Preview and Production environments for Ideation space beta customers: January 7, 2027
+>
+
+An Ideation space brief now displays as a first-class artifact on the canvas with a persistent panel in the lower-left corner.  
+
+For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).  
+
+-->
 
 ## Page d’accueil de l’espace d’idéation repensé
 

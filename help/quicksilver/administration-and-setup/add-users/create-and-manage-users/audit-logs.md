@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
-ht-degree: 82%
+source-wordcount: '1661'
+ht-degree: 79%
 ---
 # Vue d’ensemble des journaux d’audit
 
@@ -92,10 +92,13 @@ Les champs suivants sont enregistrés dans chaque entrée du journal d’audit 
 * [Taux de change](#exchange-rate)
 * [Groupe](#group)
 * [Fonction](#job-role)
+* [Conversion Portfolio](#portfolio-conversion)
+* [Dossier principal](#primary-folder)
 * [Priorité](#priority)
 * [Préférence du projet](#project-preference)
 * [Gravité](#severity)
 * [Statut](#status)
+* [Actualisation du sandbox](#sandbox-refresh)
 * [Préférences des tâches et des problèmes](#tasks-issues-preferences)
 * [Utilisateur](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Le système génère une entrée de journal d’audit Fonctions lorsqu’un util
 
 Pour plus d’informations sur la configuration des fonctions, voir [Créer et gérer des fonctions](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+### Conversion du portfolio
+
+Enregistre le moment où un portefeuille est converti pour utiliser le stockage d’entreprise.
+
+Pour plus d’informations, consultez [Présentation de l’espace de stockage dans le cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+
+### Dossier principal
+
+Les modifications apportées à la création, au changement de nom, au déplacement, à la suppression et au partage d’enregistrements dans le dossier de documents principal associé à une tâche ou à un projet de problème qui stocke des documents d’espace de stockage Adobe.
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ Le système génère une entrée de journal d’audit de gravité lorsqu’une p
 * Supprime une gravité de problème
 
 Pour plus d’informations sur la configuration des fonctions, voir [Créer ou personnaliser la gravité des problèmes](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+
+### Actualisation du sandbox
+
+Enregistre la planification et l’annulation d’une actualisation de sandbox. Il n’enregistre pas la fin de l’actualisation.
 
 ### Statut {#status}
 

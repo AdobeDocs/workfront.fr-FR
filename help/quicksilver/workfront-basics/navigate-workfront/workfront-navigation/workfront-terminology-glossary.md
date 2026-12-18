@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 97%
 ---
 # Glossaire de la terminologie [!DNL Adobe Workfront]
@@ -1217,7 +1217,7 @@ The designated full time equivalency for users. A full-time user should have 100
  <tbody> 
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Managed"> 
    <td>[!UICONTROL Job Role]</td> 
-   <td> <p>Utilisé pour identifier les fonctions et responsabilités quotidiennes d’un utilisateur ou d’une utilisatrice. Les fonctions peuvent être affectées à des éléments de travail afin d’identifier la compétence requise pour terminer un processus de travail sans l’affecter à un utilisateur ou à une utilisatrice spécifique. </p> <p>Un utilisateur ou une utilisatrice peut avoir plusieurs rôles. Par exemple, graphiste ou consultant/consultante.</p> <p>Pour plus d’informations, consultez la section <a href="../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md" class="MCXref xref">Créer et gérer des fonctions</a>.</p> </td> 
+   <td> <p>Utilisé pour identifier les fonctions et responsabilités quotidiennes d’un utilisateur ou d’une utilisatrice. Les fonctions peuvent être affectées à des éléments de travail afin d’identifier la compétence requise pour terminer un processus de travail sans l’affecter à un utilisateur ou à une utilisatrice spécifique. </p> <p>Un utilisateur ou une utilisatrice peut avoir plusieurs rôles. Il peut s’agir, par exemple, d’un ou une graphiste ou d’un consultant ou d’une consultante.</p> <p>Pour plus d’informations, consultez la section <a href="../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md" class="MCXref xref">Créer et gérer des fonctions</a>.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Journal Entry]</p> </td> 
@@ -1527,7 +1527,7 @@ The designated full time equivalency for users. A full-time user should have 100
   </tr> 
   <tr> 
    <td>[!UICONTROL Org Chart]</td> 
-   <td>Abréviation d’Organizational Chart (Organigramme). Il s’agit d’un graphique montrant les liens hiérarchiques au sein d’une organisation. Il s’agit également de l’onglet de l’écran de détail d’[!UICONTROL User] qui affiche et permet de définir les relations de l’[!UICONTROL Company] et du [!UICONTROL Reporting] de l’[!UICONTROL User].</td> 
+   <td>Abréviation d’Organizational Chart (Organigramme). Il s’agit d’un graphique montrant les liens hiérarchiques au sein d’une organisation. Il s’agit également de l’onglet de l’écran de détail d’[UICONTROL User] qui affiche et permet de définir les relations de l’[UICONTROL Company] et du [UICONTROL Reporting] de l’[UICONTROL User].</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Organizational Setup]</td> 
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>Lors de la conversion d’un problème en une tâche ou un projet, l’utilisateur ou l’utilisatrice représentant le [!UICONTROL Primary Contact] du problème devient le [!UICONTROL Converted Issue Originator] du projet ou de la tâche. Si le [!UICONTROL Primary Contact] du problème est mis à jour après la conversion du problème, le [!UICONTROL Converted Issue Originator] sera conservé en tant que [!UICONTROL Primary Contact] du problème au moment de la conversion. Consultez aussi dans cet article la section « [!UICONTROL Converted Issue Originator] ».</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL Principal Folder]</p>
+</td>
+<td>
+<p>Le dossier de documents principal associé à une tâche, un projet d’événement qui stocke les documents de l’espace de stockage dans le cloud Adobe.</p>
+<p>Les journaux d’audit enregistrent toutes les modifications apportées à un dossier principal.</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL Priority]</td> 
    <td>Une valeur pouvant être affectée à une tâche, à un problème ou à un projet pour désigner l’importance de cette tâche. </td> 
