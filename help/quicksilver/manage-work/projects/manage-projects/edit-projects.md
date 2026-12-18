@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 86%
 ---
 # Modifier les projets
@@ -205,7 +205,7 @@ Pour plus d’informations sur la création d’un projet à partir d’un modè
 
    Ou
 
-   Dans une liste de projets, sélectionnez un ou plusieurs projets, puis cliquez sur l’icône **Modifier** ![Modifier](assets/edit-icon.png) en haut de la liste.
+   Dans une liste de projets, sélectionnez un ou plusieurs projets, puis cliquez sur l&#39;icône **Modifier** ![Modifier](assets/edit-icon.png).
 
    Pour plus d’informations sur la modification de projets en bloc, voir la section [Modifier des projets en bloc](#edit-projects-in-bulk) dans cet article.
 
