@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '131'
-ht-degree: 89%
+source-wordcount: '123'
+ht-degree: 88%
 ---
 # Créer et gérer des rapports
 
@@ -39,14 +39,13 @@ Cette section contient les articles suivants :
 * [Exécuter un rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-report.md)
 * [Créer un rapport de matrice](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-matrix-report.md)
 * [Créer une copie d’un rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-copy-report.md)
-* [Filtrage des rapports par périodes](/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/filter-reports-time-frames.md)
+* [Filtrer les rapports par périodes](/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/filter-reports-time-frames.md)
 * [Ajouter une invite à un rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-prompt-report.md)
 * [Ajouter un graphique à un rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-chart-report.md)
 * [Vue d’ensemble de la remise de rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)
 * [Planifier la remise automatique d’un rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
 * [Partager un rapport dans Adobe Workfront](../../../reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
-* [Exécuter et diffuser un rapport avec les droits d’accès d’un autre personne](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-* [Envoyer un rapport dans l’environnement de prévisualisation de sandbox](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
+* [Exécuter et remettre un rapport avec les droits d’accès d’une autre personne](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
 * [Référencer un formulaire personnalisé dans un rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
 * [Exporter des données](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
 * [Créer des rapports de données financières avec des taux de change uniques](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)

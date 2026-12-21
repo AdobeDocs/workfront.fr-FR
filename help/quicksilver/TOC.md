@@ -3,9 +3,9 @@ user-guide-title: Guide Workfront
 user-guide-description: Utilisez les documents, tutoriels et autres ressources pour apprendre à mettre en œuvre et utiliser Adobe Workfront efficacement dans votre organisation.
 role: User
 feature-set: Workfront
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '14833'
+source-wordcount: '14825'
 ht-degree: 90%
 ---
 # Guide Workfront {#using}
@@ -1725,7 +1725,6 @@ ht-degree: 90%
       * [Planifier la remise automatique d’un rapport](reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
       * [Partager un rapport dans Adobe Workfront](reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
       * [Exécuter et remettre un rapport avec les droits d’accès d’une autre personne](reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-      * [Envoyer un rapport dans l’environnement de prévisualisation de sandbox](reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
       * [Référencer un formulaire personnalisé dans un rapport](reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
       * [Exporter des données](reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
       * [Créer des rapports de données financières avec des taux de change uniques](reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)

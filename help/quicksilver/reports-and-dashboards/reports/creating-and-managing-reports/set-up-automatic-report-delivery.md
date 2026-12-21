@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3e9220d91f998644cd5b2a7e1ec83cdd903119af
+source-git-commit: 675f08797e28f3006fe11a0dec10e595d325d6b5
 workflow-type: tm+mt
-source-wordcount: '1355'
-ht-degree: 59%
+source-wordcount: '1424'
+ht-degree: 56%
 ---
 # Planifier la remise automatique d’un rapport
 
@@ -96,14 +96,14 @@ Pour planifier la diffusion automatique d&#39;un rapport, procédez comme suit &
 >Les remises de rapports ne contiennent pas d’invites. Si vous souhaitez limiter des données dans une remise de rapport, nous vous conseillons d’appliquer des filtres au rapport que vous souhaitez envoyer.
 
 1. Sélectionnez un rapport sur la page **Rapports**.
-1. Dans la partie supérieure de l’écran, cliquez sur **Actions du rapport**, puis **Envoyer le rapport** dans la liste déroulante qui s’affiche. La boîte de dialogue **Envoyer le rapport** s’affiche.
+1. Dans la partie supérieure de l’écran, cliquez sur **Actions du rapport**, puis sur **Envoyer le rapport** dans la liste déroulante qui s’affiche. La boîte de dialogue **Envoyer le rapport** s’affiche.
 
    >[!TIP]
    >
    >Pour envoyer manuellement un rapport à tout moment, accédez au rapport, puis cliquez sur **Actions de rapport** > **Envoyer le rapport** > **Envoyer maintenant**.
 
 1. Cliquez sur l’onglet **Remises répétées**.
-1. (Conditionnel) Pour modifier une diffusion de rapport répétée existante, sélectionnez la diffusion de rapport dans la section **Diffusions répétées** sur le côté droit de la boîte de dialogue.
+1. (Conditionnel) Pour modifier une diffusion de rapport répétée existante, sélectionnez-la dans la section **Diffusions répétées** sur le côté droit de la boîte de dialogue.
 1. Indiquez les informations suivantes :
 
    <table style="table-layout:auto"> 
@@ -128,14 +128,14 @@ Pour planifier la diffusion automatique d&#39;un rapport, procédez comme suit &
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Remettre ce rapport avec les droits d’accès suivants</p> </td> 
-      <td> <p>Commencez à saisir le nom d’une personne ayant accès au rapport, puis cliquez sur le nom qui apparaît dans la liste déroulante. Les utilisateurs qui reçoivent le rapport se verront accorder le même niveau d’accès au rapport que l’utilisateur que vous spécifiez ici.<br> Pour plus d’informations, voir <a href="../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md" class="MCXref xref">Exécuter et diffuser un rapport avec les droits d’accès d’une autre personne</a>.</p> <p>Note : ce champ ne prend pas en charge les caractères génériques. Par exemple, le caractère générique <em>$$User.ID</em> n’exécute pas le rapport avec les droits d’accès de l’utilisateur qui reçoit le rapport.</p> </td> 
+      <td> <p>Commencez à saisir le nom d’une personne ayant accès au rapport, puis cliquez sur le nom qui apparaît dans la liste déroulante. Les utilisateurs qui reçoivent le rapport auront le même niveau d'accès au rapport que l'utilisateur que vous spécifiez ici.<br> Pour plus d’informations, voir <a href="../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md" class="MCXref xref">Exécuter et diffuser un rapport avec les droits d’accès d’une autre personne</a>.</p> <p>Note : ce champ ne prend pas en charge les caractères génériques. Par exemple, l’utilisation du caractère générique <em>$$User.ID</em> n’exécute pas le rapport avec les droits d’accès de l’utilisateur qui reçoit le rapport.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Format</p> </td> 
       <td> <p>Sélectionnez le format souhaité pour le rapport remis :</p> 
        <ul> 
         <li> <p>HTML</p> </li> 
-        <li> <p>PDF</p> <p>Si vous sélectionnez PDF, vous pouvez mettre en forme la sortie à l’aide des options supplémentaires <strong>Format du papier</strong> et <strong>Orientation</strong> qui s’affichent.</p> </li> 
+        <li> <p>PDF</p> <p>Si vous sélectionnez PDF, vous pouvez formater la sortie à l’aide des options supplémentaires de <strong>format de papier</strong> et <strong>orientation</strong> qui s’affichent.</p> </li> 
         <li> <p>MS Excel (.xlsx)</p> </li> 
         <li> <p>TSV</p> </li> 
        </ul> </td> 
@@ -150,7 +150,7 @@ Pour planifier la diffusion automatique d&#39;un rapport, procédez comme suit &
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Se répète</p> </td> 
-      <td> <p>Indiquez si le rapport doit être diffusé tous les jours, toutes les semaines ou tous les mois.</p> </td> 
+      <td> <p>Select si le rapport doit être diffusé tous les jours, toutes les semaines ou tous les mois.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Se répète tous les</p> </td> 
@@ -178,7 +178,7 @@ Pour planifier la diffusion automatique d&#39;un rapport, procédez comme suit &
      </tr> 
      <tr> 
       <td role="rowheader"><p>Actif</p></td> 
-      <td><p>Activez ce bouton pour que cette diffusion reste active. Les nouvelles diffusions sont Actives par défaut.</p> <p>Lorsque la date de <strong>Fin le</strong> est passée, Workfront désactive automatiquement ce bouton (bascule) et le désactive. Pour reprendre la diffusion, mettez à jour la date <strong>Se termine le</strong> sur une date ultérieure, puis réactivez le bouton (bascule).</p></td> 
+      <td><p>Activez ce bouton pour que cette diffusion reste active. Les nouvelles diffusions sont Actives par défaut.</p> <p>Lorsque la date de <strong>Fin le</strong> est passée, Workfront désactive automatiquement ce bouton (bascule) et le désactive. Pour reprendre la diffusion, mettez à jour la date de <strong>Fin le</strong> sur une date ultérieure, puis réactivez le bouton bascule.</p></td> 
      </tr> 
     </tbody> 
    </table>
@@ -191,7 +191,7 @@ Pour planifier la diffusion automatique d&#39;un rapport, procédez comme suit &
 >
 >Les rapports planifiés sont soumis à un délai interne lors de leur traitement pour diffusion. Dans le cas où un rapport dépasse la limite d&#39;envoi, vous recevrez une notification et le rapport ne sera plus diffusé indépendamment des autres diffusions planifiées. Pour continuer à envoyer le rapport, essayez d’abord de réduire sa taille à l’aide de filtres et de vues, puis créez une diffusion planifiée.
 >
->Si vous utilisez une diffusion de rapports planifiée pour analyser les données de Workfront par le biais d’un outil BI, nous vous recommandons d’utiliser plutôt Workfront Data Connect. Pour plus d&#39;informations, consultez [Présentation de Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md).
+>Si vous utilisez une diffusion de rapports planifiée pour analyser les données de Workfront par le biais d’un outil BI, nous vous recommandons d’utiliser plutôt Workfront Data Connect. Pour plus d’informations, voir [Présentation de Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md).
 
 ## Supprimer une diffusion de rapports planifiée
 
@@ -201,33 +201,18 @@ Pour supprimer une diffusion de rapports planifiée, procédez comme suit &#x200
 
 1. Sélectionnez un rapport sur la page **Rapports**.
 
-1. Dans la partie supérieure de l’écran, cliquez sur **Actions du rapport**, puis **Envoyer le rapport** dans la liste déroulante qui s’affiche. La boîte de dialogue **Envoyer le rapport** s’affiche.
+1. Dans la partie supérieure de l’écran, cliquez sur **Actions du rapport**, puis sur **Envoyer le rapport** dans la liste déroulante qui s’affiche. La boîte de dialogue **Envoyer le rapport** s’affiche.
 
 1. Cliquez sur l’onglet **Remises répétées**.
-1. Dans la section **Diffusions répétées** sur le côté droit de la boîte de dialogue, cliquez sur la diffusion planifiée à supprimer.
+1. Dans la section **Diffusions répétées** sur le côté droit de la boîte de dialogue, cliquez sur la diffusion planifiée que vous souhaitez supprimer.
 1. Dans la section détaillée **Diffusions répétées**, cliquez sur **Supprimer**.
 
 1. Cliquez sur **Supprimer** pour confirmer.
 
-<!--
-## Video walk-through
+## Planification de la diffusion d’un rapport dans un environnement sandbox
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+La planification des rapports à diffuser dans l’environnement Sandbox est identique à la planification des rapports dans l’environnement de production.
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-<!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-<!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>Vous pouvez configurer des diffusions de rapports planifiées dans un environnement sandbox et les déplacer vers un autre environnement avec une promotion d’environnement. Vous ne pouvez pas envoyer de rapports pour diffusion directement à partir d’un environnement sandbox. Pour plus d’informations, consultez [Aperçu du déplacement d’objets entre des environnements Workfront (promotion d’environnement)](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md).

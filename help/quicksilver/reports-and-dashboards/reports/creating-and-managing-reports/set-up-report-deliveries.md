@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cde4790120ba508fc1745ff720964f00e45082
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '1582'
+source-wordcount: '1558'
 ht-degree: 93%
 ---
 # Vue d’ensemble de la diffusion des rapports
@@ -45,8 +45,8 @@ Vous pouvez planifier la diffusion automatique des rapports aux utilisateurs et 
 
 Pour plus d’informations sur la configuration d’un rapport à des fins de diffusion, voir l’article [Planifier une diffusion automatique de rapport](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
 
-Vous ne pouvez pas planifier la remise de rapports, ni les remettre manuellement dans l’environnement de prévisualisation d’un sandbox. Pour plus d’informations sur la prévisualisation d’un sandbox, voir l’article [Environnement de prévisualisation de sandbox Adobe Workfront](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).\
-Pour plus d’informations sur la remise de rapports dans l’environnement de prévisualisation d’un sandbox, voir l’article [Envoyer un rapport dans l’environnement de prévisualisation d’un sandbox](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md).
+Vous ne pouvez pas planifier la remise de rapports, ni les remettre manuellement dans l’environnement de prévisualisation d’un sandbox. Pour plus d’informations sur la prévisualisation d’un sandbox, voir l’article [Environnement de prévisualisation de sandbox Adobe Workfront](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).
+
 
 ## Limites de diffusion des rapports
 
@@ -58,7 +58,7 @@ Tenez compte des points suivants lors de la planification des rapports pour leur
 
 * Vous pouvez planifier jusqu’à 10 remises répétées de rapports pour n’importe quel rapport donné.
 * Vous ne pouvez planifier la diffusion d’un rapport que si vous qui l’avez créé. Si vous devez envoyer un rapport que vous n’avez pas créé, vous pouvez l’envoyer manuellement.
-* <span class="preview">Dans la prévisualisation, chaque diffusion de rapport planifiée doit avoir une date de fin définie. Si une diffusion a été précédemment définie sur Jamais, Workfront définit automatiquement la date de fin sur 13 mois à compter de la date d&#39;envoi suivante du rapport.</span>
+* Chaque diffusion de rapport planifiée doit avoir une date de fin définie. Si une diffusion a été précédemment définie sur Jamais, Workfront définit automatiquement la date de fin sur 13 mois à compter de la date d’envoi suivante du rapport.
 
 ## Limites d’export
 
