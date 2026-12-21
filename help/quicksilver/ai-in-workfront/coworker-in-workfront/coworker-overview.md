@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
 workflow-type: tm+mt
-source-wordcount: '287'
+source-wordcount: '291'
 ht-degree: 0%
 ---
 # Présentation de CX Enterprise Coworker dans Workfront
@@ -33,7 +33,7 @@ Pour plus d’informations sur Coworker et ses fonctionnalités, consultez [Pré
 
 Pour plus d&#39;informations sur l&#39;utilisation de Coworker dans Workfront, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
-Pour connaître les compétences disponibles dans Coworker in Workfront, consultez [Compétences Workfront dans CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
+Pour connaître les compétences et capacités disponibles dans Coworker dans Workfront, consultez [Compétences et capacités Workfront dans CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Pour obtenir un exemple d&#39;invites pour un collègue dans Workfront, consultez les invites dans l&#39;article [Utiliser le serveur MCP Adobe Workfront](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 
