@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 7%
 ---
 
@@ -122,7 +122,12 @@ La logique est prise en charge sur les champs de choix, de date et de saisie sem
 | Formulaires personnalisés | |
 | Priorité | |
 
-> **Remarque :** la modification de l’**action** efface les champs que vous avez déjà configurés et affiche uniquement les champs de la nouvelle sélection. Sélectionnez l’action avant de renseigner les autres paramètres.
+> **Remarque :** Le fait de basculer entre « Créer une seule tâche » et « Créer un seul problème » préserve intentionnellement les champs partagés compatibles (projet parent, cessionnaire, priorité) et efface uniquement les champs non valides pour le type d’objet cible. <!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. Partage du formulaire
 
