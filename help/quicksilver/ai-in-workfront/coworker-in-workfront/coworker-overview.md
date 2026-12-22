@@ -31,7 +31,7 @@ Coworker respecte les contrôles d’accès au niveau de Workfront existants de 
 
 Coworker fait partie de l’écosystème Adobe et ne se limite pas à Workfront.
 
-Pour plus d’informations sur Coworker et ses fonctionnalités, consultez [Présentation du chat Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
+Pour plus d’informations sur Coworker et ses fonctionnalités, consultez [Présentation du chat Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/overview).
 
 <div class="preview">Vous pouvez démarrer Coworker à partir de l’icône Coworker située en haut de n’importe quelle page Workfront ou à partir de la zone d’invite située en haut de votre page d’accueil.</div>
 
