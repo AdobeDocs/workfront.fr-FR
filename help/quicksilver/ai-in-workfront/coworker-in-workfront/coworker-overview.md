@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '291'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 # Présentation de CX Enterprise Coworker dans Workfront
@@ -20,6 +20,8 @@ ht-degree: 0%
 >[!IMPORTANT]
 >
 >AI Assistant ne sera plus disponible après le 15 avril 2027.
+
+<div class="preview">Les informations surlignées sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
 Le CX Enterprise Coworker Chat est une interface de conversation qui permet d’effectuer le travail. Il est désormais intégré à Workfront. Vous décrivez un objectif en langage clair, puis un collègue planifie le travail, l’exécute dans Workfront ou sur l’ensemble de vos systèmes Adobe et connectés, valide les résultats et vous renvoie le travail terminé pour approbation&#x200B;
 
@@ -30,6 +32,8 @@ Coworker respecte les contrôles d’accès au niveau de Workfront existants de 
 Coworker fait partie de l’écosystème Adobe et ne se limite pas à Workfront.
 
 Pour plus d’informations sur Coworker et ses fonctionnalités, consultez [Présentation du chat Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/overview).
+
+<div class="preview">Vous pouvez démarrer Coworker à partir de l’icône Coworker située en haut de n’importe quelle page Workfront ou à partir de la zone d’invite située en haut de votre page d’accueil.</div>
 
 Pour plus d&#39;informations sur l&#39;utilisation de Coworker dans Workfront, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 

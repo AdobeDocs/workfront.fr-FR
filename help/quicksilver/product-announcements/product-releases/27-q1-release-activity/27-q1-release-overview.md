@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: cb2d725bd00e6df4a7b2dac171bae83e9a9d945c
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '2837'
+source-wordcount: '2873'
 ht-degree: 9%
 ---
 
@@ -218,6 +218,15 @@ Les améliorations apportées à cette page sont disponibles dans l’environnem
             <td><strong>Aperçu</strong></td>
             <td><strong>Version rapide</strong></td>
             <td><strong>Tous les trimestres</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#ask-coworker-from-the-top-of-home">Demander à un collègue depuis le haut de la page d’accueil</a></p>
+                <p>L’Accueil comprend désormais une zone d’invite Coworker en haut de la page qui ouvre Coworker dans le panneau latéral.</p>
+            </td>
+            <td><p>3 Décembre 2026</p></td>
+            <td><p>17 Décembre 2026</p></td>
+            <td><p>21 janvier 2027</p></td>
         </tr>
         <tr>
             <td>
@@ -727,10 +736,6 @@ Le lecteur de vérification pour bureau a été mis à jour vers la version 2.3.
 Pour obtenir des informations sur le téléchargement et la mise à jour du lecteur de vérification pour bureau, consultez [Mise à jour du lecteur de vérification pour bureau](https://experienceleague.adobe.com/fr/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Annonces
-
-<!--
-becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
--->
 
 ### L’assistant AI ne sera plus disponible après le 15 avril 2027
 

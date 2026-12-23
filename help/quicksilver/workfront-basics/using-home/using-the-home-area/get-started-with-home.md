@@ -18,10 +18,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
-ht-degree: 75%
+source-wordcount: '1106'
+ht-degree: 68%
 ---
 # Commencer avec la page d’accueil
 
@@ -37,6 +37,9 @@ ht-degree: 75%
 >
 >Le contenu de cet article a été remplacé par le contenu de l’article Prise en main du nouvel Accueil . La nouvelle page d’accueil sera désormais appelée Page d’accueil.
 
+
+<div class="preview">Les informations surlignées sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
+
 La nouvelle expérience d’accueil d’Adobe Workfront vise à améliorer l’expérience d’accueil actuelle tout en offrant un moyen plus flexible de se concentrer sur le bon travail.
 
 La nouvelle page d’accueil est une nouvelle fonctionnalité puissante pour gérer votre travail. Vous pouvez personnaliser cet espace flexible pour mettre en avant le travail le plus important et optimiser la gestion des tâches, des problèmes, des demandes et des approbations.
@@ -44,6 +47,19 @@ La nouvelle page d’accueil est une nouvelle fonctionnalité puissante pour gé
 ## Personnaliser la nouvelle page d’accueil
 
 La nouvelle page d’accueil est conçue pour être hautement personnalisable, ce qui vous permet de sélectionner les widgets qui suivent le travail le plus important, de filtrer la portée de ce travail en fonction de la date d’échéance et même d’ajouter une touche de couleur.
+
+
+<div class="preview">
+
+### Zone d&#39;invite du collaborateur {#coworker-prompt-box}
+
+En haut de l’Accueil, sous le message d’accueil, une boîte de dialogue vous permet de commencer une conversation avec CX Enterprise Coworker sans quitter l’Accueil. Tapez une question, une idée ou une tâche dans la zone, ou cliquez sur l&#39;une des invites suggérées, et Coworker s&#39;ouvre dans le panneau latéral pour répondre à votre invite.
+
+Si cette case n’est pas visible, Collègue n’est pas activé pour votre organisation.
+
+Pour plus d&#39;informations, voir [Utiliser CX Enterprise Coworker dans Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
+
+</div>
 
 ### Widgets
 
@@ -79,7 +95,7 @@ Vous trouverez ci-dessous les 11 widgets actuellement disponibles, ainsi qu’un
     Affiche toutes vos approbations en attente, affectées, déléguées et envoyées ; un bouton pour déléguer les approbations ; et des boutons pour prendre des décisions d’approbation directement dans le widget.
 
 * **Mesures d’approbation des documents**\
-        Affiche 2 graphiques avec des informations sur le temps moyen d&#39;approbation des documents et les décisions, ainsi que des vues de listes des approbations en attente et en retard. Pour utiliser ce widget, vous devez avoir activé [Approbations unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
+        Affiche 2 graphiques avec des informations sur le temps moyen d&#39;approbation des documents et les décisions, ainsi que des vues de listes des approbations en attente et en retard. [Approbations unifiées](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md) doivent être activées pour utiliser ce widget.
 
 * **Mentions**\
         Elle affiche les commentaires récents que vous avez faits ou les commentaires dans lesquels d’autres utilisateurs vous ont identifié et qui ont été ajoutés au cours des 2 dernières semaines. Vous pouvez utiliser le bouton de réponse pour rédiger une réponse dans le widget.

@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 8%
+source-wordcount: '587'
+ht-degree: 6%
 ---
 # Utilisation de CX Enterprise Coworker dans Workfront
+
+<div class="preview">Les informations surlignées sur cette page font référence à des fonctionnalités qui ne sont pas encore disponibles de manière générale. Elle est disponible uniquement dans l’environnement de Prévisualisation pour tous les clients.</div>
 
 Vous pouvez accéder à CX Enterprise Coworker dans Workfront.
 
@@ -62,8 +64,12 @@ Pour plus d’informations, voir [Conditions d’accès requises dans la documen
 
 ## Utiliser un collègue dans Workfront
 
-1. En haut d’une page Workfront, cliquez sur l’icône de collègue ![icône de collègue](assets/coworker-icon.png).
-1. Saisissez votre question ou votre prompt dans le panneau situé à droite de l’écran.
+1. Utilisez l’une des méthodes suivantes :
+
+   * En haut d’une page Workfront, cliquez sur l’icône de collègue ![icône de collègue](assets/coworker-icon.png).
+   * <span class="preview">Sur votre page d&#39;accueil, tapez une question ou une invite dans la zone **Poser à un collègue** en haut de la page ou cliquez sur une invite suggérée. Pour plus d&#39;informations, voir [Demander à un collègue de la maison](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>
+
+1. (Conditionnel) Si vous avez cliqué sur l’icône Collègue, saisissez votre question ou votre invite dans le panneau situé à droite de l’écran.
 
 1. Si Coworker ne fournit pas la réponse dont vous avez besoin, affinez votre invite et réessayez.
 
